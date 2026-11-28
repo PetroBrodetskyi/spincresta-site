@@ -8,6 +8,7 @@ const byReview = Object.freeze({
   luckyred: 'realtime-gaming',
   allstarslots: 'realtime-gaming',
   sunpalace: 'spinlogic-gaming',
+  vegas: 'spinlogic-gaming',
   slotsandcasino: 'dicelab-slots dragon-gaming fresh-deck-studios rival arrows-edge bgaming betsoft-gaming wingo felix-gaming saucify qora-gaming',
   '10bet': 'evolution spinomenal betgames',
   '1redbet': 'pragmatic-play bgaming playson endorphina gamebeat 3-oaks',

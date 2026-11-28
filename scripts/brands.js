@@ -1975,10 +1975,12 @@ export const BRANDS = [
     bonus: '$20 Free Welcome Bonus',
     cta: 'Play Now',
     urlDetail: 'brands/vegas.html',
+    reviewUpdatedAt: '2026-11-28T12:00:00Z',
     urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=121272',
     image: 'images/vegas.webp',
     bgColor: '#021E35',
     countries: ['US'],
+    payments: ['visa', 'mastercard', 'discover', 'googlepay', 'applepay', 'cashapp', 'bitcoin', 'bitcoinlightning', 'bitcoincash', 'ethereum', 'litecoin', 'banktransfer', 'couriercheck'],
     hasDetailPage: true,
   },
   {

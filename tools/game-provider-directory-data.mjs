@@ -2,6 +2,7 @@
 // A provider-only catalog match is not evidence that the same game is available.
 export const gameExamples = [
   ['SpinLogic Gaming', 'Shadow Gods', 'slots', 'sunpalace'],
+  ['SpinLogic Gaming', 'Shadow Gods', 'slots', 'vegas'],
   ['100HP Gaming', 'Chicken Pirate', 'slots', 'bitgames'],
   ['Gamzix', 'Coin Win: Hold The Spin', 'slots', 'bitgames'],
   ['3 Oaks', 'Coin Volcano', 'slots', 'bitgames'],

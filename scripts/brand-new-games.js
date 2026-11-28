@@ -2030,12 +2030,12 @@ export const BRAND_NEW_GAMES = {
       { name: 'Story of Amaterasu', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457296/spincresta/brands/vegas-ua/new-games/vegas-ua-new-game-story-of-amaterasu_maeiku.webp' },
     ],
     vegas: [
-      { name: 'RTG Triple Tigers', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457294/spincresta/brands/vegas/new-games/vegas-new-game-triple-tigers_h2lq2p.webp' },
-      { name: 'RTG Reels 469', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457291/spincresta/brands/vegas/new-games/vegas-new-game-bars-469_es5ii9.webp' },
-      { name: 'RTG Reels 414', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457293/spincresta/brands/vegas/new-games/vegas-new-game-bars-414_so3cb3.webp' },
-      { name: 'RTG Reels 477', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457293/spincresta/brands/vegas/new-games/vegas-new-game-bars-477_nrcn39.webp' },
-      { name: 'RTG Reels 409', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457292/spincresta/brands/vegas/new-games/vegas-new-game-bars-409_ffjehx.webp' },
-      { name: 'RTG Reels 452', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457292/spincresta/brands/vegas/new-games/vegas-new-game-bars-452_tlheft.webp' },
+      { name: 'Hot Pots Master Spicy Feast', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1795863921/spincresta/brands/clubworld/new-games/clubworld-new-game-hot-pots-master-spicy-feast_annbno.webp' },
+      { name: 'Shadow Gods', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1795863926/spincresta/brands/clubworld/new-games/clubworld-new-game-shadow-gods_zrdy8z.webp' },
+      { name: 'Crimson Castle', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1795798965/spincresta/brands/aladdinsgold/new-games/aladdinsgold-new-game-crimson-castle_lkg2q4.webp' },
+      { name: 'Treasure Sparks', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1795793974/spincresta/brands/cryptoreels/new-games/cryptoreels-new-game-treasure-sparks_ncjedb.webp' },
+      { name: 'Henferno', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1795728019/spincresta/brands/allstarslots/new-games/allstarslots-new-game-hen-ferno_opagph.webp' },
+      { name: 'Winnie the Piggie Las Vegas', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1795798975/spincresta/brands/aladdinsgold/new-games/aladdinsgold-new-game-winnie-the-piggie-las-vegas_utu3hq.webp' },
     ],
     vegasnow: [
       { name: 'Lucky and Brave Win Spins', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457300/spincresta/brands/vegasnow/new-games/vegasnow-new-game-lucky-and-brave-win-spins_gumj9z.webp' },
