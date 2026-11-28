@@ -155,5 +155,6 @@ export default {
   "Welcome Bonus - 550% Up to €3,800 + 50 Free Spins": "Tervetuliaisbonus - 550 % Jopa 3 800 € + 50 ilmaispyöräytystä",
   "100% Welcome Bonus up to $5,000 on Your First Deposit": "100 % tervetuliaisbonus 5 000 dollariin asti ensimmäisestä talletuksestasi",
   "100% First-Deposit Bonus + 30 Free Spins in Selected Markets": "100 % ensitalletusbonus + 30 ilmaiskierrosta valituilla markkinoilla",
-  "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Tilitarjous: 100 % enintään 300 000 ARS + 50 ilmaiskierrosta"
+  "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Tilitarjous: 100 % enintään 300 000 ARS + 50 ilmaiskierrosta",
+  "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 ilmaiskierrosta ilman talletusta; enintään 7 500 $ neljästä talletuksesta"
 };

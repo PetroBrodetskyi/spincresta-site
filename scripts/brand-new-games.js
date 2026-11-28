@@ -2029,6 +2029,16 @@ export const BRAND_NEW_GAMES = {
       { name: 'Tasty Bonanza Max Scatter', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457295/spincresta/brands/vegas-ua/new-games/vegas-ua-new-game-tasty-bonanza-max-scatter_nkco4a.webp' },
       { name: 'Story of Amaterasu', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457296/spincresta/brands/vegas-ua/new-games/vegas-ua-new-game-story-of-amaterasu_maeiku.webp' },
     ],
+    ripper: [
+      ['Super Bonus', 1795881117, 'super-bonus_itt4nj'],
+      ['Silver Ball', 1795881133, 'silver-ball_oiugex'],
+      ['Astromaster', 1795881107, 'astromaster_wofrop'],
+      ['Roulette by Luna', 1795881128, 'roulette-by-luna_sm8yte'],
+      ['Super Goal', 1795881122, 'super-goal_agj4ts'],
+      ['Nine Balls', 1795881112, 'nine-balls_woyxrd'],
+    ].map(([name, version, id]) => ({
+      name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/ripper/new-games/ripper-new-game-${id}.webp`,
+    })),
     vegas: [
       { name: 'Hot Pots Master Spicy Feast', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1795863921/spincresta/brands/clubworld/new-games/clubworld-new-game-hot-pots-master-spicy-feast_annbno.webp' },
       { name: 'Shadow Gods', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1795863926/spincresta/brands/clubworld/new-games/clubworld-new-game-shadow-gods_zrdy8z.webp' },

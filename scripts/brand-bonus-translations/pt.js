@@ -155,5 +155,6 @@ export default {
   "Welcome Bonus - 550% Up to €3,800 + 50 Free Spins": "Bónus de boas-vindas - 550% até € 3.800 + 50 jogadas grátis",
   "100% Welcome Bonus up to $5,000 on Your First Deposit": "Bónus de boas-vindas de 100% até US$ 5.000 no seu primeiro depósito",
   "100% First-Deposit Bonus + 30 Free Spins in Selected Markets": "Bónus de 100% no primeiro depósito + 30 jogadas grátis em mercados selecionados",
-  "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Oferta da conta: 100% até 300.000 ARS + 50 jogadas grátis"
+  "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Oferta da conta: 100% até 300.000 ARS + 50 jogadas grátis",
+  "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 jogadas grátis sem depósito; até 7 500 $ em quatro depósitos"
 };

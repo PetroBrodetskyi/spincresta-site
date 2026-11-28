@@ -1,4 +1,5 @@
 // Standard brand-review components, matching the OnlyWin/Spinrise source markup.
+import { paymentMethodLabel } from '../scripts/payment-method-labels.js';
 export { reviewProviderStrip } from '../scripts/pages/brand-provider-strip.js';
 export const escapeReview = value => String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 // The same wrapper the runtime builds for Countries and Payment Methods.
@@ -8,9 +9,11 @@ export const reviewCountries = ({ heading, countries, payments }) => {
   const links = countries.map(({ name, href, flag, label = name }) =>
     `<a class="flag-container" href="${escapeReview(href)}" aria-label="${escapeReview(label)}"><img class="hero-flag" src="${escapeReview(flag)}" alt="" loading="lazy" decoding="async" /><span>${escapeReview(name)}</span></a>`,
   ).join('');
-  const icons = (payments?.methods || []).filter(Boolean).map(method =>
-    `<div class="payments"><img src="/icons/payments/${escapeReview(method)}.svg" alt="${escapeReview(method)}" loading="lazy" decoding="async" /></div>`,
-  ).join('');
+  const icons = (payments?.methods || []).filter(Boolean).map(method => {
+    const name = escapeReview(payments.locale ? paymentMethodLabel(method, payments.locale) || method : method);
+    const title = payments.locale ? ` title="${name}"` : '';
+    return `<div class="payments"><img src="/icons/payments/${escapeReview(method)}.svg" alt="${name}"${title} loading="lazy" decoding="async" /></div>`;
+  }).join('');
   const paymentBlock = icons
     ? `<div class="brand-payments" data-review-section="methods"><h2 class="title">${escapeReview(payments.heading)}</h2><div class="payments-container" id="brand-payments">${icons}</div></div>`
     : '';

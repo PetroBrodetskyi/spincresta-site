@@ -3181,13 +3181,15 @@ export const BRANDS = [
   },
   {
     name: 'Ripper Casino',
-    bonus: 'Grab Your 20 Free Spins + $7,500 Welcome Bonus',
+    bonus: '20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits',
     cta: 'Play Now',
     urlDetail: 'brands/ripper.html',
+    reviewUpdatedAt: '2026-11-28T15:56:00Z',
     urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=121279',
     image: 'images/ripper.png',
     bgColor: '#080D15',
     countries: ['US'],
+    payments: ['visa', 'mastercard', 'applepay', 'googlepay', 'neosurf', 'bitcoin', 'bitcoinlightning', 'litecoin', 'ethereum', 'bitcoincash', 'tether', 'banktransfer', 'couriercheck'],
     hasDetailPage: true,
   },
   {

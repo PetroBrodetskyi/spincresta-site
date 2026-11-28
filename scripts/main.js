@@ -1,7 +1,7 @@
 ﻿// =====================
 // IMPORTS
 // =====================
-import { BRANDS } from './brands.js?v=20261128-sunpalace';
+import { BRANDS } from './brands.js?v=20261128-ripper';
 import { COUNTRIES } from './countries.js';
 import { getFeaturedHomeBrands } from './featured-brands.js?v=20261119-shared-search';
 import { initFaqSections } from './faq.js?v=20261119-faq-layout';
@@ -13,6 +13,7 @@ import { bindMobileEditorialCards } from './editorial-accordion.js?v=20261125-co
 import { initSiteIcons, siteIconMarkup } from './site-icons.js?v=20261124-provider-cards';
 import { initSectionNavigation } from './section-navigation.js?v=20261119-light-editorial';
 import { bindImagePreview } from './image-preview.js?v=20261119-preview-loader';
+import { labelStaticPaymentIcons, paymentMethodLabel } from './payment-method-labels.js';
 
 let BRAND_SNAPSHOT_CONFIGS = {};
 let BRAND_NEW_GAMES = {};
@@ -44,14 +45,14 @@ const loadPageModules = async () => {
   const hasCasinoCards = isHomePage || isCountryPage || isTopCasinosPage || document.querySelector('.casino-grid') ||
     (isBrandPage && findBrandByPageKey(document.body.dataset.brand)?.notRecommended);
   const cardScreenshotsReady = hasCasinoCards
-    ? import('./brand-homepage-screenshots.js?v=20261127-allstarslots').then(module => {
+    ? import('./brand-homepage-screenshots.js?v=20261128-ripper').then(module => {
         BRAND_HOMEPAGE_SCREENSHOTS = module.BRAND_HOMEPAGE_SCREENSHOTS || {};
       }).catch(() => {})
     : Promise.resolve();
 
   if (isHomePage || isCountryPage) {
     const [gamesModule, homeModule, mediaModule] = await Promise.all([
-      import('./brand-new-games.js?v=20261128-sunpalace'),
+      import('./brand-new-games.js?v=20261128-ripper'),
       import('./pages/home.js?v=20261128-review-recency'),
       isCountryPage ? import('./pages/country-media.js?v=20261122-compact-reviews') : null,
     ]);
@@ -63,7 +64,7 @@ const loadPageModules = async () => {
   if (isBrandPage) {
     const [snapshotsModule, gamesModule, pageModule, feedbackModule, relatedModule] = await Promise.all([
       import('./brand-snapshot-configs.js?v=20261128-sunpalace'),
-      import('./brand-new-games.js?v=20261128-sunpalace'),
+      import('./brand-new-games.js?v=20261128-ripper'),
       import('./pages/brand.js?v=20261127-luckyred'),
       import('./pages/brand-feedback.js?v=20261121-feedback-availability'),
       import('./pages/related-brand-reviews.js?v=20261123-full-width'),
@@ -376,7 +377,7 @@ const SITE_LOCALE = DOCUMENT_LANGUAGE.startsWith('de')
 let brandBonusTranslations = {};
 const brandBonusTranslationsReady = SITE_LOCALE === 'en'
   ? Promise.resolve()
-  : import(`./brand-bonus-translations/${SITE_LOCALE}.js?v=20261127-allstarslots`)
+  : import(`./brand-bonus-translations/${SITE_LOCALE}.js?v=20261128-ripper`)
       .then(module => {
         brandBonusTranslations = module.default || {};
       })
@@ -2378,10 +2379,10 @@ const renderPayments = (payments = []) => {
   return `
     <div class="payment-icons" data-payment-count="${availablePayments.length}">
       ${availablePayments
-        .map(
-          method =>
-            `<img data-src="${paymentPath(method)}" alt="${normalizeText(method)} payment method" loading="lazy" decoding="async" hidden/>`
-        )
+        .map(method => {
+          const name = escapeHtml(paymentMethodLabel(method, SITE_LOCALE) || method);
+          return `<img data-src="${paymentPath(method)}" alt="${name}" title="${name}" loading="lazy" decoding="async" hidden/>`;
+        })
         .join('')}
       <span class="payment-more" hidden aria-hidden="true"></span>
     </div>
@@ -3967,6 +3968,7 @@ const relocateResponsibleGamblingRules = () => {
 // =====================
 export const initCasinoPage = async () => {
   prepareAccountHeader(SITE_LOCALE);
+  labelStaticPaymentIcons(document, SITE_LOCALE);
   const initPageAccount = brand => initAccountAuth(SITE_LOCALE, {
     slug: getBrandDetailSlug(brand),
     findBrand: findBrandByPageKey,
@@ -4231,12 +4233,12 @@ export const initCasinoPage = async () => {
 
       if (paymentsEl && availablePayments.length) {
         paymentsEl.innerHTML = availablePayments
-          .map(
-            p =>
-              `<div class="payments">
-                <img src="${paymentPath(p)}" alt="${normalizeText(p)}" loading="lazy" decoding="async"/>
-              </div>`
-          )
+          .map(method => {
+            const name = escapeHtml(paymentMethodLabel(method, SITE_LOCALE) || method);
+            return `<div class="payments">
+                <img src="${paymentPath(method)}" alt="${name}" title="${name}" loading="lazy" decoding="async"/>
+              </div>`;
+          })
           .join('');
       }
 

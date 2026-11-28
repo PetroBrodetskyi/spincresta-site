@@ -13,6 +13,7 @@ export const providerNames = Object.freeze({
   'amatic': "Amatic",
   'amigo': "Amigo",
   'apollo-games': "Apollo Games",
+  'aristocrat': 'Aristocrat',
   'arrr-gaming': "Arrr Gaming",
   'arrows-edge': "Arrow’s Edge",
   'astriona': "Astriona",
@@ -30,6 +31,7 @@ export const providerNames = Object.freeze({
   'bigpot-gaming': "BigPot Gaming",
   'black-lagoon-games': "Black Lagoon Games",
   'booming-games': "Booming Games",
+  'booongo': 'Booongo',
   'caleta-gaming': "Caleta Gaming",
   'charismatic-slots': "Charismatic Slots",
   'clawbuster': "Clawbuster",
@@ -40,6 +42,7 @@ export const providerNames = Object.freeze({
   'dlv': "DLV",
   'dragon-gaming': "Dragon Gaming",
   'egt-digital': "EGT Digital",
+  'ela-games': 'ELA Games',
   'endorphina': "Endorphina",
   'esa-gaming': "ESA Gaming",
   'eurasian-gaming': "Eurasian Gaming",
@@ -92,6 +95,8 @@ export const providerNames = Object.freeze({
   'pateplay': "PatePlay",
   'pg-soft': "PG Soft",
   'pixmove': "Pixmove",
+  'light-and-wonder': 'Light & Wonder',
+  'nucleus-gaming': 'Nucleus Gaming',
   'platipus': "Platipus",
   'playson': "Playson",
   'playstar': "Playstar",
@@ -131,6 +136,7 @@ export const providerNames = Object.freeze({
   'winfinity': "Winfinity",
   'wingo': "Wingo",
   'winspinity': "Winspinity",
+  'vibra-gaming': 'Vibra Gaming',
   'yggdrasil': "Yggdrasil",
   'zephyr-slots': "Zephyr Slots",
   'zeppelin': "Zeppelin",
@@ -141,6 +147,7 @@ export const providerNames = Object.freeze({
 const rasterProviderLogos = new Set([
   'arrows-edge', 'dicelab-slots', 'dragon-gaming', 'felix-gaming', 'fresh-deck-studios',
   'qora-gaming', 'realtime-gaming', 'rival', 'saucify', 'wingo',
+  'aristocrat', 'booongo', 'ela-games', 'light-and-wonder', 'nucleus-gaming', 'vibra-gaming',
 ]);
 export const providerLogoPath = id => Object.hasOwn(providerNames, id)
   ? `/images/providers/${id}.${rasterProviderLogos.has(id) ? 'png' : 'svg'}`
@@ -157,7 +164,7 @@ const textOnlyProviderNames = Object.freeze({
   'betsolutions': 'Betsolutions', 'bitgames': 'BitGames', 'ebaka': 'Ebaka', 'elcasino': 'Elcasino',
   'fbastards': 'Fbastards', 'galaxsys': 'Galaxsys', 'iconic21': 'ICONIC21', 'imagine-live': 'Imagine Live',
   'jacktop': 'Jacktop', 'jdb': 'JDB', 'kingmidas': 'Kingmidas', 'koala': 'Koala',
-  'maxwin-gaming': 'Maxwin Gaming', 'nards': 'Nards', 'nucleus-gaming': 'Nucleus Gaming',
+  'maxwin-gaming': 'Maxwin Gaming', 'nards': 'Nards',
   'phantomspins': 'Phantomspins', 'retro-games': 'Retro Games', 'shady-lady': 'Shady Lady',
   'slotmill': 'Slotmill', 'smartsoft': 'Smartsoft', 'sneaky-slots': 'Sneaky Slots',
   'swipegames': 'Swipegames', 'tvbet': 'TVBet', 'viperroyale': 'Viperroyale',

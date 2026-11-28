@@ -155,5 +155,6 @@ export default {
   "Welcome Bonus - 550% Up to €3,800 + 50 Free Spins": "Вітальний бонус - 550% до €3800 + 50 безкоштовних обертань",
   "100% Welcome Bonus up to $5,000 on Your First Deposit": "100% вітальний бонус до $5000 на ваш перший депозит",
   "100% First-Deposit Bonus + 30 Free Spins in Selected Markets": "100% бонус на перший депозит + 30 фріспінів на вибраних ринках",
-  "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Пропозиція акаунта: 100% до 300 000 ARS + 50 фріспінів"
+  "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Пропозиція акаунта: 100% до 300 000 ARS + 50 фріспінів",
+  "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 фріспінів без депозиту; до 7 500 $ за чотири поповнення"
 };

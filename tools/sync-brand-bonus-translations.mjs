@@ -16,6 +16,7 @@ import { headlines as slotsAndCasinoHeadlines } from './slotsandcasino-review-co
 import { headlines as jacksPayHeadlines } from './jackspay-review-copy.mjs';
 import { localeCopy as luckyRedCopy } from './luckyred-review-copy.mjs';
 import { allStarHeadline } from './allstarslots-review-copy.mjs';
+import { ripperHeadline } from './ripper-review-copy.mjs';
 
 const ROOT = process.cwd();
 const LOCALES = ['de', 'es', 'it', 'pl', 'uk', 'pt', 'fr', 'hi', 'fi'];
@@ -79,6 +80,7 @@ for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][jacksPayHeadli
 const luckyRedBonus = locale => luckyRedCopy[locale][0].split('|')[2];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][luckyRedBonus('en')] = luckyRedBonus(locale);
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][allStarHeadline('en')] = allStarHeadline(locale);
+for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][ripperHeadline.en] = ripperHeadline[locale];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][PAMPAS_BONUS] = PAMPAS_COPY[locale].short;
 BONUS_TRANSLATION_OVERRIDES.uk['Up to 8,000 €/$ + 500 free spins'] = 'До 8 000 €/$ + 500 фриспінів';
 const decodeHtml = value =>
@@ -164,6 +166,7 @@ writeDirectoryBonus('', 'duckyluck', duckyluckHeadlines.en);
 writeDirectoryBonus('', 'slotsandcasino', slotsAndCasinoHeadlines.en);
 writeDirectoryBonus('', 'luckyred', luckyRedBonus('en'));
 writeDirectoryBonus('', 'allstarslots', allStarHeadline('en'));
+writeDirectoryBonus('', 'ripper', ripperHeadline.en);
 
 for (const locale of LOCALES) {
   const rows = readBonusRows(locale);
@@ -190,6 +193,7 @@ for (const locale of LOCALES) {
   writeDirectoryBonus(locale, 'slotsandcasino', slotsAndCasinoHeadlines[locale]);
   writeDirectoryBonus(locale, 'luckyred', luckyRedBonus(locale));
   writeDirectoryBonus(locale, 'allstarslots', allStarHeadline(locale));
+  writeDirectoryBonus(locale, 'ripper', ripperHeadline[locale]);
 }
 
 console.log(`Brand bonus translations synced into ${LOCALES.length} locale-specific files.`);

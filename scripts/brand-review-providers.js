@@ -1,4 +1,4 @@
-import { resolveReviewProviders } from './provider-logo-library.js?v=20261128-spinlogic';
+import { resolveReviewProviders } from './provider-logo-library.js?v=20261128-ripper';
 
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
@@ -9,6 +9,7 @@ const byReview = Object.freeze({
   allstarslots: 'realtime-gaming',
   sunpalace: 'spinlogic-gaming',
   vegas: 'spinlogic-gaming',
+  ripper: 'bgaming rival arrows-edge betsoft-gaming aristocrat belatra booongo dragon-gaming ela-games felix-gaming light-and-wonder mascot nucleus-gaming 1spin4win platipus qora-gaming saucify vibra-gaming yggdrasil booming-games',
   slotsandcasino: 'dicelab-slots dragon-gaming fresh-deck-studios rival arrows-edge bgaming betsoft-gaming wingo felix-gaming saucify qora-gaming',
   '10bet': 'evolution spinomenal betgames',
   '1redbet': 'pragmatic-play bgaming playson endorphina gamebeat 3-oaks',
