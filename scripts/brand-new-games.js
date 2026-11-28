@@ -2029,6 +2029,16 @@ export const BRAND_NEW_GAMES = {
       { name: 'Tasty Bonanza Max Scatter', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457295/spincresta/brands/vegas-ua/new-games/vegas-ua-new-game-tasty-bonanza-max-scatter_nkco4a.webp' },
       { name: 'Story of Amaterasu', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457296/spincresta/brands/vegas-ua/new-games/vegas-ua-new-game-story-of-amaterasu_maeiku.webp' },
     ],
+    buzzluck: [
+      ['Aladdin’s Wishes 2', 1795884723, 'aladdins-wishes-2_rhslgr'],
+      ['Ebenezer’s Gold', 1795884729, 'ebenezers-gold_kiqvxk'],
+      ['Hot Pots Master Spicy Feast', 1795884741, 'hot-pots-master-spicy-feast_jjrxvt'],
+      ['Shadow Gods', 1795884747, 'shadow-gods_odialg'],
+      ['5 Wishes', 1795884735, 'five-wishes_uiou8n'],
+      ['3x Wow Wheels', 1795884717, '3x-wow-wheels_fgctu6'],
+    ].map(([name, version, id]) => ({
+      name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/buzzluck/new-games/buzzluck-new-game-${id}.webp`,
+    })),
     ripper: [
       ['Super Bonus', 1795881117, 'super-bonus_itt4nj'],
       ['Silver Ball', 1795881133, 'silver-ball_oiugex'],

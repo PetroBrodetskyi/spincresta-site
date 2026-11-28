@@ -4,6 +4,7 @@ export const gameExamples = [
   ['SpinLogic Gaming', 'Shadow Gods', 'slots', 'sunpalace'],
   ['SpinLogic Gaming', 'Shadow Gods', 'slots', 'vegas'],
   ['Rival', 'Wrath of Medusa', 'slots', 'ripper'],
+  ['SpinLogic Gaming', 'Shadow Gods', 'slots', 'buzzluck'],
   ['100HP Gaming', 'Chicken Pirate', 'slots', 'bitgames'],
   ['Gamzix', 'Coin Win: Hold The Spin', 'slots', 'bitgames'],
   ['3 Oaks', 'Coin Volcano', 'slots', 'bitgames'],

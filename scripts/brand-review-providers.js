@@ -7,6 +7,7 @@ const byReview = Object.freeze({
   jackspay: 'rival dragon-gaming arrows-edge dicelab-slots fresh-deck-studios',
   luckyred: 'realtime-gaming',
   allstarslots: 'realtime-gaming',
+  buzzluck: 'realtime-gaming spinlogic-gaming',
   sunpalace: 'spinlogic-gaming',
   vegas: 'spinlogic-gaming',
   ripper: 'bgaming rival arrows-edge betsoft-gaming aristocrat belatra booongo dragon-gaming ela-games felix-gaming light-and-wonder mascot nucleus-gaming 1spin4win platipus qora-gaming saucify vibra-gaming yggdrasil booming-games',

@@ -156,5 +156,6 @@ export default {
   "100% Welcome Bonus up to $5,000 on Your First Deposit": "100 % tervetuliaisbonus 5 000 dollariin asti ensimmäisestä talletuksestasi",
   "100% First-Deposit Bonus + 30 Free Spins in Selected Markets": "100 % ensitalletusbonus + 30 ilmaiskierrosta valituilla markkinoilla",
   "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Tilitarjous: 100 % enintään 300 000 ARS + 50 ilmaiskierrosta",
-  "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 ilmaiskierrosta ilman talletusta; enintään 7 500 $ neljästä talletuksesta"
+  "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 ilmaiskierrosta ilman talletusta; enintään 7 500 $ neljästä talletuksesta",
+  "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "250 % enintään 2 500 USD ja 75 USD:n peliraha ehdot täyttävällä kryptotalletuksella"
 };

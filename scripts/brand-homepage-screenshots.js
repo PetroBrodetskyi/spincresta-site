@@ -142,6 +142,7 @@ export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
   "redstag": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785082331/spincresta/brands/redstag/main-page/redstag-page_aj7awz.webp",
   "retrobet": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785082491/spincresta/brands/retrobet/main-page/retrobet-page_rqf617.webp",
   "ripper": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1795881133/spincresta/brands/ripper/main-page/ripper-page_fno4dj.webp",
+  "buzzluck": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1795884689/spincresta/brands/buzzluck/main-page/buzzluck-page_ocbuxl.webp",
   "robocat": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785082724/spincresta/brands/robocat/main-page/robocat-page_dg8huj.webp",
   "rolletto": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785082943/spincresta/brands/roletto/main-page/rolletto-page_nwvxkk.webp",
   "safecasino": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785083115/spincresta/brands/safecasino/main-page/safecasino-page_tycxkm.webp",

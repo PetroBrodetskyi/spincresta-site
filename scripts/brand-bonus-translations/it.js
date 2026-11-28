@@ -156,5 +156,6 @@ export default {
   "100% Welcome Bonus up to $5,000 on Your First Deposit": "Bonus di benvenuto del 100% fino a $ 5.000 sul tuo primo deposito",
   "100% First-Deposit Bonus + 30 Free Spins in Selected Markets": "Bonus del 100% sul primo deposito + 30 giri gratis nei mercati selezionati",
   "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Offerta del conto: 100% fino a 300.000 ARS + 50 giri gratis",
-  "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 giri gratis senza deposito; fino a 7.500 $ su quattro depositi"
+  "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 giri gratis senza deposito; fino a 7.500 $ su quattro depositi",
+  "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "250% fino a 2.500 USD e fiche da 75 USD se il deposito in cripto rispetta le condizioni"
 };
