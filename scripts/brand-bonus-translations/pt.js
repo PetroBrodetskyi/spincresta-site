@@ -158,5 +158,6 @@ export default {
   "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 jogadas grátis sem depósito; até 7 500 $ em quatro depósitos",
   "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "250% até 2 500 USD e ficha de 75 USD com depósito elegível em cripto",
   "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100% até 747 USD por depósito elegível e ficha de 75 USD com cripto, segundo as condições",
-  "Advertised: up to CHF 3,000 + 450 free spins": "Oferta anunciada: até 3 000 CHF e 450 jogadas grátis"
+  "Advertised: up to CHF 3,000 + 450 free spins": "Oferta anunciada: até 3 000 CHF e 450 jogadas grátis",
+  "Up to CHF 14,000 + 300 free spins": "Até 14 000 CHF e 300 jogadas grátis"
 };

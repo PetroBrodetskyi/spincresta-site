@@ -19,19 +19,8 @@ const slug = 'winplace';
 const templateSlug = 'slotlair';
 const origin = 'https://spincresta.com';
 const findBrand = key => BRANDS.find(x => x.urlDetail === `brands/${key}.html`);
-// Keep the public review editorial. An explicit local draft can still use the
-// supplied registry entry, but is never a fallback in the public build.
-const affiliateDraft = process.argv.includes('--affiliate-draft');
-const brand = affiliateDraft ? findBrand(slug) : {
-  name: 'WinPlace',
-  image: 'images/winplace.svg',
-  bgColor: '#1A1A22',
-  countries: ['CH'],
-  payments: ['visa', 'mastercard', 'banktransfer', 'bitcoin', 'ethereum', 'litecoin', 'dogecoin', 'tether'],
-  bonus: winplaceCopy.en[3],
-  reviewUpdatedAt: '2026-11-29T16:21:00Z',
-};
-if (!brand) throw Error('Missing WinPlace affiliate draft registry record');
+const brand = findBrand(slug);
+if (!brand) throw Error('Missing WinPlace registry record');
 const template = findBrand(templateSlug);
 const date = brand.reviewUpdatedAt.slice(0, 10);
 const capture = BRAND_HOMEPAGE_SCREENSHOTS[slug];
@@ -43,11 +32,9 @@ const route = (lang, key = slug) => prefix(lang) + `brands/${key}/`;
 const heading = text => `<h3>${esc(text)}</h3>`;
 const prose = text => `<p class="section-intro">${esc(text)}</p>`;
 const table = (headers, rows) => reviewTable(headers, rows, { rowHeaders: true });
-const rename = input => {
-  const text = !affiliateDraft ? input.replace(/<div class="hero-cta-wrapper">[\s\S]*?<\/div>/, '')
-    : input.replaceAll(esc(template.urlCasino), esc(brand.urlCasino)).replaceAll(template.urlCasino, esc(brand.urlCasino));
-  return text.replaceAll(template.image, brand.image).replaceAll(templateSlug, slug).replaceAll(template.name, brand.name);
-};
+const rename = input => input.replaceAll(template.image, brand.image)
+  .replaceAll(esc(template.urlCasino), esc(brand.urlCasino)).replaceAll(template.urlCasino, esc(brand.urlCasino))
+  .replaceAll(templateSlug, slug).replaceAll(template.name, brand.name);
 function save(file, output) {
   if (existsSync(file) && read(file) === output) return;
   if (process.argv.includes('--check')) {
@@ -136,7 +123,7 @@ for (const [i, lang] of locales.entries()) {
     .replace(/<div class="brand-logo-container hero-logo"[^>]*>/, () => `<div class="brand-logo-container hero-logo" style="background-color: ${esc(brand.bgColor)};">`)
     .replace(/<img class="brand-logo"[^>]*>/, () => `<img class="brand-logo" src="/${esc(brand.image)}" alt="${esc(brand.name)}" loading="eager" decoding="async" />`)
     .replace(/href="[^"]+"(?=\s+class="cta-brands")/, () => `href="${esc(brand.urlCasino)}"`);
-  const gallery = renderBrandNewGamesPanel({ games, pageBrand: affiliateDraft ? brand : null, brandName: brand.name, escapeHtml: esc, localeText: loc });
+  const gallery = renderBrandNewGamesPanel({ games, pageBrand: brand, brandName: brand.name, escapeHtml: esc, localeText: loc });
   const features = `<section class="container features-section glass-section brand-highlights--compact" id="brand-why-section"><div class="brand-why-heading"><h2 class="title">${esc(t('highlights'))}</h2><button class="brand-why-media" type="button" aria-expanded="false" aria-controls="brand-why-section" aria-label="${esc(open)}"><img src="${esc(capture)}" alt="" width="3024" height="1574" loading="eager" fetchpriority="high" decoding="async" /></button></div><div class="features-grid premium-grid">` +
     facts.map(([name, value], n) => `<div class="feature-card glass-card">${siteIconMarkup(['countries','bonus','bonus','wallet'][n], 'site-icon brand-highlight-icon', 18)}<strong>${esc(name)}</strong><span>${esc(value)}</span></div>`).join('') + '</div></section>';
   const countries = reviewCountries({ heading: t('countries'),
@@ -152,18 +139,12 @@ for (const [i, lang] of locales.entries()) {
       ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text: answer } }));
     return start + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll('<', '\\u003c') + end;
   }).replace(/<title>[\s\S]*?<\/title>/, () => `<title>${esc(title)}</title>`)
-    .replace(/(src="\/scripts\/main\.js\?v=)[^"]+/, (_, start) => start + '20261129-editorial-winplace')
+    .replace(/(src="\/scripts\/main\.js\?v=)[^"]+/, (_, start) => start + '20261129-winplace')
     .replace(/(<meta name=")brand-[^"]+-intro(")/, '$1brand-snapshot-intro$2')
     .replace(/(<meta\s+(?:name|property)="([^"]+)"\s+content=")[^"]*(")/g, (all, a, key, b) => Object.hasOwn(meta, key) ? a + esc(meta[key]) + b : all)
     .replace(bodyPattern, () => [hero, gallery, features, countries, '<main class="content-review">\n      ' + sections.join('\n      ') + '\n    </main>'].join('\n\n    '));
-  const page = affiliateDraft ? syncUnavailableBrandMarkup(html, brand, lang)
-    : html.replace(/<body(?=\s)/, '<body data-editorial-only="true"');
-  if (!affiliateDraft && /offer_id=128842|class="cta-brands"|href="https?:\/\/[^"]*winplace11\.com/i.test(page)) {
-    throw Error('Unexpected play link in editorial WinPlace review: ' + lang);
-  }
-  save('.' + route(lang) + 'index.html', syncDefaultTheme(page).trimEnd() + '\n');
+  save('.' + route(lang) + 'index.html', syncUnavailableBrandMarkup(syncDefaultTheme(html), brand, lang).trimEnd() + '\n');
 
-  if (affiliateDraft) {
   const directoryPath = '.' + prefix(lang) + 'casinos-and-betting/index.html';
   const directory = read(directoryPath);
   const articles = text => [...text.matchAll(/<article class="casino-list-row"[^>]*>[\s\S]*?<\/article>/g)].map(m => m[0]);
@@ -196,7 +177,6 @@ for (const [i, lang] of locales.entries()) {
     const map = JSON.parse(data.match(/export default (\{[\s\S]*\});/)[1]);
     map[brand.bonus] = bonus;
     save(mapPath, data.replace(/export default \{[\s\S]*\};/, () => `export default ${JSON.stringify(map, null, 2)};`));
-  }
   }
   const url = origin + route(lang);
   const sitemapRows = [...sitemap.matchAll(/  <url>\n[\s\S]*?  <\/url>/g)].map(m => m[0]);

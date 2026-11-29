@@ -158,5 +158,6 @@ export default {
   "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "बिना जमा किए 20 फ़्री स्पिन; चार जमा पर कुल $7,500 तक",
   "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "2,500 USD तक 250% बोनस और शर्तें पूरी करने पर क्रिप्टो जमा के साथ 75 USD की बोनस चिप",
   "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "हर पात्र जमा पर 747 USD तक 100% बोनस और शर्तों के तहत 75 USD की क्रिप्टो चिप",
-  "Advertised: up to CHF 3,000 + 450 free spins": "विज्ञापन में: 3,000 CHF तक और 450 फ़्री स्पिन"
+  "Advertised: up to CHF 3,000 + 450 free spins": "विज्ञापन में: 3,000 CHF तक और 450 फ़्री स्पिन",
+  "Up to CHF 14,000 + 300 free spins": "14,000 CHF तक और 300 फ़्री स्पिन"
 };
