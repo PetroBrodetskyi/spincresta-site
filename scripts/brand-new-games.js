@@ -2039,6 +2039,16 @@ export const BRAND_NEW_GAMES = {
     ].map(([name, version, id]) => ({
       name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/buzzluck/new-games/buzzluck-new-game-${id}.webp`,
     })),
+    manhattanslots: [
+      ['Henferno', 1795946462, 'hen-ferno_iej5yg'],
+      ['Fu Long Treasures', 1795946467, 'fu-long-treasures_ylwvum'],
+      ['Winnie the Piggie Las Vegas', 1795946463, 'winnie-the-piggie-las-vegas_yijmew'],
+      ['Triple Tigers', 1795946464, 'triple-tigers_uiu72z'],
+      ['Crimson Castle', 1795946461, 'crimson-castle_li9thp'],
+      ['Shadow Gods', 1795946466, 'shadow-gods_fx9yq4'],
+    ].map(([name, version, id]) => ({
+      name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/manhattanslots/new-games/manhattanslots-new-game-${id}.webp`,
+    })),
     ripper: [
       ['Super Bonus', 1795881117, 'super-bonus_itt4nj'],
       ['Silver Ball', 1795881133, 'silver-ball_oiugex'],

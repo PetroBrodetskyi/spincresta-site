@@ -157,5 +157,6 @@ export default {
   "100% First-Deposit Bonus + 30 Free Spins in Selected Markets": "Bonus de 100 % sur le premier dépôt + 30 tours gratuits dans certains marchés",
   "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Offre du compte : 100 % jusqu’à 300 000 ARS + 50 tours gratuits",
   "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 tours gratuits sans dépôt ; jusqu’à 7 500 $ sur quatre dépôts",
-  "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "250 % jusqu’à 2 500 USD et un crédit de 75 USD sur dépôt crypto admissible"
+  "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "250 % jusqu’à 2 500 USD et un crédit de 75 USD sur dépôt crypto admissible",
+  "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100 % jusqu’à 747 USD par dépôt admissible et crédit crypto de 75 USD sous conditions"
 };

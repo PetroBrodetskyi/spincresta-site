@@ -206,7 +206,7 @@ html:root body[data-brand].has-brand-sticky-layout .brand-sticky-main .pros-cons
 
 html:root body[data-brand].has-brand-sticky-layout .brand-sticky-main .pros-cons-grid > .is-pros-card {
   --surface-panel: #f1f9f5;
-  border-color: #cfe4d9;
+  border-color: var(--surface-border);
   background: var(--surface-panel);
 }
 

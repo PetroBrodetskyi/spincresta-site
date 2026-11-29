@@ -157,5 +157,6 @@ export default {
   "100% First-Deposit Bonus + 30 Free Spins in Selected Markets": "चुनिंदा बाज़ारों में पहले जमा पर 100% बोनस + 30 फ्री स्पिन",
   "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "खाते का ऑफ़र: 300,000 ARS तक 100% + 50 फ़्री स्पिन",
   "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "बिना जमा किए 20 फ़्री स्पिन; चार जमा पर कुल $7,500 तक",
-  "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "2,500 USD तक 250% बोनस और शर्तें पूरी करने पर क्रिप्टो जमा के साथ 75 USD की बोनस चिप"
+  "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "2,500 USD तक 250% बोनस और शर्तें पूरी करने पर क्रिप्टो जमा के साथ 75 USD की बोनस चिप",
+  "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "हर पात्र जमा पर 747 USD तक 100% बोनस और शर्तों के तहत 75 USD की क्रिप्टो चिप"
 };

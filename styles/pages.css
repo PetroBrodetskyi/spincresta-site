@@ -8918,7 +8918,7 @@ html:root body[data-country] .expert-header {
 .brand-representative-badge {
   display: inline-flex;
   width: fit-content;
-  color: var(--section-accent, #a7cdbb);
+  color: var(--section-accent, #94a3b8);
   font-size: var(--type-caption);
   font-style: normal;
   font-weight: 800;
@@ -10320,8 +10320,8 @@ body[data-country] .expert-card::before {
 html:root body.home-page .home-stat-tile {
   background: #f3f4f1;
   color: #17201e;
-  border-color: rgba(23, 32, 30, 0.12);
-  box-shadow: 0 12px 26px rgba(23, 32, 30, 0.08);
+  border-color: rgba(15, 23, 42, 0.12);
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
 }
 
 html:root body.home-page .home-stat-tile:first-child {
@@ -10339,8 +10339,8 @@ html:root body.home-page .home-stat-tile span:last-child {
 html:root body.home-page .home-stat-link:hover {
   background: #eceee9;
   color: #17201e;
-  border-color: rgba(23, 32, 30, 0.18);
-  box-shadow: 0 16px 30px rgba(23, 32, 30, 0.1);
+  border-color: rgba(15, 23, 42, 0.18);
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.1);
 }
 
 @media (max-width: 768px) {
@@ -11031,9 +11031,14 @@ body:is(.home-page, [data-country]) .home-new-reviews-grid {
 }
 
 :is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-card:hover {
-  border-color: var(--section-accent);
+  border-color: var(--surface-border);
   box-shadow: var(--shadow-hover);
   transform: translateY(-3px);
+}
+
+:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-card:focus-visible {
+  outline: 2px solid var(--control-focus);
+  outline-offset: -2px;
 }
 
 :is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-logo,
@@ -12701,7 +12706,7 @@ body[data-country] .country-new-game-copy small {
 ============================================================= */
 
 body.author-page {
-  --author-accent: var(--section-accent, #a8cdb9);
+  --author-accent: var(--section-accent, #94a3b8);
   background:
     radial-gradient(circle at 75% 6%, rgba(107, 174, 142, 0.1), transparent 28%),
     var(--bg-main);
@@ -13622,7 +13627,7 @@ body[data-page='moderator'] .moderation-user-labels em {
 }
 
 body[data-page='moderator'] .moderation-user-labels em.is-moderator {
-  color: var(--expert-accent, #a7cdbb);
+  color: var(--expert-accent, #94a3b8);
 }
 
 html:root body[data-page='moderator'] .moderation-review-card,
@@ -15020,19 +15025,19 @@ html:root body[data-country] .country-hero-cards > .intro {
   html:root body[data-country] .expert-card {
     border-color: rgba(30, 39, 45, 0.12);
     background:
-      radial-gradient(circle at 92% 8%, rgba(53, 85, 72, 0.065), transparent 28%),
+      radial-gradient(circle at 92% 8%, rgba(15, 23, 42, 0.065), transparent 28%),
       linear-gradient(145deg, #f7f8f6, #eff2ef);
     box-shadow:
-      0 22px 48px rgba(25, 35, 32, 0.1);
+      0 22px 48px rgba(15, 23, 42, 0.1);
   }
 
   html:root body[data-country] .expert-card .expert-header {
-    border-color: rgba(23, 32, 30, 0.13);
+    border-color: rgba(15, 23, 42, 0.13);
     background:
-      radial-gradient(circle at 50% 20%, rgba(53, 85, 72, 0.1), transparent 34%),
+      radial-gradient(circle at 50% 20%, rgba(15, 23, 42, 0.1), transparent 34%),
       rgba(255, 255, 255, 0.58);
     box-shadow:
-      0 12px 26px rgba(25, 35, 32, 0.055);
+      0 12px 26px rgba(15, 23, 42, 0.055);
   }
 
   html:root body[data-country] .expert-card .expert-info h3,
@@ -15048,30 +15053,30 @@ html:root body[data-country] .country-hero-cards > .intro {
   }
 
   html:root body[data-country] .expert-card .expert-linkedin {
-    border-color: rgba(23, 32, 30, 0.16);
+    border-color: rgba(15, 23, 42, 0.16);
     color: #34413b;
   }
 
   html:root body[data-country] .expert-card .expert-methodology > li {
-    border-color: rgba(23, 32, 30, 0.13);
+    border-color: rgba(15, 23, 42, 0.13);
     background:
       linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.58)),
       rgba(255, 255, 255, 0.62);
     color: #4b5952;
     box-shadow:
-      0 12px 26px rgba(25, 35, 32, 0.065);
+      0 12px 26px rgba(15, 23, 42, 0.065);
   }
 
   html:root body[data-country] .expert-card .expert-methodology > li:hover {
-    border-color: rgba(53, 85, 72, 0.24);
+    border-color: rgba(15, 23, 42, 0.24);
     box-shadow:
-      0 16px 32px rgba(25, 35, 32, 0.09);
+      0 16px 32px rgba(15, 23, 42, 0.09);
   }
 
   html:root body[data-country] .expert-card .expert-methodology {
-    border-color: rgba(23, 32, 30, 0.11);
+    border-color: rgba(15, 23, 42, 0.11);
     background:
-      radial-gradient(circle at 50% 50%, rgba(53, 85, 72, 0.11), transparent 23%),
+      radial-gradient(circle at 50% 50%, rgba(15, 23, 42, 0.11), transparent 23%),
       rgba(255, 255, 255, 0.5);
   }
 
@@ -15085,29 +15090,29 @@ html:root body[data-country] .country-hero-cards > .intro {
   }
 
   html:root body[data-country] .expert-card .expert-header .expert-linkedin {
-    border-color: rgba(23, 32, 30, 0.16);
+    border-color: rgba(15, 23, 42, 0.16);
     color: #34413b;
   }
 
   html:root body[data-country] .expert-card > .expert-body > p:first-of-type {
-    border-color: rgba(23, 32, 30, 0.13);
+    border-color: rgba(15, 23, 42, 0.13);
     background: rgba(255, 255, 255, 0.72);
   }
 
   html:root body[data-country] .expert-card > .expert-body > p:nth-of-type(2) {
-    border-color: rgba(23, 32, 30, 0.13);
+    border-color: rgba(15, 23, 42, 0.13);
     background: rgba(255, 255, 255, 0.46);
   }
 
   html:root body[data-country] .expert-card > .expert-body > p:nth-of-type(2),
   html:root body[data-country] .expert-card > .expert-body > h3:nth-of-type(2),
   html:root body[data-country] .expert-card > .expert-body > .expert-disclaimer {
-    border-color: rgba(23, 32, 30, 0.12);
+    border-color: rgba(15, 23, 42, 0.12);
     color: #59665f;
   }
 
   html:root body[data-country] .expert-card > .expert-body > p:nth-of-type(3) {
-    border-color: rgba(23, 32, 30, 0.13);
+    border-color: rgba(15, 23, 42, 0.13);
     background: rgba(255, 255, 255, 0.46);
     color: #59665f;
   }
@@ -15308,7 +15313,7 @@ html:root body[data-country] .country-hero-cards > .intro {
   html:root body[data-country] .expert-card > .expert-body > h3:first-of-type,
   html:root body[data-country] .expert-card .expert-methodology,
   html:root body[data-country] .expert-card > .expert-body > p:first-of-type {
-    border-color: rgba(23, 32, 30, 0.13);
+    border-color: rgba(15, 23, 42, 0.13);
     background: rgba(255, 255, 255, 0.72);
   }
 
@@ -15322,7 +15327,7 @@ html:root body[data-country] .country-hero-cards > .intro {
   html:root body[data-country] .expert-card > .expert-body > h3:nth-of-type(2),
   html:root body[data-country] .expert-card > .expert-body > p:nth-of-type(3),
   html:root body[data-country] .expert-card > .expert-body > .expert-disclaimer {
-    border-color: rgba(23, 32, 30, 0.12);
+    border-color: rgba(15, 23, 42, 0.12);
     background: rgba(255, 255, 255, 0.46);
   }
 
@@ -15416,7 +15421,7 @@ html:root body[data-country] .country-hero-cards > .intro {
   html:root body[data-country] .expert-card > .expert-body > p:first-of-type,
   html:root body[data-country] .expert-card > .expert-body > h3:first-of-type,
   html:root body[data-country] .expert-card .expert-methodology {
-    border-color: rgba(23, 32, 30, 0.13);
+    border-color: rgba(15, 23, 42, 0.13);
     background: rgba(255, 255, 255, 0.72);
   }
 
@@ -15431,7 +15436,7 @@ html:root body[data-country] .country-hero-cards > .intro {
   html:root body[data-country] .expert-card > .expert-body > p:nth-of-type(2),
   html:root body[data-country] .expert-card > .expert-body > p:nth-of-type(3),
   html:root body[data-country] .expert-card > .expert-body > .expert-disclaimer {
-    border-color: rgba(23, 32, 30, 0.12);
+    border-color: rgba(15, 23, 42, 0.12);
     background: rgba(255, 255, 255, 0.46);
   }
 }
@@ -15766,8 +15771,8 @@ body[data-brand].has-brand-sticky-layout
 
 html:root :is(body.home-page, body[data-country], body[data-brand]) {
   --unified-hero-lower-bg: var(--surface-panel);
-  --unified-hero-lower-border: rgba(32, 48, 42, 0.18);
-  --unified-hero-lower-shadow: 0 24px 58px rgba(22, 30, 27, 0.12);
+  --unified-hero-lower-border: rgba(15, 23, 42, 0.18);
+  --unified-hero-lower-shadow: 0 24px 58px rgba(15, 23, 42, 0.12);
 }
 
 body.home-page .hero.home-video-hero,
@@ -15864,8 +15869,8 @@ body[data-page='top-rated'] {
 
 html:root body[data-page='top-rated'] {
   --unified-hero-lower-bg: var(--surface-panel);
-  --unified-hero-lower-border: rgba(32, 48, 42, 0.18);
-  --unified-hero-lower-shadow: 0 24px 58px rgba(22, 30, 27, 0.12);
+  --unified-hero-lower-border: rgba(15, 23, 42, 0.18);
+  --unified-hero-lower-shadow: 0 24px 58px rgba(15, 23, 42, 0.12);
 }
 
 body[data-page='top-rated'] main {
@@ -17097,8 +17102,8 @@ html:root
     body.blog-page[data-page='blog']
   ) {
   --editorial-hero-rail-bg: var(--surface-panel);
-  --editorial-hero-rail-border: rgba(32, 48, 42, 0.18);
-  --editorial-hero-rail-shadow: 0 24px 58px rgba(22, 30, 27, 0.13);
+  --editorial-hero-rail-border: rgba(15, 23, 42, 0.18);
+  --editorial-hero-rail-shadow: 0 24px 58px rgba(15, 23, 42, 0.13);
 }
 
 /* Listing pages reuse their real section heading and intro as the lower rail. */

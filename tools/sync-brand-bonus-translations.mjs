@@ -16,6 +16,7 @@ import { headlines as slotsAndCasinoHeadlines } from './slotsandcasino-review-co
 import { headlines as jacksPayHeadlines } from './jackspay-review-copy.mjs';
 import { localeCopy as luckyRedCopy } from './luckyred-review-copy.mjs';
 import { allStarHeadline } from './allstarslots-review-copy.mjs';
+import { manhattanCopy } from './manhattanslots-review-copy.mjs';
 import { ripperHeadline } from './ripper-review-copy.mjs';
 import { buzzluckCopy } from './buzzluck-review-copy.mjs';
 
@@ -81,6 +82,7 @@ for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][jacksPayHeadli
 const luckyRedBonus = locale => luckyRedCopy[locale][0].split('|')[2];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][luckyRedBonus('en')] = luckyRedBonus(locale);
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][allStarHeadline('en')] = allStarHeadline(locale);
+for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][manhattanCopy.en[0][3]] = manhattanCopy[locale][0][3];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][ripperHeadline.en] = ripperHeadline[locale];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][buzzluckCopy.en[0][3]] = buzzluckCopy[locale][0][3];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][PAMPAS_BONUS] = PAMPAS_COPY[locale].short;

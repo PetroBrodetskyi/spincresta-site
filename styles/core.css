@@ -58,7 +58,7 @@
   --surface-border: rgba(15, 23, 42, 0.12);
   --surface-border-strong: rgba(15, 23, 42, 0.18);
   --surface-accent: rgba(15, 23, 42, 0.04);
-  --section-accent: #3f6b59;
+  --section-accent: #164586;
   --border-soft: rgba(15, 23, 42, 0.12);
   --border-glass: rgba(15, 23, 42, 0.1);
   --text-main: #0f172a;
@@ -1483,7 +1483,7 @@ html:root .account-auth-dialog {
   --surface-graphite-gradient-hover: #1c1c1c;
   --text-main: #e5e7eb;
   --text-muted: #94a3b8;
-  --section-accent: #9bbfa9;
+  --section-accent: #94a3b8;
   --border-soft: rgba(255, 255, 255, 0.16);
   --border-glass: rgba(255, 255, 255, 0.12);
   --surface-border: rgba(255, 255, 255, 0.12);
