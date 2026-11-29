@@ -121,7 +121,6 @@ export default {
   "Welcome Package up to 15,000 EUR/USD + 500 Free Spins": "Pacote de boas-vindas de até 15.000 EUR/USD + 500 jogadas grátis",
   "Welcome Bonus - Sports 150% + 200 Free Bets": "Bónus de Boas-Vindas - Desporto 150% + 200 Apostas Grátis",
   "Welcome package 100% up to €4000 + 1200 Free spins": "Pacote de boas-vindas 100% até € 4.000 + 1.200 jogadas grátis",
-  "Welcome Package - Up to € / £10,000 + 300 FS": "Pacote de boas-vindas € / £ 10.000 + 300 jogadas grátis!",
   "3 × 300% up to $4,500 + 100 Free Spins": "3 × 300% até 4 500 USD + 100 jogadas grátis",
   "600% Bonus on Your First Crypto Deposit": "Bónus de 600% em seu depósito criptográfico First",
   "1st deposit bonus up to €20,000": "Bónus de primeiro depósito até € 20.000",
@@ -158,5 +157,6 @@ export default {
   "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Oferta da conta: 100% até 300.000 ARS + 50 jogadas grátis",
   "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 jogadas grátis sem depósito; até 7 500 $ em quatro depósitos",
   "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "250% até 2 500 USD e ficha de 75 USD com depósito elegível em cripto",
-  "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100% até 747 USD por depósito elegível e ficha de 75 USD com cripto, segundo as condições"
+  "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100% até 747 USD por depósito elegível e ficha de 75 USD com cripto, segundo as condições",
+  "Advertised: up to CHF 3,000 + 450 free spins": "Oferta anunciada: até 3 000 CHF e 450 jogadas grátis"
 };

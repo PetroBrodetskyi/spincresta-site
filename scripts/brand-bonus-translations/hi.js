@@ -121,7 +121,6 @@ export default {
   "Welcome Package up to 15,000 EUR/USD + 500 Free Spins": "15,000 EUR/USD + 500 निःशुल्क स्पिन तक का स्वागत पैकेज",
   "Welcome Bonus - Sports 150% + 200 Free Bets": "स्वागत बोनस - खेल 150% + 200 निःशुल्क दांव",
   "Welcome package 100% up to €4000 + 1200 Free spins": "स्वागत पैकेज 100% €4000 तक + 1200 निःशुल्क स्पिन",
-  "Welcome Package - Up to € / £10,000 + 300 FS": "स्वागत पैकेज € / £10,000 + 300 एफएस!",
   "3 × 300% up to $4,500 + 100 Free Spins": "4,500 USD तक 3 × 300% + 100 मुफ़्त स्पिन",
   "600% Bonus on Your First Crypto Deposit": "आपके पहले क्रिप्टो डिपॉजिट पर 600% बोनस",
   "1st deposit bonus up to €20,000": "पहला जमा बोनस €20,000 तक",
@@ -158,5 +157,6 @@ export default {
   "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "खाते का ऑफ़र: 300,000 ARS तक 100% + 50 फ़्री स्पिन",
   "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "बिना जमा किए 20 फ़्री स्पिन; चार जमा पर कुल $7,500 तक",
   "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "2,500 USD तक 250% बोनस और शर्तें पूरी करने पर क्रिप्टो जमा के साथ 75 USD की बोनस चिप",
-  "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "हर पात्र जमा पर 747 USD तक 100% बोनस और शर्तों के तहत 75 USD की क्रिप्टो चिप"
+  "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "हर पात्र जमा पर 747 USD तक 100% बोनस और शर्तों के तहत 75 USD की क्रिप्टो चिप",
+  "Advertised: up to CHF 3,000 + 450 free spins": "विज्ञापन में: 3,000 CHF तक और 450 फ़्री स्पिन"
 };

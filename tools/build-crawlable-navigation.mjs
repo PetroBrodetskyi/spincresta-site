@@ -44,7 +44,8 @@ for (const [url, page] of pages) {
   const prefix = locale === 'en' ? '/' : `/${locale}/`;
   const country = COUNTRIES.find(c => url === `${prefix}online-casinos/${c.slug}/`);
   if (topCasinosOnly && url !== `${prefix}top-casinos/`) continue;
-  if (onlyBrand && (!country || !onlyBrand.countries?.includes(country.code.toUpperCase()))) continue;
+  if (onlyBrand && (!country || (!onlyBrand.countries?.includes(country.code.toUpperCase()) &&
+    !page.html.includes(`href="${prefix}brands/${brandSlug}/"`)))) continue;
   let html = syncCountryHeader(page.html, prefix);
   if (!countryHeaderOnly && url === prefix) html = syncHomeLanguageSwitcher(html, locale);
   // Home and country hubs expose the complete directory before JS executes.
@@ -72,8 +73,9 @@ for (const [url, page] of pages) {
     if (onlyBrand && current) {
       const href = `${prefix}brands/${brandSlug}/`;
       const link = brands.find(row => row.includes(`href="${href}"`));
+      const existing = current.includes(`href="${href}"`);
       if (link) {
-        if (current.includes(`href="${href}"`)) {
+        if (existing) {
           const renamed = current.split('\n').map(row =>
             row.startsWith(`<a href="${href}">`) ? link : row
           ).join('\n');
@@ -83,6 +85,10 @@ for (const [url, page] of pages) {
           html = html.replace(current, current.replace(/<span>\(\d+\)<\/span>/, `<span>(${count})</span>`)
             .replace('</nav></details>', `${link}\n</nav></details>`));
         }
+      } else if (existing) {
+        const reduced = current.split('\n').filter(row => !row.startsWith(`<a href="${href}">`)).join('\n');
+        const count = [...reduced.matchAll(/<a\b/g)].length;
+        html = html.replace(current, () => count ? reduced.replace(/<span>\(\d+\)<\/span>/, `<span>(${count})</span>`) : '');
       }
       if (html !== page.html) { fs.writeFileSync(page.file, html); updated++; }
       continue;

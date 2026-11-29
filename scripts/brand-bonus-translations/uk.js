@@ -121,7 +121,6 @@ export default {
   "Welcome Package up to 15,000 EUR/USD + 500 Free Spins": "Вітальний пакет до 15 000 EUR/USD + 500 безкоштовних обертань",
   "Welcome Bonus - Sports 150% + 200 Free Bets": "Вітальний бонус - Спорт 150% + 200 безкоштовних ставок",
   "Welcome package 100% up to €4000 + 1200 Free spins": "Вітальний пакет 100% до €4000 + 1200 безкоштовних обертань",
-  "Welcome Package - Up to € / £10,000 + 300 FS": "Вітальний пакет € / £ 10 000 + 300 FS!",
   "3 × 300% up to $4,500 + 100 Free Spins": "3 × 300% до 4 500 $ + 100 фріспінів",
   "600% Bonus on Your First Crypto Deposit": "Бонус 600% на ваш перший криптовалютний депозит",
   "1st deposit bonus up to €20,000": "Бонус за перший депозит до 20 000 євро",
@@ -158,5 +157,6 @@ export default {
   "Account offer: 100% up to 300,000 ARS + 50 Free Spins": "Пропозиція акаунта: 100% до 300 000 ARS + 50 фріспінів",
   "20 Free Spins Without a Deposit; Up to $7,500 Across Four Deposits": "20 фріспінів без депозиту; до 7 500 $ за чотири поповнення",
   "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "250% до 2 500 USD і фішка на 75 USD за криптодепозит, якщо виконано умови",
-  "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100% до 747 USD за депозит і фішка на 75 USD за криптодепозит за умовами акції"
+  "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100% до 747 USD за депозит і фішка на 75 USD за криптодепозит за умовами акції",
+  "Advertised: up to CHF 3,000 + 450 free spins": "Рекламують до 3 000 CHF і 450 фріспінів"
 };

@@ -1109,28 +1109,28 @@ export const BRAND_NEW_GAMES = {
     ],
     slotlair: [
       {
-        name: 'Zalatar',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457236/spincresta/brands/slotlair/new-games/slotlair-new-game-zalatar_a7oroc.webp',
+        name: 'Sweet Loot',
+        image: '/images/slotlair-games/sweet-loot.webp',
       },
       {
-        name: 'Tasty Bonanza Max Scatter',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457238/spincresta/brands/slotlair/new-games/slotlair-new-game-tasty-bonanza-max-scatter_plp6zj.webp',
+        name: '3 Lucky Monkeys Hold & Win',
+        image: '/images/slotlair-games/3-lucky-monkeys.webp',
       },
       {
-        name: 'Bonsai Gold 2: Age of Prosperity',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457238/spincresta/brands/slotlair/new-games/slotlair-new-game-bonsai-gold-2_lnqxqr.webp',
+        name: 'Crown Coins',
+        image: '/images/slotlair-games/crown-coins.webp',
       },
       {
-        name: '3x3 Grand Crown: Hold the Spin',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457236/spincresta/brands/slotlair/new-games/slotlair-new-game-3x3-grand-crown_i3ewf7.webp',
+        name: 'Le Gift Grabber',
+        image: '/images/slotlair-games/le-gift-grabber.webp',
       },
       {
-        name: '4 SUPER PIGGYPOTS: HOLD&WIN',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457237/spincresta/brands/slotlair/new-games/slotlair-new-game-4-super-piggypots_jyafeg.webp',
+        name: 'Xmas Guardians Megaways',
+        image: '/images/slotlair-games/xmas-guardians.webp',
       },
       {
-        name: 'Train Heist Johnny Cash',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457237/spincresta/brands/slotlair/new-games/slotlair-new-game-train-heist-johnny-cash_b4xd4q.webp',
+        name: '3 Inferno Wolves',
+        image: '/images/slotlair-games/3-inferno-wolves.webp',
       },
     ],
     gqbet: [

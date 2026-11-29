@@ -72,6 +72,7 @@ const byReview = Object.freeze({
   planbet: 'pragmatic-play evolution netent nolimit-city red-tiger spinomenal amusnet',
   retrobet: 'pragmatic-play evolution endorphina belatra bgaming netgame playson',
   silverplay: 'pragmatic-play evolution play-n-go netent yggdrasil red-tiger',
+  slotlair: 'pragmatic-play evolution bgaming endorphina hacksaw-gaming netgame novomatic playson belatra 1spin4win',
   slotsmafia: 'pragmatic-play evolution play-n-go playtech endorphina 1spin4win true-labs bgaming',
   slott: 'pragmatic-play evolution nolimit-city netent yggdrasil bgaming playson pg-soft ezugi',
   spinboss: 'hacksaw-gaming booming-games egt-digital yggdrasil playtech playson amusnet 3-oaks inout',
