@@ -212,7 +212,7 @@ const buildPage = (locale, c, template) => {
     <meta name="keywords" content="${esc(c.keywords)}" />
     <link rel="canonical" href="${url}" />
 ${alternateLocales}
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="${esc(c.title)}" />
     <meta property="og:description" content="${esc(c.description)}" />

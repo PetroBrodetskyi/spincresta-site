@@ -172,7 +172,7 @@ for (const lang of locales) {
     <meta name="brand-snapshot-intro" content="${esc(snapshotIntro[lang])}" />
     <link rel="canonical" href="${canonical}" />
     ${[...locales, 'x-default'].map(code => `<link rel="alternate" hreflang="${code === 'fi' ? 'fi-FI' : code}" href="${origin + route(code === 'x-default' ? 'en' : code)}" />`).join('\n    ')}
-    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />
     <meta property="og:type" content="article" /><meta property="og:url" content="${canonical}" />
     <meta name="twitter:card" content="summary_large_image" />
     ${[['title',title],['description',intro],['image',image]].map(([key,val])=>`<meta property="og:${key}" content="${esc(val)}" /><meta name="twitter:${key}" content="${esc(val)}" />`).join('\n    ')}

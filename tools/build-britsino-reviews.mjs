@@ -142,7 +142,7 @@ for (const [i, lang] of locales.entries()) {
     '<link rel="canonical" href="' + url + '" />',
     ...[...locales, 'x-default'].map(code => '<link rel="alternate" hreflang="' + (code === 'fi' ? 'fi-FI' : code) +
       '" href="' + origin + route(code === 'x-default' ? 'en' : code) + '" />'),
-    '<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />',
+    '<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />',
     '<meta property="og:type" content="article" />',
     '<meta property="og:url" content="' + url + '" />',
     '<meta property="og:site_name" content="SpinCresta" />',
