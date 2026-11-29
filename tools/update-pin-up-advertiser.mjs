@@ -3,6 +3,7 @@ import {pathToFileURL} from 'node:url';
 import {BRANDS} from '../scripts/brands.js';
 import {PINUP_COPY, PINUP_FREEBET_CAPS, PINUP_SPORTS_COVERAGE} from './pin-up-advertiser-copy.mjs';
 import {syncDefaultTheme} from './sync-default-theme.mjs';
+import {syncSpincrestaFavicon} from './sync-spincresta-favicon.mjs';
 const root = new URL('../',import.meta.url);
 const brand = BRANDS.find(b=>b.name==='Pin-Up');
 const oldBonus='Casino 120% + 250 FS, Sports up to 125%; local caps vary';
@@ -13,6 +14,7 @@ const available = locale => {
   return brand.countries.map(code=>names.of(code)).join(', ');
 };
 export function updatePinUpReview(html,locale) {
+  html=syncSpincrestaFavicon(html);
   const c=PINUP_COPY[locale];
   // Narrow rails use the site's existing stacked feature cards, not a wide table.
   html=html.replace(/(<section class="container" id="pinup-sports-betting" data-brand-rail="betting">)([\s\S]*?)(<\/section>)/,(all,start,body,end)=>start+body.replace(/<table>[\s\S]*?<tbody>([\s\S]*?)<\/tbody>[\s\S]*?<\/table>/,(table,rows)=>'<div class="features-grid premium-grid">'+[...rows.matchAll(/<tr><td>([\s\S]*?)<\/td><td>([\s\S]*?)<\/td><\/tr>/g)].map(m=>`<div class="feature-card glass-card"><strong>${m[1]}</strong><span>${m[2]}</span></div>`).join('')+'</div>')+end);

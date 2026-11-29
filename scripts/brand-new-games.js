@@ -167,6 +167,32 @@ export const BRAND_NEW_GAMES = {
     { name: 'Lucky Streak 1000', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto/spincresta/brands/grandwin/new-games/grandwin-new-game-lucky-streak-1000_fucj1w' },
     { name: 'Burning Chilli X', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto/spincresta/brands/grandwin/new-games/grandwin-new-game-burning-chilli-x_zicce5' },
   ],
+  winplace: [
+    {
+      name: 'Sweet Loot',
+      image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1795953025/spincresta/brands/winplace/new-games/winplace-new-game-sweet-loot_yzsylx.webp',
+    },
+    {
+      name: 'Crown Voltage',
+      image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1795953022/spincresta/brands/winplace/new-games/winplace-new-game-crown-voltage_em5wrm.webp',
+    },
+    {
+      name: 'Zeus vs Hades POP',
+      image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1795953027/spincresta/brands/winplace/new-games/winplace-new-game-zeus-vs-hades-POP_ggda6q.webp',
+    },
+    {
+      name: 'Wheel of Power',
+      image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1795953028/spincresta/brands/winplace/new-games/winplace-new-game-wheel-of-power_umtesx.webp',
+    },
+    {
+      name: 'Diamond Voltage Sync',
+      image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1795953023/spincresta/brands/winplace/new-games/winplace-new-game-diamond-voltage-sync_romnqj.webp',
+    },
+    {
+      name: 'Obsidian Rush Super',
+      image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1795953024/spincresta/brands/winplace/new-games/winplace-new-game-obsidian-rush-super_kcrfe6.webp',
+    },
+  ],
   winolot: [
     { name: 'Pirate Coins: 3 Chests', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto/spincresta/brands/winolot/new-games/winolot-new-game-pirate-coins-3-chests_qxhfvk' },
     { name: 'MLK Voyage', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto/spincresta/brands/winolot/new-games/winolot-new-game-mlk-voyage_xarxdt' },

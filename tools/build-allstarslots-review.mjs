@@ -12,6 +12,7 @@ import { locales, money } from './jackspay-review-copy.mjs';
 import { copy as usLabels } from './slotsandcasino-review-copy.mjs';
 import { allStarCopy, allStarHeadline } from './allstarslots-review-copy.mjs';
 import { syncDefaultTheme } from './sync-default-theme.mjs';
+import { usReviewMetaDescription } from './us-review-meta-copy.mjs';
 
 const slug = 'allstarslots';
 const template = 'jackspay';
@@ -58,7 +59,6 @@ for (const [i, lang] of locales.entries()) {
   const label = key => reviewSectionLabel(key, localeText);
   const usd = number => money(lang, number);
   const rate = value => new Intl.NumberFormat(lang,{ style: 'percent' }).format(value / 100);
-  const weeklyLine = weekly + ': ' + usd(5001);
   const range = (lo, hi) => hi === null ? usd(lo) + '+' : usd(lo) + '–' + usd(hi);
   const faq = questions.split('|').map((question, j) => [question, [
     headline + '. ' + nonCrypto + ': ' + depositTiers.map(([, , rateA]) => rate(rateA)).join(' / ') + '. ' +
@@ -117,7 +117,7 @@ for (const [i, lang] of locales.entries()) {
     esc(label('highlights')) + '</h2>' + imageMarkup + '</div><div class="features-grid premium-grid">' + facts.map(([key, value], j) =>
     '<div class="feature-card glass-card">' + siteIconMarkup(['bonus', 'wallet', 'payments', 'games', 'trophy', 'globe'][j], 'site-icon brand-highlight-icon', 18) +
     '<strong>' + esc(key) + '</strong><span>' + esc(value) + '</span></div>').join('') + '</div></section>';
-  const description = reviewTitle + ': ' + headline + '. ' + wagering + ' 50×. ' + weeklyLine + '.';
+  const description = usReviewMetaDescription(slug, lang);
   const graph = JSON.parse(rename(schema));
   Object.assign(graph['@graph'].find(n => n['@type'] === 'WebPage'), { name: title, description, datePublished: date, dateModified: date, image: capture });
   graph['@graph'].find(n => n['@type'] === 'BreadcrumbList').itemListElement[2].name = reviewTitle;
@@ -156,7 +156,8 @@ for (const [i, lang] of locales.entries()) {
   let ordinal = 0;
   const row = rename(rowFrom).replaceAll(from.bgColor, brand.bgColor)
     .replace(/(<p class="casino-bonus">\s*<strong>[^<]+<\/strong>)(\s*)[\s\S]*?(\s*<\/p>)/g,
-      (original, start, space, end) => ++ordinal === 2 ? start + space + esc(headline) + end : original);
+      (original, start, space, end) => ++ordinal === 2 ? start + space + esc(headline) + end : original)
+    .replace(/(<a\s+class="cta"\s+href=")https?:[^"]+/, (_, start) => start + esc(brand.urlCasino));
   if (ordinal !== 3 || !row.includes(esc(headline))) throw Error('Bonus not found in directory for ' + lang);
   save(directoryPath, old ? directory.replace(old, () => row) : directory.replace(next, () => row + '\n            ' + next));
 }

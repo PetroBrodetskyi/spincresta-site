@@ -1085,7 +1085,7 @@ export const initBrandPage = context => {
   };
   
   const snapshotLabel = value =>
-    BRAND_SNAPSHOT_CONFIGS[document.body.dataset.brand]?.labels?.[SITE_LOCALE]?.[value] ||
+    BRAND_SNAPSHOT_CONFIGS[document.body.dataset.brand?.toLowerCase()]?.labels?.[SITE_LOCALE]?.[value] ||
     (SITE_LOCALE === 'de'
       ? SNAPSHOT_DE_TRANSLATIONS[value] || value
       : SITE_LOCALE === 'es'
@@ -1186,11 +1186,11 @@ export const initBrandPage = context => {
                     ${snapshotLabel('Not surfaced:')} ${unavailableCount}
                   </span>` : ''}
                 </div>
-                <p>${normalizeText(
+                ${config.showTabNotes === false ? '' : `<p>${normalizeText(
                   snapshotLabel(
                     config.notes?.[SITE_LOCALE] || tab.note || `These are the main ${tab.label.toLowerCase()} sections currently visible on the account.`
                   )
-                )}</p>
+                )}</p>`}
               </div>
             </div>
           `,

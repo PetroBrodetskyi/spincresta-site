@@ -11,6 +11,7 @@ import { locales, money } from './jackspay-review-copy.mjs';
 import { copy as usLabels } from './slotsandcasino-review-copy.mjs';
 import { localeCopy } from './luckyred-review-copy.mjs';
 import { syncDefaultTheme } from './sync-default-theme.mjs';
+import { usReviewMetaDescription } from './us-review-meta-copy.mjs';
 
 const slug = 'luckyred';
 const template = 'jackspay';
@@ -116,7 +117,7 @@ for (const [i, lang] of locales.entries()) {
     esc(label('highlights')) + '</h2>' + preview + '</div><div class="features-grid premium-grid">' + quickFacts.map(([heading, value], key) =>
     '<div class="feature-card glass-card">' + siteIconMarkup(['bonus', 'bonus', 'wallet', 'payments', 'games', 'globe'][key], 'site-icon brand-highlight-icon', 18) +
     '<strong>' + esc(heading) + '</strong><span>' + esc(value) + '</span></div>').join('') + '</div></section>';
-  const description = reviewTitle + ': ' + headline + '. ' + wagering + ' 50×. ' + weekly + ': ' + usd(5001) + '.';
+  const description = usReviewMetaDescription('luckyred', lang);
   const graph = JSON.parse(rename(schema[1]));
   Object.assign(graph['@graph'].find(node => node['@type'] === 'WebPage'), { name: title, description, datePublished: date, dateModified: date, image: socialImage });
   graph['@graph'].find(node => node['@type'] === 'BreadcrumbList').itemListElement[2].name = reviewTitle;

@@ -97,7 +97,7 @@ export default {
   "Welcome Offer: Up to €20,000 Bonus + 500 Free Spins": "Willkommensangebot: Bis zu 20.000 € Bonus + 500 Freispiele",
   "First Deposit Bonus 100% Up to 2,000 € / £ + 200 FS": "Ersteinzahlungsbonus 100 % bis zu 2.000 € / £ + 200 FS",
   "Claim your Welcome Bonus Up to 4,000 €/s + 300 Free Spins": "Fordern Sie Ihren Willkommensbonus von bis zu 4.000 €/s + 300 Freispiele an",
-  "400% up to $4,000 + $75 Free Chip with Crypto": "400 % bis 4.000 USD + 75 USD in Gratisguthaben bei Krypto-Einzahlung",
+  "400% up to $4,000 + $75 Free Chip with Crypto": "400 % bis 4.000 USD + 75 USD Gratisguthaben bei Krypto-Einzahlung",
   "100% Welcome Bonus up to €2,004 on Your First Deposit": "100 % Willkommensbonus bis zu 2.004 € auf Ihre erste Einzahlung",
   "Casino promotion: up to €2,500 + 250 free spins": "Casino-Aktion: bis zu 2.500 € + 250 Freispiele",
   "100% bonus up to €250 play live & get more credits!": "100 % Bonus bis zu 250 €, spielen Sie live und erhalten Sie mehr Credits!",

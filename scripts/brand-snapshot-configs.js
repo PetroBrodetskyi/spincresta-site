@@ -634,6 +634,21 @@ const britsinoCategoryNames = {
   fi: ['Korttipelit', 'Arvontapelit', 'Livekeno', 'Pelivalikoima lyhyesti'],
 };
 
+// Swiss public lobby filters, populated game catalogs, and sportsbook navigation.
+const winplaceExtraKeys = ['Live lottery', 'Alpine skiing', 'Australian rules football', 'Cycling', 'Golf', 'Field hockey', 'Floorball', 'Water polo', 'Prediction markets'];
+const winplaceExtraLabels = {
+  en: 'Live lottery|Alpine skiing|Australian rules football|Cycling|Golf|Field hockey|Floorball|Water polo|Prediction markets',
+  de: 'Live-Lotterie|Ski alpin|Australian Rules Football|Radsport|Golf|Feldhockey|Unihockey|Wasserball|Prognosemärkte',
+  es: 'Lotería en vivo|Esquí alpino|Fútbol australiano|Ciclismo|Golf|Hockey sobre césped|Floorball|Waterpolo|Mercados de predicción',
+  it: 'Lotteria dal vivo|Sci alpino|Football australiano|Ciclismo|Golf|Hockey su prato|Floorball|Pallanuoto|Mercati di previsione',
+  pl: 'Loterie na żywo|Narciarstwo alpejskie|Futbol australijski|Kolarstwo|Golf|Hokej na trawie|Unihokej|Piłka wodna|Rynki predykcyjne',
+  uk: 'Лотереї наживо|Гірськолижний спорт|Австралійський футбол|Велоспорт|Гольф|Хокей на траві|Флорбол|Водне поло|Ринки прогнозів',
+  pt: 'Lotaria ao vivo|Esqui alpino|Futebol australiano|Ciclismo|Golfe|Hóquei em campo|Floorball|Polo aquático|Mercados de previsão',
+  fr: 'Loterie en direct|Ski alpin|Football australien|Cyclisme|Golf|Hockey sur gazon|Floorball|Water-polo|Marchés prédictifs',
+  hi: 'लाइव लॉटरी|अल्पाइन स्कीइंग|ऑस्ट्रेलियाई फ़ुटबॉल|साइकिलिंग|गोल्फ़|फ़ील्ड हॉकी|फ़्लोरबॉल|वॉटर पोलो|पूर्वानुमान बाज़ार',
+  fi: 'Livearvonnat|Alppihiihto|Australialainen jalkapallo|Pyöräily|Golf|Maahockey|Salibandy|Vesipallo|Ennustemarkkinat',
+};
+
 export const BRAND_SNAPSHOT_CONFIGS = {
   sunpalace: {
     notes: publicCatalogueNotes,
@@ -916,6 +931,44 @@ export const BRAND_SNAPSHOT_CONFIGS = {
   },
   ...mapSnapshotConfig(['trino', 'spellwin'], mixedCasinoSportsConfig),
   ...mapSnapshotConfig(['amonbet', 'luckywave', 'slotlair'], sportsPromoCasinoConfig),
+  winplace: {
+    showTabNotes: false,
+    // Gray entries are not listed as separate categories in the Swiss public menus.
+    tabs: [
+      createSnapshotTab('Games', [
+        'Slots', 'New games', 'Jackpot games', 'Megaways', 'Bonus buy', 'Hold and Win', 'Drops & Wins', 'Instant win',
+        'Crash games', 'Live games', 'Table games', 'Roulette', 'Blackjack', 'Baccarat', 'Poker', 'Video poker',
+        'Craps and dice', 'Lottery', 'Bingo', 'Keno', 'Scratch cards',
+      ], ['Slingo']),
+      createSnapshotTab('Live games', [
+        'Live shows', 'Live roulette', 'Live blackjack', 'Live baccarat', 'Live poker', 'VIP live casino',
+        'Live dice games', 'Sic Bo', 'Craps', 'Andar Bahar', 'Live lottery', 'Live bingo', 'Other live games',
+      ], ['Live keno']),
+      createSnapshotTab('Betting', [
+        'Football', 'Basketball', 'Tennis', 'Ice hockey', 'Table tennis', 'Volleyball', 'Handball', 'Baseball',
+        'American football', 'Cricket', 'Rugby', 'Boxing', 'MMA', 'Motorsport', 'Futsal', 'Darts', 'Snooker', 'Chess',
+        'Alpine skiing', 'Australian rules football', 'Cycling', 'Golf', 'Floorball', 'Water polo',
+        'eSports', 'Virtual sports', 'Prediction markets', 'Politics',
+      ], ['Horse racing']),
+    ],
+    labels: Object.fromEntries(Object.entries(winplaceExtraLabels).map(([lang, text]) => {
+      const extras = text.split('|');
+      if (extras.length !== winplaceExtraKeys.length) throw Error('Incomplete WinPlace snapshot labels: ' + lang);
+      const collections = magneticCollectionLabels[lang]?.split('|');
+      return [lang, {
+        ...BETONWIN_GAME_LABELS[lang],
+        ...BETONWIN_SPORT_LABELS[lang],
+        ...Object.fromEntries(winplaceExtraKeys.map((key, i) => [key, extras[i]])),
+        'Instant win': collections?.[0] || 'Instant-win games',
+        'Table games': collections?.[4] || 'Table games',
+        'New games': collections?.[5] || 'New games',
+        'Lottery': britsinoCategoryNames[lang][1],
+        'Live keno': britsinoCategoryNames[lang][2],
+        'Hold and Win': 'Hold & Win',
+        'Not surfaced:': lang === 'en' ? 'Not surfaced:' : magneticCategoryStatuses[lang],
+      }];
+    })),
+  },
   ...mapSnapshotConfig(['ybets', 'immerion'], sportsRewardsCasinoConfig),
   ...mapSnapshotConfig(['goldenbet-uk', 'goldenbet-au'], sportsRewardsCasinoConfig),
   ...mapSnapshotConfig(['bcgame'], sportsRewardsCasinoConfig),

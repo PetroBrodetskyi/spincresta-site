@@ -131,7 +131,7 @@ for (const [i, lang] of locales.entries()) {
   }
   const snapshot = `<meta name="brand-snapshot-intro" content="${esc(overview)}" />`;
   output = output.replace(/^\s*<meta name="brand-snapshot-intro"[^>]*>\n/m, '')
-    .replace(/^  <\/head>/m, () => `    ${snapshot}\n  </head>`);
+    .replace(/^[ \t]*<\/head>/m, () => `    ${snapshot}\n  </head>`);
   save(path, html, syncDefaultTheme(output));
 }
 

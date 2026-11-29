@@ -181,6 +181,7 @@ export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
   "wildsino": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785088382/spincresta/brands/wildsino/main-page/wildsino-page_yosy2w.webp",
   "winairlines": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785088665/spincresta/brands/winairlines/main-page/winairlines-page_lnoe5z.webp",
   "winhero": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785088782/spincresta/brands/winhero/main-page/winhero-page_qqh7ei.webp",
+  "winplace": "https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto,w_1600/v1795953009/spincresta/brands/winplace/main-page/winplace-page_frnaha.png",
   "wonaco": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785088840/spincresta/brands/wonaco/main-page/wonaco-page_upuo0j.webp",
   "ybets": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785089011/spincresta/brands/ybets/main-page/ybets-page_cvd5ig.webp",
   "yepcasino": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785089144/spincresta/brands/yepcasino/main-page/yepcasino-page_zqzjyq.webp",
