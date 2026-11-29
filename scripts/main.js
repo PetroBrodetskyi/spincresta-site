@@ -2559,7 +2559,7 @@ const applyNotRecommendedBrandPage = brand => {
     cta.innerHTML = getBlockedCtaMarkup(brand);
   });
 
-  insertBrandRiskInlineNotice(brand);
+  if (!brand.availabilityLabelOnly) insertBrandRiskInlineNotice(brand);
 };
 
 const applyNotRecommendedCasinoRows = () => {
