@@ -159,5 +159,6 @@ export default {
   "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "250% до 2 500 USD і фішка на 75 USD за криптодепозит, якщо виконано умови",
   "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100% до 747 USD за депозит і фішка на 75 USD за криптодепозит за умовами акції",
   "Advertised: up to CHF 3,000 + 450 free spins": "Рекламують до 3 000 CHF і 450 фріспінів",
-  "Up to CHF 14,000 + 300 free spins": "До 14 000 CHF і 300 фріспінів"
+  "Up to CHF 14,000 + 300 free spins": "До 14 000 CHF і 300 фріспінів",
+  "Up to CHF 15,000 + 300 free spins": "До 15 000 CHF і 300 фріспінів"
 };

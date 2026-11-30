@@ -167,6 +167,14 @@ export const BRAND_NEW_GAMES = {
     { name: 'Lucky Streak 1000', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto/spincresta/brands/grandwin/new-games/grandwin-new-game-lucky-streak-1000_fucj1w' },
     { name: 'Burning Chilli X', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto/spincresta/brands/grandwin/new-games/grandwin-new-game-burning-chilli-x_zicce5' },
   ],
+  hadesbet: [
+    ["Cleopatra's Jewel Box", 1795953827, 'cleopatras-jewel-box_o66org'],
+    ['5 Witch Pots', 1795953826, '5-witch-pots_ymkvc5'],
+    ['Egypt Dark Stories', 1795953829, 'egypt-dark-stories_dddxhs'],
+    ['Stranger Farms', 1795954632, 'stranger-farms_hkgwtv'],
+    ['Vice Venture', 1795954634, 'vice-venture_wrjkpf'],
+    ['Hot Rocket Mega Potz', 1795954631, 'hot-rocket-mega-potz_yud1r0'],
+  ].map(([name, version, id]) => ({ name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/v${version}/spincresta/brands/hadesbet/new-games/hadesbet-new-game-${id}.webp` })),
   winplace: [
     {
       name: 'Sweet Loot',

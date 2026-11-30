@@ -649,6 +649,37 @@ const winplaceExtraLabels = {
   fi: 'Livearvonnat|Alppihiihto|Australialainen jalkapallo|Pyöräily|Golf|Maahockey|Salibandy|Vesipallo|Ennustemarkkinat',
 };
 
+const swissSnapshotLabels = Object.fromEntries(Object.entries(winplaceExtraLabels).map(([lang, text]) => {
+  const extras = text.split('|');
+  if (extras.length !== winplaceExtraKeys.length) throw Error('Incomplete Swiss snapshot labels: ' + lang);
+  const collections = magneticCollectionLabels[lang]?.split('|');
+  return [lang, {
+    ...BETONWIN_GAME_LABELS[lang],
+    ...BETONWIN_SPORT_LABELS[lang],
+    ...Object.fromEntries(winplaceExtraKeys.map((key, i) => [key, extras[i]])),
+    'Instant win': collections?.[0] || 'Instant-win games',
+    'Table games': collections?.[4] || 'Table games',
+    'New games': collections?.[5] || 'New games',
+    'Lottery': britsinoCategoryNames[lang][1],
+    'Live keno': britsinoCategoryNames[lang][2],
+    'Hold and Win': 'Hold & Win',
+    'Not surfaced:': lang === 'en' ? 'Not surfaced:' : magneticCategoryStatuses[lang],
+  }];
+}));
+
+// Match the terminology of the Hadesbet review rather than literal UI labels.
+const hadesbetSnapshotOverrides = {
+  de: { 'Instant win': 'Sofortgewinnspiele' },
+  es: { 'Live shows': 'Concursos en vivo', 'Visible now:': 'En el catálogo:' },
+  it: { 'Live games': 'Giochi dal vivo', 'Other live games': 'Altri giochi dal vivo', 'Visible now:': 'Nel catalogo:' },
+  pl: { 'Instant win': 'Gry z natychmiastowym wynikiem', 'Visible now:': 'W katalogu:' },
+  uk: { 'Live games': 'Ігри наживо', 'Live shows': 'Ігрові шоу наживо', 'Other live games': 'Інші ігри наживо', 'Live bingo': 'Бінго наживо', 'Instant win': 'Ігри з миттєвим результатом', 'Visible now:': 'У каталозі:', 'Not surfaced:': 'Не знайдено в каталозі:' },
+  pt: { 'New games': 'Novos jogos', 'Visible now:': 'No catálogo:' },
+  fr: { 'Live shows': 'Jeux de plateau en direct', 'Instant win': 'Jeux à gain instantané', 'Visible now:': 'Au catalogue :' },
+  hi: { 'Games & Betting Snapshot': 'गेम और सट्टेबाज़ी की श्रेणियाँ', 'Instant win': 'तुरंत नतीजे वाले गेम', Betting: 'सट्टेबाज़ी', 'Visible now:': 'कैटलॉग में:' },
+  fi: { 'Live games': 'Livepelit', 'Live shows': 'Livepelishow’t', 'Other live games': 'Muut livepelit', 'Instant win': 'Pikavoittopelit', 'Horse racing': 'Hevoskilpailut', 'Visible now:': 'Valikoimassa:', 'Not surfaced:': 'Ei löydy valikoimasta:' },
+};
+
 export const BRAND_SNAPSHOT_CONFIGS = {
   sunpalace: {
     notes: publicCatalogueNotes,
@@ -931,6 +962,15 @@ export const BRAND_SNAPSHOT_CONFIGS = {
   },
   ...mapSnapshotConfig(['trino', 'spellwin'], mixedCasinoSportsConfig),
   ...mapSnapshotConfig(['amonbet', 'luckywave', 'slotlair'], sportsPromoCasinoConfig),
+  hadesbet: {
+    showTabNotes: false,
+    labels: Object.fromEntries(Object.entries(swissSnapshotLabels).map(([lang, labels]) => [lang, { ...labels, ...hadesbetSnapshotOverrides[lang] }])),
+    tabs: [
+      createSnapshotTab('Games', ['Slots', 'New games', 'Instant win', 'Bonus buy', 'Megaways', 'Hold and Win', 'Jackpot games', 'Drops & Wins', 'Table games', 'Lottery', 'Bingo', 'Scratch cards', 'Sic Bo', 'Andar Bahar', 'Craps', 'Live games'], ['Video poker', 'Keno', 'Slingo']),
+      createSnapshotTab('Live games', ['Live shows', 'Live roulette', 'Live blackjack', 'Live baccarat', 'Live poker', 'Other live games'], ['Live keno', 'Live lottery', 'Live bingo']),
+      createSnapshotTab('Betting', ['Football', 'Tennis', 'Basketball', 'Ice hockey', 'Table tennis', 'Handball', 'Volleyball', 'American football', 'Australian rules football', 'Baseball', 'Biathlon', 'Boxing', 'Chess', 'Cricket', 'Cycling', 'Darts', 'Floorball', 'Futsal', 'Golf', 'MMA', 'Motorsport', 'Rugby', 'Snooker', 'Water polo', 'eSports', 'Virtual sports', 'Prediction markets', 'Politics'], ['Horse racing']),
+    ],
+  },
   winplace: {
     showTabNotes: false,
     // Gray entries are not listed as separate categories in the Swiss public menus.
@@ -951,23 +991,7 @@ export const BRAND_SNAPSHOT_CONFIGS = {
         'eSports', 'Virtual sports', 'Prediction markets', 'Politics',
       ], ['Horse racing']),
     ],
-    labels: Object.fromEntries(Object.entries(winplaceExtraLabels).map(([lang, text]) => {
-      const extras = text.split('|');
-      if (extras.length !== winplaceExtraKeys.length) throw Error('Incomplete WinPlace snapshot labels: ' + lang);
-      const collections = magneticCollectionLabels[lang]?.split('|');
-      return [lang, {
-        ...BETONWIN_GAME_LABELS[lang],
-        ...BETONWIN_SPORT_LABELS[lang],
-        ...Object.fromEntries(winplaceExtraKeys.map((key, i) => [key, extras[i]])),
-        'Instant win': collections?.[0] || 'Instant-win games',
-        'Table games': collections?.[4] || 'Table games',
-        'New games': collections?.[5] || 'New games',
-        'Lottery': britsinoCategoryNames[lang][1],
-        'Live keno': britsinoCategoryNames[lang][2],
-        'Hold and Win': 'Hold & Win',
-        'Not surfaced:': lang === 'en' ? 'Not surfaced:' : magneticCategoryStatuses[lang],
-      }];
-    })),
+    labels: swissSnapshotLabels,
   },
   ...mapSnapshotConfig(['ybets', 'immerion'], sportsRewardsCasinoConfig),
   ...mapSnapshotConfig(['goldenbet-uk', 'goldenbet-au'], sportsRewardsCasinoConfig),

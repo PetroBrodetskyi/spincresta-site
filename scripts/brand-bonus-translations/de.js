@@ -159,5 +159,6 @@ export default {
   "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "250 % bis zu 2.500 USD plus 75 USD Bonus bei berechtigter Krypto-Einzahlung",
   "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100 % bis zu 747 USD je berechtigter Einzahlung plus 75 USD bei qualifizierender Krypto-Einzahlung",
   "Advertised: up to CHF 3,000 + 450 free spins": "Beworben: bis zu CHF 3’000 + 450 Freispiele",
-  "Up to CHF 14,000 + 300 free spins": "Bis zu CHF 14’000 und 300 Freispiele"
+  "Up to CHF 14,000 + 300 free spins": "Bis zu CHF 14’000 und 300 Freispiele",
+  "Up to CHF 15,000 + 300 free spins": "Bis zu CHF 15’000 + 300 Freispiele"
 };

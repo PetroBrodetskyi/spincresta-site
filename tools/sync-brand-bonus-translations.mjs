@@ -19,6 +19,7 @@ import { allStarHeadline } from './allstarslots-review-copy.mjs';
 import { manhattanCopy } from './manhattanslots-review-copy.mjs';
 import { ripperHeadline } from './ripper-review-copy.mjs';
 import { buzzluckCopy } from './buzzluck-review-copy.mjs';
+import { hadesbetCopy } from './hadesbet-review-copy.mjs';
 
 const ROOT = process.cwd();
 const LOCALES = ['de', 'es', 'it', 'pl', 'uk', 'pt', 'fr', 'hi', 'fi'];
@@ -85,6 +86,7 @@ for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][allStarHeadlin
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][manhattanCopy.en[0][3]] = manhattanCopy[locale][0][3];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][ripperHeadline.en] = ripperHeadline[locale];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][buzzluckCopy.en[0][3]] = buzzluckCopy[locale][0][3];
+for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][hadesbetCopy.en.bonus] = hadesbetCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][PAMPAS_BONUS] = PAMPAS_COPY[locale].short;
 BONUS_TRANSLATION_OVERRIDES.uk['Up to 8,000 €/$ + 500 free spins'] = 'До 8 000 €/$ + 500 фриспінів';
 const decodeHtml = value =>

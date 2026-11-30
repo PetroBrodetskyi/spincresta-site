@@ -159,5 +159,6 @@ export default {
   "250% up to $2,500 + $75 Chip on Eligible Crypto Deposits": "250% do 2 500 USD i 75 USD przy kwalifikującej się wpłacie krypto",
   "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100% do 747 USD za wpłatę oraz 75 USD za wpłatę krypto spełniającą warunki",
   "Advertised: up to CHF 3,000 + 450 free spins": "Reklamowana oferta: do 3 000 CHF i 450 darmowych spinów",
-  "Up to CHF 14,000 + 300 free spins": "Do 14 000 CHF i 300 darmowych spinów"
+  "Up to CHF 14,000 + 300 free spins": "Do 14 000 CHF i 300 darmowych spinów",
+  "Up to CHF 15,000 + 300 free spins": "Do 15 000 CHF i 300 darmowych spinów"
 };

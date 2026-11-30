@@ -85,6 +85,7 @@ const byReview = Object.freeze({
   westace: 'hacksaw-gaming egt-digital yggdrasil playtech playson amusnet betsoft-gaming 3-oaks',
   wildsino: 'hacksaw-gaming yggdrasil playtech playson voltent amusnet 3-oaks',
   winairlines: 'pragmatic-play evolution playtech microgaming turbo-games clawbuster endorphina belatra bgaming playson',
+  hadesbet: 'bgaming booongo evolution spinomenal ruby-play',
   winolot: 'pragmatic-play evolution play-n-go playson nolimit-city swintt thunderkick betsoft-gaming ezugi',
   ybets: 'pragmatic-play evolution play-n-go netent yggdrasil push-gaming quickspin playson ezugi',
   zarbet: 'pragmatic-play',
