@@ -160,5 +160,6 @@ export default {
   "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100 % enintään 747 USD per ehdot täyttävä talletus sekä 75 USD:n peliraha kryptotalletusehdoilla",
   "Advertised: up to CHF 3,000 + 450 free spins": "Mainostettu tarjous: enintään 3 000 CHF ja 450 ilmaiskierrosta",
   "Up to CHF 14,000 + 300 free spins": "Enintään 14 000 CHF ja 300 ilmaiskierrosta",
-  "Up to CHF 15,000 + 300 free spins": "Enintään 15 000 CHF ja 300 ilmaiskierrosta"
+  "Up to CHF 15,000 + 300 free spins": "Enintään 15 000 CHF ja 300 ilmaiskierrosta",
+  "100% up to €500 + 200 free spins": "100 % enintään 500 € ja 200 ilmaiskierrosta"
 };

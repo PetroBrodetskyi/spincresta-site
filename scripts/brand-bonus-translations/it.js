@@ -160,5 +160,6 @@ export default {
   "100% up to $747 per Eligible Deposit + $75 Chip on Qualifying Crypto Deposits": "100% fino a 747 USD per deposito idoneo e fiche da 75 USD con cripto, secondo le condizioni",
   "Advertised: up to CHF 3,000 + 450 free spins": "Offerta pubblicizzata: fino a 3.000 CHF e 450 giri gratis",
   "Up to CHF 14,000 + 300 free spins": "Fino a 14.000 CHF e 300 giri gratis",
-  "Up to CHF 15,000 + 300 free spins": "Fino a 15.000 CHF e 300 giri gratis"
+  "Up to CHF 15,000 + 300 free spins": "Fino a 15.000 CHF e 300 giri gratis",
+  "100% up to €500 + 200 free spins": "100% fino a 500 € e 200 giri gratis"
 };

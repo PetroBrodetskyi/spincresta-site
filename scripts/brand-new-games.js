@@ -167,6 +167,14 @@ export const BRAND_NEW_GAMES = {
     { name: 'Lucky Streak 1000', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto/spincresta/brands/grandwin/new-games/grandwin-new-game-lucky-streak-1000_fucj1w' },
     { name: 'Burning Chilli X', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto/spincresta/brands/grandwin/new-games/grandwin-new-game-burning-chilli-x_zicce5' },
   ],
+  mafia: [
+    ['Bonsai Gold 3 Hold & Win', 1796480429, 'bonsai-gold-3-_hold-_-win_gnpoji'],
+    ['Santa Step', 1796480469, 'santa-step-hold-and-win_st7fjd'],
+    ['Gold Mine Express 2', 1796480424, 'gold-mine-express-2_wx8sgv'],
+    ['Zeus Legacy: Hold and Win', 1796480474, 'zeus-legasy-hold-and-win_nungnx'],
+    ['Viva Flammia', 1796480480, 'viva-flammia_d5rqu8'],
+    ['Once Upon a Wild', 1796480435, 'once-upon-a-wild_gsher3'],
+  ].map(([name, version, id]) => ({ name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/mafia/new-games/mafia-new-game-${id}.webp` })),
   hadesbet: [
     ["Cleopatra's Jewel Box", 1795953827, 'cleopatras-jewel-box_o66org'],
     ['5 Witch Pots', 1795953826, '5-witch-pots_ymkvc5'],

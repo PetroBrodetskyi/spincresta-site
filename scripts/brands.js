@@ -470,15 +470,15 @@ export const BRANDS = [
   },
   {
     name: 'Mafia',
-    bonus: '',
+    bonus: '100% up to €500 + 200 free spins',
     cta: 'Play Now',
     urlDetail: 'brands/mafia.html',
-    reviewComingSoon: true,
+    reviewUpdatedAt: '2026-12-05T14:25:00Z',
     urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=124859',
     image: 'images/mafia.svg',
     bgColor: '#141923',
     countries: ['AU', 'AT', 'BE', 'CA', 'HR', 'CZ', 'DE', 'HU', 'IE', 'IT', 'NZ', 'PL', 'ES', 'SK'],
-    payments: [],
+    payments: ['skrill', 'neteller', 'litecoin', 'tron', 'dogecoin', 'cardano'],
     hasDetailPage: true,
   },
   {

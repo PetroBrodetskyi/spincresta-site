@@ -962,6 +962,29 @@ export const BRAND_SNAPSHOT_CONFIGS = {
   },
   ...mapSnapshotConfig(['trino', 'spellwin'], mixedCasinoSportsConfig),
   ...mapSnapshotConfig(['amonbet', 'luckywave', 'slotlair'], sportsPromoCasinoConfig),
+  mafia: {
+    showTabNotes: false,
+    labels: Object.fromEntries(Object.entries(swissSnapshotLabels).map(([lang, labels]) => [lang, {
+      ...labels,
+      ...({
+        en: { 'Live games': 'Live dealer games' },
+        de: { 'Not surfaced:': 'Nicht im Menü:' },
+        es: { 'Live games': 'Juegos con crupier', 'Not surfaced:': 'No figura en el menú:' },
+        it: { 'Live games': 'Giochi dal vivo', 'Not surfaced:': 'Non nel menu:' },
+        pl: { 'Live games': 'Gry na żywo', 'Not surfaced:': 'Brak w menu:' },
+        uk: { 'Live games': 'Ігри з дилерами', 'Not surfaced:': 'Немає в меню:' },
+        pt: { 'Live games': 'Jogos ao vivo', 'Not surfaced:': 'Não consta do menu:' },
+        fr: { 'Live games': 'Jeux avec croupier', 'Not surfaced:': 'Non affiché dans le menu :' },
+        hi: { 'Live games': 'लाइव डीलर गेम', 'Not surfaced:': 'मेनू में नहीं:' },
+        fi: { 'Live games': 'Livekasinopelit', 'Not surfaced:': 'Ei valikossa:' },
+      })[lang],
+    }])),
+    tabs: [
+      createSnapshotTab('Games', ['Slots', 'New games', 'Instant win', 'Bonus buy', 'Megaways', 'Jackpot games', 'Table games', 'Live games'], ['Slingo', 'Bingo', 'Scratch cards']),
+      createSnapshotTab('Live games', ['Live roulette', 'Live blackjack', 'Live baccarat', 'Live dice games', 'Live shows'], ['Live keno', 'Live bingo', 'Live poker']),
+      createSnapshotTab('Betting', ['Football', 'Tennis', 'Basketball', 'Table tennis', 'Ice hockey', 'American football', 'Baseball', 'Virtual sports'], ['Horse racing']),
+    ],
+  },
   hadesbet: {
     showTabNotes: false,
     labels: Object.fromEntries(Object.entries(swissSnapshotLabels).map(([lang, labels]) => [lang, { ...labels, ...hadesbetSnapshotOverrides[lang] }])),
