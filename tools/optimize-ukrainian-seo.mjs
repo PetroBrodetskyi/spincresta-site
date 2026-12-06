@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { BRANDS } from '../scripts/brands.js';
+import { applySearchPriority } from './apply-search-priorities.mjs';
 
 const ROOT = process.cwd();
 const UK_ROOT = path.join(ROOT, 'uk');
@@ -85,8 +86,8 @@ for (const file of files) {
     }
   }
 
-  if (title.length > 65) title = title.slice(0, 62).replace(/[\s|,:;-]+$/, '') + '…';
-  if (description.length > 170) description = description.slice(0, 167).replace(/[\s,;:-]+$/, '') + '…';
+  // Keep complete editorial wording. Search engines choose the display width;
+  // cutting at a character count can publish half a word in every metadata tag.
 
   if (title !== currentTitle) {
     html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${title}</title>`);
@@ -118,7 +119,7 @@ for (const file of files) {
       }
     });
 
-  fs.writeFileSync(file, html);
+  fs.writeFileSync(file, applySearchPriority(html, route));
 }
 
 console.log(`Optimized Ukrainian SEO: ${titleUpdates} titles, ${descriptionUpdates} descriptions.`);

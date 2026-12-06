@@ -1,3 +1,17 @@
+// Search snippets and image alternatives are separate from the on-page introductions.
+export const mafiaSearch = {
+  en: ['Mafia Casino review covering the welcome bonuses, payment methods, withdrawal limits, sportsbook, and what we could verify about its license.', 'Mafia Casino homepage with the casino and sports betting navigation'],
+  de: ['Mafia Casino im Überblick: Bonusbedingungen in Euro, Zahlungsmethoden, Auszahlungslimits, Sportwetten und überprüfbare Lizenzangaben.', 'Startseite von Mafia Casino mit Navigation zu Casino und Sportwetten'],
+  es: ['Reseña de Mafia Casino: bonos en euros, métodos de pago, límites de retiro, apuestas deportivas e información sobre su licencia.', 'Página de inicio de Mafia Casino con navegación al casino y las apuestas deportivas'],
+  it: ['Recensione di Mafia Casino: bonus in euro, metodi di pagamento, limiti di prelievo, scommesse sportive e informazioni sulla licenza.', 'Pagina iniziale di Mafia Casino con il menu del casinò e delle scommesse sportive'],
+  pl: ['Recenzja Mafia Casino: warunki bonusów w euro, metody płatności, limity wypłat, zakłady sportowe i informacje o licencji.', 'Strona główna Mafia Casino z menu kasyna i zakładów sportowych'],
+  uk: ['Огляд Mafia Casino: бонуси в євро, платіжні методи, ліміти виплат, ставки на спорт і відомості про ліцензію.', 'Головна сторінка Mafia Casino з меню казино та ставок на спорт'],
+  pt: ['Análise do Mafia Casino: bónus em euros, meios de pagamento, limites de levantamento, apostas desportivas e informações sobre a licença.', 'Página inicial do Mafia Casino com o menu do casino e das apostas desportivas'],
+  fr: ['Avis sur Mafia Casino : bonus en euros, moyens de paiement, plafonds de retrait, paris sportifs et informations sur la licence.', 'Page d’accueil de Mafia Casino avec le menu du casino et des paris sportifs'],
+  hi: ['Mafia कैसीनो की समीक्षा: यूरो में बोनस, भुगतान के तरीके, निकासी की सीमाएँ, खेल सट्टेबाज़ी और लाइसेंस की जानकारी।', 'Mafia कैसीनो का होमपेज, जहाँ कैसीनो और खेल सट्टेबाज़ी के मेनू हैं'],
+  fi: ['Mafia Casino -arvostelu: euromääräiset bonukset, maksutavat, kotiutusrajat, urheiluvedonlyönti ja lisenssitiedot.', 'Mafia Casinon etusivu, jossa näkyvät kasinon ja vedonlyönnin valikot'],
+};
+
 // Native editorial copy. Numeric ranges are rendered from the builder's shared data.
 export const mafiaCopy = {
   en: {

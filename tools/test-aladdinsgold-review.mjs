@@ -1,0 +1,74 @@
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import test from 'node:test';
+import { BRANDS } from '../scripts/brands.js';
+import { BRAND_HOMEPAGE_SCREENSHOTS } from '../scripts/brand-homepage-screenshots.js';
+import { BRAND_NEW_GAMES } from '../scripts/brand-new-games.js';
+import { getReviewProviders } from '../scripts/brand-review-providers.js';
+import { escapeReview as esc } from './brand-review-template.mjs';
+import { locales } from './jackspay-review-copy.mjs';
+import { aladdinsGoldCopy, aladdinsGoldHeadline } from './aladdinsgold-review-copy.mjs';
+
+const brand = BRANDS.find(b => b.urlDetail === 'brands/aladdinsgold.html');
+const prefix = lang => lang === 'en' ? '/' : '/' + lang + '/';
+const route = lang => prefix(lang) + 'brands/aladdinsgold/';
+const read = path => readFileSync('.' + path + (path.endsWith('/') ? 'index.html' : ''), 'utf8');
+const games = BRAND_NEW_GAMES.aladdinsgold;
+const image = BRAND_HOMEPAGE_SCREENSHOTS.aladdinsgold;
+
+test('Aladdin’s Gold has a U.S. registry entry, approved tracker, six Cloudinary images, and separate advertised payment badges', () => {
+  assert.equal(brand.urlCasino, 'https://armadaapp.media-412.com/click?pid=3862&offer_id=128785');
+  assert.equal(brand.image, 'images/aladdinsgold.png');
+  assert.equal(brand.bgColor, '#5E2F02');
+  assert.ok(brand.hasDetailPage && !brand.reviewComingSoon && existsSync(brand.image));
+  assert.deepEqual(brand.countries, ['US']);
+  assert.deepEqual(brand.payments, ['bitcoin']);
+  assert.equal(new Set(brand.advertisedPayments).size, 15);
+  for (const method of brand.advertisedPayments) assert.ok(existsSync('icons/payments/' + method + '.svg'), method);
+  assert.equal(new Set(games.map(g => g.image)).size, 6);
+  assert.ok(games.every(({ image }) => image.includes('/aladdinsgold/new-games/')));
+  assert.deepEqual(getReviewProviders('aladdinsgold'), [['Realtime Gaming', 'realtime-gaming']]);
+});
+
+for (const lang of locales) test(lang + ': review layout, sourced figures, SEO, catalog tracker and localization', async () => {
+  const html = read(route(lang));
+  const [heading, title] = aladdinsGoldCopy[lang][0].split('|');
+  assert.ok(html.includes('<h1>' + esc(heading) + '</h1>'));
+  assert.ok(html.includes('<title>' + esc(title) + '</title>'));
+  assert.match(html, /name="robots" content="index, follow"/);
+  assert.doesNotMatch(html, /Crypto Reels|cryptoreels|All Star Slots|allstarslots|offer_id=(?:121376|128783)|href="https?:\/\/(?:www\.)?aladdinsgoldcasino\.com|data-review-section="sports"/i);
+  const tracking = 'href="' + esc(brand.urlCasino) + '"';
+  for (const [, href] of html.matchAll(/href="([^"]*armadaapp\.media-412\.com[^"]*)"/g)) assert.equal(href, esc(brand.urlCasino));
+  const gallery = html.match(/<section class="brand-new-games-panel"[^>]*>[\s\S]*?<\/section>/)?.[0];
+  assert.ok(gallery && gallery.split(tracking).length === 7);
+  assert.ok(html.indexOf(gallery) < html.indexOf('id="brand-why-section"'));
+  for (const { name, image } of games) assert.ok(gallery.includes('<span>' + esc(name) + '</span>') && gallery.includes('src="' + image + '"'));
+  assert.deepEqual([...html.matchAll(/<section\b[^>]*data-review-section="([^"]+)"/g)].map(([, key]) => key),
+    ['summary', 'bonuses', 'bonus-terms', 'games', 'rewards', 'cashier', 'trust', 'providers', 'pros', 'suitability', 'faq']);
+  assert.ok(html.includes('id="brand-countries"') && html.includes('src="/' + brand.image + '"'));
+  assert.ok(brand.advertisedPayments.every(method => html.includes('src="/icons/payments/' + method + '.svg"')));
+  assert.match(html, /7DAYWELCOME200[^<]*200\s*%/);
+  assert.match(html, /WELCOMEOTHERGAMES[^<]*100\s*%/);
+  assert.match(html, /<td>50×<\/td>/);
+  assert.match(html, /ALSI-202409030-FI2/);
+  const cashier = html.match(/<section\b[^>]*id="aladdinsgold-cashier"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(cashier && cashier.includes('Discover · Interac') && cashier.includes('Bitcoin Lightning'));
+  assert.match(cashier, /Bitcoin<\/th><td>[^<]*50[^<]*<\/td><td>2\s/);
+  assert.match(cashier, /Litecoin<\/th><td>[^<]*50[^<]*<\/td><td>2\s/);
+  assert.match(cashier, /Interac<\/th><td>[^<]*50[^<]*<\/td><td>1\s/);
+  assert.equal((html.match(/<span>- /g) || []).length, 8);
+  const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+  const page = graph.find(n => n['@type'] === 'WebPage');
+  assert.equal(page.url, 'https://spincresta.com' + route(lang));
+  assert.equal(page.image, image);
+  const faq = graph.find(n => n['@type'] === 'FAQPage').mainEntity;
+  assert.equal(faq.length, 8);
+  for (const { name, acceptedAnswer } of faq) assert.ok(html.includes('<h3>' + esc(name) + '</h3><p>' + esc(acceptedAnswer.text) + '</p>'));
+  for (const locale of locales) assert.ok(html.includes('hreflang="' + (locale === 'fi' ? 'fi-FI' : locale) + '" href="https://spincresta.com' + route(locale) + '"'));
+  assert.ok(read('/sitemap.xml').includes('<loc>https://spincresta.com' + route(lang) + '</loc>'));
+  const catalog = read(prefix(lang) + 'casinos-and-betting/');
+  const row = [...catalog.matchAll(/<article class="casino-list-row"[^>]*>[\s\S]*?<\/article>/g)].find(([text]) => text.includes('href="' + route(lang) + '"'))?.[0];
+  assert.ok(row && row.includes(tracking) && row.includes(esc(aladdinsGoldHeadline(lang))));
+  for (const target of ['online-casinos/united-states/', 'game-providers/']) assert.ok(read(prefix(lang) + target).includes('href="' + route(lang) + '"'), target);
+  if (lang !== 'en') assert.equal((await import('../scripts/brand-bonus-translations/' + lang + '.js')).default[brand.bonus], aladdinsGoldHeadline(lang));
+});

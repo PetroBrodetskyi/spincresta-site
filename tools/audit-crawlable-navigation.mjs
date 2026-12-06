@@ -6,7 +6,9 @@ const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
 const paths = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]).pathname));
 const edges = new Map();
 for (const pathname of paths) {
-  const html = fs.readFileSync(`.${pathname}index.html`, 'utf8').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '');
+  const html = fs.readFileSync(`.${pathname}index.html`, 'utf8')
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/<(script|style|template)\b[^>]*>[\s\S]*?<\/\1>/gi, '');
   const links = new Set();
   for (const [, href] of html.matchAll(/<a\b[^>]*\bhref=["']([^"']+)["']/gi)) {
     const url = new URL(href.replaceAll('&amp;', '&'), origin + pathname);

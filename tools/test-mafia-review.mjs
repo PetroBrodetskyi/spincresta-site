@@ -9,7 +9,7 @@ import { COUNTRIES } from '../scripts/countries.js';
 import { getReviewProviders } from '../scripts/brand-review-providers.js';
 import { escapeReview as esc } from './brand-review-template.mjs';
 import { locales } from './jackspay-review-copy.mjs';
-import { mafiaCopy } from './mafia-review-copy.mjs';
+import { mafiaCopy, mafiaSearch } from './mafia-review-copy.mjs';
 
 const brand = BRANDS.find(entry => entry.urlDetail === 'brands/mafia.html');
 const screenshot = BRAND_HOMEPAGE_SCREENSHOTS.mafia;
@@ -44,7 +44,12 @@ for (const lang of locales) test(`Mafia (${lang}): review, ranking links, locali
   assert.doesNotMatch(html, /mafiacasino\d*\.com|winplace|offer_id=128842|\bCHF\b/i);
   for (const item of [`<title>${esc(copy.title)}</title>`, `<h1>${esc(copy.h1)}</h1>`,
     `rel="canonical" href="${canonical}"`, `src="${screenshot}"`, `background-color: ${brand.bgColor}`]) assert.ok(html.includes(item), item);
-  assert.equal(html.match(/<meta\s+name="description"\s+content="([^"]+)"/)?.[1], esc(copy.intro));
+  const [description, screenshotAlt] = mafiaSearch[lang];
+  assert.ok([...description].length >= 25 && [...description].length <= 160);
+  assert.equal(html.match(/<meta\s+name="description"\s+content="([^"]+)"/)?.[1], esc(description));
+  assert.ok(html.includes(`name="brand-snapshot-intro" content="${esc(copy.intro)}"`));
+  assert.ok(html.includes(`src="${screenshot}" alt="${esc(screenshotAlt)}"`));
+  for (const [imageTag] of html.matchAll(/<img\b[^>]*>/gi)) assert.match(imageTag, /\salt="/i);
   assert.equal([...html.matchAll(/<link rel="alternate" hreflang="[^"]+" href="[^"]+\/brands\/mafia\/"/g)].length, 11);
   const main = html.match(/<main class="content-review">([\s\S]*?)<\/main>/)[1];
   assert.deepEqual([...main.matchAll(/data-review-section="([^"]+)"/g)].map(m => m[1]),
@@ -58,7 +63,7 @@ for (const lang of locales) test(`Mafia (${lang}): review, ranking links, locali
   assert.deepEqual(affiliateLinks, Array(7).fill(esc(brand.urlCasino)));
   const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
   const page = graph.find(node => node['@type'] === 'WebPage');
-  assert.deepEqual([page.url, page.name, page.description, page.image], [canonical, copy.title, copy.intro, screenshot]);
+  assert.deepEqual([page.url, page.name, page.description, page.image], [canonical, copy.title, description, screenshot]);
   const faq = graph.find(node => node['@type'] === 'FAQPage').mainEntity;
   assert.equal(faq.length, 8);
   for (const q of faq) assert.ok(main.includes(`<h3>${esc(q.name)}</h3><p>${esc(q.acceptedAnswer.text)}</p>`));

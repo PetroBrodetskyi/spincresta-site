@@ -2264,6 +2264,12 @@ html:root .account-auth-dialog {
   pointer-events: none;
 }
 
+/* The guide is already in the HTML. With scripting off there is no
+   dismissal handler, so the loading overlay must never cover it. */
+@media (scripting: none) {
+  #globalLoader { display: none; }
+}
+
 .loader {
   width: 60px;
   height: 60px;

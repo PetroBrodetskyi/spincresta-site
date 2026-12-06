@@ -5,7 +5,7 @@ import { BRANDS } from './brands.js?v=20261205-mafia';
 import { COUNTRIES } from './countries.js';
 import { getFeaturedHomeBrands } from './featured-brands.js?v=20261119-shared-search';
 import { initFaqSections } from './faq.js?v=20261119-faq-layout';
-import { initFooterNewsletter } from './footer-newsletter.js?v=20260826-newsletter-4';
+import { initFooterNewsletter } from './footer-newsletter.js?v=20261206-search-snippet';
 import { layoutFooter } from './footer-layout.js?v=20261128-footer-legal';
 import { initAccountAuth, prepareAccountHeader } from './account-auth.js?v=20261124-static-header';
 import { headerSearchIcon } from './header-controls.js?v=20261124-static-header';
@@ -53,7 +53,7 @@ const loadPageModules = async () => {
   if (isHomePage || isCountryPage) {
     const [gamesModule, homeModule, mediaModule] = await Promise.all([
       import('./brand-new-games.js?v=20261205-mafia'),
-      import('./pages/home.js?v=20261128-review-recency'),
+      import('./pages/home.js?v=20261205-static-review-links'),
       isCountryPage ? import('./pages/country-media.js?v=20261122-compact-reviews') : null,
     ]);
     BRAND_NEW_GAMES = gamesModule.BRAND_NEW_GAMES || {};
@@ -1829,6 +1829,8 @@ const syncHeaderFlowMetrics = header => {
   document.body.classList.toggle('header-is-expanded', isExpanded);
 };
 const paymentPath = method => `/icons/payments/${method}.svg`;
+// Published badges may be broader than the methods verified for market filters.
+const displayedBrandPayments = (payments = [], advertised = []) => [...new Set([...advertised, ...payments])].filter(Boolean);
 const pagePath = fileName => localizedPagePath(fileName);
 
 const STATIC_SEARCH_ITEMS = [
@@ -2785,6 +2787,7 @@ const createCasinoCard = ({
   urlCasino,
   image,
   payments = [],
+  advertisedPayments = [],
   countries = [],
   bgColor,
   isNew = false,
@@ -2846,7 +2849,7 @@ const createCasinoCard = ({
         </div>
       </div>
       ${cardDescription ? `<p class="casino-bonus">${escapeHtml(cardDescription)}</p>` : ''}
-      ${renderPayments(payments)}
+      ${renderPayments(displayedBrandPayments(payments, advertisedPayments))}
       <div class="casino-actions ${showReviewAction && showPlayAction ? 'has-two-actions' : 'has-single-action'}">
         ${
           showReviewAction
@@ -4229,7 +4232,7 @@ export const initCasinoPage = async () => {
           .join('');
       }
 
-      const availablePayments = (brand.payments || []).filter(Boolean);
+      const availablePayments = displayedBrandPayments(brand.payments, brand.advertisedPayments);
 
       if (paymentsEl && availablePayments.length) {
         paymentsEl.innerHTML = availablePayments
@@ -4481,19 +4484,6 @@ export const initCasinoPage = async () => {
     });
   }
 
-  const dismissGlobalLoader = () => {
-    const loader = document.getElementById('globalLoader');
-    if (!loader) return;
-    loader.classList.add('hidden');
-    setTimeout(() => loader.remove(), 300);
-  };
-
-  if (document.readyState === 'complete') {
-    dismissGlobalLoader();
-  } else {
-    window.addEventListener('load', dismissGlobalLoader, { once: true });
-  }
-
   const header = document.querySelector('.header');
   const casinosScrollNav = initCasinosScrollNav();
   const catalogToolbar = document.querySelector('.catalog-toolbar');
@@ -4621,6 +4611,12 @@ export const initCasinoPage = async () => {
 };
 
 document.addEventListener('DOMContentLoaded', () => {
+  // The static page is readable now, even if an optional widget fails to initialize.
+  const loader = document.getElementById('globalLoader');
+  if (loader) {
+    loader.classList.add('hidden');
+    setTimeout(() => loader.remove(), 300);
+  }
   initCasinoPage()
     .catch(error => console.error('Could not fully initialize the page.', error))
     .finally(() => document.documentElement.classList.remove('brand-layout-pending'));

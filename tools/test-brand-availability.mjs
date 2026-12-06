@@ -92,11 +92,12 @@ test('localized A–Z review tiles display the unavailable status outside the se
 });
 
 test('unavailable grid cards omit the Review button but still open their brand page', () => {
-  const source = fs.readFileSync('scripts/main.js', 'utf8')
-    .match(/const createCasinoCard = \([\s\S]*?\n};(?=\n\nconst ITEMS_PER_BATCH)/)?.[0];
-  assert.ok(source);
+  const main = fs.readFileSync('scripts/main.js', 'utf8');
+  const source = main.match(/const createCasinoCard = \([\s\S]*?\n};(?=\n\nconst ITEMS_PER_BATCH)/)?.[0];
+  const paymentSource = main.match(/^const displayedBrandPayments = .*;$/m)?.[0];
+  assert.ok(source && paymentSource);
   const location = { href: '' };
-  const cardFor = vm.runInNewContext(source + '\ncreateCasinoCard;', {
+  const cardFor = vm.runInNewContext(paymentSource + '\n' + source + '\ncreateCasinoCard;', {
     document: {
       body: { dataset: {} },
       createElement: () => ({

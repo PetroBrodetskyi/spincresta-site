@@ -28,6 +28,13 @@ export const gameExamples = [
   ['Realtime Gaming', 'Bubble Bubble', 'slots', 'luckyred'],
   ['Realtime Gaming', 'Seahorse Surge', 'slots', 'allstarslots'],
   ['Realtime Gaming', "Bass Baggin' Bounty", 'slots', 'allstarslots'],
+  ['Realtime Gaming', 'Treasure Sparks', 'slots', 'cryptoreels'],
+  ['Realtime Gaming', 'Coyote Cash 2', 'slots', 'cryptoreels'],
+  ['Realtime Gaming', 'Alien Wins', 'slots', 'aladdinsgold'],
+  ['Realtime Gaming', 'Ancient Gods', 'slots', 'aladdinsgold'],
+  ['Realtime Gaming', '3X WOW WHEELS', 'slots', 'clubworld'],
+  ['Realtime Gaming', 'Hot Pots Master Spicy Feast', 'slots', 'clubworld'],
+  ['SpinLogic Gaming', 'Crimson Castle', 'slots', 'highnooncasino'],
 ];
 
 // Names readers may type even when the logo library uses a shorter spelling.

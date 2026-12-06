@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { BRANDS } from '../scripts/brands.js';
+import { applySearchPriority } from './apply-search-priorities.mjs';
 
 const root = process.cwd();
 const spanishRoot = path.join(root, 'es');
@@ -147,7 +148,7 @@ for (const file of files) {
     }
   });
 
-  fs.writeFileSync(file, html);
+  fs.writeFileSync(file, applySearchPriority(html, route));
 }
 
 console.log(`Optimized Spanish SEO: ${titleUpdates} titles, ${descriptionUpdates} descriptions.`);

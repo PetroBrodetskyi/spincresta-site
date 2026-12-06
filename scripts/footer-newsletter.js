@@ -387,6 +387,8 @@ export const initFooterNewsletter = locale => {
     const headingId = `footerNewsletterTitle${index || ''}`;
     const statusId = `footerNewsletterStatus${index || ''}`;
     section.className = 'footer-newsletter';
+    // Keep repeated subscription copy out of search previews, not the article.
+    section.setAttribute('data-nosnippet', '');
     section.setAttribute('aria-labelledby', headingId);
     section.innerHTML = `
       <div class="footer-newsletter-copy">

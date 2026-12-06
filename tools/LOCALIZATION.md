@@ -40,10 +40,16 @@ node tools/optimize-portuguese-seo.mjs
 node tools/sync-hreflang.mjs
 node tools/build-crawlable-navigation.mjs
 node tools/generate-sitemap.mjs
+node tools/sync-casino-directory-layout.mjs --apply
+node tools/sync-search-discovery.mjs --apply
+node tools/polish-clear-copy.mjs --apply
+node tools/polish-clear-copy.mjs --check
+node tools/sync-search-discovery.mjs --check
 node tools/audit-crawlable-navigation.mjs
 for audit in tools/audit-*-copy.mjs; do node "$audit"; done
 for locale in de es it pl uk pt fr hi; do node tools/audit-localization-parity.mjs "$locale"; done
 node tools/audit-content-seo.mjs
+node tools/apply-search-priorities.mjs --check
 node tools/verify-site-seo.mjs
 ```
 
@@ -56,6 +62,8 @@ Then review new legal, affiliate, bonus, payment, and responsible-gambling copy 
 After regenerating a homepage, run `node tools/polish-homepage-labels.mjs --apply`, followed by `--check`. This restores reviewed headings and removes the old statistics panel, recommendation introduction, and standalone screenshot gallery. Keep the country links, recommendation and review section IDs, and H1.
 
 After regenerating country guides, run `node tools/simplify-country-catalogs.mjs --apply`, followed by `--check`. Keep the compact country heading, brand grid, localized guide and FAQ, and the existing canonical URLs. Do not restore the old hero image or generic market introduction.
+
+After changing a review’s publication status or collection flags, regenerate the sitemap and run the search-discovery sync and check above. It builds the localized new, top-rated and exclusive review links from the registry and indexable URLs. Country rule references belong in the guide, reachable at `#gambling-guide`, not above the catalog.
 
 After regenerating other editorial or catalog pages, run `node tools/simplify-page-intros.mjs --apply`, followed by `--check`. Use compact text introductions and preserve H1s, navigation, and SEO metadata. Keep the illustrated banners on brand reviews.
 

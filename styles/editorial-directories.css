@@ -664,3 +664,8 @@ body.author-page:has(.editorial-dashboard--author) {
     border-top: 1px solid var(--surface-border);
   }
 }
+.catalog-directory [data-directory-routes] a {
+  color: var(--editorial-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

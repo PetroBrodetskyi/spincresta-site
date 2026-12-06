@@ -112,8 +112,19 @@ const sitemap = await readFile(path.join(ROOT, 'sitemap.xml'), 'utf8');
 const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
 const sitemapPaths = new Set(sitemapUrls.map(url => new URL(url).pathname));
 if (sitemapPaths.size !== sitemapUrls.length) errors.push('sitemap.xml: duplicate URLs');
+const searchTitles = new Map();
+const searchDescriptions = new Map();
 for (const [urlPath, page] of pages) {
   const indexable = !/noindex/i.test(page.robots);
+  if (indexable) {
+    if ((page.html.match(/<h1\b/gi)||[]).length !== 1) errors.push(urlPath+': expected one main heading');
+    for (const [key, value, seen] of [['title',page.title,searchTitles],['description',page.description,searchDescriptions]]) {
+      if (!value || /(?:…|\.\.\.)$/.test(value)) errors.push(urlPath+': empty or mechanically clipped '+key);
+      const signature=page.lang+'\t'+value;
+      if (seen.has(signature)) errors.push(urlPath+': same '+key+' as '+seen.get(signature));
+      seen.set(signature,urlPath);
+    }
+  }
   if (indexable && !sitemapPaths.has(urlPath)) errors.push(`${urlPath}: indexable page missing from sitemap`);
   if (!indexable && sitemapPaths.has(urlPath)) errors.push(`${urlPath}: noindex page present in sitemap`);
 }

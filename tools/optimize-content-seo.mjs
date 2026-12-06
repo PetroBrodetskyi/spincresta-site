@@ -2,6 +2,7 @@
 
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { applySearchPriority } from './apply-search-priorities.mjs';
 
 const ROOT = process.cwd();
 const YEAR = '2026';
@@ -615,6 +616,7 @@ for (const absolute of files) {
       .replace(/wenn man zuerst setzt, einen Auszahlungsantrag stellt/gi, 'wenn man eine erste Wette platziert, einen Auszahlungsantrag stellt');
   }
 
+  html = applySearchPriority(html, pageUrlPath(relative));
   if (html !== original) {
     await writeFile(absolute, html);
     counters.pagesChanged += 1;

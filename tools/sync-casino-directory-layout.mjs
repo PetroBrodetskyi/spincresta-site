@@ -4,6 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { siteIconMarkup } from '../scripts/site-icons.js';
 import { BRANDS } from '../scripts/brands.js';
 import { syncDefaultTheme } from './sync-default-theme.mjs';
+import { directoryLabels } from './search-directory-labels.mjs';
 
 const COPY = {
   en: ['Search by brand name', 'Brand type', 'Browse by letter', 'No brands match. Try a different name or filter.'],
@@ -38,6 +39,10 @@ export const REVIEW_DIRECTORY_COPY = {
 
 function compactCatalogCards(html, locale) {
   const intro = REVIEW_DIRECTORY_COPY[locale];
+  const [heading, recent, countries] = directoryLabels[locale];
+  const prefix = locale === 'en' ? '/' : '/' + locale + '/';
+  const title = heading + ' | SpinCresta';
+  const url = 'https://spincresta.com' + prefix + 'casinos-and-betting/';
   return html.replace(
     /(<article class="casino-list-row"[^>]*>)([\s\S]*?)(<\/article>)/g,
     (row, open, body, close) => {
@@ -73,12 +78,19 @@ function compactCatalogCards(html, locale) {
   )
     .replace(/<template data-catalog-details>[\s\S]*?<\/template>/g, template =>
       template.replace(/^[ \t]+\n/gm, ''))
-    .replace(/(<div class="page-intro-copy">\s*<h1>[\s\S]*?<\/h1>\s*<p>)[\s\S]*?(<\/p>)/, `$1${intro}$2`)
+    .replace(/(<div class="page-intro-copy">\s*)<h1>[\s\S]*?<\/h1>\s*<p>[\s\S]*?<\/p>(?:\s*<p data-directory-routes>[\s\S]*?<\/p>)?/, (_, open) =>
+      open + `<h1>${heading}</h1>\n          <p>${intro}</p>\n          <p data-directory-routes><a href="${prefix}#new-reviews-title">${recent}</a> · <a href="${prefix}online-casinos/">${countries}</a></p>`)
+    .replace(/<title>[\s\S]*?<\/title>/, () => '<title>' + title + '</title>')
+    .replace(/((?:name|property)="(?:og:|twitter:)title"\s+content=")[^"]*(")/g, (_, a, b) => a + title + b)
     .replace(/((?:name|property)="(?:og:|twitter:)?description"\s+content=")[^"]*(")/g, `$1${intro}$2`)
     .replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (script, open, data, close) => {
-      if (JSON.parse(data)['@type'] !== 'WebPage') return script;
-      return open + data.replace(/("description"\s*:\s*)"(?:[^"\\]|\\.)*"/, (_match, field) =>
-        field + JSON.stringify(intro)) + close;
+      const schema = JSON.parse(data);
+      if (schema['@type'] !== 'WebPage' || schema.url !== url) return script;
+      return open + JSON.stringify({...schema, name: title, description: intro,
+        breadcrumb: {'@type':'BreadcrumbList',itemListElement:[
+          {'@type':'ListItem',position:1,name:'SpinCresta',item:'https://spincresta.com'+prefix},
+          {'@type':'ListItem',position:2,name:heading,item:url},
+        ]}}, null, 2) + close;
     });
 }
 

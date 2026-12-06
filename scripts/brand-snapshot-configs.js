@@ -687,6 +687,24 @@ export const BRAND_SNAPSHOT_CONFIGS = {
       'Slots', 'Blackjack', 'Baccarat', 'Roulette', 'Video poker', 'Keno', 'Jackpot games',
     ])],
   },
+  clubworld: {
+    notes: publicCatalogueNotes,
+    tabs: [createSnapshotTab('Games', [
+      'Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Video poker', 'Keno', 'Scratch cards', 'Jackpot games',
+    ])],
+  },
+  aladdinsgold: {
+    notes: publicCatalogueNotes,
+    tabs: [createSnapshotTab('Games', [
+      'Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Video poker', 'Bingo', 'Craps and dice', 'Jackpot games',
+    ])],
+  },
+  cryptoreels: {
+    notes: publicCatalogueNotes,
+    tabs: [createSnapshotTab('Games', [
+      'Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Video poker', 'Bingo', 'Craps and dice', 'Keno', 'Jackpot games', 'Live games',
+    ])],
+  },
   allstarslots: {
     notes: publicCatalogueNotes,
     tabs: [

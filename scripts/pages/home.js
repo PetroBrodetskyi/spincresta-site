@@ -8,6 +8,52 @@ import { createReviewCard } from '../review-card.js?v=20261122-compact-reviews';
 import { bindMobileEditorialCards } from '../editorial-accordion.js?v=20261125-country-guides';
 export { advanceHomeGames } from '../scrolling-card-strip.js?v=20261122-compact-reviews';
 
+export const HOME_GEO_BY_LOCALE = Object.freeze({
+  de: 'DE',
+  es: 'ES',
+  it: 'IT',
+  pl: 'PL',
+  pt: 'PT',
+  fr: 'FR',
+  hi: 'IN',
+  fi: 'FI',
+});
+export const HOME_NEW_REVIEW_SLUGS = [
+  // Preserve editorial sequence where older reviews record a day but no time.
+  'aladdinsgold',
+  'cryptoreels',
+  'allstarslots',
+  'luckyred',
+  'jackspay',
+  'slotsandcasino',
+  'duckyluck',
+  'bitgames',
+  'onlywin',
+  'robocat',
+  'allwin',
+  'letslucky',
+  'zizobet',
+  'winairlines',
+  'spininio',
+  'jeetcity',
+  'goldenstar',
+  'luckyhunter',
+  'moonwin',
+  'mrpunter',
+  'wildsino',
+  'hollywin',
+  'westace',
+  'spinrise',
+  'winhero',
+  'casinoinfinity',
+  'dazard',
+  'billybillion',
+  'spinko',
+  'felicebet',
+  'grandwin',
+  'viperwin',
+];
+
 // Editorial dates are explicit: unrelated markup or registry edits don't bump a review.
 export function selectLatestReviewBrands(brands, { market = '', fallbackSlugs = [], limit = 24 } = {}) {
   const fallback = new Map(fallbackSlugs.map((slug, rank) => [slug, rank]));
@@ -149,16 +195,6 @@ export const initHomePage = context => {
     'ybets',
   ];
   
-  const HOME_GEO_BY_LOCALE = Object.freeze({
-    de: 'DE',
-    es: 'ES',
-    it: 'IT',
-    pl: 'PL',
-    pt: 'PT',
-    fr: 'FR',
-    hi: 'IN',
-    fi: 'FI',
-  });
   
   const getHomeGeoCode = () => HOME_GEO_BY_LOCALE[SITE_LOCALE] || '';
   
@@ -242,41 +278,6 @@ export const initHomePage = context => {
     requestPaymentIconSync();
   };
   
-  const HOME_NEW_REVIEW_SLUGS = [
-    // Preserve editorial sequence where older reviews record a day but no time.
-    'aladdinsgold',
-    'cryptoreels',
-    'allstarslots',
-    'luckyred',
-    'jackspay',
-    'slotsandcasino',
-    'duckyluck',
-    'bitgames',
-    'onlywin',
-    'robocat',
-    'allwin',
-    'letslucky',
-    'zizobet',
-    'winairlines',
-    'spininio',
-    'jeetcity',
-    'goldenstar',
-    'luckyhunter',
-    'moonwin',
-    'mrpunter',
-    'wildsino',
-    'hollywin',
-    'westace',
-    'spinrise',
-    'winhero',
-    'casinoinfinity',
-    'dazard',
-    'billybillion',
-    'spinko',
-    'felicebet',
-    'grandwin',
-    'viperwin',
-  ];
   
   const latestReviewsLabel = localeText(
     'Latest casino reviews', 'Neue Casino-Bewertungen', 'Últimas reseñas de casinos', 'Nuove recensioni di casinò',
@@ -288,11 +289,15 @@ export const initHomePage = context => {
     const grid = document.querySelector('.home-new-reviews-grid');
     if (!grid) return;
 
+    if (grid.hasAttribute('data-review-market') && grid.dataset.reviewMarket === homeGeo) return;
     const fragment = document.createDocumentFragment();
-    const reviewCandidates = selectLatestReviewBrands(BRANDS, { market: homeGeo, fallbackSlugs: HOME_NEW_REVIEW_SLUGS });
+    const published = grid.dataset.publishedReviews?.split(' ');
+    const eligible = published ? BRANDS.filter(b => published.includes(getBrandDetailSlug(b))) : BRANDS;
+    const reviewCandidates = selectLatestReviewBrands(eligible, { market: homeGeo, fallbackSlugs: HOME_NEW_REVIEW_SLUGS });
     fragment.append(...reviewCandidates.map(brand => createReviewCard(brand, context)));
   
     grid.replaceChildren(fragment);
+    grid.dataset.reviewMarket = homeGeo;
     grid.closest('.home-new-reviews').hidden = !reviewCandidates.length;
   };
   
@@ -405,6 +410,9 @@ export const initHomePage = context => {
   const initCountryCatalogReviews = () => {
     const catalog = document.querySelector('.country-catalog-results');
     if (!catalog) return;
+    if (catalog.nextElementSibling?.matches('.country-catalog-reviews')) {
+      return;
+    }
     const section = document.createElement('section');
     const content = document.createElement('div');
     const title = document.createElement('h2');

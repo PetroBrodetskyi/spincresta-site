@@ -1,4 +1,28 @@
 export const BRAND_NEW_GAMES = {
+  clubworld: [
+    ['Aladdin’s Wishes 2', '1795863930', 'wishes-2_h8vpl9'],
+    ['Ebenezer’s Gold', '1795863912', 'ebenezers-gold_oldhvu'],
+    ['Hot Pots Master Spicy Feast', '1795863921', 'hot-pots-master-spicy-feast_annbno'],
+    ['Shadow Gods', '1795863926', 'shadow-gods_zrdy8z'],
+    ['5 Wishes', '1795863917', 'five-wishes_sfxt4e'],
+    ['3X WOW WHEELS', '1795863908', '3x-wow-wheels_volip3'],
+  ].map(([name, version, id]) => ({ name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/clubworld/new-games/clubworld-new-game-${id}.webp` })),
+  aladdinsgold: [
+    ['Henferno', 1795798981, 'hen-ferno_rpgixt'],
+    ['Triple Tigers', 1795798978, 'triple-tigers_vwrzjx'],
+    ['Winnie the Piggie Las Vegas', 1795798975, 'winnie-the-piggie-las-vegas_utu3hq'],
+    ['Shadow Gods', 1795798971, 'shadow-gods_rhupcj'],
+    ['Aladdins Wishes 2', 1795798968, 'aladdins-wishes-2_uc3r53'],
+    ['Crimson Castle', 1795798965, 'crimson-castle_lkg2q4'],
+  ].map(([name, version, id]) => ({ name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/aladdinsgold/new-games/aladdinsgold-new-game-${id}.webp` })),
+  cryptoreels: [
+    ['Treasure Sparks', 1795793974, 'treasure-sparks_ncjedb'],
+    ['Ebenezer’s Gold', 1795793971, 'ebenezers-gold_bvtnbv'],
+    ['Hot Pots Master Spicy Feast', 1795793922, 'hot-pots-master-spicy-feast_kdpkmx'],
+    ['Shadow Gods', 1795793919, 'shadow-gods_nednxm'],
+    ['Crimson Castle', 1795793916, 'crimson-castle_umcna6'],
+    ['Coyote Cash 2', 1795793915, 'coyote-cash-2_bgwzq0'],
+  ].map(([name, version, id]) => ({ name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/v${version}/spincresta/brands/cryptoreels/new-games/cryptoreels-new-game-${id}.webp` })),
   allstarslots: [
     ['Seahorse Surge', 1795728033, 'seahorse-surge_y9txds'],
     ['Plinko Beyond', 1795728030, 'plinko-beyond_ofr24k'],
@@ -2090,6 +2114,16 @@ export const BRAND_NEW_GAMES = {
       ['Shadow Gods', 1795946466, 'shadow-gods_fx9yq4'],
     ].map(([name, version, id]) => ({
       name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/manhattanslots/new-games/manhattanslots-new-game-${id}.webp`,
+    })),
+    highnooncasino: [
+      ['Crimson Castle', 1795944529, 'crimson-castle_heqrnw'],
+      ['Henferno', 1795944528, 'hen-ferno_rkw5sp'],
+      ['Fu Long Treasures', 1795944529, 'fu-long-treasures_tmsraz'],
+      ['Winnie the Piggie Las Vegas', 1795944529, 'winnie-the-piggie_qu0b00'],
+      ['Triple Tigers', 1795944529, 'triple-tigers_xtdwf7'],
+      ['Shadow Gods', 1795944530, 'shadow-gods_zuixpy'],
+    ].map(([name, version, id]) => ({
+      name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/highnooncasino/new-games/highnooncasino-new-game-${id}.webp`,
     })),
     ripper: [
       ['Super Bonus', 1795881117, 'super-bonus_itt4nj'],

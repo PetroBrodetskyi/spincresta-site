@@ -1,11 +1,11 @@
 ﻿@import url('/fonts/inter-tight/index.css');
 @import url('/fonts/inter-tight/wght-italic.css');
-@import url('/styles/core.css?v=20261129-neutral-outlines');
+@import url('/styles/core.css?v=20261206-readable-first-paint');
 @import url('/styles/pages.css?v=20261129-neutral-outlines');
 @import url('/styles/brand-review.css?v=20261129-neutral-outlines');
 @import url('/styles/section-contrast-preview.css?v=20261125-country-guides');
 @import url('/styles/account.css?v=20261122-select-controls');
-@import url('/styles/editorial-directories.css?v=20261124-provider-directory-layout');
+@import url('/styles/editorial-directories.css?v=20261206-related-reviews');
 @import url('/styles/newsletter-crown.css?v=20261128-newsletter-column');
 
 :root {
@@ -294,6 +294,17 @@ html:root body :is(button, [role='button'], .countries-cloud a, .brand-countries
 }
 
 /* Persistent review links also work before the interactive cards load. */
+.collection-review-links {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.collection-review-links a { color: var(--text-main, #0f172a); text-decoration: underline; text-underline-offset: .18em; }
+body[data-country] #gambling-guide { scroll-margin-top: 6rem; }
 .country-review-directory {
   width: 100%;
   max-width: none;

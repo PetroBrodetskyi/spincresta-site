@@ -9,7 +9,7 @@ import { reviewSectionLabel } from '../scripts/pages/brand-review-order.js';
 import { siteIconMarkup } from '../scripts/site-icons.js';
 import { escapeReview as esc, reviewCards, reviewCountries, reviewProviderStrip, reviewTable } from './brand-review-template.mjs';
 import { locales } from './jackspay-review-copy.mjs';
-import { mafiaCopy } from './mafia-review-copy.mjs';
+import { mafiaCopy, mafiaSearch } from './mafia-review-copy.mjs';
 import { copy as labels } from './slotsandcasino-review-copy.mjs';
 
 const slug = 'mafia';
@@ -50,6 +50,10 @@ for (const [i, lang] of locales.entries()) {
   const loc = (...values) => values[i];
   const t = key => reviewSectionLabel(key, loc);
   const c = mafiaCopy[lang];
+  const [description, screenshotAlt] = mafiaSearch[lang];
+  if ([...description].length < 25 || [...description].length > 160 || !screenshotAlt) {
+    throw Error(`Invalid Mafia search metadata: ${lang}`);
+  }
   const [reviewed, , , , , wagering, , , , , , method, , , , deposits, withdrawals, , , , topic, detail, , , , , pros, cons, checklist] = labels[lang][3].split('|');
   const minimum = loc('Minimum deposit', 'Mindesteinzahlung', 'Depósito mínimo', 'Deposito minimo', 'Minimalna wpłata', 'Мінімальний депозит', 'Depósito mínimo', 'Dépôt minimum', 'न्यूनतम जमा', 'Vähimmäistalletus');
   const tier = loc('VIP tier', 'VIP-Stufe', 'Nivel VIP', 'Livello VIP', 'Poziom VIP', 'Рівень VIP', 'Nível VIP', 'Niveau VIP', 'VIP स्तर', 'VIP-taso');
@@ -134,20 +138,19 @@ for (const [i, lang] of locales.entries()) {
     .replace(/<p class="hero-subtitle editorial-meta">[\s\S]*?<\/p>/, () => `<p class="hero-subtitle editorial-meta">${esc(reviewed)}: <time datetime="${date}">${esc(dateText)}</time></p>`);
   const gallery = renderBrandNewGamesPanel({ games, pageBrand: brand, brandName: brand.name, escapeHtml: esc, localeText: loc });
   const enlarge = loc('Enlarge screenshot', 'Screenshot vergrößern', 'Ampliar captura', 'Ingrandisci lo screenshot', 'Powiększ zrzut ekranu', 'Збільшити знімок екрана', 'Ampliar a captura de ecrã', 'Agrandir la capture', 'स्क्रीनशॉट बड़ा करें', 'Suurenna kuvakaappaus');
-  const features = `<section class="container features-section glass-section brand-highlights--compact" id="brand-why-section"><div class="brand-why-heading"><h2 class="title">${esc(t('highlights'))}</h2><button class="brand-why-media" type="button" aria-expanded="false" aria-controls="brand-why-section" aria-label="${esc(enlarge)}"><img src="${esc(screenshot)}" alt="" loading="eager" fetchpriority="high" decoding="async" /></button></div><div class="features-grid premium-grid">` +
+  const features = `<section class="container features-section glass-section brand-highlights--compact" id="brand-why-section"><div class="brand-why-heading"><h2 class="title">${esc(t('highlights'))}</h2><button class="brand-why-media" type="button" aria-expanded="false" aria-controls="brand-why-section" aria-label="${esc(enlarge)}"><img src="${esc(screenshot)}" alt="${esc(screenshotAlt)}" loading="eager" fetchpriority="high" decoding="async" /></button></div><div class="features-grid premium-grid">` +
     facts.map(([name, value], f) => `<div class="feature-card glass-card">${siteIconMarkup(['bonus', 'bonus', 'wallet', 'trophy'][f], 'site-icon brand-highlight-icon', 18)}<strong>${esc(name)}</strong><span>${esc(value)}</span></div>`).join('') + '</div></section>';
   const markets = reviewCountries({ heading: t('countries'), countries, payments: { heading: t('methods'), methods: brand.payments, locale: lang } });
-  const meta = { description: c.intro, 'og:title': c.title, 'og:description': c.intro, 'og:image': screenshot,
-    'twitter:title': c.title, 'twitter:description': c.intro, 'twitter:image': screenshot, 'brand-snapshot-intro': c.intro };
+  const meta = { description, 'og:title': c.title, 'og:description': description, 'og:image': screenshot,
+    'twitter:title': c.title, 'twitter:description': description, 'twitter:image': screenshot, 'brand-snapshot-intro': c.intro };
   const html = source.replace(graphPattern, (_, start, data, end) => {
     const graph = JSON.parse(data)['@graph'];
     const webpage = graph.find(node => node['@type'] === 'WebPage');
-    Object.assign(webpage, { name: c.title, description: c.intro, datePublished: date, dateModified: date, image: screenshot });
+    Object.assign(webpage, { name: c.title, description, datePublished: date, dateModified: date, image: screenshot });
     graph.find(node => node['@type'] === 'BreadcrumbList').itemListElement.at(-1).name = c.h1;
     graph.find(node => node['@type'] === 'FAQPage').mainEntity = qa.map(({ name, answer }) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text: answer } }));
     return start + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll('<', '\\u003c') + end;
   }).replace(/<title>[\s\S]*?<\/title>/, () => `<title>${esc(c.title)}</title>`)
-    .replace(/(src="\/scripts\/main\.js\?v=)[^"]+/, (_, start) => start + '20261205-mafia')
     .replace(/(<meta\s+(?:name|property)="([^"]+)"\s+content=")[^"]*(")/g, (old, a, key, b) => Object.hasOwn(meta, key) ? a + esc(meta[key]) + b : old)
     .replace(bodyPattern, () => [hero, gallery, features, markets, '<main class="content-review">\n      ' + sections.join('\n      ') + '\n    </main>'].join('\n\n    '));
   save('.' + route(lang) + 'index.html', html.trimEnd() + '\n');

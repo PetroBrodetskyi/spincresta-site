@@ -82,7 +82,7 @@ test('Vegas Now preserves approved registry data and every payment logo resolves
   assert.equal(brand.bonus,'Up to 8,000 €/$ + 500 free spins');
   assert.equal(brand.bgColor,'#181528');
   assert.equal(brand.image,'images/vegasnow.webp');
-  assert.deepEqual(brand.countries,['AU','CA','NZ','AT','CH','NO','SE','FI','DK','IS']);
+  assert.deepEqual(brand.countries,['AU','CA','NZ','AT','CH','NO','SE','FI','DK','IS','SA','AE','KW','QA','BH','OM']);
   assert.deepEqual(brand.top,['AU']);
   assert.equal(brand.payments.length,12);
   for(const payment of brand.payments) assert.ok(exists(`icons/payments/${payment}.svg`),payment);
