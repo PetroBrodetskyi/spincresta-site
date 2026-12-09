@@ -6,7 +6,7 @@ import { COUNTRIES } from './countries.js';
 import { getFeaturedHomeBrands } from './featured-brands.js?v=20261119-shared-search';
 import { initFaqSections } from './faq.js?v=20261119-faq-layout';
 import { initFooterNewsletter } from './footer-newsletter.js?v=20261206-search-snippet';
-import { layoutFooter } from './footer-layout.js?v=20261128-footer-legal';
+import { layoutFooter } from './footer-layout.js?v=20261209-betblocker';
 import { initAccountAuth, prepareAccountHeader } from './account-auth.js?v=20261124-static-header';
 import { headerSearchIcon } from './header-controls.js?v=20261124-static-header';
 import { bindMobileEditorialCards } from './editorial-accordion.js?v=20261125-country-guides';

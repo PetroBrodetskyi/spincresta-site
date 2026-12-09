@@ -4,6 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { siteIconMarkup } from '../scripts/site-icons.js';
 import { syncCountryHubLinks } from './country-hub-links.mjs';
 import { syncDefaultTheme } from './sync-default-theme.mjs';
+import { blockingDescription, blockingResource } from '../scripts/betblocker.js';
 
 // Menu labels: privacy (4 + FAQ), safer gambling (5), blog (4), payments (5).
 const labels = {
@@ -336,9 +337,17 @@ function countryHub(main, title, locale) {
   ]), locale);
 }
 
+function withBlockingResource(html, locale) {
+  const panel = /(<section\b[^>]*\bid="protection-tools"[^>]*>)([\s\S]*?)(<\/section>)/;
+  if (!panel.test(html) || !blockingDescription[locale]) throw new Error('Missing blocking resource placement: ' + locale);
+  const block = '<div class="editorial-blocking-resource"><a href="' + blockingResource + '"><img src="/images/betblocker.svg" width="130" height="25" alt="BetBlocker" loading="lazy" /></a><p>' + blockingDescription[locale] + '</p></div>';
+  return html.replace(panel, (_, start, body, end) => start + body.replace(/\s*<div class="editorial-blocking-resource">[\s\S]*?<\/div>/g, '').trimEnd() + '\n            ' + block + '\n          ' + end);
+}
+
 export function syncLightEditorialPage(html, page, locale) {
   if (html.includes('data-editorial-reading')) return syncDefaultTheme(withArticleCopy(html, locale));
   if (html.includes('data-editorial-dashboard')) {
+    if (page === 'responsible-gambling') return syncDefaultTheme(withBlockingResource(html, locale));
     if (page === 'payment-methods') return syncDefaultTheme(keepPaymentNames(html));
     if (page === authorPage) return syncDefaultTheme(withProfileCopy(html, locale));
     if (page === countryHubPage) return syncDefaultTheme(syncCountryHubLinks(html, locale));
@@ -354,7 +363,8 @@ export function syncLightEditorialPage(html, page, locale) {
   const menu = { 'privacy-policy': privacyLabels, 'responsible-gambling': responsibleLabels, blog: blogLabels, 'payment-methods': paymentLabels };
   const action = page === 'responsible-gambling'
     ? `<a class="home-primary-action editorial-help-action" href="#support-resources" data-editorial-jump>${icon('chat')}${get(main, /class="home-secondary-action" href="#support-resources">([^<]+)/, 'help action')}</a>` : '';
-  return replaceMain(dashboard(page, title, intro(main), builders[page](main, menu[page]), { action }));
+  const rendered = replaceMain(dashboard(page, title, intro(main), builders[page](main, menu[page]), { action }));
+  return page === 'responsible-gambling' ? withBlockingResource(rendered, locale) : rendered;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

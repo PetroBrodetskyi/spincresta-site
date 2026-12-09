@@ -1,3 +1,5 @@
+import { blockingDescription, blockingResource } from './betblocker.js';
+
 const CASINO_LINKS = ['casinos-and-betting', 'payment-methods', 'game-providers', 'responsible-gambling'];
 const SITE_LINKS = ['about', 'blog', 'partners', 'privacy-policy'];
 
@@ -92,7 +94,18 @@ export function layoutFooter(locale, doc = document) {
         legal.append(firstLegalLine);
       }
       notice.classList.add('footer-legal-notice');
-      legal.append(notice);
+      const resource = doc.createElement('a');
+      resource.href = blockingResource;
+      resource.className = 'footer-blocking-resource';
+      resource.setAttribute('aria-label', blockingDescription[locale] || blockingDescription.en);
+      const logo = doc.createElement('img');
+      logo.src = '/images/betblocker-dark.png';
+      logo.alt = 'BetBlocker';
+      logo.width = 130;
+      logo.height = 25;
+      logo.loading = 'lazy';
+      resource.append(logo);
+      legal.append(notice, resource);
       linksSection.append(legal);
     }
     top.append(linksSection);

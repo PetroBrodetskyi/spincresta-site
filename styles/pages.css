@@ -4004,6 +4004,22 @@ html:root .footer-socials > .footer-social:is(:hover, :focus-visible) {
   margin-block-start: 60px;
 }
 
+.footer-blocking-resource, .editorial-blocking-resource a {
+  display: inline-flex;
+  justify-self: start;
+  align-items: center;
+  min-height: 44px;
+}
+.footer-blocking-resource img, .editorial-blocking-resource img {
+  display: block;
+  width: 130px;
+  height: 25px;
+}
+.footer-blocking-resource:focus-visible, .editorial-blocking-resource a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
 .footer > .container > p:first-of-type:not(:only-of-type),
 .footer-legal-copy {
   display: flex;
