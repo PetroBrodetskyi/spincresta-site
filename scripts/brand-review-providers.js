@@ -1,8 +1,12 @@
 import { resolveReviewProviders } from './provider-logo-library.js?v=20261128-ripper';
 
+const socialSweepsProviders = '3-oaks bgaming booming-games delulu dicelab-slots edgelabs enjoy-gaming evolution ezugi fugaso gaming-corps hacksaw-gaming iconic21 kendoo koala liberty-spins m2play n2 nolimit-city penguin-king playson reel-riot relax-gaming ruby-play shady-lady slotmill toucan-royale true-labs';
+
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
 const byReview = Object.freeze({
+  chanced: socialSweepsProviders + ' print-studios redwood rogue',
+  punt: socialSweepsProviders + ' peter-and-sons red-tiger',
   duckyluck: 'dicelab-slots fresh-deck-studios dragon-gaming rival arrows-edge betsoft-gaming wingo felix-gaming saucify qora-gaming',
   jackspay: 'rival dragon-gaming arrows-edge dicelab-slots fresh-deck-studios',
   luckyred: 'realtime-gaming',

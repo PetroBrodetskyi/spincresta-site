@@ -1706,7 +1706,8 @@ export const BRAND_NEW_GAMES = {
       { name: 'Bass Monster Xmas Chase', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929899/spincresta/brands/punt/new-games/launch_slots_bass_monster_xmas-foreground_aaxdel.webp' },
       { name: 'Le Santa Hold and Win', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929890/spincresta/brands/punt/new-games/chanced-new-game-le-santa_xhoe7l.webp' },
       { name: 'Showdown: Max Duel', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929897/spincresta/brands/punt/new-games/chanced-new-game-show-down_ll4fcp.webp' },
-      { name: 'Mystic Match', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929739/spincresta/brands/chanced/new-games/chanced-new-game-mystic-match_groeab.webp' },
+      { name: 'Mystic Match', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929892/spincresta/brands/punt/new-games/chanced-new-game-mystic-match_xlo7km.webp' },
+      { name: 'Scorpion Strike: Hold and Win', image: '/images/games/punt-scorpion-strike.webp' },
     ],
     casinopeaches: [
       {

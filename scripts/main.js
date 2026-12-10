@@ -63,9 +63,9 @@ const loadPageModules = async () => {
 
   if (isBrandPage) {
     const [snapshotsModule, gamesModule, pageModule, feedbackModule, relatedModule] = await Promise.all([
-      import('./brand-snapshot-configs.js?v=20261205-mafia'),
+      import('./brand-snapshot-configs.js?v=20261210-social-sweeps-snapshot'),
       import('./brand-new-games.js?v=20261205-mafia'),
-      import('./pages/brand.js?v=20261129-editorial-winplace'),
+      import('./pages/brand.js?v=20261210-social-sweeps-snapshot'),
       import('./pages/brand-feedback.js?v=20261121-feedback-availability'),
       import('./pages/related-brand-reviews.js?v=20261123-full-width'),
     ]);

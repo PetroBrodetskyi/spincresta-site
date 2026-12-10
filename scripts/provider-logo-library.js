@@ -169,6 +169,10 @@ const textOnlyProviderNames = Object.freeze({
   'slotmill': 'Slotmill', 'smartsoft': 'Smartsoft', 'sneaky-slots': 'Sneaky Slots',
   'swipegames': 'Swipegames', 'tvbet': 'TVBet', 'viperroyale': 'Viperroyale',
   'vortex': 'Vortex', 'wickedgames': 'Wickedgames',
+  'delulu': 'Delulu', 'edgelabs': 'EdgeLabs', 'enjoy-gaming': 'Enjoy Gaming',
+  'kendoo': 'Kendoo', 'liberty-spins': 'Liberty Spins', 'm2play': 'M2Play', 'n2': 'N2',
+  'penguin-king': 'Penguin King', 'peter-and-sons': 'Peter & Sons', 'print-studios': 'Print Studios',
+  'redwood': 'Redwood', 'reel-riot': 'Reel Riot', 'rogue': 'Rogue', 'toucan-royale': 'Toucan Royale',
 });
 
 export const resolveReviewProviders = ids => {

@@ -3776,7 +3776,7 @@ export const BRANDS = [
     image: 'images/punt.png',
     bgColor: '#101110',
     countries: ['US'],
-    payments: ['visa', 'mastercard', 'americanexpress'],
+    payments: ['visa', 'mastercard', 'discover'],
     hasDetailPage: true,
   },
   {
@@ -3821,7 +3821,7 @@ export const BRANDS = [
     bgColor: '#10111C',
     countries: ['US'],
     top: ['US'],
-    payments: ['visa', 'mastercard', 'americanexpress'],
+    payments: ['visa', 'mastercard', 'discover'],
     hasDetailPage: true,
   },
   {

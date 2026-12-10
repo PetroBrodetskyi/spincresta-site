@@ -8,6 +8,11 @@ import { initBrandProviderStrips, insertBrandProviderSection } from './brand-pro
 const sportsbookHeadingPattern = /^(?:sportsbook|sportwetten|apuestas deportivas|scommesse sportive|zakłady sportowe|букмекер(?:ський розділ)?|спортбук|спортивні ставки|ставки на спорт|apostas desportivas|apostas esportivas|paris sportifs|स्पोर्ट्सबुक|खेल सट्टेबाज़ी|urheiluvedonlyönti)$/iu;
 export const isSportsbookFeatureHeading = heading => sportsbookHeadingPattern.test(String(heading || '').trim());
 export const BRAND_TABLE_TOPICS = Object.freeze(['summary', 'bonuses', 'bonus-terms', 'games', 'sports', 'cashier', 'trust']);
+export const resolveBrandSnapshotKey = (configs, brand, pageKey) => {
+  const slug = brand?.urlDetail?.match(/^\/?brands\/([a-z0-9-]+)\.html$/i)?.[1]?.toLowerCase();
+  const fallback = String(pageKey || '').trim().toLowerCase();
+  return [slug, fallback].find(key => key && Object.hasOwn(configs, key)) ?? null;
+};
 const bonusTermsId = /(?:^|-)(?:bonus-(?:terms|rules)|wagering)$/i;
 const bonusTermsHeading = /^(?:(?:important |casino )?bonus (?:terms|rules)|wagering requirements|wichtige bonusbedingungen|condiciones del bono importantes|termini importanti del bonus|ważne warunki bonusu|важливі бонусні умови|termos importantes de b[oó]nus|conditions importantes des bonus|महत्वपूर्ण बोनस शर्तें|tärkeät bonusehdot)(?:$|[\s:–&])/iu;
 
@@ -1123,13 +1128,13 @@ export const initBrandPage = context => {
       .join('');
   
   const renderBrandAvailabilityWidget = brandKey => {
-    const normalizedKey = brandKey?.toLowerCase();
+    const normalizedKey = resolveBrandSnapshotKey(BRAND_SNAPSHOT_CONFIGS, findBrandByPageKey(brandKey), brandKey);
     const config = normalizedKey ? BRAND_SNAPSHOT_CONFIGS[normalizedKey] : null;
     if (!config || document.querySelector('.brand-availability-widget')) return;
   
-    const paymentSection = document.querySelector('.brand-payments')?.closest('section');
     const reviewRoot = document.querySelector('main.content-review');
-    if (!paymentSection || !reviewRoot) return;
+    if (!reviewRoot) return;
+    const anchor = document.querySelector('.brand-payments, .brand-countries')?.closest('section') || reviewRoot;
   
     const brandName = getBrandSnapshotName();
     const snapshotIntro =
@@ -1139,6 +1144,7 @@ export const initBrandPage = context => {
         ?.trim() || '';
     const section = document.createElement('section');
     section.className = 'container';
+    section.id = `${normalizedKey}-snapshot`;
   
     const tabsMarkup = config.tabs
       .map((tab, index) => {
@@ -1205,7 +1211,10 @@ export const initBrandPage = context => {
         { buttons: [], panels: [] }
       );
   
-    const snapshotTitle = normalizeText(snapshotLabel('Games & Betting Snapshot'));
+    const snapshotTitle = config.gamesOnly
+      ? localeText('Games Snapshot', 'Spiele im Überblick', 'Resumen de juegos', 'Panoramica dei giochi',
+        'Przegląd gier', 'Огляд ігор', 'Resumo dos jogos', 'Aperçu des jeux', 'गेम का सार', 'Pelit lyhyesti')
+      : normalizeText(snapshotLabel('Games & Betting Snapshot'));
     section.innerHTML = `
       <div class="brand-availability-widget glass-section">
         <h2 class="title">${escapeHtml(snapshotTitle)}</h2>
@@ -1236,7 +1245,7 @@ export const initBrandPage = context => {
       </div>
     `;
   
-    paymentSection.insertAdjacentElement('afterend', section);
+    anchor.insertAdjacentElement('afterend', section);
   };
   
   const applyBrandInfoPairLayout = () => {

@@ -2,13 +2,15 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { BRANDS } from '../scripts/brands.js';
 import { BRAND_HOMEPAGE_SCREENSHOTS } from '../scripts/brand-homepage-screenshots.js';
 import { BRAND_NEW_GAMES } from '../scripts/brand-new-games.js';
+import { getReviewProviders } from '../scripts/brand-review-providers.js';
 import { renderBrandNewGamesPanel } from '../scripts/pages/brand-layout.js';
 import { reviewSectionLabel } from '../scripts/pages/brand-review-order.js';
 import { siteIconMarkup } from '../scripts/site-icons.js';
-import { escapeReview as esc, reviewCards, reviewCountries, reviewTable } from './brand-review-template.mjs';
+import { escapeReview as esc, reviewCards, reviewCountries, reviewProviderStrip, reviewTable } from './brand-review-template.mjs';
 import { locales } from './jackspay-review-copy.mjs';
 import { copy as labels } from './slotsandcasino-review-copy.mjs';
 import { socialSweepsCopy } from './social-sweeps-review-copy.mjs';
+import { socialSweepsDetails, socialSweepsLiveExamples, socialSweepsPlaythrough } from './social-sweeps-review-details.mjs';
 
 const read = file => readFileSync(file, 'utf8');
 const check = process.argv.includes('--check');
@@ -29,6 +31,7 @@ const save = (file, html) => {
 let sitemap = read('sitemap.xml');
 for (const [i, lang] of locales.entries()) {
   const c = socialSweepsCopy[lang];
+  const d = socialSweepsDetails[lang];
   const loc = (...strings) => strings[i];
   const t = key => reviewSectionLabel(key, loc);
   const [reviewed, , , , , , , , , , , , , , , , , , , topic, detail, , , , , pros, cons] = labels[lang][3].split('|');
@@ -40,6 +43,10 @@ for (const [i, lang] of locales.entries()) {
     const b = brandOf(slug);
     const screenshot = BRAND_HOMEPAGE_SCREENSHOTS[slug];
     const games = BRAND_NEW_GAMES[slug];
+    const providers = getReviewProviders(slug);
+    if (games.length !== 6 || !providers.length || b.payments.join(' ') !== 'visa mastercard discover') {
+      throw Error('Incomplete review inputs: ' + slug);
+    }
     const date = b.reviewUpdatedAt.slice(0, 10);
     const displayDate = new Intl.DateTimeFormat(culture, { dateStyle:'long', timeZone:'UTC' }).format(new Date(date));
     const title = ['en','de','hi','fi'].includes(lang) ? `${b.name} ${c.review}` : `${c.review} ${b.name}`;
@@ -62,22 +69,32 @@ for (const [i, lang] of locales.entries()) {
       name:new Intl.DisplayNames(culture,{type:'region'}).of('US'), href:prefix(lang)+'online-casinos/united-states/',
       flag:'/icons/united-states-flag-icon.svg',
     }], payments:{ heading:t('methods'), methods:b.payments, locale:lang } });
-    const faq = [c.bonus + '. ' + c.conditions, c.conditions.split(/(?<=[.!।]) /u).at(-1), c.coins, c.payments, c.eligibility]
-      .map((answer,j) => [c.questions[j],answer]);
+    const cards = 'Visa, Mastercard, Discover';
+    const playthrough = socialSweepsPlaythrough[lang][index];
+    const threshold = socialSweepsPlaythrough[lang][2];
+    const playthroughShort = index === 0 ? '1×' : '3× / 10×';
+    const cashMinimum = '100 SC (100 USD)';
+    const extraGames = c.differences[index];
+    const faq = [c.bonus + '. ' + c.conditions, c.conditions.split(/(?<=[.!।]) /u).at(-1), c.coins, c.payments, c.eligibility,
+      cards + ' (USD).', playthrough + ' ' + threshold, d.verification, c.games + ' ' + extraGames]
+      .map((answer,j) => [[...c.questions,...d.questions][j],answer]);
     const p = value => `<p class="section-intro">${esc(value)}</p>`;
     const section = (key, heading, body, tab = false) => `<section class="container" id="${key === 'faq' ? 'faq' : slug+'-'+key}" data-review-section="${key}"${tab ? ' data-review-details' : ''}><h2 class="title">${esc(heading)}</h2>${body}</section>`;
-    const facts = [[t('bonuses'),c.bonus],[titles,c.pros[2]],[redemption,c.cons[2]]];
+    const facts = [[t('bonuses'),c.bonus],[d.playthrough,playthroughShort],[redemption,cashMinimum]];
     const features = `<section class="container features-section glass-section brand-highlights--compact" id="brand-why-section"><div class="brand-why-heading"><h2 class="title">${esc(t('highlights'))}</h2><button class="brand-why-media" type="button" aria-expanded="false" aria-controls="brand-why-section" aria-label="${esc(alt)}"><img src="${esc(screenshot)}" alt="${esc(alt)}" loading="eager" fetchpriority="high" decoding="async" /></button></div><div class="features-grid premium-grid">` +
       facts.map(([key,value], n) => `<div class="feature-card glass-card">${siteIconMarkup(['bonus','games','wallet'][n],'site-icon brand-highlight-icon',18)}<strong>${esc(key)}</strong><span>${esc(value)}</span></div>`).join('') + '</div></section>';
     const body = [
       section('summary',t('summary'),reviewTable([topic,detail],facts,{rowHeaders:true})),
       section('bonuses',t('bonuses'),p(c.bonus+'.')+p(c.conditions),true),
-      section('bonus-terms',c.labels[0],p(c.coins),true),
-      section('games',titles,p(c.games+' '+c.differences[index]),true),
-      section('cashier',redemption,p(c.payments),true),
+      section('bonus-terms',c.labels[0],p(c.coins)+p(playthrough),true),
+      section('games',titles,p(c.games+' '+extraGames)+p(socialSweepsLiveExamples[lang]),true),
+      section('cashier',d.cashier,reviewTable([topic,detail],[[d.currency,'USD'],[d.cards,cards],[d.minimum,cashMinimum],[d.playthrough,playthroughShort]],{rowHeaders:true})+p(c.payments)+p(threshold),true),
       section('trust',c.labels[1],p(c.eligibility)+p(c.safer),true),
-      section('pros',t('pros'),reviewCards([[pros,c.pros],[cons,c.cons]],{comparison:true})),
-      section('suitability',t('suitability'),p(c.fit)),
+      reviewProviderStrip({ id:slug+'-providers', heading:t('providers'), providers,
+        previous:loc('Previous providers', 'Vorherige Anbieter', 'Proveedores anteriores', 'Fornitori precedenti', 'Poprzedni dostawcy', 'Попередні провайдери', 'Fornecedores anteriores', 'Fournisseurs précédents', 'पिछले प्रदाता', 'Edelliset pelintarjoajat'),
+        next:loc('Next providers', 'Nächste Anbieter', 'Siguientes proveedores', 'Fornitori successivi', 'Następni dostawcy', 'Наступні провайдери', 'Próximos fornecedores', 'Fournisseurs suivants', 'अगले प्रदाता', 'Seuraavat pelintarjoajat') }),
+      section('pros',t('pros'),reviewCards([[pros,[...c.pros,extraGames]],[cons,[...c.cons,playthrough]]],{comparison:true})),
+      section('suitability',t('suitability'),reviewCards([[d.fit,c.fit],[d.checklist,c.eligibility]])),
       section('faq',t('faq'),'<div class="timeline">'+faq.map(([q,a])=>`<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')+'</div>'),
     ].join('\n      ');
     const gallery = renderBrandNewGamesPanel({games,pageBrand:b,brandName:b.name,escapeHtml:esc,localeText:loc});

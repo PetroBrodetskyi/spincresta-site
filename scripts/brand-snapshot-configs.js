@@ -258,9 +258,10 @@ const lasVegasUsaConfig = createGamesLiveConfig(
   ['Live baccarat', 'Live blackjack', 'Other live games', 'Live roulette']
 );
 
-const puntConfig = createGamesLiveConfig(['Slots', 'Live games'], ['Other live games']);
-
-const chancedConfig = createGamesLiveConfig(['Slots', 'Live games'], ['Other live games']);
+const socialSweepsGames = ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Craps and dice'];
+const socialSweepsLiveGames = ['Live shows', 'Live baccarat', 'Live blackjack', 'Live dice games', 'Other live games', 'Live poker', 'Live roulette'];
+const puntConfig = { ...createGamesLiveConfig([...socialSweepsGames, 'Crash games'], socialSweepsLiveGames), gamesOnly: true, showTabNotes: false };
+const chancedConfig = { ...createGamesLiveConfig(socialSweepsGames, socialSweepsLiveGames), gamesOnly: true, showTabNotes: false };
 
 const twentytwoBetConfig = createGamesLiveBettingConfig(
   ['Slots', 'Roulette', 'Blackjack', 'Bingo', 'Baccarat', 'Jackpot games', 'Live games', 'Poker'],
