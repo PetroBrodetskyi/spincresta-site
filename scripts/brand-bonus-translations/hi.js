@@ -37,7 +37,6 @@ export default {
   "Up to €2,000 + 200 Free Spins": "€2,000 तक और 200 फ़्री स्पिन",
   "Welcome Bonus: 10% Cashback on your first deposit": "स्वागत बोनस: आपकी पहली जमा राशि पर 10% कैशबैक",
   "Welcome offer get an Extra 100% in Coins": "स्वागत प्रस्ताव में सिक्कों में अतिरिक्त 100% प्राप्त करें",
-  "Get up to 70 Free Sweep Coins + 100 Free Spins": "70 निःशुल्क स्वीप सिक्के + 100 निःशुल्क स्पिन तक प्राप्त करें",
   "Welcome Package: up to €1,500 + 250 Free Spins": "स्वागत पैकेज: €1,500 तक + 250 निःशुल्क स्पिन",
   "Play games and get 15% cashback every week!": "गेम खेलें और हर हफ्ते 15% कैशबैक पाएं!",
   "125% +250 Free Spins - Start Fast With Crorewin": "125% +250 निःशुल्क स्पिन - Crorewin के साथ तेजी से शुरुआत करें",
@@ -116,7 +115,6 @@ export default {
   "Casino up to 120% + 250 Free Spins; Sports up to 200% + Free Bet; Poker 100%": "कैसीनो: 120% तक + 250 मुफ़्त स्पिन; स्पोर्ट्स: 200% तक + फ्रीबेट; पोकर: 100%",
   "Casino 120% + 250 FS; Sports up to 125% + 100% Free Bet; country limits apply": "कैसीनो: 120% + 250 मुफ़्त स्पिन; स्पोर्ट्स: 125% तक + 100% फ्री बेट; देश के अनुसार सीमाएँ लागू",
   "Casino Bonus 100% up to €500 + 200 FS + 1 Bonus Crab": "कैसीनो बोनस 100% €500 तक + 200 एफएस + 1 बोनस क्रैब",
-  "Up to 260k Gold Coins + 100 Free Spins on Wild Cash": "260k तक सोने के सिक्के + वाइल्ड कैश पर 100 मुफ्त स्पिन",
   "Live Casino Welcome Package €300": "लाइव कैसीनो स्वागत पैकेज €300",
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "आपकी पहली जमा राशि पर 100,000 रुपये तक 200% वेलकम कैसीनो बोनस!",
   "$2,500 Bonus + 500 Free Spins": "$2,500 बोनस + 500 निःशुल्क स्पिन",
@@ -166,5 +164,6 @@ export default {
   "Advertised: up to CHF 3,000 + 450 free spins": "विज्ञापन में: 3,000 CHF तक और 450 फ़्री स्पिन",
   "Up to CHF 14,000 + 300 free spins": "14,000 CHF तक और 300 फ़्री स्पिन",
   "Up to CHF 15,000 + 300 free spins": "15,000 CHF तक और 300 फ़्री स्पिन",
-  "100% up to €500 + 200 free spins": "100% बोनस, अधिकतम €500 और 200 फ़्री स्पिन"
+  "100% up to €500 + 200 free spins": "100% बोनस, अधिकतम €500 और 200 फ़्री स्पिन",
+  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "30 अमेरिकी डॉलर की पहली खरीद पर 60 मुफ़्त SC और 6,00,000 Gold Coins"
 };

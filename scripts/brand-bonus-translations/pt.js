@@ -37,7 +37,6 @@ export default {
   "Up to €2,000 + 200 Free Spins": "Até 2 000 € + 200 jogadas grátis",
   "Welcome Bonus: 10% Cashback on your first deposit": "Bónus de Boas-Vindas: 10% de Cashback no seu primeiro depósito",
   "Welcome offer get an Extra 100% in Coins": "Oferta de boas-vindas e ganhe 100% extra em moedas",
-  "Get up to 70 Free Sweep Coins + 100 Free Spins": "Ganhe até 70 moedas de varredura grátis + 100 jogadas grátis",
   "Welcome Package: up to €1,500 + 250 Free Spins": "Pacote de boas-vindas: até € 1.500 + 250 jogadas grátis",
   "Play games and get 15% cashback every week!": "Jogue e ganhe 15% de cashback toda semana!",
   "125% +250 Free Spins - Start Fast With Crorewin": "125% +250 jogadas grátis - comece rápido com Crorewin",
@@ -116,7 +115,6 @@ export default {
   "Casino up to 120% + 250 Free Spins; Sports up to 200% + Free Bet; Poker 100%": "Casino: até 120% + 250 jogadas grátis; desporto: até 200% + aposta grátis; póquer: 100%",
   "Casino 120% + 250 FS; Sports up to 125% + 100% Free Bet; country limits apply": "Casino: 120% + 250 jogadas grátis; desporto: até 125% + aposta grátis de 100%; limites por país",
   "Casino Bonus 100% up to €500 + 200 FS + 1 Bonus Crab": "Bónus de Casino 100% até € 500 + 200 jogadas grátis + 1 Bónus Caranguejo",
-  "Up to 260k Gold Coins + 100 Free Spins on Wild Cash": "Até 260 mil moedas de ouro + 100 jogadas grátis em Wild Cash",
   "Live Casino Welcome Package €300": "Pacote de Boas-Vindas ao Casino ao Vivo €300",
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "Bónus de boas-vindas do casino de 200% até 100.000 INR para seu primeiro depósito!",
   "$2,500 Bonus + 500 Free Spins": "Bónus de US$ 2.500 + 500 jogadas grátis",
@@ -166,5 +164,6 @@ export default {
   "Advertised: up to CHF 3,000 + 450 free spins": "Oferta anunciada: até 3 000 CHF e 450 jogadas grátis",
   "Up to CHF 14,000 + 300 free spins": "Até 14 000 CHF e 300 jogadas grátis",
   "Up to CHF 15,000 + 300 free spins": "Até 15 000 CHF e 300 jogadas grátis",
-  "100% up to €500 + 200 free spins": "100% até 500 € e 200 jogadas grátis"
+  "100% up to €500 + 200 free spins": "100% até 500 € e 200 jogadas grátis",
+  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 SC grátis e 600 000 Gold Coins na primeira compra de 30 USD"
 };

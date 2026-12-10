@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { BRANDS } from '../scripts/brands.js';
+import { socialSweepsCopy } from './social-sweeps-review-copy.mjs';
 import { PINUP_COPY } from './pin-up-advertiser-copy.mjs';
 import { PAMPAS_COPY } from './pampas-welcome-copy.mjs';
 import { accountHeadline } from './betonwin-review-copy.mjs';
@@ -96,6 +97,7 @@ for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][cryptoReelsHea
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][clubWorldHeadline('en')] = clubWorldHeadline(locale);
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][hadesbetCopy.en.bonus] = hadesbetCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][mafiaCopy.en.bonus] = mafiaCopy[locale].bonus;
+for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][socialSweepsCopy.en.bonus] = socialSweepsCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][PAMPAS_BONUS] = PAMPAS_COPY[locale].short;
 BONUS_TRANSLATION_OVERRIDES.uk['Up to 8,000 €/$ + 500 free spins'] = 'До 8 000 €/$ + 500 фриспінів';
 const decodeHtml = value =>

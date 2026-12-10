@@ -1694,30 +1694,19 @@ export const BRAND_NEW_GAMES = {
       },
     ],
     chanced: [
-      {
-        name: 'Imperial Express Hold & Win',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457085/spincresta/brands/chanced/new-games/chanced-new-game-imperial-express-hold-and-win_qoislo.webp',
-      },
-      {
-        name: 'The Godfather: 3 Pillars of Power',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457094/spincresta/brands/chanced/new-games/chanced-new-game-the-godfather-3-pillars-of-power_zhhapv.webp',
-      },
-      {
-        name: '4 Chili Pots: Hold and Win',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457085/spincresta/brands/chanced/new-games/chanced-new-game-4-chili-pots-hold-and-win_asss7s.webp',
-      },
-      {
-        name: 'Le Prachaun',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457084/spincresta/brands/chanced/new-games/chanced-new-game-le-prachaun_apl87n.webp',
-      },
-      {
-        name: 'Trap Tower',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457086/spincresta/brands/chanced/new-games/chanced-new-game-trap-tower_r5p9wq.webp',
-      },
-      {
-        name: 'Ultimate Energy Strike',
-        image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784457087/spincresta/brands/chanced/new-games/chanced-new-game-ultimate-energy-strike_jx5khi.webp',
-      },
+      { name: 'Kong Crush x2500', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929737/spincresta/brands/chanced/new-games/chanced-new-game-kong-crush-x2500_j3hbv3.webp' },
+      { name: 'Bass Monster Xmas Chase', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929742/spincresta/brands/chanced/new-games/launch_slots_bass_monster_xmas-foreground_s52v0w.webp' },
+      { name: 'Le Santa Hold and Win', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929736/spincresta/brands/chanced/new-games/chanced-new-game-le-santa_e3mwit.webp' },
+      { name: 'Showdown: Max Duel', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929744/spincresta/brands/chanced/new-games/chanced-new-game-show-down_vfwuex.webp' },
+      { name: 'Mystic Match', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929739/spincresta/brands/chanced/new-games/chanced-new-game-mystic-match_groeab.webp' },
+      { name: 'MLK Frost', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929741/spincresta/brands/chanced/new-games/chanced-new-game-mlk-frost_i2nmnr.webp' },
+    ],
+    punt: [
+      { name: 'Kong Crush x2500', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929889/spincresta/brands/punt/new-games/chanced-new-game-kong-crush-x2500_bmzsni.webp' },
+      { name: 'Bass Monster Xmas Chase', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929899/spincresta/brands/punt/new-games/launch_slots_bass_monster_xmas-foreground_aaxdel.webp' },
+      { name: 'Le Santa Hold and Win', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929890/spincresta/brands/punt/new-games/chanced-new-game-le-santa_xhoe7l.webp' },
+      { name: 'Showdown: Max Duel', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929897/spincresta/brands/punt/new-games/chanced-new-game-show-down_ll4fcp.webp' },
+      { name: 'Mystic Match', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1796929739/spincresta/brands/chanced/new-games/chanced-new-game-mystic-match_groeab.webp' },
     ],
     casinopeaches: [
       {

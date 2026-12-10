@@ -37,7 +37,6 @@ export default {
   "Up to €2,000 + 200 Free Spins": "Jopa 2 000 € + 200 ilmaiskierrosta",
   "Welcome Bonus: 10% Cashback on your first deposit": "Tervetuliaisbonus: 10% Cashback ensimmäisestä talletuksestasi",
   "Welcome offer get an Extra 100% in Coins": "Tervetuliaistarjous saat ylimääräisen 100 % kolikoista",
-  "Get up to 70 Free Sweep Coins + 100 Free Spins": "Saat jopa 70 ilmaista pyyhkäisykolikkoa + 100 ilmaispyöräytystä",
   "Welcome Package: up to €1,500 + 250 Free Spins": "Tervetuliaispaketti: jopa 1500 € + 250 ilmaiskierrosta",
   "Play games and get 15% cashback every week!": "Pelaa pelejä ja saat 15 % cashbackin joka viikko!",
   "125% +250 Free Spins - Start Fast With Crorewin": "125% +250 ilmaispyöräytystä - Aloita nopeasti Crorewin:lla",
@@ -116,7 +115,6 @@ export default {
   "Casino up to 120% + 250 Free Spins; Sports up to 200% + Free Bet; Poker 100%": "Kasino: enintään 120 % + 250 ilmaiskierrosta; urheilu: enintään 200 % + ilmaisveto; pokeri: 100 %",
   "Casino 120% + 250 FS; Sports up to 125% + 100% Free Bet; country limits apply": "Kasino: 120 % + 250 ilmaiskierrosta; urheilu: enintään 125 % + 100 %:n ilmaisveto; maakohtaiset rajat",
   "Casino Bonus 100% up to €500 + 200 FS + 1 Bonus Crab": "Kasinobonus 100 % 500 € asti + 200 FS + 1 bonusrapu",
-  "Up to 260k Gold Coins + 100 Free Spins on Wild Cash": "Jopa 260 000 kultakolikkoa + 100 ilmaispyöräytystä Wild Cashille",
   "Live Casino Welcome Package €300": "Live Casinon tervetulopaketti 300 €",
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "200 % tervetuliaiskasinobonus jopa 100 000 INR ensimmäiselle talletuksellesi!",
   "$2,500 Bonus + 500 Free Spins": "2500 dollarin bonus + 500 ilmaiskierrosta",
@@ -166,5 +164,6 @@ export default {
   "Advertised: up to CHF 3,000 + 450 free spins": "Mainostettu tarjous: enintään 3 000 CHF ja 450 ilmaiskierrosta",
   "Up to CHF 14,000 + 300 free spins": "Enintään 14 000 CHF ja 300 ilmaiskierrosta",
   "Up to CHF 15,000 + 300 free spins": "Enintään 15 000 CHF ja 300 ilmaiskierrosta",
-  "100% up to €500 + 200 free spins": "100 % enintään 500 € ja 200 ilmaiskierrosta"
+  "100% up to €500 + 200 free spins": "100 % enintään 500 € ja 200 ilmaiskierrosta",
+  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 ilmaista SC-kolikkoa ja 600 000 Gold Coins -kolikkoa ensimmäisellä 30 dollarin ostolla"
 };

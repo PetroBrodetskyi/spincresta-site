@@ -37,7 +37,6 @@ export default {
   "Up to €2,000 + 200 Free Spins": "Bis zu 2.000 € + 200 Freispiele",
   "Welcome Bonus: 10% Cashback on your first deposit": "Willkommensbonus: 10 % Cashback auf Ihre erste Einzahlung",
   "Welcome offer get an Extra 100% in Coins": "Willkommensangebot: Erhalten Sie zusätzliche 100 % in Münzen",
-  "Get up to 70 Free Sweep Coins + 100 Free Spins": "Erhalten Sie bis zu 70 kostenlose Sweep-Münzen + 100 Freispiele",
   "Welcome Package: up to €1,500 + 250 Free Spins": "Willkommenspaket: bis zu 1.500 € + 250 Freispiele",
   "Play games and get 15% cashback every week!": "Spielen Sie Spiele und erhalten Sie jede Woche 15 % Cashback!",
   "125% +250 Free Spins - Start Fast With Crorewin": "125 % +250 Freispiele – Starten Sie schnell mit Crorewin",
@@ -116,7 +115,6 @@ export default {
   "Casino up to 120% + 250 Free Spins; Sports up to 200% + Free Bet; Poker 100%": "Casino: bis zu 120 % + 250 Freispiele; Sport: bis zu 200 % + Freiwette; Poker: 100 %",
   "Casino 120% + 250 FS; Sports up to 125% + 100% Free Bet; country limits apply": "Casino: 120 % + 250 Freispiele; Sportwetten: bis zu 125 % + 100 % Gratiswette; länderabhängige Limits",
   "Casino Bonus 100% up to €500 + 200 FS + 1 Bonus Crab": "Casino-Bonus 100 % bis zu 500 € + 200 FS + 1 Bonuskrabbe",
-  "Up to 260k Gold Coins + 100 Free Spins on Wild Cash": "Bis zu 260.000 Goldmünzen + 100 Freispiele für Wild Cash",
   "Live Casino Welcome Package €300": "Live-Casino-Willkommenspaket 300 €",
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "200 % Willkommens-Casinobonus bis zu 100.000 INR für Ihre erste Einzahlung!",
   "$2,500 Bonus + 500 Free Spins": "2.500 $ Bonus + 500 Freispiele",
@@ -166,5 +164,6 @@ export default {
   "Advertised: up to CHF 3,000 + 450 free spins": "Beworben: bis zu CHF 3’000 + 450 Freispiele",
   "Up to CHF 14,000 + 300 free spins": "Bis zu CHF 14’000 und 300 Freispiele",
   "Up to CHF 15,000 + 300 free spins": "Bis zu CHF 15’000 + 300 Freispiele",
-  "100% up to €500 + 200 free spins": "100 % bis 500 € und 200 Freispiele"
+  "100% up to €500 + 200 free spins": "100 % bis 500 € und 200 Freispiele",
+  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 Gratis-SC + 600.000 Gold Coins beim ersten Kauf für 30 US-Dollar"
 };

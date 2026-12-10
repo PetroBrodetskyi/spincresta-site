@@ -37,7 +37,6 @@ export default {
   "Up to €2,000 + 200 Free Spins": "До 2 000 € + 200 фріспінів",
   "Welcome Bonus: 10% Cashback on your first deposit": "Вітальний бонус: 10% кешбеку від вашого першого депозиту",
   "Welcome offer get an Extra 100% in Coins": "Ласкаво просимо отримати додаткові 100% у монетах",
-  "Get up to 70 Free Sweep Coins + 100 Free Spins": "Отримайте до 70 безкоштовних монет + 100 безкоштовних обертань",
   "Welcome Package: up to €1,500 + 250 Free Spins": "Вітальний пакет: до 1500 євро + 250 безкоштовних обертань",
   "Play games and get 15% cashback every week!": "Грайте в ігри та отримуйте 15% кешбеку щотижня!",
   "125% +250 Free Spins - Start Fast With Crorewin": "125% +250 безкоштовних обертань - почніть швидко з Crorewin",
@@ -116,7 +115,6 @@ export default {
   "Casino up to 120% + 250 Free Spins; Sports up to 200% + Free Bet; Poker 100%": "Казино: до 120% + 250 фріспінів; спорт: до 200% + фрібет; покер: 100%",
   "Casino 120% + 250 FS; Sports up to 125% + 100% Free Bet; country limits apply": "Казино: 120% + 250 фриспінів; спорт: до 125% + фрибет 100%; ліміти залежать від країни",
   "Casino Bonus 100% up to €500 + 200 FS + 1 Bonus Crab": "Бонус казино 100% до €500 + 200 FS + 1 бонус Краб",
-  "Up to 260k Gold Coins + 100 Free Spins on Wild Cash": "До 260 тисяч золотих монет + 100 безкоштовних обертань на Wild Cash",
   "Live Casino Welcome Package €300": "Вітальний пакет Live Casino €300",
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "200% вітальний бонус казино до 100 000 INR за ваш перший депозит!",
   "$2,500 Bonus + 500 Free Spins": "Бонус $2500 + 500 безкоштовних обертань",
@@ -166,5 +164,6 @@ export default {
   "Advertised: up to CHF 3,000 + 450 free spins": "Рекламують до 3 000 CHF і 450 фріспінів",
   "Up to CHF 14,000 + 300 free spins": "До 14 000 CHF і 300 фріспінів",
   "Up to CHF 15,000 + 300 free spins": "До 15 000 CHF і 300 фріспінів",
-  "100% up to €500 + 200 free spins": "100% до €500 і 200 фріспінів"
+  "100% up to €500 + 200 free spins": "100% до €500 і 200 фріспінів",
+  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 безкоштовних SC і 600 000 Gold Coins за першу покупку на 30 доларів США"
 };
