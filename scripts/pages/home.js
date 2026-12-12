@@ -25,15 +25,15 @@ const HOME_CATALOG_COUNTRY_ARTICLE = new Set([
 
 export const homeCountryCatalogLabel = (country, slug, localeText) => localeText(
   `All casinos in ${HOME_CATALOG_COUNTRY_ARTICLE.has(slug) ? 'the ' : ''}${country}`,
-  `${country}: alle Casinos`,
-  `${country}: todos los casinos`,
-  `${country}: tutti i casinò`,
-  `${country}: wszystkie kasyna`,
-  `${country}: усі казино`,
-  `${country}: todos os casinos`,
-  `${country} : tous les casinos`,
+  `${country} – alle Casinos`,
+  `${country} – todos los casinos`,
+  `${country} – tutti i casinò`,
+  `${country} – wszystkie kasyna`,
+  `${country} – усі казино`,
+  `${country} – todos os casinos`,
+  `${country} – tous les casinos`,
   `${country} के सभी कैसीनो`,
-  `${country}: kaikki kasinot`,
+  `${country} – kaikki kasinot`,
 );
 
 export const HOME_NEW_REVIEW_SLUGS = [

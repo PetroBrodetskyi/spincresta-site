@@ -8,15 +8,15 @@ import { forwardHomeBrandVerticalWheel, homeBrandScrollStep, homeCountryCatalogL
 test('country catalog links include the localized country name in all ten languages', () => {
   const examples = [
     ['Kenya', 'All casinos in Kenya'],
-    ['Kenia', 'Kenia: alle Casinos'],
-    ['Kenia', 'Kenia: todos los casinos'],
-    ['Kenya', 'Kenya: tutti i casinò'],
-    ['Kenia', 'Kenia: wszystkie kasyna'],
-    ['Кенія', 'Кенія: усі казино'],
-    ['Quênia', 'Quênia: todos os casinos'],
-    ['Kenya', 'Kenya : tous les casinos'],
+    ['Kenia', 'Kenia – alle Casinos'],
+    ['Kenia', 'Kenia – todos los casinos'],
+    ['Kenya', 'Kenya – tutti i casinò'],
+    ['Kenia', 'Kenia – wszystkie kasyna'],
+    ['Кенія', 'Кенія – усі казино'],
+    ['Quênia', 'Quênia – todos os casinos'],
+    ['Kenya', 'Kenya – tous les casinos'],
     ['केन्या', 'केन्या के सभी कैसीनो'],
-    ['Kenia', 'Kenia: kaikki kasinot'],
+    ['Kenia', 'Kenia – kaikki kasinot'],
   ];
   examples.forEach(([country, expected], index) =>
     assert.equal(homeCountryCatalogLabel(country, 'kenya', (...texts) => texts[index]), expected));
