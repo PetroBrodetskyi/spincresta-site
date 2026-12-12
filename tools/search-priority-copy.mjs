@@ -9,6 +9,46 @@ const bmf = '<a href="https://www.bmf.gv.at/en/topics/taxation/regulation-of-gam
 const michigan = '<a href="https://www.michigan.gov/mgcb/resources/legal-vs-illegal-gaming">registro y avisos del regulador de Michigan</a>';
 
 export const searchPriority = {
+  '/de/online-casinos/germany/': {
+    title: 'Online-Casinos in Deutschland: GGL-Lizenz prüfen | SpinCresta',
+    description: 'So prüfen Sie Domain und Glücksspielart in der GGL-Whitelist und erkennen, ob eine Erlaubnis virtuelle Automatenspiele, Online-Poker oder Sportwetten umfasst.',
+    cards: {
+      'Online-Glücksspiel in Deutschland': ['Welche Glücksspiele sind zugelassen?', 'Eine Erlaubnis für Sportwetten gilt nicht automatisch für virtuelle Automatenspiele oder Online-Poker. Prüfen Sie die Zulassung für das konkrete Angebot.'],
+      'Regulierung und Lizenzierung in Deutschland': ['Domain und Spielform in der GGL-Whitelist prüfen', 'Suchen Sie in der <a href="https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist">amtlichen GGL-Whitelist</a> nach dem Betreiber. Vergleichen Sie die dort eingetragene Domain und die erlaubte Glücksspielart mit dem Angebot. Eine ausländische Lizenz oder eine deutschsprachige Website ersetzt diese Prüfung nicht.'],
+      'Beliebte Spiele- und Wettmärkte': ['Slots, Online-Casinospiele und Sportwetten unterscheiden', 'Virtuelle Automatenspiele, Online-Poker, Online-Casinospiele und Sportwetten sind unterschiedliche Kategorien. Ein Eintrag für eine Kategorie belegt keine Erlaubnis für eine andere.'],
+      'Boni und Aktionen': ['Bonusbedingungen vor einer Einzahlung prüfen', 'Lesen Sie Mindestbetrag, Umsatzanforderung, Gültigkeit und Auszahlungsgrenzen für das konkrete Angebot. Ein angezeigter Bonus ist kein Nachweis einer deutschen Erlaubnis.'],
+    },
+  },
+  '/online-casinos/germany/': {
+    title: 'Online Gambling in Germany: Check a GGL License | SpinCresta',
+    description: 'Use Germany’s official GGL whitelist to match a gambling website to its operator and permitted product: virtual slots, poker, casino games, or sports betting.',
+    cards: {
+      'Online Gambling in Germany': ['What Does a German Gambling License Cover?', 'Authorization for sports betting does not automatically cover virtual slots or online poker. Check the specific product and website before evaluating any offer.'],
+      'Regulation and Licensing in Germany': ['How to Check a Domain on the GGL Whitelist', 'Find the operator on the <a href="https://gluecksspiel-behoerde.de/de/fuer-spielende/uebersicht-erlaubter-anbieter-whitelist">official GGL whitelist</a>. Compare the listed website and permitted gambling category with the service you are checking. An offshore license or a German-language website is not a substitute.'],
+      'Popular Games & Betting Markets': ['Slots, Casino Games, and Sports Betting Are Separate Categories', 'Virtual slots, online poker, online casino games, and sports betting are separate categories in the official whitelist. Check the category that covers the service in question.'],
+      'Bonuses and Promotions': ['What to Check in Bonus Terms', 'Check the qualifying deposit, wagering requirement, expiry, and any withdrawal cap in the offer terms. A bonus on display does not establish that the website is authorized in Germany.'],
+    },
+  },
+  '/online-casinos/czech-republic/': {
+    title: 'Online Casinos in Czechia: Check a License & CZK Terms',
+    description: 'Check the Czech Ministry of Finance’s list of legal gambling operators and learn what to look for in CZK deposits, withdrawals, and bonus terms.',
+    cards: {
+      'Online Gambling in Czech Republic': ['Which Online Gambling Operators Are Authorized?', 'Start with the <a href="https://mf.gov.cz/cs/kontrola-a-regulace/hazardni-hry/prehledy-a-statistiky/prehledy-legalnich-provozovatelu-whiteli">Czech Ministry of Finance’s list of legal gambling operators</a>. The website’s language, use of Czech koruna, or a foreign license does not tell you whether it has local authorization.'],
+      'Regulation and Licensing in Czech Republic': ['How to Check the Operator and License', 'Match the legal company name in the operator’s terms against the Ministry of Finance list and check the permitted game type. A match for one product is not proof of authorization for every product on the site.'],
+      'Payment Methods for Czech Players': ['How to Compare CZK Deposits and Withdrawals', 'Check whether the account is held in CZK and whether your payment method supports both deposits and withdrawals. Look for minimum amounts, identity checks, processing times, and any currency conversion fees before depositing.'],
+    },
+  },
+  '/online-casinos/south-korea/': {
+    title: 'Online Gambling in South Korea: Check Local Authorization',
+    description: 'Find out what an offshore license does and does not establish, and what to verify before using a gambling site in South Korea.',
+    cards: {
+      'Online Gambling in South Korea': ['Online Gambling in South Korea', 'Availability on a website does not establish that its gambling services are authorized in South Korea. An offshore license does not establish local authorization or legal protection.'],
+      'Legal Framework': ['Legal Framework', 'An overseas license is not authorization to offer gambling services in South Korea. Check official South Korean guidance and the operator’s local authorization before registering or depositing.'],
+    },
+    faq: {
+      'How to choose a safe online casino in South Korea?': ['Does an offshore license establish local authorization in South Korea?', 'No. A foreign license, positive reviews, and available payment methods do not establish local authorization or player protection. Check official South Korean guidance before registering or depositing.'],
+    },
+  },
   '/fi/blog/how-to-choose-an-online-casino/': {title:'Näin arvioit nettikasinoa: tarkistuslista', description:'Tarkista toimilupa, bonuksen kierrätysehto, tunnistautuminen ja kotiutusrajat. Katso myös, miten pelirajat ja asiakastuki toimivat.'},
   '/fr/blog/how-to-choose-an-online-casino/': {title:'Comment choisir un casino en ligne : les points à vérifier', description:'Vérifiez la licence, les conditions des bonus et les limites de retrait. Voyez aussi quels justificatifs sont demandés et comment fixer vos limites de jeu.'},
   '/it/blog/how-to-choose-an-online-casino/': {title:'Come valutare un casinò online prima di iscriversi', description:'Verifica licenza, requisiti dei bonus, documenti richiesti e limiti di prelievo. Controlla anche come contattare l’assistenza e impostare i limiti di gioco.'},

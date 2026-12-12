@@ -11484,6 +11484,12 @@ body.home-page .home-new-games .home-showcase-heading {
   object-fit: contain;
 }
 
+/* Reserve the same artwork space before and after the JS backdrop mounts. */
+body.home-page .home-game-card > img {
+  aspect-ratio: 1 / 1;
+  height: auto;
+}
+
 :is(body.home-page, .country-new-games, .brand-related-reviews) .home-game-card > span:not(.home-game-art) {
   display: grid;
   gap: 4px;
