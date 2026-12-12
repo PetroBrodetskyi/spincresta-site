@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
+import { BRANDS } from '../scripts/brands.js';
 import { topCasinosForCountry } from '../scripts/pages/top-casinos.js';
 import { syncTopCasinoMarkets } from './top-casino-markets.mjs';
 import { syncDefaultTheme } from './sync-default-theme.mjs';
@@ -54,4 +55,24 @@ test('the sixth mobile card follows the desktop ranking and stays within the sam
   assert.deepEqual(mobile, [...desktop, brands[7]]);
   assert.deepEqual(topCasinosForCountry(brands, 'CA', 6), [brands[2]]);
   assert.deepEqual(topCasinosForCountry(brands, 'XX', 6), []);
+});
+
+test('brands without a country promotion stay eligible for the ordinary order', () => {
+  const regularBrands = ['22bet', 'azurslot', '22bit', 'betlabel', 'koifortune', '22casino', 'planbet', 'safecasino'];
+  for (const slug of regularBrands) {
+    const brand = BRANDS.find(entry => entry.urlDetail === `brands/${slug}.html`);
+    assert.ok(brand?.hasDetailPage && brand.countries.length > 0 && brand.urlCasino, slug);
+    assert.equal(brand.countryPagePriority, undefined, slug);
+    assert.ok(!brand.top?.length, slug);
+  }
+  assert.ok(topCasinosForCountry(BRANDS, 'CA', BRANDS.length).some(brand => brand.urlDetail === 'brands/safecasino.html'));
+  assert.ok(!topCasinosForCountry(BRANDS, 'CA').some(brand => regularBrands.some(slug => brand.urlDetail === `brands/${slug}.html`)));
+});
+
+test('Casinova has ranking priority for Canada only', () => {
+  const casinova = BRANDS.find(brand => brand.urlDetail === 'brands/casinova.html');
+  assert.deepEqual(casinova.top, ['CA']);
+  const ordinary = { name: 'Regular listing', countries: ['CA', 'ES'] };
+  assert.deepEqual(topCasinosForCountry([ordinary, casinova], 'CA'), [casinova, ordinary]);
+  assert.deepEqual(topCasinosForCountry([ordinary, casinova], 'ES'), [ordinary, casinova]);
 });

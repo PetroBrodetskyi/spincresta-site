@@ -445,6 +445,7 @@ export const BRANDS = [
     image: 'images/casinova.svg',
     bgColor: '#1E1F2B',
     countries: ['ES', 'DE', 'AT', 'NO', 'FI', 'IE', 'HU', 'PL', 'SI', 'SK', 'CZ', 'IT', 'CH', 'BE', 'CA', 'AU', 'NZ'],
+    top: ['CA'],
     payments: ['visa', 'mastercard', 'banktransfer', 'mifinity', 'bitcoin', 'bitcoincash', 'ethereum', 'litecoin', 'tether', 'tron', 'cardano', 'dogecoin'],
     hasDetailPage: true,
   },
@@ -1986,7 +1987,6 @@ export const BRANDS = [
       'MY', 'MX', 'NP', 'NZ', 'NO', 'PE', 'PH', 'PL', 'RO', 'SG', 'SK',
       'SI', 'KR', 'ES', 'SE', 'CH', 'TH', 'TR', 'UZ', 'VN',
     ],
-    countryPagePriority: 40,
     payments: ['visa', 'mastercard', 'bitcoin', 'ethereum', 'litecoin', 'tether', 'tron'],
     hasDetailPage: true,
   },
@@ -2699,7 +2699,6 @@ export const BRANDS = [
       'RO', 'SG', 'SK', 'SI', 'KR', 'ES', 'SE', 'CH', 'TH', 'TR', 'UG', 'UZ',
       'VN',
     ],
-    countryPagePriority: 10,
     payments: ['visa', 'mastercard'],
     hasDetailPage: true,
   },
@@ -3650,7 +3649,6 @@ export const BRANDS = [
       'AU', 'AT', 'CA', 'HR', 'CZ', 'DK', 'FI', 'GR', 'HU', 'IS', 'IE',
       'IT', 'LU', 'NZ', 'NO', 'PL', 'SI', 'ES', 'SE', 'CH',
     ],
-    countryPagePriority: 20,
     hasDetailPage: true,
   },
   {
@@ -3806,9 +3804,7 @@ export const BRANDS = [
       'MY', 'MX', 'NP', 'NZ', 'NG', 'NO', 'PE', 'PH', 'PL', 'RO', 'SG',
       'SK', 'SI', 'ZA', 'ES', 'SE', 'CH', 'TH', 'UZ', 'VN',
     ],
-    countryPagePriority: 70,
     payments: ['visa', 'mastercard'],
-    top: ['CA'],
     hasDetailPage: true,
   },
   {
@@ -3839,7 +3835,6 @@ export const BRANDS = [
       'MY', 'MX', 'NP', 'NZ', 'NO', 'PE', 'PH', 'PL', 'RO', 'SG', 'SK',
       'SI', 'KR', 'ES', 'CH', 'TH', 'TR', 'UZ', 'VN',
     ],
-    countryPagePriority: 30,
     hasDetailPage: true,
   },
   {
@@ -3851,7 +3846,6 @@ export const BRANDS = [
     image: 'images/koifortune.svg',
     bgColor: '#101F2E',
     countries: ['JP', 'KR', 'PL', 'CA', 'AU', 'RO'],
-    countryPagePriority: 50,
     payments: [
       'visa',
       'mastercard',
@@ -3880,7 +3874,6 @@ export const BRANDS = [
       'MX', 'NP', 'NZ', 'NO', 'PE', 'PH', 'PL', 'RO', 'SG', 'SK', 'SI',
       'KR', 'ES', 'CH', 'TH', 'UZ', 'VN',
     ],
-    countryPagePriority: 60,
     hasDetailPage: true,
   },
   {

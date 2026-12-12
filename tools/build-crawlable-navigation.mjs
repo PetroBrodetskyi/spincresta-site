@@ -11,6 +11,15 @@ import { syncHomeLanguageSwitcher } from './sync-home-language-switcher.mjs';
 const root = process.cwd();
 const countryHeaderOnly = process.argv.includes('--country-header-only');
 const topCasinosOnly = process.argv.includes('--top-casinos-only');
+const countryReviewOrderArg = process.argv.find(arg => arg.startsWith('--country-review-order-only='));
+const countryReviewOrderOnly = Boolean(countryReviewOrderArg);
+const orderBrands = countryReviewOrderArg?.split('=')[1].split(',').map(slug => {
+  const brand = BRANDS.find(entry => entry.urlDetail === `brands/${slug}.html`);
+  if (!brand) throw Error(`Unknown brand: ${slug}`);
+  return brand;
+});
+const orderMarkets = new Set(orderBrands?.flatMap(brand => brand.countries || []));
+const check = process.argv.includes('--check');
 const brandSlug = process.argv.find(arg => arg.startsWith('--brand='))?.slice('--brand='.length);
 const onlyBrand = brandSlug && BRANDS.find(brand => brand.urlDetail === `brands/${brandSlug}.html`);
 if (brandSlug && !onlyBrand) throw new Error(`Unknown brand: ${brandSlug}`);
@@ -45,9 +54,10 @@ for (const [url, page] of pages) {
   const prefix = locale === 'en' ? '/' : `/${locale}/`;
   const country = COUNTRIES.find(c => url === `${prefix}online-casinos/${c.slug}/`);
   if (topCasinosOnly && url !== `${prefix}top-casinos/`) continue;
+  if (countryReviewOrderOnly && !orderMarkets.has(country?.code.toUpperCase())) continue;
   if (onlyBrand && (!country || (!onlyBrand.countries?.includes(country.code.toUpperCase()) &&
     !page.html.includes(`href="${prefix}brands/${brandSlug}/"`)))) continue;
-  let html = syncCountryHeader(page.html, prefix);
+  let html = countryReviewOrderOnly ? page.html : syncCountryHeader(page.html, prefix);
   if (!countryHeaderOnly && url === prefix) html = syncHomeLanguageSwitcher(html, locale);
   // Home and country hubs expose the complete directory before JS executes.
   if (!countryHeaderOnly && url === `${prefix}top-casinos/`) {
@@ -76,6 +86,21 @@ for (const [url, page] of pages) {
     const start = '<!-- crawlable-reviews:start -->';
     const end = '<!-- crawlable-reviews:end -->';
     const current = html.match(/<!-- crawlable-reviews:start -->[\s\S]*?<!-- crawlable-reviews:end -->/)?.[0];
+    if (countryReviewOrderOnly) {
+      if (!current) continue;
+      const existing = current.match(/^<a href="[^"]+">.*<\/a>$/gm) || [];
+      const byHref = new Map(existing.map(link => [link.match(/^<a href="([^"]+)"/)[1], link]));
+      // Reorder only URLs already present: do not change availability or surrounding copy.
+      const ordered = brands.map(link => byHref.get(link.match(/^<a href="([^"]+)"/)[1])).filter(Boolean);
+      if (ordered.length !== existing.length) throw Error(`Unexpected review links on ${url}`);
+      let index = 0;
+      const reordered = current.replace(/^<a href="[^"]+">.*<\/a>$/gm, () => ordered[index++]);
+      if (current !== reordered) {
+        if (!check) fs.writeFileSync(page.file, page.html.replace(current, () => reordered));
+        updated++;
+      }
+      continue;
+    }
     if (onlyBrand && current) {
       const href = `${prefix}brands/${brandSlug}/`;
       const link = brands.find(row => row.includes(`href="${href}"`));
@@ -96,7 +121,7 @@ for (const [url, page] of pages) {
         const count = [...reduced.matchAll(/<a\b/g)].length;
         html = html.replace(current, () => count ? reduced.replace(/<span>\(\d+\)<\/span>/, `<span>(${count})</span>`) : '');
       }
-      if (html !== page.html) { fs.writeFileSync(page.file, html); updated++; }
+      if (html !== page.html) { if (!check) fs.writeFileSync(page.file, html); updated++; }
       continue;
     }
     html = html.replace(/\n?<!-- crawlable-reviews:start -->[\s\S]*?<!-- crawlable-reviews:end -->/g, '');
@@ -105,6 +130,7 @@ for (const [url, page] of pages) {
       html = html.replace(/(<div class="load-more-wrapper">[\s\S]*?<\/div>)/, `$1${directory}`);
     }
   }
-  if (html !== page.html) { fs.writeFileSync(page.file, html); updated++; }
+  if (html !== page.html) { if (!check) fs.writeFileSync(page.file, html); updated++; }
 }
-console.log(`Updated crawlable navigation on ${updated} pages.`);
+console.log(check ? `Crawlable navigation: ${updated} pending.` : `Updated crawlable navigation on ${updated} pages.`);
+if (check && updated) process.exitCode = 1;
