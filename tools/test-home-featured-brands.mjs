@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { test } from 'node:test';
 import { BRANDS } from '../scripts/brands.js';
-import { getFeaturedHomeBrands } from '../scripts/featured-brands.js';
+import { getBrandDetailSlug, getDefaultHomeRecommendations, getFeaturedHomeBrands, prioritizeHomeRecommendations } from '../scripts/featured-brands.js';
 import { forwardHomeBrandVerticalWheel, homeBrandScrollStep } from '../scripts/pages/home.js';
 
 const featuredSlugs = [
@@ -12,7 +12,7 @@ const featuredSlugs = [
   'casinado', 'magneticslots', 'goldenstar', 'moonwin', 'mrpunter',
 ];
 
-test('the default homepage keeps available entries in editorial order and excludes Coolzino', () => {
+test('homepage search suggestions keep their previous editorial order and exclude Coolzino', () => {
   const featured = getFeaturedHomeBrands([...BRANDS].reverse());
   assert.deepEqual(featured.map(brand => brand.urlDetail), featuredSlugs.map(slug => `brands/${slug}.html`));
   assert.ok(!featured.some(brand => brand.name === 'Coolzino'));
@@ -27,6 +27,24 @@ test('the default homepage keeps available entries in editorial order and exclud
       assert.ok(existsSync(new URL(page, import.meta.url)), page);
     }
   }
+});
+
+const pins = ['allstarslots', 'mafia', 'winairlines', 'winolot', 'westace'];
+test('homepage recommendations show the five editorial pins first without duplicates', () => {
+  const recommended = getDefaultHomeRecommendations([...BRANDS].reverse());
+  assert.deepEqual(recommended.map(getBrandDetailSlug), [...pins, ...featuredSlugs]);
+  for (const locale of ['', 'uk/']) {
+    for (const slug of pins) assert.ok(existsSync(new URL(`../${locale}brands/${slug}/index.html`, import.meta.url)), slug);
+  }
+});
+
+test('localized homepage pins never add a brand absent from its market', () => {
+  const bySlug = slug => BRANDS.find(brand => getBrandDetailSlug(brand) === slug);
+  const eligible = ['westace', 'dazard', 'mafia', 'winairlines', 'winolot'].map(bySlug);
+  assert.deepEqual(prioritizeHomeRecommendations(eligible).map(getBrandDetailSlug),
+    ['mafia', 'winairlines', 'winolot', 'westace', 'dazard']);
+  const offline = BRANDS.map(brand => getBrandDetailSlug(brand) === 'mafia' ? { ...brand, temporarilyUnavailable: true } : brand);
+  assert.deepEqual(getDefaultHomeRecommendations(offline).map(getBrandDetailSlug), [...pins.filter(slug => slug !== 'mafia'), ...featuredSlugs]);
 });
 
 test('a brand becomes ineligible for homepage recommendations if it or its review is withdrawn', () => {

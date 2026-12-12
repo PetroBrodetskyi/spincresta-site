@@ -5,15 +5,29 @@ const HOME_RECOMMENDATION_SLUGS = [
   'casinado', 'magneticslots', 'goldenstar', 'moonwin', 'mrpunter',
 ];
 
+const HOME_RECOMMENDATION_PINS = ['allstarslots', 'mafia', 'winairlines', 'winolot', 'westace'];
+
 export const getBrandDetailSlug = brand =>
   String(brand?.urlDetail || '')
     .replace(/^\/?brands\//i, '')
     .replace(/\.html$/i, '')
     .replace(/^\/+|\/+$/g, '');
 
-export const getFeaturedHomeBrands = brands => {
+const selectFeaturedBrands = (brands, slugs) => {
   const brandBySlug = new Map(brands.filter(brand =>
     brand.hasDetailPage && brand.urlDetail && !brand.notRecommended && !brand.temporarilyUnavailable
   ).map(brand => [getBrandDetailSlug(brand), brand]));
-  return HOME_RECOMMENDATION_SLUGS.map(slug => brandBySlug.get(slug)).filter(Boolean);
+  return slugs.map(slug => brandBySlug.get(slug)).filter(Boolean);
 };
+
+// The search suggestions keep their independent editorial order.
+export const getFeaturedHomeBrands = brands => selectFeaturedBrands(brands, HOME_RECOMMENDATION_SLUGS);
+
+export const getDefaultHomeRecommendations = brands =>
+  selectFeaturedBrands(brands, [...new Set([...HOME_RECOMMENDATION_PINS, ...HOME_RECOMMENDATION_SLUGS])]);
+
+// Reorder an already eligible market list; never insert a brand outside that market.
+export const prioritizeHomeRecommendations = brands => [
+  ...selectFeaturedBrands(brands, HOME_RECOMMENDATION_PINS),
+  ...brands.filter(brand => !HOME_RECOMMENDATION_PINS.includes(getBrandDetailSlug(brand))),
+];

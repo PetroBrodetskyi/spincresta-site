@@ -1,6 +1,6 @@
 // Page-specific module. Loaded dynamically by scripts/main.js.
 
-import { getBrandDetailSlug, getFeaturedHomeBrands } from '../featured-brands.js?v=20261119-shared-search';
+import { getBrandDetailSlug, getDefaultHomeRecommendations, prioritizeHomeRecommendations } from '../featured-brands.js?v=20261212-home-recommendations';
 import { bindCompactCountryCloud } from '../country-cloud.js?v=20261122-market-cloud';
 
 import { bindMovingCardStrip } from '../scrolling-card-strip.js?v=20261122-compact-reviews';
@@ -243,16 +243,19 @@ export const initHomePage = context => {
     });
   };
   
-  const getHomeRecommendationBrands = (countryCode, limit = 18) => {
+  const getHomeRecommendationBrands = (countryCode, { limit = 18, prioritize = false } = {}) => {
     if (countryCode) {
-      return selectUniqueHomeBrands(getHomeRecommendationCandidates(countryCode), limit).map(({ brand }) => brand);
+      const candidates = getHomeRecommendationCandidates(countryCode);
+      if (!prioritize) return selectUniqueHomeBrands(candidates, limit).map(({ brand }) => brand);
+      const brands = selectUniqueHomeBrands(candidates, Infinity).map(({ brand }) => brand);
+      return prioritizeHomeRecommendations(brands).slice(0, limit);
     }
-    return getFeaturedHomeBrands(BRANDS);
+    return getDefaultHomeRecommendations(BRANDS);
   };
 
   let syncHomeBrandTrack = () => {};
   let homeBrandResetFrame = 0;
-  const renderHomeRecommendationCards = (brands = getHomeRecommendationBrands(getHomeGeoCode())) => {
+  const renderHomeRecommendationCards = (brands = getHomeRecommendationBrands(getHomeGeoCode(), { prioritize: true })) => {
     const grid = document.querySelector('.home-recommendation-grid');
     if (!grid) return;
     const fragment = document.createDocumentFragment();
@@ -394,7 +397,7 @@ export const initHomePage = context => {
       section.dataset.selectedCountry = slug;
       title.textContent = link.textContent.trim();
       guide.href = link.href;
-      const brands = getHomeRecommendationBrands(code, Infinity);
+      const brands = getHomeRecommendationBrands(code, { limit: Infinity });
       actions.hidden = false;
       if (all) all.hidden = true;
       reviews.hidden = !brands.length;
