@@ -1,4 +1,15 @@
 export const BRAND_NEW_GAMES = {
+  rolletto: [
+    ['3 Fortune Nuts', 1797081821, '3-fortune-nuts_idcf2p'],
+    ['3 Luxury Piggies', 1797081822, '3-luxury-piggies_xnfigy'],
+    ['CosmoPix', 1797081823, 'cosmopix_fsvize'],
+    ['Indian Call', 1797081825, 'indian-call_bmefpm'],
+    ['Obsidian Rush', 1797081826, 'obsidian-rush_dxlomn'],
+    ['Gold Mine Express', 1797081827, 'gold-mine-express_eiplpp'],
+  ].map(([name, version, id]) => ({
+    name,
+    image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/roletto/new-games/rolletto-new-game-${id}.webp`,
+  })),
   clubworld: [
     ['Aladdin’s Wishes 2', '1795863930', 'wishes-2_h8vpl9'],
     ['Ebenezer’s Gold', '1795863912', 'ebenezers-gold_oldhvu'],

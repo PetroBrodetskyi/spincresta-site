@@ -119,7 +119,7 @@ export default {
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "200% вітальний бонус казино до 100 000 INR за ваш перший депозит!",
   "$2,500 Bonus + 500 Free Spins": "Бонус $2500 + 500 безкоштовних обертань",
   "Welcome Package up to 15,000 EUR/USD + 500 Free Spins": "Вітальний пакет до 15 000 EUR/USD + 500 безкоштовних обертань",
-  "Welcome Bonus - Sports 150% + 200 Free Bets": "Вітальний бонус - Спорт 150% + 200 безкоштовних ставок",
+  "Sports welcome bonus: 150% up to £/€/$1,500 plus a free bet worth up to £/€/$200": "Вітальний бонус на спорт: 150% до 1 500 £/€/$ і фрібет номіналом до 200 £/€/$",
   "Welcome package 100% up to €4000 + 1200 Free spins": "Вітальний пакет 100% до €4000 + 1200 безкоштовних обертань",
   "3 × 300% up to $4,500 + 100 Free Spins": "3 × 300% до 4 500 $ + 100 фріспінів",
   "600% Bonus on Your First Crypto Deposit": "Бонус 600% на ваш перший криптовалютний депозит",

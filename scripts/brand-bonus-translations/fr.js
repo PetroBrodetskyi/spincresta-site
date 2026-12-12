@@ -119,7 +119,7 @@ export default {
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "Bonus de bienvenue de 200 % jusqu'à 100 000 INR pour votre premier dépôt !",
   "$2,500 Bonus + 500 Free Spins": "2 500 $ de bonus + 500 tours gratuits",
   "Welcome Package up to 15,000 EUR/USD + 500 Free Spins": "Package de bienvenue jusqu'à 15 000 EUR/USD + 500 tours gratuits",
-  "Welcome Bonus - Sports 150% + 200 Free Bets": "Bonus de bienvenue - Sports 150% + 200 paris gratuits",
+  "Sports welcome bonus: 150% up to £/€/$1,500 plus a free bet worth up to £/€/$200": "Bonus sportif : 150 % jusqu’à 1 500 £/€/$ plus un pari gratuit d’une valeur maximale de 200 £/€/$",
   "Welcome package 100% up to €4000 + 1200 Free spins": "Package de bienvenue 100% jusqu'à 4000 € + 1200 tours gratuits",
   "3 × 300% up to $4,500 + 100 Free Spins": "3 × 300 % jusqu’à 4 500 USD + 100 tours gratuits",
   "600% Bonus on Your First Crypto Deposit": "600 % de bonus sur votre dépôt cryptographique First",

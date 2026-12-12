@@ -21,6 +21,7 @@ import { manhattanCopy } from './manhattanslots-review-copy.mjs';
 import { ripperHeadline } from './ripper-review-copy.mjs';
 import { buzzluckCopy } from './buzzluck-review-copy.mjs';
 import { highNoonCopy } from './highnooncasino-review-copy.mjs';
+import { rollettoCopy } from './rolletto-review-copy.mjs';
 import { cryptoReelsHeadline } from './cryptoreels-review-copy.mjs';
 import { aladdinsGoldHeadline } from './aladdinsgold-review-copy.mjs';
 import { clubWorldHeadline } from './clubworld-review-copy.mjs';
@@ -93,6 +94,7 @@ for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][manhattanCopy.
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][ripperHeadline.en] = ripperHeadline[locale];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][buzzluckCopy.en[0][3]] = buzzluckCopy[locale][0][3];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][highNoonCopy.en[0][3]] = highNoonCopy[locale][0][3];
+for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][rollettoCopy.en.headline] = rollettoCopy[locale].headline;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][cryptoReelsHeadline('en')] = cryptoReelsHeadline(locale);
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][clubWorldHeadline('en')] = clubWorldHeadline(locale);
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][hadesbetCopy.en.bonus] = hadesbetCopy[locale].bonus;
@@ -184,6 +186,7 @@ writeDirectoryBonus('', 'slotsandcasino', slotsAndCasinoHeadlines.en);
 writeDirectoryBonus('', 'luckyred', luckyRedBonus('en'));
 writeDirectoryBonus('', 'allstarslots', allStarHeadline('en'));
 writeDirectoryBonus('', 'ripper', ripperHeadline.en);
+writeDirectoryBonus('', 'rolletto', rollettoCopy.en.headline);
 writeDirectoryBonus('', 'cryptoreels', cryptoReelsHeadline('en'));
 writeDirectoryBonus('', 'aladdinsgold', aladdinsGoldHeadline('en'));
 
@@ -213,6 +216,7 @@ for (const locale of LOCALES) {
   writeDirectoryBonus(locale, 'luckyred', luckyRedBonus(locale));
   writeDirectoryBonus(locale, 'allstarslots', allStarHeadline(locale));
   writeDirectoryBonus(locale, 'ripper', ripperHeadline[locale]);
+  writeDirectoryBonus(locale, 'rolletto', rollettoCopy[locale].headline);
   writeDirectoryBonus(locale, 'cryptoreels', cryptoReelsHeadline(locale));
   writeDirectoryBonus(locale, 'aladdinsgold', aladdinsGoldHeadline(locale));
 }

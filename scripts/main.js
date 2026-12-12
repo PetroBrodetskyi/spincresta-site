@@ -52,7 +52,7 @@ const loadPageModules = async () => {
 
   if (isHomePage || isCountryPage) {
     const [gamesModule, homeModule, mediaModule] = await Promise.all([
-      import('./brand-new-games.js?v=20261205-mafia'),
+      import('./brand-new-games.js?v=20261212-rolletto'),
       import('./pages/home.js?v=20261212-home-country-no-jump'),
       isCountryPage ? import('./pages/country-media.js?v=20261122-compact-reviews') : null,
     ]);
@@ -63,8 +63,8 @@ const loadPageModules = async () => {
 
   if (isBrandPage) {
     const [snapshotsModule, gamesModule, pageModule, feedbackModule, relatedModule] = await Promise.all([
-      import('./brand-snapshot-configs.js?v=20261210-social-sweeps-snapshot'),
-      import('./brand-new-games.js?v=20261205-mafia'),
+      import('./brand-snapshot-configs.js?v=20261212-rolletto'),
+      import('./brand-new-games.js?v=20261212-rolletto'),
       import('./pages/brand.js?v=20261210-social-sweeps-snapshot'),
       import('./pages/brand-feedback.js?v=20261121-feedback-availability'),
       import('./pages/related-brand-reviews.js?v=20261123-full-width'),

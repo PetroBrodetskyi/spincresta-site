@@ -119,7 +119,7 @@ export default {
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "200 % tervetuliaiskasinobonus jopa 100 000 INR ensimmäiselle talletuksellesi!",
   "$2,500 Bonus + 500 Free Spins": "2500 dollarin bonus + 500 ilmaiskierrosta",
   "Welcome Package up to 15,000 EUR/USD + 500 Free Spins": "Tervetuliaispaketti jopa 15 000 EUR/USD + 500 ilmaiskierrosta",
-  "Welcome Bonus - Sports 150% + 200 Free Bets": "Tervetuliaisbonus - Urheilu 150% + 200 ilmaista vetoa",
+  "Sports welcome bonus: 150% up to £/€/$1,500 plus a free bet worth up to £/€/$200": "Vedonlyönnin tervetuliaisbonus: 150 % enintään 1 500 £/€/$ ja enintään 200 £/€/$ arvoinen ilmaisveto",
   "Welcome package 100% up to €4000 + 1200 Free spins": "Tervetuliaispaketti 100 % aina 4000 € asti + 1200 ilmaiskierrosta",
   "3 × 300% up to $4,500 + 100 Free Spins": "3 × 300 % enintään 4 500 USD + 100 ilmaiskierrosta",
   "600% Bonus on Your First Crypto Deposit": "600 % bonus First kryptotalletuksellesi",

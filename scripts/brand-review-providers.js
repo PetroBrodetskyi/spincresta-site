@@ -95,6 +95,7 @@ const byReview = Object.freeze({
   winairlines: 'pragmatic-play evolution playtech microgaming turbo-games clawbuster endorphina belatra bgaming playson',
   winolot: 'pragmatic-play evolution play-n-go playson nolimit-city swintt thunderkick betsoft-gaming ezugi',
   mafia: 'pragmatic-play ela-games novomatic hacksaw-gaming playson playtech amusnet bgaming 3-oaks betsoft-gaming yggdrasil endorphina',
+  rolletto: 'pragmatic-play hacksaw-gaming bgaming playson booongo spinomenal wazdan habanero endorphina evoplay pg-soft slotmill ruby-play tada-gaming platipus gamzix push-gaming iconic21',
   hadesbet: 'bgaming booongo evolution spinomenal ruby-play',
   winplace: 'pragmatic-play evolution bgaming gamebeat hacksaw-gaming endorphina 1spin4win belatra netgame netent spinomenal playson yggdrasil felix-gaming fugaso red-tiger nolimit-city amatic big-time-gaming voltent popiplay gamzix ruby-play',
   ybets: 'pragmatic-play evolution play-n-go netent yggdrasil push-gaming quickspin playson ezugi',

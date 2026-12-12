@@ -3022,15 +3022,16 @@ export const BRANDS = [
   },
   {
     name: 'Rolletto',
-    bonus: 'Welcome Bonus - Sports 150% + 200 Free Bets',
+    bonus: 'Sports welcome bonus: 150% up to £/€/$1,500 plus a free bet worth up to £/€/$200',
     cta: 'Play Now',
     urlDetail: 'brands/rolletto.html',
+    reviewUpdatedAt: '2026-12-12',
     urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=121065',
     image: 'images/rolletto.webp',
     bgColor: '#001C2D',
     countries: ['UK', 'DE', 'SE', 'NO', 'IT', 'FR', 'CA', 'AT', 'CH', 'FI', 'BR', 'PT', 'DK', 'ES'],
     top: ['CA', 'BR'],
-    payments: ['visa', 'mastercard', 'jeton', 'mifinity', 'ethereum', 'bitcoin', 'litecoin', 'tether'],
+    payments: ['visa', 'mastercard', 'jeton', 'mifinity', 'ethereum', 'bitcoin', 'litecoin', 'tether', 'xrp', 'dash', 'monero', 'interac', 'payop', 'astropay'],
     hasDetailPage: true,
   },
   {

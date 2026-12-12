@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 48">
+  <title>XRP</title>
+  <g fill="none" stroke="#1b2129" stroke-width="2.4" stroke-linecap="round">
+    <path d="m8 16 7 7a6 6 0 0 0 8 0l7-7m0 16-7-7a6 6 0 0 0-8 0l-7 7"/>
+  </g>
+  <text x="61" y="31" text-anchor="middle" fill="#1b2129" font-family="Arial,sans-serif" font-size="21" font-weight="700">XRP</text>
+</svg>

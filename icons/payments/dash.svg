@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 48">
+  <title>Dash</title>
+  <path fill="#008de4" d="M3 19h12l-1 3H3zm0 6h10l-1 3H3z"/>
+  <text x="51" y="32" text-anchor="middle" fill="#0084d7" font-family="Arial,sans-serif" font-size="26" font-weight="700" font-style="italic">Dash</text>
+</svg>

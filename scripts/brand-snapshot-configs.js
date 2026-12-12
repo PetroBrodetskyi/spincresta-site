@@ -682,6 +682,39 @@ const hadesbetSnapshotOverrides = {
 };
 
 export const BRAND_SNAPSHOT_CONFIGS = {
+  rolletto: {
+    ...createGamesLiveBettingConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Poker'],
+      ['Live shows', 'Live baccarat', 'Live blackjack', 'Live poker', 'Live roulette'],
+      [...BETTING_CATEGORIES, 'MMA', 'Rugby', 'Cycling', 'Darts', 'Golf', 'Futsal', 'Horse racing', 'Greyhound racing'],
+      { betting: [...BETTING_CATEGORIES, 'MMA', 'Rugby', 'Cycling', 'Darts', 'Golf', 'Futsal', 'Horse racing', 'Greyhound racing', 'Chess', 'Biathlon'] },
+    ),
+    labels: Object.fromEntries(Object.entries({
+      de: ['Rugby', 'Radsport', 'Darts', 'Golf', 'Futsal', 'Windhundrennen', 'Schach', 'Biathlon'],
+      es: ['Rugby', 'Ciclismo', 'Dardos', 'Golf', 'Fútbol sala', 'Carreras de galgos', 'Ajedrez', 'Biatlón'],
+      it: ['Rugby', 'Ciclismo', 'Freccette', 'Golf', 'Calcio a 5', 'Corse di levrieri', 'Scacchi', 'Biathlon'],
+      pl: ['Rugby', 'Kolarstwo', 'Dart', 'Golf', 'Futsal', 'Wyścigi chartów', 'Szachy', 'Biathlon'],
+      uk: ['Регбі', 'Велоспорт', 'Дартс', 'Гольф', 'Футзал', 'Собачі перегони', 'Шахи', 'Біатлон'],
+      pt: ['Râguebi', 'Ciclismo', 'Setas', 'Golfe', 'Futsal', 'Corridas de galgos', 'Xadrez', 'Biatlo'],
+      fr: ['Rugby', 'Cyclisme', 'Fléchettes', 'Golf', 'Futsal', 'Courses de lévriers', 'Échecs', 'Biathlon'],
+      hi: ['रग्बी', 'साइकिलिंग', 'डार्ट्स', 'गोल्फ़', 'फ़ुटसाल', 'ग्रेहाउंड रेसिंग', 'शतरंज', 'बायथलॉन'],
+      fi: ['Rugby', 'Pyöräily', 'Tikanheitto', 'Golf', 'Futsal', 'Vinttikoirakilpailut', 'Shakki', 'Ampumahiihto'],
+    }).map(([locale, names]) => [locale, Object.fromEntries(
+      ['Rugby', 'Cycling', 'Darts', 'Golf', 'Futsal', 'Greyhound racing', 'Chess', 'Biathlon'].map((name, i) => [name, names[i]]),
+    )])),
+    notes: {
+      en: 'Based on the public catalog. Categories not shown here may depend on the market or account.',
+      de: 'Grundlage ist der öffentliche Katalog. Weitere Kategorien können vom Land oder Konto abhängen.',
+      es: 'Datos del catálogo público. Otras categorías pueden depender del país o de la cuenta.',
+      it: 'Dati del catalogo pubblico. Altre categorie possono dipendere dal paese o dal conto.',
+      pl: 'Na podstawie publicznego katalogu. Inne kategorie mogą zależeć od kraju lub konta.',
+      uk: 'Дані з відкритого каталогу. Інші категорії можуть залежати від країни або налаштувань рахунку.',
+      pt: 'Dados do catálogo público. Outras categorias podem depender do país ou da conta.',
+      fr: 'Données du catalogue public. Les autres catégories peuvent dépendre du pays ou du compte.',
+      hi: 'जानकारी सार्वजनिक कैटलॉग से है। दूसरी श्रेणियाँ देश या खाते पर निर्भर हो सकती हैं।',
+      fi: 'Tiedot perustuvat julkiseen pelivalikoimaan. Muut kategoriat voivat riippua maasta tai tilistä.',
+    },
+  },
   sunpalace: {
     notes: publicCatalogueNotes,
     tabs: [createSnapshotTab('Games', [
