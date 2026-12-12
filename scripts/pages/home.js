@@ -18,6 +18,24 @@ export const HOME_GEO_BY_LOCALE = Object.freeze({
   hi: 'IN',
   fi: 'FI',
 });
+
+const HOME_CATALOG_COUNTRY_ARTICLE = new Set([
+  'czech-republic', 'netherlands', 'philippines', 'united-kingdom', 'united-states',
+]);
+
+export const homeCountryCatalogLabel = (country, slug, localeText) => localeText(
+  `All casinos in ${HOME_CATALOG_COUNTRY_ARTICLE.has(slug) ? 'the ' : ''}${country}`,
+  `${country}: alle Casinos`,
+  `${country}: todos los casinos`,
+  `${country}: tutti i casinò`,
+  `${country}: wszystkie kasyna`,
+  `${country}: усі казино`,
+  `${country}: todos os casinos`,
+  `${country} : tous les casinos`,
+  `${country} के सभी कैसीनो`,
+  `${country}: kaikki kasinot`,
+);
+
 export const HOME_NEW_REVIEW_SLUGS = [
   // Preserve editorial sequence where older reviews record a day but no time.
   'aladdinsgold',
@@ -315,16 +333,14 @@ export const initHomePage = context => {
 
     const bar = document.createElement('div');
     const title = document.createElement('h2');
-    const actions = document.createElement('div');
     const toolbar = document.createElement('div');
     const controls = document.createElement('div');
     const all = section.querySelector('.home-section-cta > a');
-    const reviews = document.createElement('a');
-    const guide = document.createElement('a');
-    const reset = document.createElement('button');
+    const catalogFooter = document.createElement('div');
     const defaultTitle = section.getAttribute('aria-label');
     bar.className = 'home-market-bar home-brand-toolbar';
-    actions.className = 'home-market-actions';
+    catalogFooter.className = 'home-market-catalog-footer';
+    catalogFooter.hidden = true;
     toolbar.className = 'home-brand-toolbar-actions';
     controls.className = 'home-brand-carousel-controls';
     controls.hidden = true;
@@ -345,19 +361,14 @@ export const initHomePage = context => {
     };
     const previous = arrow('previous', localeText('Previous brands', 'Vorherige Anbieter', 'Marcas anteriores', 'Marchi precedenti', 'Poprzednie marki', 'Попередні бренди', 'Marcas anteriores', 'Marques précédentes', 'पिछले ब्रांड', 'Edelliset brändit'));
     const next = arrow('next', localeText('Next brands', 'Nächste Anbieter', 'Marcas siguientes', 'Marchi successivi', 'Następne marki', 'Наступні бренди', 'Próximas marcas', 'Marques suivantes', 'अगले ब्रांड', 'Seuraavat brändit'));
-    reviews.href = '#new-reviews-title';
-    reviews.textContent = latestReviewsLabel;
-    guide.textContent = localeText(
-      'Country guide', 'Länder-Guide', 'Guía del país', 'Guida del paese', 'Przewodnik po kraju',
-      'Гід країни', 'Guia do país', 'Guide du pays', 'देश की गाइड', 'Maaopas'
-    );
-    reset.type = 'button';
-    reset.textContent = localeText(
-      'Reset filter', 'Filter zurücksetzen', 'Quitar filtro', 'Azzera filtro', 'Wyczyść filtr',
-      'Скинути фільтр', 'Limpar filtro', 'Réinitialiser le filtre', 'फ़िल्टर हटाएँ', 'Tyhjennä suodatin'
-    );
-    actions.hidden = true;
-    actions.append(reviews, guide, reset);
+    const makeCatalogLink = () => {
+      const link = document.createElement('a');
+      link.className = 'home-brand-view-all home-market-catalog-link';
+      link.hidden = true;
+      return link;
+    };
+    const topCatalogLink = makeCatalogLink();
+    const bottomCatalogLink = makeCatalogLink();
     if (all) {
       const original = all.closest('.home-section-cta');
       all.className = 'home-brand-view-all';
@@ -365,23 +376,12 @@ export const initHomePage = context => {
       original.remove();
     }
     controls.append(previous, next);
-    toolbar.append(actions, controls);
+    toolbar.append(topCatalogLink, controls);
     bar.append(title, toolbar);
     grid.before(bar);
+    catalogFooter.append(bottomCatalogLink);
+    grid.after(catalogFooter);
     syncHomeBrandTrack = bindHomeBrandTrack(grid, controls, previous, next);
-
-    reset.addEventListener('click', () => {
-      const previous = selectedLink;
-      previous?.removeAttribute('aria-current');
-      selectedLink = null;
-      delete section.dataset.selectedCountry;
-      actions.hidden = true;
-      if (all) all.hidden = false;
-      title.textContent = defaultTitle;
-      renderHomeRecommendationCards();
-      renderHomeNewReviews();
-      previous?.focus();
-    });
 
     directory.addEventListener('click', event => {
       const link = event.target.closest('.countries-cloud a.country-link');
@@ -395,12 +395,26 @@ export const initHomePage = context => {
       selectedLink = link;
       selectedLink.setAttribute('aria-current', 'true');
       section.dataset.selectedCountry = slug;
-      title.textContent = link.textContent.trim();
-      guide.href = link.href;
+      const countryName = document.createElement('span');
+      countryName.textContent = link.textContent.trim();
+      title.replaceChildren(countryName);
+      const flagSrc = link.querySelector('img.flag')?.getAttribute('src');
+      if (flagSrc) {
+        const flag = document.createElement('img');
+        flag.className = 'home-market-title-flag';
+        flag.src = flagSrc;
+        flag.alt = '';
+        title.prepend(flag);
+      }
+      const catalogLabel = homeCountryCatalogLabel(countryName.textContent, slug, localeText);
+      for (const catalogLink of [topCatalogLink, bottomCatalogLink]) {
+        catalogLink.href = link.href;
+        catalogLink.textContent = catalogLabel;
+        catalogLink.hidden = false;
+      }
       const brands = getHomeRecommendationBrands(code, { limit: Infinity });
-      actions.hidden = false;
+      catalogFooter.hidden = false;
       if (all) all.hidden = true;
-      reviews.hidden = !brands.length;
       renderHomeRecommendationCards(brands);
       renderHomeNewReviews(code);
       if (window.matchMedia('(max-width: 767px)').matches) {

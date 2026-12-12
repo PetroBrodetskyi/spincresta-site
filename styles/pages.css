@@ -10923,8 +10923,14 @@ body.home-page .home-secondary-action:hover {
 }
 
 body.home-page .content-area {
+  --home-section-gap: clamp(52px, 7vw, 92px);
   display: grid;
-  gap: clamp(52px, 7vw, 92px);
+  gap: var(--home-section-gap);
+}
+
+/* Tighten only the space after the filtered recommendations and their CTA. */
+body.home-page .home-recommendations[data-selected-country] + .home-new-reviews:not([hidden]) {
+  margin-block-start: calc(clamp(24px, 2vw, 32px) - var(--home-section-gap));
 }
 
 body.home-page .home-showcase-section {
@@ -11705,7 +11711,7 @@ html:root body.home-page .home-casino-shot {
   }
 
   body.home-page .content-area {
-    gap: 56px;
+    --home-section-gap: 56px;
   }
 
   body.home-page .home-showcase-heading {
@@ -15649,7 +15655,7 @@ body.home-page .home-country-hero + .content-area {
   }
 
   body.home-page .content-area {
-    gap: 50px;
+    --home-section-gap: 50px;
   }
 }
 
@@ -18530,13 +18536,20 @@ body[data-country] .country-catalog-heading {
   margin-bottom: 16px;
 }
 
-.home-market-actions {
+.home-market-catalog-footer:not([hidden]) {
   display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
+  justify-content: center;
+  margin-block-start: 16px;
 }
 
-:is(.home-market-actions > a, .home-market-actions > button, .home-country-return) {
+.home-market-catalog-link {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.home-country-return {
   display: inline-flex;
   min-height: 42px;
   align-items: center;
@@ -18552,7 +18565,7 @@ body[data-country] .country-catalog-heading {
   cursor: pointer;
 }
 
-:is(.home-market-actions > a, .home-market-actions > button, .home-country-return):is(:hover, :focus-visible) {
+.home-country-return:is(:hover, :focus-visible) {
   border-color: var(--section-accent);
   background: var(--surface-card-hover);
 }
@@ -18565,6 +18578,19 @@ body[data-country] .country-catalog-heading {
 
 #home-brand-carousel-title {
   scroll-margin-block-start: calc(var(--header-height, 64px) + 12px);
+}
+
+#recommended-brands[data-selected-country] #home-brand-carousel-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.home-market-title-flag {
+  flex: none;
+  inline-size: clamp(22px, 2.1vw, 30px);
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
 }
 
 .home-brand-toolbar-actions,
@@ -18585,7 +18611,7 @@ body[data-country] .country-catalog-heading {
   body.home-page .home-games-toolbar .home-games-controls { margin-inline-start: auto; }
 }
 
-.home-brand-toolbar :is(.home-market-actions, .home-brand-carousel-controls, .home-brand-view-all)[hidden] {
+.home-brand-toolbar :is(.home-brand-carousel-controls, .home-brand-view-all)[hidden] {
   display: none;
 }
 
@@ -18672,7 +18698,7 @@ html:root body.home-page #home-brand-carousel.is-resetting { scroll-snap-type: n
 
 #home-brand-carousel > .home-market-empty { grid-column: 1; }
 
-:is(.home-market-bar, .home-market-actions > a, .home-new-reviews)[hidden],
+:is(.home-market-bar, .home-market-catalog-footer, .home-new-reviews)[hidden],
 .home-recommendations[data-selected-country] > .home-section-cta {
   display: none;
 }
