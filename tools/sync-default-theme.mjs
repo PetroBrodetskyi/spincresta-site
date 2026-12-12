@@ -7,7 +7,7 @@ import { syncStaticHeaderControls } from './static-header-controls.mjs';
 
 const SITE_ENTRY_VERSION = '20261119-catalog-partners';
 const SITE_STYLE_VERSION = '20261119-catalog-partners';
-const TOP_CASINOS_VERSION = '20261124-mobile-rankings';
+const TOP_CASINOS_VERSION = '20261212-shared-country-cloud';
 const CATALOG_VERSION = '20261119-catalog-tiles';
 const EDITORIAL_DASHBOARD_VERSION = '20261119-editorial-dashboards';
 const LIGHT_EDITORIAL_VERSION = '20261119-light-editorial';
@@ -33,9 +33,10 @@ export function syncDefaultTheme(html) {
   const isCountry = /<body\b[^>]*\bdata-country=/.test(html);
   const hasCountryExpertReview = isCountry && html.includes('id="expert-review"');
   const styleVersion = isBrand ? BRAND_STYLE_VERSION : SITE_STYLE_VERSION;
+  const isTopCasinos = /<body\b[^>]*\bdata-page="top-casinos"/.test(html);
   const pageVersion = html.includes('data-provider-directory') ? PROVIDER_DIRECTORY_VERSION
     : html.includes('<!-- home-language-switcher:start -->') ? HOME_PAGE_ASSET_VERSION
-    : /<body\b[^>]*\bdata-page="top-casinos"/.test(html) ? TOP_CASINOS_VERSION
+    : isTopCasinos ? TOP_CASINOS_VERSION
     : html.includes('data-country-hub-grid') || html.includes('class="partners-telegram-icon"') ? COUNTRY_HUB_VERSION
     : /<main\b[^>]*(?:\beditorial-dashboard--author\b|\bdata-editorial-reading\b)/.test(html) ? PROFILE_AND_ARTICLE_VERSION
     : html.includes('data-editorial-dashboard') ? LIGHT_EDITORIAL_VERSION
@@ -53,7 +54,7 @@ export function syncDefaultTheme(html) {
       (_, asset) => {
         const version = pageVersion || (asset === '/styles.css' ? styleVersion
           : asset === '/scripts/main.js' && isBrand ? BRAND_ENTRY_VERSION : SITE_ENTRY_VERSION);
-        const header = version === HOME_PAGE_ASSET_VERSION ? '' : '-static-header';
+        const header = version === HOME_PAGE_ASSET_VERSION || isTopCasinos ? '' : '-static-header';
         const style = asset === '/styles.css'
           ? HEADER_STYLE_REVISION + (isCountry ? COUNTRY_GUIDE_REVISION : '') + (hasCountryExpertReview ? COUNTRY_EXPERT_STYLE_REVISION : '') : '';
         const entry = asset === '/scripts/main.js' && isCountry ? COUNTRY_GUIDE_REVISION : '';

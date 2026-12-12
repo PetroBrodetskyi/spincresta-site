@@ -1,12 +1,12 @@
 ﻿@import url('/fonts/inter-tight/index.css');
 @import url('/fonts/inter-tight/wght-italic.css');
-@import url('/styles/core.css?v=20261206-readable-first-paint');
-@import url('/styles/pages.css?v=20261212-home-art-stability');
+@import url('/styles/core.css?v=20261212-mobile-gutters-compact');
+@import url('/styles/pages.css?v=20261212-shared-country-cloud');
 @import url('/styles/brand-review.css?v=20261129-neutral-outlines');
 @import url('/styles/section-contrast-preview.css?v=20261125-country-guides');
 @import url('/styles/account.css?v=20261122-select-controls');
 @import url('/styles/editorial-directories.css?v=20261206-related-reviews');
-@import url('/styles/newsletter-crown.css?v=20261128-newsletter-column');
+@import url('/styles/newsletter-crown.css?v=20261212-newsletter-art');
 
 :root {
   --type-caption: .75rem;
@@ -222,7 +222,7 @@ html:root body :is(
   .home-primary-action, .home-secondary-action, .home-section-cta > a,
   .home-brand-view-all, .home-brand-arrow, .brand-favorite-button,
   .brand-feedback-rating-options label,
-  .home-market-actions > :is(a, button), .home-country-return, .country-cloud-toggle,
+  .home-market-actions > :is(a, button), .home-country-return,
   .top-casinos-hero-actions > a, .top-casino-jump-toggle, .blog-hero-links > a, .author-actions > a,
   .account-auth-control, .account-auth-primary, .account-auth-secondary,
   .language-switcher-current, .site-search-trigger,
@@ -244,7 +244,7 @@ html:root body :is(
 html:root body[data-page='top-casinos'] .content[data-country] .view-all-wrapper > a.view-all,
 html:root body :is(
   .cta:not(.cta-secondary, .cta-blocked), .cta-primary:not(.cta-blocked), .cta-brands:not(.cta-blocked),
-  .home-primary-action, .home-brand-view-all, .site-search-submit, .home-section-cta > a, .brand-sticky-title__cta:not(.cta-blocked),
+  .home-primary-action, .site-search-submit, .home-section-cta > a, .brand-sticky-title__cta:not(.cta-blocked),
   .account-auth-primary, .account-dashboard-signin, .footer-newsletter-submit, [data-account-contact-submit],
   .brand-feedback-submit, .brand-feedback-reply-form button, .brand-promo-teaser,
   .moderation-action-approve, .filter-btn:is(.active, .is-active),

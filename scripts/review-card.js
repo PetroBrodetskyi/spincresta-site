@@ -1,3 +1,12 @@
+const THUMBNAILS = new Map([
+  ['images/bitgames.png', 'images/bitgames-thumb.png'],
+  ['images/onlywin.png', 'images/onlywin-thumb.png'],
+]);
+
+export function reviewCardImagePath(image) {
+  return THUMBNAILS.get(String(image ?? '').replace(/^\//, '')) || image;
+}
+
 export function createReviewCard(brand, { normalizeText, brandPagePath, normalizeAssetPath, setBrandBackground, localeText }) {
   const name = normalizeText(brand.name);
   const link = document.createElement('a');
@@ -20,7 +29,7 @@ export function createReviewCard(brand, { normalizeText, brandPagePath, normaliz
   logo.className = 'home-new-review-logo';
   setBrandBackground(logo, brand.bgColor);
   const image = document.createElement('img');
-  image.src = normalizeAssetPath(brand.image);
+  image.src = normalizeAssetPath(reviewCardImagePath(brand.image));
   image.alt = '';
   image.loading = 'lazy';
   image.decoding = 'async';

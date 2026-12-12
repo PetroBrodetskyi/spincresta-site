@@ -1,10 +1,9 @@
 // Page-specific module. Loaded dynamically by scripts/main.js.
 
 import { getBrandDetailSlug, getDefaultHomeRecommendations, prioritizeHomeRecommendations } from '../featured-brands.js?v=20261212-home-recommendations';
-import { bindCompactCountryCloud } from '../country-cloud.js?v=20261122-market-cloud';
 
 import { bindMovingCardStrip } from '../scrolling-card-strip.js?v=20261122-compact-reviews';
-import { createReviewCard } from '../review-card.js?v=20261122-compact-reviews';
+import { createReviewCard } from '../review-card.js?v=20261212-home-first-paint';
 import { bindMobileEditorialCards } from '../editorial-accordion.js?v=20261125-country-guides';
 export { advanceHomeGames } from '../scrolling-card-strip.js?v=20261122-compact-reviews';
 
@@ -184,13 +183,6 @@ export const initHomePage = context => {
     noCountryCasinos,
   } = context;
 
-  const initHomeCountryCloud = () => {
-    const cloud = document.querySelector('.home-country-directory .countries-cloud');
-    if (!cloud) return;
-    cloud.id = 'home-country-cloud';
-    bindCompactCountryCloud(cloud, localeText);
-  };
-
   // Follow the existing market priority for localized results and their games.
   const HOME_MARKET_PRIORITY_SLUGS = [
     'fraga-tr',
@@ -277,7 +269,10 @@ export const initHomePage = context => {
     const grid = document.querySelector('.home-recommendation-grid');
     if (!grid) return;
     const fragment = document.createDocumentFragment();
-    brands.forEach(brand => fragment.appendChild(createCasinoCard(brand, { favorite: true })));
+    brands.forEach((brand, index) => fragment.appendChild(createCasinoCard(brand, {
+      favorite: true,
+      previewPriority: !grid.children.length && index < 2 ? (index === 0 ? "high" : "auto") : null,
+    })));
     if (!brands.length) {
       const empty = document.createElement('p');
       empty.className = 'home-market-empty';
@@ -345,7 +340,6 @@ export const initHomePage = context => {
     controls.className = 'home-brand-carousel-controls';
     controls.hidden = true;
     title.id = 'home-brand-carousel-title';
-    title.tabIndex = -1;
     title.textContent = defaultTitle;
     title.setAttribute('aria-live', 'polite');
     grid.id = 'home-brand-carousel';
@@ -372,6 +366,11 @@ export const initHomePage = context => {
     if (all) {
       const original = all.closest('.home-section-cta');
       all.className = 'home-brand-view-all';
+      bottomCatalogLink.href = all.href;
+      bottomCatalogLink.textContent = all.textContent;
+      bottomCatalogLink.hidden = false;
+      catalogFooter.classList.add('home-market-catalog-footer--mobile-default');
+      catalogFooter.hidden = false;
       toolbar.append(all);
       original.remove();
     }
@@ -413,14 +412,11 @@ export const initHomePage = context => {
         catalogLink.hidden = false;
       }
       const brands = getHomeRecommendationBrands(code, { limit: Infinity });
+      catalogFooter.classList.remove('home-market-catalog-footer--mobile-default');
       catalogFooter.hidden = false;
       if (all) all.hidden = true;
       renderHomeRecommendationCards(brands);
       renderHomeNewReviews(code);
-      if (window.matchMedia('(max-width: 767px)').matches) {
-        title.focus({ preventScroll: true });
-        title.scrollIntoView({ block: 'start', behavior: 'instant' });
-      }
     });
   };
 
@@ -537,7 +533,6 @@ export const initHomePage = context => {
     initCountryCatalogReviews();
     return;
   }
-  initHomeCountryCloud();
   initHomeMarketFilter();
   renderHomeRecommendationCards();
   renderHomeNewReviews();

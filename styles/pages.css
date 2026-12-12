@@ -18582,10 +18582,6 @@ body[data-country] .country-catalog-heading {
 
 .home-brand-toolbar h2 { margin: 0; }
 
-#home-brand-carousel-title {
-  scroll-margin-block-start: calc(var(--header-height, 64px) + 12px);
-}
-
 #recommended-brands[data-selected-country] #home-brand-carousel-title {
   display: flex;
   align-items: center;
@@ -18612,8 +18608,25 @@ body[data-country] .country-catalog-heading {
   margin-inline-start: auto;
 }
 
-@media (max-width: 650px) {
-  body.home-page .home-brand-toolbar-actions { width: 100%; }
+@media (min-width: 769px) {
+  .home-market-catalog-footer.home-market-catalog-footer--mobile-default:not([hidden]) {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  body.home-page :is(.home-brand-toolbar, .home-games-toolbar) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px;
+  }
+
+  body.home-page .home-brand-toolbar-actions > .home-brand-view-all {
+    display: none;
+  }
+
+  body.home-page .home-brand-carousel-controls { margin-inline-start: 0; }
   body.home-page .home-games-toolbar .home-games-controls { margin-inline-start: auto; }
 }
 
@@ -18679,10 +18692,6 @@ html:root body.home-page #home-brand-carousel {
 
 html:root body.home-page #home-brand-carousel.is-resetting { scroll-snap-type: none; }
 
-#home-brand-carousel.has-more-columns:not(:focus-within) {
-  mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent);
-}
-
 #home-brand-carousel:focus-visible {
   outline: 2px solid var(--control-focus);
   outline-offset: 2px;
@@ -18739,8 +18748,7 @@ html body :is(.home-country-directory, .market-country-picker) .countries-cloud 
   overflow-wrap: anywhere;
 }
 
-:is(.home-country-directory, .market-country-picker) .country-link:focus-visible,
-.country-cloud-toggle:focus-visible {
+:is(.home-country-directory, .market-country-picker) .country-link:focus-visible {
   outline: 2px solid var(--text-main);
   outline-offset: 2px;
 }
@@ -18749,10 +18757,6 @@ html body :is(.home-country-directory, .market-country-picker) .countries-cloud 
   width: 19px;
   height: 14px;
   object-fit: contain;
-}
-
-.country-cloud-toggle {
-  display: none;
 }
 
 .market-country-picker {
@@ -18804,9 +18808,37 @@ html body :is(.home-country-directory, .market-country-picker) .countries-cloud 
   }
 }
 
+:is(.home-country-directory, .market-country-picker) .country-cloud-row {
+  display: contents;
+}
+
 @media (max-width: 768px) {
-  :is(.home-country-directory, .market-country-picker) .countries-cloud.is-collapsed > .country-cloud-extra {
-    display: none;
+  .home-country-directory {
+    padding-inline: 2px;
+  }
+
+  .market-country-picker {
+    padding-inline: var(--page-gutter-mobile);
+  }
+
+  :is(.home-country-directory, .market-country-picker) .countries-cloud {
+    flex-flow: column nowrap;
+    align-items: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-inline: contain;
+    padding: 2px 2px 8px;
+  }
+
+  :is(.home-country-directory, .market-country-picker) .country-cloud-row {
+    display: flex;
+    gap: inherit;
+    width: max-content;
+  }
+
+  :is(.home-country-directory, .market-country-picker) .countries-cloud .country-link {
+    flex: none;
+    white-space: nowrap;
   }
 
   html body :is(.home-country-directory, .market-country-picker) .countries-cloud .country-link {
@@ -18814,19 +18846,6 @@ html body :is(.home-country-directory, .market-country-picker) .countries-cloud 
     padding-inline: 9px;
   }
 
-  .country-cloud-toggle {
-    display: block;
-    min-height: 44px;
-    margin: 10px auto 0;
-    padding: 8px 12px;
-    border: 1px solid var(--surface-border-strong);
-    border-radius: 7px;
-    background: var(--surface-card);
-    color: var(--text-main);
-    font-size: var(--type-ui);
-    font-weight: 700;
-    cursor: pointer;
-  }
 }
 
 .casino-card-preview {

@@ -14,7 +14,9 @@ test('all localized rankings have the same country links as home and a single ra
     const html = read(prefix + 'top-casinos');
     const picker = html.split('<!-- top-casino-picker:start -->')[1].split('<!-- top-casino-picker:end -->')[0];
     const home = fs.readFileSync(new URL('../' + prefix + 'index.html', import.meta.url), 'utf8');
-    const homeCloud = home.match(/<div class="countries-cloud">([\s\S]+?)<\/div>/)[1];
+    const homeCloud = home.split('<nav class="home-country-directory"')[1].split('</nav>')[0];
+    assert.equal((picker.match(/class="country-cloud-row"/g) || []).length, 5, prefix);
+    assert.equal((homeCloud.match(/class="country-cloud-row"/g) || []).length, 5, prefix);
     const links = [...picker.matchAll(/^<a class="country-link".*<\/a>$/gm)].map(([link]) => link).join('\n');
     assert.ok(countryLinks(picker).length > 55, prefix);
     assert.deepEqual(countryLinks(picker), countryLinks(homeCloud), prefix);

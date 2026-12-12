@@ -5,6 +5,7 @@ import { COUNTRIES } from '../scripts/countries.js';
 import { syncCountryHeader } from './sync-country-header.mjs';
 import { syncCountryHubLinks } from './country-hub-links.mjs';
 import { syncTopCasinoMarkets } from './top-casino-markets.mjs';
+import { renderCountryCloudRows } from './country-cloud-rows.mjs';
 import { syncHomeLanguageSwitcher } from './sync-home-language-switcher.mjs';
 
 const root = process.cwd();
@@ -55,7 +56,12 @@ for (const [url, page] of pages) {
     html = syncCountryHubLinks(html, locale, indexable);
   } else if (!countryHeaderOnly && (url === prefix || url === `${prefix}online-casinos/`)) {
     const links = countryLinks(locale, prefix);
-    html = html.replace(/(<div class="countries-cloud">)[\s\S]*?(<\/div>)/, `$1\n${links}\n$2`);
+    if (url === prefix) {
+      html = html.replace(/(<div class="countries-cloud">)[\s\S]*?(<\/div>(?=\s*<\/nav>))/, (_, open, close) =>
+        open + '\n' + renderCountryCloudRows(links) + '\n          ' + close);
+    } else {
+      html = html.replace(/(<div class="countries-cloud">)[\s\S]*?(<\/div>)/, `$1\n${links}\n$2`);
+    }
   }
   if (!countryHeaderOnly && country && html.includes('id="brand-cards"')) {
     const seen = new Set();

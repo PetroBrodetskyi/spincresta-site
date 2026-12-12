@@ -1,3 +1,5 @@
+import { renderCountryCloudRows } from './country-cloud-rows.mjs';
+
 const copy = {
   en: ['Choose a country', 'Read the country guide', 'Show all rankings'],
   de: ['Land auswählen', 'Länder-Guide lesen', 'Alle Rankings anzeigen'],
@@ -50,7 +52,7 @@ export function syncTopCasinoMarkets(html, locale, links) {
         <h2 id="top-casino-market-title">${heading}</h2>
         <p id="top-casino-market-hint">${marketHint}</p>
         <div id="top-casino-country-links" class="countries-cloud" data-top-casino-markets>
-${links}
+${renderCountryCloudRows(links)}
         </div>
       </nav>
       <!-- top-casino-picker:end -->`;

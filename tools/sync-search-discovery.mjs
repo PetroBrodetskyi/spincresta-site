@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { BRANDS } from '../scripts/brands.js';
 import { COUNTRIES } from '../scripts/countries.js';
+import { reviewCardImagePath } from '../scripts/review-card.js';
 import { getBrandDetailSlug } from '../scripts/featured-brands.js';
 import { HOME_GEO_BY_LOCALE, HOME_NEW_REVIEW_SLUGS, selectLatestReviewBrands } from '../scripts/pages/home.js';
 import { HOME_LABELS } from './polish-homepage-labels.mjs';
@@ -20,7 +21,7 @@ export function staticReviewCards(lang, market, sitemap) {
     const slug = getBrandDetailSlug(b);
     if (!/^[\w-]+$/.test(slug) || !/^\/?images\/[\w./-]+$/i.test(b.image)) throw Error('Unexpected public review asset: ' + slug);
     const bg = /^#[\da-f]{3,8}$/i.test(b.bgColor) ? ' style="--brand-bg-color: ' + b.bgColor + ';"' : '';
-    return `<a class="home-new-review-card" href="${prefix(lang)}brands/${slug}/"><span class="home-new-review-logo"${bg}><img src="/${b.image.replace(/^\//,'')}" alt="" loading="lazy" decoding="async" /></span><strong>${escape(b.name)}</strong></a>`;
+    return `<a class="home-new-review-card" href="${prefix(lang)}brands/${slug}/"><span class="home-new-review-logo"${bg}><img src="/${reviewCardImagePath(b.image).replace(/^\//,'')}" alt="" loading="lazy" decoding="async" /></span><strong>${escape(b.name)}</strong></a>`;
   }).join('\n');
 }
 

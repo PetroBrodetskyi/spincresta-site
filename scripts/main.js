@@ -53,7 +53,7 @@ const loadPageModules = async () => {
   if (isHomePage || isCountryPage) {
     const [gamesModule, homeModule, mediaModule] = await Promise.all([
       import('./brand-new-games.js?v=20261205-mafia'),
-      import('./pages/home.js?v=20261212-home-country-dash'),
+      import('./pages/home.js?v=20261212-home-country-no-jump'),
       isCountryPage ? import('./pages/country-media.js?v=20261122-compact-reviews') : null,
     ]);
     BRAND_NEW_GAMES = gamesModule.BRAND_NEW_GAMES || {};
@@ -77,7 +77,7 @@ const loadPageModules = async () => {
   }
 
   if (isTopCasinosPage) {
-    const pageModule = await import('./pages/top-casinos.js?v=20261124-mobile-rankings');
+    const pageModule = await import('./pages/top-casinos.js?v=20261212-shared-country-cloud');
     initTopCasinosPageModule = pageModule.initTopCasinosPage;
   }
 
@@ -2796,7 +2796,7 @@ const createCasinoCard = ({
   notRecommended = false,
   temporarilyUnavailable = false,
   hasDetailPage = false,
-}, { favorite = false } = {}) => {
+}, { favorite = false, previewPriority = null } = {}) => {
   const article = document.createElement('article');
   article.className = 'casino-card casino-catalog-card';
 
@@ -2836,7 +2836,7 @@ const createCasinoCard = ({
 
   article.innerHTML = `
     <div class="casino-card-preview${screenshotUrl ? ' has-screenshot' : ''}"${favorite && hasReview ? ` data-favorite-brand="${escapeHtml(slug)}"` : ''}>
-      <img src="${escapeHtml(screenshotUrl || imageUrl)}" alt="" loading="lazy" decoding="async" />
+      <img src="${escapeHtml(screenshotUrl || imageUrl)}" alt="" loading="${previewPriority ? 'eager' : 'lazy'}"${previewPriority === 'high' ? ' fetchpriority="high"' : ''} decoding="async" />
       ${createBadge({ isTopRated, isExclusive, isNew })}
     </div>
     <div class="casino-card-content">

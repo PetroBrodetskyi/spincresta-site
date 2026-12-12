@@ -20,7 +20,7 @@
     place-self: center;
     inline-size: min(140px, 100%);
     aspect-ratio: 3 / 2;
-    background: url("/images/spincresta-newsletter-crown.png") center / contain no-repeat;
+    background: url("/images/spincresta-newsletter-crown-sm.png") center / contain no-repeat;
     pointer-events: none;
   }
 

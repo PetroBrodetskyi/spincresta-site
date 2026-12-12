@@ -1,5 +1,4 @@
 // Top-casinos module. Loaded only on body[data-page="top-casinos"].
-import { bindCompactCountryCloud } from '../country-cloud.js?v=20261122-market-cloud';
 
 export const TOP_CASINOS_PREVIEW_LIMIT = 5;
 const MOBILE_PREVIEW_LIMIT = 6;
@@ -30,7 +29,6 @@ export const initTopCasinosPage = ({
   const countries = new Map(COUNTRIES.map(country => [country.slug, country]));
   const markets = new Map([...cloud.querySelectorAll('[data-top-casino-country]')].map(link =>
     ['#top-' + link.dataset.topCasinoCountry, link]));
-  const compactCloud = bindCompactCountryCloud(cloud, localeText);
   const template = results.querySelector('[data-top-casino-ranking-template]');
   const stack = results.querySelector('[data-top-casino-rankings]');
   const reset = results.querySelector('[data-top-casino-reset]');
@@ -83,7 +81,6 @@ export const initTopCasinosPage = ({
       currentLink = link;
       if (link) {
         link.setAttribute('aria-current', 'true');
-        compactCloud.reveal(link);
       }
       stack.replaceChildren(...(link ? [link] : allLinks).map(rankingFor));
       reset.hidden = !link;
