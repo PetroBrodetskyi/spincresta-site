@@ -9,6 +9,27 @@ const bmf = '<a href="https://www.bmf.gv.at/en/topics/taxation/regulation-of-gam
 const michigan = '<a href="https://www.michigan.gov/mgcb/resources/legal-vs-illegal-gaming">registro y avisos del regulador de Michigan</a>';
 
 export const searchPriority = {
+  '/pl/online-casinos/belgium/': {
+    title: 'Kasyna online w Belgii: jak sprawdzić licencję | SpinCresta',
+    description: 'Sprawdź domenę i rodzaj licencji w belgijskim rejestrze. Wyjaśniamy zasady 21+, zakaz bonusów online oraz działanie systemu EPIS.',
+    h1: 'Kasyna online w Belgii: licencje i zasady gry',
+    cards: {
+      'Gry hazardowe online w Belgii': ['Czy kasyna online w Belgii są legalne?', 'Kasyno online może działać legalnie tylko w zakresie belgijskiej licencji obejmującej jego ofertę internetową. Zgodnie z <a href="https://www.ejustice.just.fgov.be/eli/loi/1999/05/07/1999010222/justel">art. 43/8 i 54 belgijskiej ustawy o grach hazardowych</a> operator potrzebuje odpowiedniego zezwolenia, a gracz musi mieć ukończone 21 lat.'],
+      'Regulacje i licencje w Belgii': ['Jak sprawdzić domenę w belgijskim rejestrze?', 'Porównaj dokładną domenę i nazwę spółki z rejestrem belgijskiej Komisji ds. Gier Hazardowych: <a href="https://data.gamingcommission.be/licenses/APLUS/latest/table.html?lang=fr">A+</a> dotyczy kasyn online, <a href="https://data.gamingcommission.be/licenses/BPLUS/latest/table.html?lang=fr">B+</a> gier oferowanych online przez operatorów salonów gier, a <a href="https://data.gamingcommission.be/licenses/FAPLUS/latest/table.html?lang=fr">F1+</a> zakładów online. Lista recenzji na tej stronie nie jest rejestrem licencji.'],
+      'Popularne gry i rynki zakładów': ['Czy licencja bukmachera obejmuje kasyno?', 'Nie. Licencja F1+ dotyczy zakładów online i nie potwierdza uprawnień do prowadzenia kasyna online. Sprawdź kategorię zezwolenia i domenę osobno dla każdej usługi.'],
+      'Bonusy i promocje': ['Czy belgijskie kasyna online mogą oferować bonusy?', 'Nie. <a href="https://www.ejustice.just.fgov.be/eli/loi/1999/05/07/1999010222/justel">Art. 60 belgijskiej ustawy o grach hazardowych</a> zakazuje m.in. darmowego udziału w grach, kredytów do gry oraz zachęt do rozpoczęcia lub kontynuowania gry. Wyjątek dotyczący niektórych świadczeń w kasynach stacjonarnych nie dotyczy bonusów online.'],
+      'Metody płatności dla graczy belgijskich': ['Co sprawdzić przy wpłatach i wypłatach w EUR?', 'Sprawdź osobno metody wpłaty i wypłaty, walutę konta, opłaty oraz wymagania dotyczące weryfikacji. Możliwość płatności w euro nie potwierdza belgijskiej licencji.'],
+      'Odpowiedzialny hazard i bezpieczeństwo': ['Jak działa samowykluczenie w Belgii?', 'Belgijski system EPIS umożliwia operatorom sprawdzenie, czy dana osoba jest wykluczona z udziału w grach. O dobrowolne wykluczenie można wystąpić do Komisji ds. Gier Hazardowych. <a href="/pl/responsible-gambling/">Zobacz narzędzia ograniczania gry i źródła pomocy</a>.'],
+    },
+    faq: {
+      'Czy hazard online jest legalny w Belgii?': ['Czy hazard online jest legalny w Belgii?', 'Tak, jeśli operator posiada odpowiednią belgijską licencję obejmującą konkretną domenę i usługę. Minimalny wiek udziału w grach hazardowych online to 21 lat. Licencja zagraniczna nie zastępuje belgijskiej.'],
+      'Jakie metody płatności są najlepsze dla belgijskich graczy?': ['Gdzie sprawdzić metody wpłaty i wypłaty?', 'Sprawdź obie listy w warunkach płatności operatora. Metoda dostępna przy wpłacie nie musi być dostępna przy wypłacie.'],
+      'Czy mogę grać w euro (EUR)?': ['Czy płatność w euro potwierdza belgijską licencję?', 'Nie. O uprawnieniach operatora decyduje wpis domeny w odpowiednim rejestrze belgijskiej Komisji ds. Gier Hazardowych.'],
+      'Jaki jest najlepszy bonus kasynowy w Belgii?': ['Czy kasyno online z belgijską licencją może oferować bonus powitalny?', 'Nie. Art. 60 belgijskiej ustawy o grach hazardowych zakazuje zachęt do rozpoczęcia lub kontynuowania gry, w tym darmowego udziału i kredytów do gry.'],
+      'Czy zakłady piłkarskie są popularne w Belgii?': ['Jakiej licencji wymaga bukmacher online?', 'Bukmacher musi mieć licencję F1+ na zakłady online. Licencje A+ i B+ dotyczą innych kategorii gier.'],
+      'Jak wybrać bezpieczne kasyno online w Belgii?': ['Jak zweryfikować licencję kasyna online w Belgii?', 'Znajdź dokładną domenę w rejestrze właściwej kategorii, porównaj nazwę spółki i sprawdź termin ważności licencji.'],
+    },
+  },
   '/de/online-casinos/germany/': {
     title: 'Online-Casinos in Deutschland: GGL-Lizenz prüfen | SpinCresta',
     description: 'So prüfen Sie Domain und Glücksspielart in der GGL-Whitelist und erkennen, ob eine Erlaubnis virtuelle Automatenspiele, Online-Poker oder Sportwetten umfasst.',

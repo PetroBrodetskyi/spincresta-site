@@ -3913,30 +3913,67 @@ const initAffiliateClickTracking = () => {
   if (document.documentElement.dataset.affiliateTrackingBound === 'true') return;
 
   document.documentElement.dataset.affiliateTrackingBound = 'true';
-  document.addEventListener('click', event => {
+  const trackClick = event => {
+    if (event.type === 'auxclick' && event.button !== 1) return;
     const target = event.target instanceof Element ? event.target : null;
-    const link = target?.closest('a[rel~="sponsored"]');
-    if (!link || typeof window.gtag !== 'function') return;
+    const link = target?.closest('a[href]');
+    if (!link || link.getAttribute('aria-disabled') === 'true' || typeof window.gtag !== 'function') return;
 
-    let destination;
+    const isAffiliate = link.relList.contains('sponsored');
+    const isHomeGame = link.matches('.home-game-card');
+    if (!isAffiliate && !isHomeGame) return;
+
+    let url;
     try {
-      const url = new URL(link.href, window.location.href);
-      destination = `${url.origin}${url.pathname}`;
+      url = new URL(link.href, window.location.href);
     } catch {
-      destination = link.getAttribute('href') || '';
+      return;
+    }
+    if (!['http:', 'https:'].includes(url.protocol)) return;
+
+    const brandSlugFromPath = path =>
+      String(path || '').match(/(?:^|\/)brands\/([a-z0-9-]+)(?:\.html)?\/?$/i)?.[1] || '';
+    const gameName = normalizeText(link.querySelector('strong')?.textContent || link.textContent)
+      .trim().slice(0, 100);
+    const baseParams = { page_language: SITE_LOCALE, transport_type: 'beacon' };
+
+    if (!isAffiliate) {
+      const brandSlug = brandSlugFromPath(url.pathname);
+      if (url.origin !== window.location.origin || !brandSlug) return;
+      window.gtag('event', 'game_review_click', {
+        ...baseParams,
+        click_placement: link.closest('.country-new-games') ? 'country_game_card' : 'home_game_card',
+        brand_slug: brandSlug,
+        game_name: gameName,
+      });
+      return;
     }
 
+    const isReviewGame = link.matches('.brand-new-game-card');
+    const listing = link.closest('.casino-card, .casino-list-row');
+    const clickPlacement = isReviewGame ? 'review_game_card'
+      : link.matches('.brand-sticky-title, .brand-sticky-title__cta') ? 'review_sticky'
+      : listing ? 'listing_play'
+      : link.matches('.cta-brands') ? 'review_play' : 'other_sponsored';
+
     window.gtag('event', 'affiliate_click', {
-      link_url: destination,
+      ...baseParams,
+      click_placement: clickPlacement,
+      link_url: `${url.origin}${url.pathname}`,
       link_text: normalizeText(link.textContent).trim().slice(0, 100),
-      page_language: SITE_LOCALE,
       brand_slug:
         document.body.dataset.brand ||
         document.querySelector('meta[name="brand-slug"]')?.content ||
+        brandSlugFromPath(listing?.dataset.page) ||
+        brandSlugFromPath(listing?.querySelector('a[href*="/brands/"]')?.pathname) ||
         '',
-      transport_type: 'beacon',
+      ...(isReviewGame ? { game_name: gameName } : {}),
     });
-  });
+  };
+
+  // Some card buttons stop bubbling to avoid triggering navigation twice.
+  document.addEventListener('click', trackClick, { capture: true });
+  document.addEventListener('auxclick', trackClick, { capture: true });
 };
 
 const relocateResponsibleGamblingRules = () => {
