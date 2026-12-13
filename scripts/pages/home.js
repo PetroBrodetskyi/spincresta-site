@@ -165,6 +165,80 @@ export const initHomeGamesMotion = localeText => {
   });
 };
 
+// Switching again during the fade replaces the pending update without restarting it.
+export function createMarketTransition(groups, reducedMotion) {
+  let pending;
+  return async update => {
+    if (pending) {
+      pending = update;
+      return;
+    }
+    if (reducedMotion.matches || !groups.every(group => group.animate)) {
+      update();
+      return;
+    }
+
+    pending = update;
+    const fades = groups.map(group => {
+      group.inert = true;
+      return group.animate({ opacity: 0 }, { duration: 150, easing: 'ease-in', fill: 'forwards' });
+    });
+    await Promise.allSettled(fades.map(fade => fade.finished));
+    const render = pending;
+    pending = null;
+    fades.forEach(fade => fade.cancel());
+    groups.forEach(group => { group.inert = false; });
+    render();
+    if (!reducedMotion.matches) {
+      for (const group of groups) {
+        group.animate([
+          { opacity: 0, transform: 'translateY(8px)' },
+          { opacity: 1, transform: 'translateY(0)' },
+        ], { duration: 300, easing: 'ease-out' });
+      }
+    }
+  };
+}
+
+function createMarketJump(grid, title, reducedMotion, localeText) {
+  const mobile = window.matchMedia('(max-width: 768px)');
+  const label = localeText('View results', 'Ergebnisse anzeigen', 'Ver resultados', 'Mostra risultati',
+    'Pokaż wyniki', 'Показати результати', 'Ver resultados', 'Voir les résultats', 'नतीजे देखें', 'Näytä tulokset');
+  const jump = document.createElement('button');
+  jump.type = 'button';
+  jump.className = 'home-market-jump';
+  jump.setAttribute('aria-controls', grid.id);
+  let timer;
+  const dismiss = () => {
+    clearTimeout(timer);
+    window.removeEventListener('scroll', checkPosition);
+    jump.removeEventListener('blur', dismiss);
+    jump.remove();
+  };
+  const belowFold = () => mobile.matches && grid.getBoundingClientRect().top >= window.innerHeight;
+  const checkPosition = () => {
+    if (!belowFold() && !jump.matches(':focus-visible')) dismiss();
+  };
+  jump.addEventListener('click', () => {
+    dismiss();
+    title.focus({ preventScroll: true });
+    title.scrollIntoView({ block: 'start', behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+  });
+  const show = () => {
+    dismiss();
+    if (!belowFold()) return;
+    jump.replaceChildren(...Array.from(title.children, child => child.cloneNode(true)));
+    jump.setAttribute('aria-label', label + ': ' + title.textContent);
+    document.body.append(jump);
+    jump.addEventListener('blur', dismiss);
+    window.addEventListener('scroll', checkPosition, { passive: true });
+    timer = setTimeout(() => {
+      if (!jump.matches(':focus-visible')) dismiss();
+    }, 2000);
+  };
+  return { show, dismiss };
+}
+
 export const initHomePage = context => {
   const {
     BRANDS,
@@ -340,6 +414,7 @@ export const initHomePage = context => {
     controls.className = 'home-brand-carousel-controls';
     controls.hidden = true;
     title.id = 'home-brand-carousel-title';
+    title.tabIndex = -1;
     title.textContent = defaultTitle;
     title.setAttribute('aria-live', 'polite');
     grid.id = 'home-brand-carousel';
@@ -382,17 +457,10 @@ export const initHomePage = context => {
     grid.after(catalogFooter);
     syncHomeBrandTrack = bindHomeBrandTrack(grid, controls, previous, next);
 
-    directory.addEventListener('click', event => {
-      const link = event.target.closest('.countries-cloud a.country-link');
-      if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      const slug = link.pathname.split('/').filter(Boolean).at(-1);
-      const code = countries.get(slug);
-      if (!code) return;
-
-      event.preventDefault();
-      selectedLink?.removeAttribute('aria-current');
-      selectedLink = link;
-      selectedLink.setAttribute('aria-current', 'true');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const transition = createMarketTransition([section, document.querySelector('.home-new-reviews-grid')].filter(Boolean), reducedMotion);
+    const jump = createMarketJump(grid, title, reducedMotion, localeText);
+    const renderMarket = (link, slug, code) => {
       section.dataset.selectedCountry = slug;
       const countryName = document.createElement('span');
       countryName.textContent = link.textContent.trim();
@@ -417,6 +485,26 @@ export const initHomePage = context => {
       if (all) all.hidden = true;
       renderHomeRecommendationCards(brands);
       renderHomeNewReviews(code);
+      jump.show();
+    };
+
+    directory.addEventListener('click', event => {
+      const link = event.target.closest('.countries-cloud a.country-link');
+      if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const slug = link.pathname.split('/').filter(Boolean).at(-1);
+      const code = countries.get(slug);
+      if (!code) return;
+
+      event.preventDefault();
+      if (link === selectedLink) {
+        if (section.dataset.selectedCountry === slug) jump.show();
+        return;
+      }
+      selectedLink?.removeAttribute('aria-current');
+      jump.dismiss();
+      selectedLink = link;
+      selectedLink.setAttribute('aria-current', 'true');
+      transition(() => renderMarket(link, slug, code));
     });
   };
 

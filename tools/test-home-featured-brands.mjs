@@ -3,7 +3,36 @@ import { existsSync } from 'node:fs';
 import { test } from 'node:test';
 import { BRANDS } from '../scripts/brands.js';
 import { getBrandDetailSlug, getDefaultHomeRecommendations, getFeaturedHomeBrands, prioritizeHomeRecommendations } from '../scripts/featured-brands.js';
-import { forwardHomeBrandVerticalWheel, homeBrandScrollStep, homeCountryCatalogLabel } from '../scripts/pages/home.js';
+import { createMarketTransition, forwardHomeBrandVerticalWheel, homeBrandScrollStep, homeCountryCatalogLabel } from '../scripts/pages/home.js';
+
+test('rapid market changes swap both groups once, using the last selection', async () => {
+  const animations = [];
+  const groups = [{}, {}].map(() => ({
+    animate(frames, options) {
+      animations.push(options.duration);
+      return { finished: Promise.resolve(), cancel() {} };
+    },
+  }));
+  const transition = createMarketTransition(groups, { matches: false });
+  const rendered = [];
+  const done = transition(() => rendered.push('CA'));
+  transition(() => rendered.push('UA'));
+  assert.ok(groups.every(group => group.inert));
+  assert.deepEqual(rendered, []);
+  await done;
+  assert.ok(groups.every(group => !group.inert));
+  assert.deepEqual(rendered, ['UA']);
+  assert.deepEqual(animations, [150, 150, 300, 300]);
+});
+
+test('reduced motion or missing animation support updates the market immediately', () => {
+  for (const [group, matches] of [[{ animate: assert.fail }, true], [{}, false]]) {
+    let updated = false;
+    createMarketTransition([group], { matches })(() => { updated = true; });
+    assert.ok(updated);
+    assert.ok(!group.inert);
+  }
+});
 
 test('country catalog links include the localized country name in all ten languages', () => {
   const examples = [
