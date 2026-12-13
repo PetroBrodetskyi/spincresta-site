@@ -47,6 +47,7 @@ export function applySearchPriority(html, route) {
   const originalHeading = new Map(Object.entries({ ...cards, ...faq }).flatMap(([old, update]) => [
     [plain(old), update], [update[0], update],
   ]));
+  for (const [alias, old] of Object.entries(entry.faqAliases || {})) originalHeading.set(plain(alias), faq[old]);
   const covered = new Set();
   html = html.replace(headingsAndParagraphs, (original, open, current, separator, close) => {
     const update = originalHeading.get(plain(current));
@@ -67,6 +68,12 @@ export function applySearchPriority(html, route) {
       if (['WebPage','ProfilePage'].includes(node['@type'])) {
         updated ||= node.name !== title || node.description !== description;
         Object.assign(node, { name: title, description });
+      } else if (node['@type'] === 'BreadcrumbList' && h1) {
+        const page = node.itemListElement.at(-1);
+        if (page?.item === 'https://spincresta.com' + route && page.name !== h1) {
+          page.name = h1;
+          updated = true;
+        }
       } else if (node['@type'] === 'Article' && node.description) {
         updated ||= node.description !== description;
         node.description = description;

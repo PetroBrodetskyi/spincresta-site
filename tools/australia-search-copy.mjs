@@ -20,6 +20,6 @@ export const australiaCopy = {
 
 export function australiaGuide(locale) {
   const [title, description, game, gameBody, provider, providerBody, q1, a1, q2, a2] = australiaCopy[locale];
-  const link = (text, href) => text.replace(/\[([^\]]+)\]/, (_, name) => '<a href="' + href + '">' + name + '</a>');
+  const link = (text, href) => text.replace(/\[([^\]]+)\]/, (_, name) => '<a href="' + href + '" target="_blank" rel="noopener noreferrer">' + name + '</a>');
   return {title, description, guide: [[game, link(gameBody, law)], [provider, link(providerBody, register)]], faq: [[q1, a1], [q2, a2]]};
 }

@@ -29,10 +29,24 @@ for (const [locale, homeMarket] of Object.entries(locales)) {
       const path = root + (country ? 'online-casinos/' + country.slug + '/' : '');
       const html = read(path.slice(1) + 'index.html');
       if (country) {
+        // The latest-review strip is capped; the HTML directory must cover every
+        // published review for this market even when a crawler cannot run JS.
+        const directory = html.match(/<!-- crawlable-reviews:start -->([\s\S]*?)<!-- crawlable-reviews:end -->/)?.[1] || '';
+        const reviews = [...directory.matchAll(/<a href="([^"]+)"/g)].map(m => m[1]);
+        const expected = new Set(BRANDS.filter(b => b.hasDetailPage && b.countries?.includes(market))
+          .map(b => root + 'brands/' + getBrandDetailSlug(b) + '/').filter(url => paths.has(url)));
+        assert.deepEqual(new Set(reviews), expected, path);
+        assert.equal(reviews.length, expected.size, path + ': duplicate review');
+        assert.equal(Number(directory.match(/<span>\((\d+)\)<\/span>/)?.[1] ?? 0), expected.size, path);
         assert.equal([...html.matchAll(/id="gambling-guide"/g)].length, 1, path);
         const catalogStart = html.match(/<section class="content country-catalog-results">([\s\S]*?)id="brand-cards"/);
         assert.ok(catalogStart, path);
         assert.doesNotMatch(catalogStart[1], /<p\b/i, path + ': place explanatory copy in the country guide');
+      } else {
+        const method = html.match(/id="editorial-method-title"[\s\S]*?<\/section>/)?.[0];
+        for (const route of ['blog/how-to-choose-an-online-casino/', 'online-casinos/']) {
+          assert.ok(paths.has(root + route) && method?.includes('href="' + root + route + '"'), path + route);
+        }
       }
       assert.equal([...html.matchAll(/id="new-reviews-title"/g)].length, 1, path);
       const grid = html.match(/<div class="home-new-reviews-grid"[^>]*>([\s\S]*?)<\/div>/);

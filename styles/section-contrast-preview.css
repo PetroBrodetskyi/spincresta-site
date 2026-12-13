@@ -462,6 +462,12 @@ html:root body :is(.home-new-games, .home-editorial-method, .editorial-card-band
   color: var(--editorial-contrast-ink);
 }
 
+html:root body .home-editorial-method .home-showcase-heading > p a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 html:root body :is(.home-new-games, .home-editorial-method, .editorial-card-band) .home-showcase-heading > p {
   color: var(--editorial-contrast-muted);
 }

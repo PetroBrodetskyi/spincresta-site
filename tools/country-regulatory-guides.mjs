@@ -72,7 +72,7 @@ export function syncRegulatoryGuide(html, lang, country) {
   if (!Object.hasOwn(sources, country.slug)) return html;
   const [guide, rules, verify] = copy[lang][0];
   const [title, description, check] = copy[lang][{russia:1, romania:2, slovakia:3}[country.slug]];
-  const body = check.replace(/\[([^\]]+)\]/, (_, label) => '<a href="'+sources[country.slug]+'">'+label+'</a>');
+  const body = check.replace(/\[([^\]]+)\]/, (_, label) => '<a href="'+sources[country.slug]+'" target="_blank" rel="noopener noreferrer">'+label+'</a>');
   const section = /<section class="content(?: bg-image-[\w-]+-footer"|" data-local-guide)\s*>[\s\S]*?<\/section>/g;
   let count = 0;
   html = html.replace(section, old => {

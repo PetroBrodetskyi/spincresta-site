@@ -340,7 +340,7 @@ function countryHub(main, title, locale) {
 function withBlockingResource(html, locale) {
   const panel = /(<section\b[^>]*\bid="protection-tools"[^>]*>)([\s\S]*?)(<\/section>)/;
   if (!panel.test(html) || !blockingDescription[locale]) throw new Error('Missing blocking resource placement: ' + locale);
-  const block = '<div class="editorial-blocking-resource"><a href="' + blockingResource + '"><img src="/images/betblocker.svg" width="130" height="25" alt="BetBlocker" loading="lazy" /></a><p>' + blockingDescription[locale] + '</p></div>';
+  const block = '<div class="editorial-blocking-resource"><a href="' + blockingResource + '" target="_blank" rel="noopener noreferrer"><img src="/images/betblocker.svg" width="130" height="25" alt="BetBlocker" loading="lazy" /></a><p>' + blockingDescription[locale] + '</p></div>';
   return html.replace(panel, (_, start, body, end) => start + body.replace(/\s*<div class="editorial-blocking-resource">[\s\S]*?<\/div>/g, '').trimEnd() + '\n            ' + block + '\n          ' + end);
 }
 

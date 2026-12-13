@@ -1,4 +1,4 @@
-import { initModeratorPage } from './pages/moderator.js?v=20261122-select-controls';
+import { initModeratorPage } from './pages/moderator.js?v=20261213-external-links';
 
 const startModerator = () => {
   initModeratorPage().catch(() => {

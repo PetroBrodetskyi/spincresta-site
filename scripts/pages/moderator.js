@@ -351,7 +351,7 @@ const userCard = (user, brands, onSaveRole) => {
     const telegramLink = createElement('a', '', `@${user.telegramUsername}`);
     telegramLink.href = `https://t.me/${user.telegramUsername}`;
     telegramLink.target = '_blank';
-    telegramLink.rel = 'noopener';
+    telegramLink.rel = 'noopener noreferrer';
     telegram.append(telegramLink);
   } else telegram.textContent = '—';
   fact('Registered', 'calendar', formatDate(user.registeredAt));

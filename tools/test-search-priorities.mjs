@@ -23,7 +23,11 @@ for (const [route, copy] of Object.entries(searchPriority)) test(`${route} has c
   const json = JSON.parse(html.match(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/)[1]);
   const page = json['@graph'].find(node => ['WebPage','ProfilePage'].includes(node['@type']));
   assert.deepEqual([page.name, page.description], [copy.title, copy.description]);
-  if (copy.h1) assert.ok(html.includes(`<h1>${safe(copy.h1)}</h1>`));
+  if (copy.h1) {
+    assert.ok(html.includes(`<h1>${safe(copy.h1)}</h1>`));
+    const leaf = json['@graph'].find(node => node['@type'] === 'BreadcrumbList').itemListElement.at(-1);
+    assert.deepEqual([leaf.item, leaf.name], [canonical, copy.h1]);
+  }
   if (copy.cards) {
     const guide = html.match(/data-carousel="gambling-guide"[^>]*>([\s\S]*?)<\/section>/)?.[1];
     assert.ok(guide, route);

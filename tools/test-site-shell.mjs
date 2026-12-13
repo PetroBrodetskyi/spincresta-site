@@ -6,6 +6,31 @@ import { isBrandSportsSection } from '../scripts/pages/brand-layout.js';
 
 const read = path => fs.readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 
+test('external web links open in a separate tab across all public locales', () => {
+  for (const file of publicThemePages()) {
+    const html = fs.readFileSync(file, 'utf8');
+    for (const [tag] of html.matchAll(/<(?:a|area)\b[^>]*>/gi)) {
+      const attr = name => {
+        const match = tag.match(new RegExp(`\\s${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`, 'i'));
+        return match?.[1] ?? match?.[2] ?? match?.[3] ?? '';
+      };
+      const href = attr('href').trim();
+      if (!/^(?:https?:)?\/\//i.test(href)) continue;
+      const url = new URL(href, 'https://spincresta.com');
+      if (['spincresta.com', 'www.spincresta.com'].includes(url.hostname)) continue;
+      const rel = attr('rel').toLowerCase().split(/\s+/);
+      assert.equal(attr('target'), '_blank', file + ': ' + tag);
+      assert.ok(rel.includes('noopener') && rel.includes('noreferrer') && !rel.includes('opener'), file + ': ' + tag);
+    }
+  }
+});
+
+test('dynamic footer, contact and card links use isolated tabs', () => {
+  assert.match(read('scripts/footer-layout.js'), /resource\.target = '_blank';\s*resource\.rel = 'noopener noreferrer'/);
+  assert.match(read('scripts/pages/moderator.js'), /telegramLink\.target = '_blank';\s*telegramLink\.rel = 'noopener noreferrer'/);
+  assert.ok(read('scripts/main.js').includes("window.open(safeUrl, '_blank', 'noopener,noreferrer')"));
+});
+
 test('all styled public pages use the single palette without a legacy initializer', () => {
   const files = publicThemePages();
   assert.ok(files.length > 2600);

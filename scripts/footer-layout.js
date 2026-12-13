@@ -96,6 +96,8 @@ export function layoutFooter(locale, doc = document) {
       notice.classList.add('footer-legal-notice');
       const resource = doc.createElement('a');
       resource.href = blockingResource;
+      resource.target = '_blank';
+      resource.rel = 'noopener noreferrer';
       resource.className = 'footer-blocking-resource';
       resource.setAttribute('aria-label', blockingDescription[locale] || blockingDescription.en);
       const logo = doc.createElement('img');

@@ -20,6 +20,19 @@ export const HOME_LABELS = {
 
 const escapeHtml = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const methodIcons = ['safety', 'bonus', 'payments', 'games'];
+// Both resources should be reachable in the original HTML, including on mobile.
+const methodLinks = {
+  en: ['Use our ', 'casino checklist', ' to compare terms and our ', 'country guides', ' to check local rules.'],
+  de: ['Vergleiche die Konditionen mit unserer ', 'Casino-Checkliste', '. Die Regeln vor Ort findest du in unseren ', 'Länderübersichten', '.'],
+  es: ['Compara las condiciones con nuestra ', 'lista de comprobación', ' y consulta las normas locales en las ', 'guías por país', '.'],
+  it: ['Confronta le condizioni con la nostra ', 'lista di controllo', ' e verifica le norme locali nelle ', 'guide per paese', '.'],
+  pl: ['Porównaj warunki, korzystając z ', 'listy kontrolnej', '. Lokalne przepisy znajdziesz w ', 'przewodnikach po krajach', '.'],
+  uk: ['Перегляньте, ', 'як перевірити умови казино', ', а місцеві правила знайдіть у ', 'довідниках за країнами', '.'],
+  pt: ['Compare as condições com a nossa ', 'lista de verificação', ' e consulte as regras locais nos ', 'guias por país', '.'],
+  fr: ['Comparez les conditions avec notre ', 'liste de vérification', ' et consultez les règles locales dans nos ', 'guides par pays', '.'],
+  hi: ['शर्तों की तुलना के लिए ', 'कैसीनो की जाँच सूची', ' देखें। स्थानीय नियमों के लिए ', 'अपने देश की गाइड', ' पढ़ें।'],
+  fi: ['Vertaa ehtoja ', 'kasinon tarkistuslistan', ' avulla ja tutustu paikallisiin sääntöihin ', 'maakohtaisissa oppaissa', '.'],
+};
 const topCasinoLabels = {
   en: 'Show top casinos', de: 'Top-Casinos anzeigen', es: 'Ver los mejores casinos',
   it: 'Mostra i migliori casinò', pl: 'Pokaż najlepsze kasyna', uk: 'Показати топ казино',
@@ -66,6 +79,12 @@ export function polishHomepageLabels(html, locale) {
         siteIconMarkup(methodIcons[Number(number) - 1], 'home-method-icon', 40))
       .replace(/(?<=href=")\/icons\/ui\/review-method\.svg(?:\?[^"#]*)?(?=#)/g, SITE_ICON_SPRITE),
     'editorial method section');
+  const [before, checklist, between, guides, after] = methodLinks[locale].map(escapeHtml);
+  const root = locale === 'en' ? '/' : `/${locale}/`;
+  result = replaceOne(result,
+    /(<h2 id="editorial-method-title">[^<]*<\/h2><\/div>\s*<p>)[\s\S]*?(<\/p>)/,
+    (_, open, close) => open + before + `<a href="${root}blog/how-to-choose-an-online-casino/">${checklist}</a>`
+      + between + `<a href="${root}online-casinos/">${guides}</a>` + after + close, 'editorial resources');
   if (locale === 'en') {
     result = result.replace('lobby is organised', 'lobby is organized')
       .replace('licence information', 'license information');

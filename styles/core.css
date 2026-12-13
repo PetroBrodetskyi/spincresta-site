@@ -2264,6 +2264,16 @@ html:root .account-auth-dialog {
   pointer-events: none;
 }
 
+/* If the module fails with scripting enabled, keep the static directories
+   accessible. Normal startup still removes this overlay on DOMContentLoaded. */
+body:is(.home-page:not([data-page]), [data-country]) #globalLoader {
+  animation: expose-static-directory 0s 4s forwards;
+}
+
+@keyframes expose-static-directory {
+  to { visibility: hidden; pointer-events: none; }
+}
+
 /* The guide is already in the HTML. With scripting off there is no
    dismissal handler, so the loading overlay must never cover it. */
 @media (scripting: none) {
