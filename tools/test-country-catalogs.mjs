@@ -17,6 +17,7 @@ for (const locale of Object.keys(HOME_LABELS)) {
       assert.equal(canonical, `https://spincresta.com${pathname}`);
       assert.match(html, /class="home-country-hero country-catalog-heading container"/);
       assert.match(html, /class="content country-catalog-results"/);
+      assert.match(html, /data-carousel="gambling-guide"/, pathname);
       assert.match(html, /id="brand-cards"/);
       assert.doesNotMatch(html, /class="country-catalog-intro"/);
       assert.match(html, /id="expert-review"/);

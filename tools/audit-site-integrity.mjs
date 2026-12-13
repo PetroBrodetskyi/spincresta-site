@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { BRAND_SNAPSHOT_CONFIGS } from '../scripts/brand-snapshot-configs.js';
+import { resolveBrandSnapshotKey } from '../scripts/pages/brand.js';
 import { BRANDS } from '../scripts/brands.js';
 
 const ROOT = process.cwd();
@@ -38,8 +39,9 @@ walk(ROOT);
 const errors = [];
 
 // These images are inserted by main.js and cannot be found in static HTML.
-// Check every configured payment method so a missing logo fails the audit.
-for (const method of new Set(BRANDS.flatMap(brand => brand.payments || []))) {
+// Match displayedBrandPayments: include advertised methods, not blank draft slots.
+const methods = BRANDS.flatMap(brand => [...(brand.payments || []), ...(brand.advertisedPayments || [])]);
+for (const method of new Set(methods.filter(Boolean))) {
   if (!fs.existsSync(path.join(ROOT, 'icons', 'payments', `${method}.svg`))) {
     errors.push(`brands.js: missing payment logo /icons/payments/${method}.svg`);
   }
@@ -56,7 +58,9 @@ for (const file of htmlFiles.sort()) {
     const brandKey = html
       .match(/<body\b[^>]*\bdata-brand=["']([^"']+)["']/i)?.[1]
       ?.toLowerCase();
-    if (!brandKey || !BRAND_SNAPSHOT_CONFIGS[brandKey]) {
+    // Some reviews use the display name (e.g. Punt.com) instead of the URL slug.
+    const brand = BRANDS.find(item => item.name.toLowerCase() === brandKey);
+    if (!brandKey || !resolveBrandSnapshotKey(BRAND_SNAPSHOT_CONFIGS, brand, brandKey)) {
       errors.push(`${relative}: brand snapshot meta has no matching runtime config`);
     }
   }

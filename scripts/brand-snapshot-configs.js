@@ -132,6 +132,32 @@ const publicCatalogueNotes = {
 const mapSnapshotConfig = (keys, config) =>
   Object.fromEntries(keys.map(key => [key.toLowerCase(), config]));
 
+// Compare the same categories across the four casino-only reviews. A gray
+// entry means the review could not confirm it, not that play is prohibited.
+const casinoSnapshotLabels = {
+  de: { 'Not surfaced:': 'Nicht bestätigt:' },
+  es: { 'Not surfaced:': 'Sin confirmar:' },
+  it: { 'Not surfaced:': 'Da confermare:' },
+  pl: { 'Not surfaced:': 'Niepotwierdzone:' },
+  uk: { 'Not surfaced:': 'Не підтверджено:', 'Jackpot games': 'Ігри з джекпотом', 'Craps and dice': 'Крепс та інші ігри в кості' },
+  pt: { 'Not surfaced:': 'Por confirmar:' },
+  fr: { 'Not surfaced:': 'Non confirmé :' },
+  hi: { 'Not surfaced:': 'पुष्टि नहीं हुई:', Plinko: 'प्लिंको' },
+  fi: { 'Not surfaced:': 'Ei vahvistettu:' },
+};
+
+const casinoSnapshot = available => ({
+  gamesOnly: true,
+  showTabNotes: false,
+  labels: casinoSnapshotLabels,
+  tabs: [createCategoryTab('Games', [...GAME_CATEGORIES, 'Plinko'], available)],
+});
+
+const sharedRtgGames = [
+  'Slots', 'Roulette', 'Blackjack', 'Video poker', 'Bingo', 'Baccarat',
+  'Jackpot games', 'Poker', 'Craps and dice', 'Keno', 'Plinko',
+];
+
 const mixedCasinoSportsConfig = createGamesLiveBettingConfig(
   ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games'],
   ['Live baccarat', 'Live blackjack', 'Other live games', 'Live roulette'],
@@ -682,6 +708,10 @@ const hadesbetSnapshotOverrides = {
 };
 
 export const BRAND_SNAPSHOT_CONFIGS = {
+  buzzluck: casinoSnapshot(sharedRtgGames),
+  highnooncasino: casinoSnapshot([...sharedRtgGames, 'Scratch cards']),
+  manhattanslots: casinoSnapshot(sharedRtgGames),
+  ripper: casinoSnapshot(['Slots', 'Roulette', 'Scratch cards', 'Crash games']),
   rolletto: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Poker'],

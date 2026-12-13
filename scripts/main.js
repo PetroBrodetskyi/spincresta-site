@@ -53,7 +53,7 @@ const loadPageModules = async () => {
   if (isHomePage || isCountryPage) {
     const [gamesModule, homeModule, mediaModule] = await Promise.all([
       import('./brand-new-games.js?v=20261212-rolletto'),
-      import('./pages/home.js?v=20261213-market-transition'),
+      import('./pages/home.js?v=20261213-static-toolbar'),
       isCountryPage ? import('./pages/country-media.js?v=20261122-compact-reviews') : null,
     ]);
     BRAND_NEW_GAMES = gamesModule.BRAND_NEW_GAMES || {};
@@ -63,7 +63,7 @@ const loadPageModules = async () => {
 
   if (isBrandPage) {
     const [snapshotsModule, gamesModule, pageModule, feedbackModule, relatedModule] = await Promise.all([
-      import('./brand-snapshot-configs.js?v=20261212-rolletto'),
+      import('./brand-snapshot-configs.js?v=20261213-casino-snapshots'),
       import('./brand-new-games.js?v=20261212-rolletto'),
       import('./pages/brand.js?v=20261210-social-sweeps-snapshot'),
       import('./pages/brand-feedback.js?v=20261121-feedback-availability'),
@@ -2615,11 +2615,6 @@ const setBrandBackground = (element, color) => {
   element.style.setProperty('--brand-bg-color', normalizedColor);
 };
 
-const getBrandBackgroundStyle = brand => {
-  const color = normalizeBrandColor(brand?.bgColor);
-  return color ? ` style="--brand-bg-color: ${color};"` : '';
-};
-
 const createBadge = ({ isTopRated, isExclusive, isNew }) => {
   if (isTopRated) return `<span class="casino-status-badge top-rated-badge">${uiCopy.topRated}</span>`;
   if (isExclusive) return `<span class="casino-status-badge exclusive-badge">${uiCopy.exclusive}</span>`;
@@ -3020,7 +3015,6 @@ const renderBrandList = (brands, containerSelector, emptyText) => {
 
     container.appendChild(fragment);
     requestPaymentIconSync();
-    requestAnimationFrame(syncCountryStickyReviewsLayout);
     visibleCount += nextItems.length;
     syncLoadMoreState();
   };
@@ -3150,506 +3144,7 @@ const initCountryBrandFilters = (pageCountry, brands, onChange) => {
   });
 };
 
-const syncCountryStickyReviewsLayout = () => {
-  const rail = document.querySelector('body[data-country] .country-hero-rail');
-  const cards = document.querySelector('body[data-country] .country-hero-cards');
-  const reviews = document.querySelector('body[data-country] .country-new-reviews');
-  const side = document.querySelector('body[data-country] .country-hero-side');
-  if (!rail || !cards || !reviews || !side) return;
-
-  const isDesktop = window.matchMedia('(min-width: 1121px)').matches;
-  if (!isDesktop) {
-    rail.style.minHeight = '';
-    side.style.minHeight = '';
-    return;
-  }
-
-  rail.style.minHeight = `${Math.max(cards.offsetHeight, rail.offsetHeight)}px`;
-  side.style.minHeight = `${reviews.offsetHeight}px`;
-};
-
-const resetCountryStickyReviews = reviews => {
-  reviews.classList.remove('is-fixed', 'is-bottom');
-  reviews.style.position = '';
-  reviews.style.top = '';
-  reviews.style.left = '';
-  reviews.style.width = '';
-};
-
-const updateCountryStickyReviews = () => {
-  const reviews = document.querySelector('body[data-country] .country-new-reviews');
-  const side = document.querySelector('body[data-country] .country-hero-side');
-  const rail = document.querySelector('body[data-country] .country-hero-rail');
-  const cards = document.querySelector('body[data-country] .country-hero-cards');
-  const header = document.querySelector('.header');
-  if (!reviews || !side || !rail || !cards) return;
-
-  const isDesktop = window.matchMedia('(min-width: 1121px)').matches;
-  if (!isDesktop) {
-    resetCountryStickyReviews(reviews);
-    rail.style.minHeight = '';
-    side.style.minHeight = '';
-    return;
-  }
-
-  syncCountryStickyReviewsLayout();
-
-  const scrollY = window.scrollY || document.documentElement.scrollTop || 0;
-  const topOffset = (header?.offsetHeight || 74) + 18;
-  const sideRect = side.getBoundingClientRect();
-  const cardsRect = cards.getBoundingClientRect();
-  const reviewsHeight = reviews.offsetHeight;
-  const sideTop = sideRect.top + scrollY;
-  const cardsBottom = cardsRect.bottom + scrollY;
-  const startAt = sideTop - topOffset;
-  const endAt = cardsBottom - reviewsHeight - topOffset - 24;
-
-  if (scrollY < startAt || endAt <= startAt) {
-    resetCountryStickyReviews(reviews);
-    return;
-  }
-
-  if (scrollY >= endAt) {
-    const absoluteTop = Math.max(0, cardsBottom - reviewsHeight - sideTop - 24);
-    reviews.classList.remove('is-fixed');
-    reviews.classList.add('is-bottom');
-    reviews.style.position = 'absolute';
-    reviews.style.top = `${absoluteTop}px`;
-    reviews.style.left = '0';
-    reviews.style.width = `${sideRect.width}px`;
-    side.style.minHeight = `${absoluteTop + reviewsHeight}px`;
-    return;
-  }
-
-  reviews.classList.remove('is-bottom');
-  reviews.classList.add('is-fixed');
-  reviews.style.position = 'fixed';
-  reviews.style.top = `${topOffset}px`;
-  reviews.style.left = `${sideRect.left}px`;
-  reviews.style.width = `${sideRect.width}px`;
-};
-
-const initCountryStickyReviews = () => {
-  if (!document.body.dataset.country) return;
-
-  let ticking = false;
-  const scheduleUpdate = () => {
-    if (ticking) return;
-    ticking = true;
-    requestAnimationFrame(() => {
-      ticking = false;
-      updateCountryStickyReviews();
-    });
-  };
-
-  updateCountryStickyReviews();
-  window.addEventListener('load', scheduleUpdate);
-  window.addEventListener('resize', scheduleUpdate);
-  window.addEventListener('scroll', scheduleUpdate, { passive: true });
-};
-
-const initVerticalLinkCarousel = ({
-  carouselSelector,
-  trackSelector,
-  desktopMinWidth = 1121,
-}) => {
-  const carousel = document.querySelector(carouselSelector);
-  const track = carousel?.querySelector(trackSelector);
-  if (!carousel || !track) return;
-
-  const desktopVisibleCount = Number(carousel.dataset.visibleCount) || 4;
-  const mobileVisibleCount = Number(carousel.dataset.mobileVisibleCount) || 2;
-  const isCountryReviewsCarousel = carousel.classList.contains('country-new-reviews-carousel');
-  const compactDesktopVisibleCount =
-    Number(carousel.dataset.compactVisibleCount) || (isCountryReviewsCarousel ? 3 : desktopVisibleCount);
-  const rotateMs = Number(carousel.dataset.rotateMs) || 3800;
-  const originalMarkup = track.innerHTML;
-  const originalCount = track.querySelectorAll('.home-link-card').length;
-
-  const desktopMedia =
-    typeof window.matchMedia === 'function'
-      ? window.matchMedia(`(min-width: ${desktopMinWidth}px)`)
-      : { matches: window.innerWidth >= desktopMinWidth };
-  const reducedMotionMedia =
-    typeof window.matchMedia === 'function'
-      ? window.matchMedia('(prefers-reduced-motion: reduce)')
-      : { matches: false };
-  const compactHeightMedia =
-    typeof window.matchMedia === 'function'
-      ? window.matchMedia('(max-height: 980px)')
-      : { matches: window.innerHeight <= 980 };
-
-  let items = [];
-  let index = 0;
-  let intervalId = null;
-  let resetTimerId = null;
-  let controls = null;
-
-  const getVisibleCount = () => {
-    if (!desktopMedia.matches) return mobileVisibleCount;
-
-    if (isCountryReviewsCarousel && compactHeightMedia.matches) {
-      return Math.min(desktopVisibleCount, compactDesktopVisibleCount);
-    }
-
-    return desktopVisibleCount;
-  };
-
-  const refreshItems = () => {
-    items = Array.from(track.querySelectorAll('.home-link-card'));
-  };
-
-  const createClone = item => {
-    const clone = item.cloneNode(true);
-    clone.setAttribute('aria-hidden', 'true');
-    clone.tabIndex = -1;
-
-    clone.querySelectorAll('a, button, input, select, textarea, [tabindex]').forEach(element => {
-      element.tabIndex = -1;
-    });
-
-    return clone;
-  };
-
-  const getCycleIndex = () => {
-    if (!originalCount) return 0;
-    const offset = track.dataset.carouselBuilt === 'true' ? getVisibleCount() : 0;
-    return ((index - offset) % originalCount + originalCount) % originalCount;
-  };
-
-  const syncItemState = () => {
-    if (!items.length) return;
-
-    const visibleCount = getVisibleCount();
-    const activeCycleIndex = getCycleIndex();
-
-    items.forEach((item, itemIndex) => {
-      const relativeIndex = itemIndex - index;
-
-      item.classList.toggle('is-current', relativeIndex === 0);
-      item.classList.toggle('is-next', relativeIndex > 0 && relativeIndex < visibleCount);
-      item.classList.toggle('is-tail', relativeIndex === visibleCount - 1);
-      item.style.setProperty('--carousel-row', String(relativeIndex));
-    });
-
-    const progressValue = `${((activeCycleIndex + 1) / originalCount) * 100}%`;
-    carousel.style.setProperty('--carousel-progress', progressValue);
-    controls?.style.setProperty('--carousel-progress', progressValue);
-    carousel.dataset.activeIndex = String(activeCycleIndex + 1);
-  };
-
-  const ensureControls = () => {
-    if (controls) return controls;
-
-    const existingControls = carousel.nextElementSibling?.classList.contains('link-carousel-controls')
-      ? carousel.nextElementSibling
-      : null;
-    if (existingControls) {
-      controls = existingControls;
-      return controls;
-    }
-
-    controls = document.createElement('div');
-    controls.className = 'link-carousel-controls';
-    controls.innerHTML = `
-      <div class="link-carousel-progress" aria-hidden="true"><span></span></div>
-      <div class="link-carousel-buttons">
-        <button class="link-carousel-button" type="button" data-carousel-direction="-1" aria-label="Previous review">
-          <span aria-hidden="true"></span>
-        </button>
-        <button class="link-carousel-button" type="button" data-carousel-direction="1" aria-label="Next review">
-          <span aria-hidden="true"></span>
-        </button>
-      </div>
-    `;
-    controls.hidden = true;
-
-    carousel.insertAdjacentElement('afterend', controls);
-
-    controls.querySelectorAll('[data-carousel-direction]').forEach(button => {
-      button.addEventListener('click', () => {
-        const direction = Number(button.dataset.carouselDirection) || 1;
-        move(direction, true);
-        restartTimer();
-      });
-    });
-
-    return controls;
-  };
-
-  const buildTrack = () => {
-    const activeVisibleCount = getVisibleCount();
-    const currentCycleIndex = getCycleIndex();
-
-    if (
-      track.dataset.carouselBuilt === 'true' &&
-      Number(track.dataset.activeVisibleCount) === activeVisibleCount
-    ) {
-      return;
-    }
-
-    track.innerHTML = originalMarkup;
-    refreshItems();
-
-    const beforeClones = items.slice(-activeVisibleCount).map(createClone);
-    const afterClones = items.slice(0, activeVisibleCount).map(createClone);
-
-    beforeClones.forEach(clone => track.insertBefore(clone, track.firstChild));
-    afterClones.forEach(clone => track.appendChild(clone));
-
-    track.dataset.carouselBuilt = 'true';
-    track.dataset.activeVisibleCount = String(activeVisibleCount);
-    refreshItems();
-    index = activeVisibleCount + currentCycleIndex;
-  };
-
-  const restoreOriginalTrack = () => {
-    if (track.dataset.carouselBuilt !== 'true') {
-      refreshItems();
-      carousel.style.height = '';
-      track.style.transform = '';
-      track.style.transition = '';
-      carousel.classList.remove('is-carousel-active');
-      if (controls) controls.hidden = true;
-      syncItemState();
-      return;
-    }
-
-    track.innerHTML = originalMarkup;
-    track.dataset.carouselBuilt = 'false';
-    delete track.dataset.activeVisibleCount;
-    carousel.style.height = '';
-    track.style.transform = '';
-    track.style.transition = '';
-    index = 0;
-    refreshItems();
-    carousel.classList.remove('is-carousel-active');
-    if (controls) controls.hidden = true;
-    syncItemState();
-  };
-
-  const setViewportHeight = () => {
-    if (!items.length) return;
-
-    const visibleCount = getVisibleCount();
-    const firstItem = items[index] || items[0];
-    const lastVisibleItem = items[Math.min(index + visibleCount - 1, items.length - 1)];
-    const height =
-      lastVisibleItem.offsetTop + lastVisibleItem.offsetHeight - firstItem.offsetTop;
-
-    carousel.style.height = `${height}px`;
-  };
-
-  const setPosition = (nextIndex, animated) => {
-    if (!items.length || !items[nextIndex]) return;
-
-    const baseTop = items[0].offsetTop;
-    const targetTop = items[nextIndex].offsetTop;
-
-    track.style.transition = animated ? 'transform 0.68s cubic-bezier(0.22, 1, 0.36, 1)' : 'none';
-    track.style.transform = `translateY(-${targetTop - baseTop}px)`;
-    syncItemState();
-    setViewportHeight();
-  };
-
-  const clearTimers = () => {
-    if (intervalId) {
-      window.clearInterval(intervalId);
-      intervalId = null;
-    }
-
-    if (resetTimerId) {
-      window.clearTimeout(resetTimerId);
-      resetTimerId = null;
-    }
-  };
-
-  const scheduleEdgeReset = () => {
-    const visibleCount = getVisibleCount();
-
-    if (index >= originalCount + visibleCount) {
-      resetTimerId = window.setTimeout(() => {
-        index = visibleCount;
-        setPosition(index, false);
-        resetTimerId = null;
-      }, 720);
-      return;
-    }
-
-    if (index < visibleCount) {
-      resetTimerId = window.setTimeout(() => {
-        index = visibleCount + originalCount - 1;
-        setPosition(index, false);
-        resetTimerId = null;
-      }, 720);
-    }
-  };
-
-  const move = (direction = 1, animated = true) => {
-    if (reducedMotionMedia.matches || track.dataset.carouselBuilt !== 'true') return;
-
-    if (resetTimerId) {
-      window.clearTimeout(resetTimerId);
-      resetTimerId = null;
-    }
-
-    index += direction;
-    setPosition(index, animated);
-    scheduleEdgeReset();
-  };
-
-  const rotate = () => move(1, true);
-
-  const restartTimer = () => {
-    if (intervalId) {
-      window.clearInterval(intervalId);
-      intervalId = null;
-    }
-
-    if (!reducedMotionMedia.matches && originalCount > getVisibleCount()) {
-      intervalId = window.setInterval(rotate, rotateMs);
-    }
-  };
-
-  const start = () => {
-    clearTimers();
-
-    const visibleCount = getVisibleCount();
-
-    if (reducedMotionMedia.matches || originalCount <= visibleCount) {
-      restoreOriginalTrack();
-      return;
-    }
-
-    ensureControls();
-    buildTrack();
-    carousel.classList.add('is-carousel-active');
-    if (controls) controls.hidden = false;
-
-    if (index < visibleCount || index >= originalCount + visibleCount) {
-      index = visibleCount;
-    }
-
-    setViewportHeight();
-    setPosition(index, false);
-    intervalId = window.setInterval(rotate, rotateMs);
-  };
-
-  const stop = () => {
-    clearTimers();
-  };
-
-  const handleModeChange = () => {
-    index = 0;
-    restoreOriginalTrack();
-    start();
-  };
-
-  carousel.addEventListener('mouseenter', stop);
-  carousel.addEventListener('mouseleave', start);
-  carousel.addEventListener('focusin', stop);
-  carousel.addEventListener('focusout', start);
-
-  window.addEventListener('resize', () => {
-    if (track.dataset.carouselBuilt !== 'true') return;
-
-    window.requestAnimationFrame(() => {
-      if (Number(track.dataset.activeVisibleCount) !== getVisibleCount()) {
-        handleModeChange();
-        return;
-      }
-
-      refreshItems();
-      setViewportHeight();
-      setPosition(index, false);
-    });
-  });
-
-  if (typeof desktopMedia.addEventListener === 'function') {
-    desktopMedia.addEventListener('change', handleModeChange);
-    reducedMotionMedia.addEventListener('change', handleModeChange);
-    compactHeightMedia.addEventListener('change', handleModeChange);
-  } else if (typeof desktopMedia.addListener === 'function') {
-    desktopMedia.addListener(handleModeChange);
-    reducedMotionMedia.addListener(handleModeChange);
-    compactHeightMedia.addListener(handleModeChange);
-  }
-
-  refreshItems();
-  start();
-};
-
-const initHomeNewBrandsCarousel = () => {
-  initVerticalLinkCarousel({
-    carouselSelector: '.home-new-brands-carousel',
-    trackSelector: '.home-new-brands-track',
-    desktopMinWidth: 1121,
-  });
-};
-
-const initCountryNewReviewsCarousel = () => {
-  initVerticalLinkCarousel({
-    carouselSelector: '.country-new-reviews-carousel',
-    trackSelector: '.country-new-reviews-track',
-    desktopMinWidth: 1121,
-  });
-};
-
-const ensureLegacyCountryGuideCarousel = () => {
-  if (!document.body.matches('[data-country]') || document.querySelector('[data-carousel="gambling-guide"]')) {
-    return;
-  }
-
-  const legacyArticle = Array.from(document.querySelectorAll('.content-article')).find(article => {
-    const directHeadings = Array.from(article.children).filter(child => child.tagName === 'H2');
-    return directHeadings.length >= 3 && !article.querySelector('.timeline, .faq-grid');
-  });
-
-  if (!legacyArticle) return;
-
-  const cards = [];
-  let currentCard = null;
-
-  Array.from(legacyArticle.children).forEach(child => {
-    if (child.tagName === 'H2') {
-      currentCard = document.createElement('div');
-
-      const heading = document.createElement('h3');
-      heading.innerHTML = child.innerHTML;
-      currentCard.appendChild(heading);
-      cards.push(currentCard);
-      return;
-    }
-
-    if (currentCard && child.tagName === 'P') currentCard.appendChild(child);
-  });
-
-  if (cards.length < 3) return;
-
-  const countryCode = String(document.body.dataset.country || '').toLowerCase();
-  const country = COUNTRIES.find(item => item.code === countryCode);
-  const countryName = country ? localizedCountryName(country) : '';
-
-  const title = document.createElement('h2');
-  title.className = 'title';
-  title.textContent = localeText(
-    `${countryName} Gambling Guide`,
-    `Glücksspielführer für ${countryName}`,
-    `Guía de juego para ${countryName}`
-  );
-
-  const carousel = document.createElement('div');
-  carousel.className = 'timeline country-guide-carousel';
-  carousel.dataset.carousel = 'gambling-guide';
-  carousel.tabIndex = 0;
-  carousel.append(...cards);
-
-  legacyArticle.replaceChildren(title, carousel);
-};
-
 const initCountryGuideCarousels = () => {
-  ensureLegacyCountryGuideCarousel();
-
   document.querySelectorAll('[data-carousel="gambling-guide"]').forEach((carousel, index) => {
     const cards = Array.from(carousel.children).filter(card => card.tagName === 'DIV');
     if (!cards.length) return;
@@ -3888,14 +3383,6 @@ const applyBrandLogoBackgrounds = () => {
     setBrandBackground(row.querySelector('.home-new-review-logo, .casino-list-logo'), brand?.bgColor);
   });
 
-  document.querySelectorAll('.home-link-card').forEach(card => {
-    const detailLink = card.matches('a[href]') ? card : card.querySelector('a[href]');
-    const name = card.querySelector('.home-link-brand strong')?.textContent || '';
-    const brand = findBrandByLinkOrName(detailLink, name);
-    setBrandBackground(card, brand?.bgColor);
-    setBrandBackground(card.querySelector('.home-link-logo'), brand?.bgColor);
-  });
-
   const brandLogoContainer = document.querySelector('body[data-brand] .brand-logo-container.hero-logo');
   if (brandLogoContainer) {
     const brandName =
@@ -4023,8 +3510,6 @@ export const initCasinoPage = async () => {
   layoutFooter(SITE_LOCALE);
   if (pageType !== 'moderator') initLanguageSwitcher();
   if (!isBrandPage) initPageAccount();
-  const siteCountryCountEl = document.getElementById('siteCountryCount');
-  const siteBrandCountEl = document.getElementById('siteBrandCount');
 
   relocateResponsibleGamblingRules();
 
@@ -4072,17 +3557,6 @@ export const initCasinoPage = async () => {
   window.addEventListener('resize', requestPaymentIconSync, { passive: true });
   document.fonts?.ready.then(requestPaymentIconSync);
 
-  if (siteCountryCountEl) {
-    siteCountryCountEl.textContent = COUNTRIES.length.toString();
-  }
-
-  if (siteBrandCountEl) {
-    const uniqueBrandCount = new Set(
-      BRANDS.map(brand => normalizeText(brand.name).trim()).filter(Boolean)
-    ).size;
-    siteBrandCountEl.textContent = uniqueBrandCount.toString();
-  }
-
   initHomePageModule?.({
     BRANDS,
     COUNTRIES,
@@ -4099,7 +3573,6 @@ export const initCasinoPage = async () => {
     setBrandBackground,
     noCountryCasinos: uiCopy.noCountryCasinos,
   });
-  initHomeNewBrandsCarousel();
   applyBrandLogoBackgrounds();
   applyNotRecommendedCasinoRows();
   initBrandLayoutModule?.({
@@ -4650,37 +4123,13 @@ export const initCasinoPage = async () => {
 document.addEventListener('DOMContentLoaded', () => {
   // The static page is readable now, even if an optional widget fails to initialize.
   const loader = document.getElementById('globalLoader');
-  if (loader) {
-    loader.classList.add('hidden');
-    setTimeout(() => loader.remove(), 300);
-  }
-  initCasinoPage()
+  loader?.classList.add('hidden');
+  const ready = initCasinoPage()
     .catch(error => console.error('Could not fully initialize the page.', error))
     .finally(() => document.documentElement.classList.remove('brand-layout-pending'));
+  // Fade immediately. Keep the invisible marker until the grids or their fallback are ready.
+  if (loader) {
+    const faded = new Promise(resolve => setTimeout(resolve, 300));
+    Promise.all([ready, faded]).then(() => loader.remove());
+  }
 });
-
-(function renderHeroCountries() {
-  const container = document.getElementById('heroCountries');
-  if (!container) return;
-
-  const TOP_COUNTRY_CODES = ['us', 'uk', 'ca', 'au', 'de', 'in', 'ar'];
-  const topCountries = TOP_COUNTRY_CODES.map(code =>
-    COUNTRIES.find(c => c.code.toLowerCase() === code)
-  ).filter(Boolean);
-
-  container.innerHTML = topCountries
-    .map(
-      country => `
-      <a href="${countryPagePath(country.slug)}" class="hero-flag-link" aria-label="${country.name} casinos">
-        <img
-          class="hero-flag"
-          src="${iconPath(country.slug)}"
-          alt="${country.name} flag"
-          loading="lazy"
-          decoding="async"
-        />
-      </a>
-    `
-    )
-    .join('');
-})();

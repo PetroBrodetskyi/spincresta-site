@@ -64,7 +64,7 @@
       content="Confronta casinò online, bonus, pagamenti, prelievi e guide per paese. Verifica disponibilità e condizioni aggiornate prima di registrarti."
     />
     <meta property="og:image" content="https://spincresta.com/favicon.png" />
-    <link rel="stylesheet" href="/styles.css?v=20261213-card-entry-stable-nav" />
+    <link rel="stylesheet" href="/styles.css?v=20261213-static-toolbar-stable-nav" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -277,12 +277,15 @@
       </section>
       <div class="content-area container">
         <section class="home-showcase-section home-recommendations" id="recommended-brands" aria-label="Casinò consigliati">
-          <div class="casino-grid home-featured-casino-grid home-recommendation-grid">
+          <div class="home-market-bar home-brand-toolbar">
+            <h2 id="home-brand-carousel-title" tabindex="-1" aria-live="polite">Casinò consigliati</h2>
+            <div class="home-brand-toolbar-actions">
+              <a class="home-brand-view-all" href="/it/top-casinos/">Mostra i migliori casinò</a>
+            </div>
           </div>
-
-          <div class="home-section-cta">
-            <div><strong>Cerchi tutte le classifiche?</strong><span>Trova tutte le classifiche dei casinò per Paese in un'unica pagina.</span></div>
-            <a href="/it/top-casinos/">Mostra i migliori casinò</a>
+          <div class="casino-grid home-featured-casino-grid home-recommendation-grid" id="home-brand-carousel" role="group" aria-labelledby="home-brand-carousel-title"></div>
+          <div class="home-market-catalog-footer home-market-catalog-footer--mobile-default">
+            <a class="home-brand-view-all home-market-catalog-link" href="/it/top-casinos/">Mostra i migliori casinò</a>
           </div>
         </section>
 
@@ -406,6 +409,6 @@
 </div>
     </footer>
 
-    <script type="module" src="/scripts/main.js?v=20261213-card-entry"></script>
+    <script type="module" src="/scripts/main.js?v=20261213-static-toolbar"></script>
   </body>
 </html>

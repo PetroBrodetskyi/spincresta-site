@@ -1,7 +1,7 @@
 ﻿@import url('/fonts/inter-tight/index.css');
 @import url('/fonts/inter-tight/wght-italic.css');
-@import url('/styles/core.css?v=20261212-mobile-gutters-compact');
-@import url('/styles/pages.css?v=20261213-catalog-entry');
+@import url('/styles/core.css?v=20261213-static-toolbar');
+@import url('/styles/pages.css?v=20261213-static-toolbar');
 @import url('/styles/brand-review.css?v=20261129-neutral-outlines');
 @import url('/styles/section-contrast-preview.css?v=20261125-country-guides');
 @import url('/styles/account.css?v=20261122-select-controls');
@@ -51,7 +51,7 @@ select:not([multiple], [size]:not([size='1'])):dir(rtl) {
   :is(h5, h6) { --heading-size: var(--type-ui); }
 
   .casino-card h3 { --heading-size: var(--type-body); }
-  :is(.home-game-card, .home-new-game-card, .country-new-game-card, .top-slot-card, .blog-country-card) h3 {
+  .home-game-card h3 {
     --heading-size: var(--type-ui);
   }
 
@@ -125,21 +125,6 @@ select:not([multiple], [size]:not([size='1'])):dir(rtl) {
   text-transform: none;
 }
 
-body.home-page .page-intro .home-insight-card {
-  padding: 10px;
-  box-shadow: none;
-}
-
-body.home-page .page-intro .home-stat-tile {
-  min-height: 0;
-  padding: clamp(12px, 2vw, 20px);
-  box-shadow: none;
-}
-
-body.home-page .page-intro .home-stat-number {
-  font-size: var(--type-title);
-}
-
 .page-intro-author {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
@@ -147,23 +132,10 @@ body.home-page .page-intro .home-stat-number {
 
 .page-intro-author .page-intro-copy { grid-area: 1 / 1; }
 
-body.author-page .page-intro-author .author-photo {
-  position: relative;
-  inset: auto;
-  width: clamp(76px, 12vw, 144px);
-  transform: none;
-  box-shadow: none;
-}
-
 body.author-page .page-intro-author .author-actions {
   position: static;
   flex-wrap: wrap;
   overflow: visible;
-}
-
-body.blog-page[data-page='blog'] .blog-shell,
-body.blog-page.blog-article-page .blog-shell {
-  padding-top: 0;
 }
 
 .page-intro-blog,
@@ -218,17 +190,17 @@ body.blog-page.blog-article-page .blog-shell {
 html:root body :is(
   button, [role='button'], [role='tab'], input:is([type='button'], [type='submit'], [type='reset']),
   .cta, .cta-brands, .cta-primary, .cta-secondary, .view-all, .filter-btn, .availability-tab,
-  .countries-cloud .country-link, .brand-countries .flag-container, .home-country-jump,
-  .home-primary-action, .home-secondary-action, .home-section-cta > a,
+  .countries-cloud .country-link, .brand-countries .flag-container,
+  .home-primary-action, .home-secondary-action,
   .home-brand-view-all, .home-brand-arrow, .brand-favorite-button,
   .brand-feedback-rating-options label,
-  .home-market-actions > :is(a, button), .home-country-return,
-  .top-casinos-hero-actions > a, .top-casino-jump-toggle, .blog-hero-links > a, .author-actions > a,
+  .home-country-return,
+  .top-casinos-hero-actions > a, .blog-hero-links > a, .author-actions > a,
   .account-auth-control, .account-auth-primary, .account-auth-secondary,
   .language-switcher-current, .site-search-trigger,
-  .brand-editorial-toggle, .link-carousel-button,
+  .brand-editorial-toggle,
   .brand-promo-teaser, .brand-feedback-signin, .brand-feedback-submit, .brand-sticky-title__cta,
-  .top-casino-jump-link, .brand-country-toggle, .footer-newsletter-submit,
+  .brand-country-toggle, .footer-newsletter-submit,
   .account-representative-panel a, .moderation-toolbar button, .moderation-view-tabs button,
   .moderation-user-toolbar button, .moderation-access button, .moderation-action,
   [data-account-contact-submit]
@@ -244,7 +216,7 @@ html:root body :is(
 html:root body[data-page='top-casinos'] .content[data-country] .view-all-wrapper > a.view-all,
 html:root body :is(
   .cta:not(.cta-secondary, .cta-blocked), .cta-primary:not(.cta-blocked), .cta-brands:not(.cta-blocked),
-  .home-primary-action, .site-search-submit, .home-section-cta > a, .brand-sticky-title__cta:not(.cta-blocked),
+  .home-primary-action, .site-search-submit, .brand-sticky-title__cta:not(.cta-blocked),
   .account-auth-primary, .account-dashboard-signin, .footer-newsletter-submit, [data-account-contact-submit],
   .brand-feedback-submit, .brand-feedback-reply-form button, .brand-promo-teaser,
   .moderation-action-approve, .filter-btn:is(.active, .is-active),
@@ -263,10 +235,10 @@ html:root body :is(
 @media (hover: hover) {
   html:root body :where(
     button, summary, input, label, [role='button'], [role='tab'], .cta, .cta-brands, .cta-secondary, .view-all,
-    .home-brand-view-all, .home-primary-action, .home-secondary-action, .home-section-cta > a,
-    .home-market-actions > a, .home-country-return, .countries-cloud a, .brand-countries a,
-    .home-country-jump, .top-casinos-hero-actions > a, .blog-hero-links > a, .author-actions > a,
-    .top-casino-jump-link, .account-representative-panel a
+    .home-brand-view-all, .home-primary-action, .home-secondary-action,
+    .home-country-return, .countries-cloud a, .brand-countries a,
+    .top-casinos-hero-actions > a, .blog-hero-links > a, .author-actions > a,
+    .account-representative-panel a
   ):hover:not(:disabled, [aria-disabled='true'], .cta-blocked) {
     --action-bg: var(--button-hover-bg, var(--control-secondary-hover-bg));
     --action-border: var(--button-hover-border, var(--control-secondary-hover-border));
@@ -279,16 +251,16 @@ html:root body :is(button, .cta-blocked):is(:disabled, [aria-disabled='true']):n
 
 html:root body :is(button, [role='button'], .countries-cloud a, .brand-countries .flag-container,
   .cta, .cta-brands, .cta-primary, .cta-secondary, .view-all, .home-primary-action, .home-secondary-action,
-  .home-section-cta > a, .home-brand-view-all, .home-market-actions > a, .home-country-return,
+  .home-brand-view-all, .home-country-return,
   .top-casinos-hero-actions > a, .blog-hero-links > a, .author-actions > a,
-  .top-casino-jump-link, .account-representative-panel a,
+  .account-representative-panel a,
   .brand-feedback-signin, .brand-promo-teaser, .brand-sticky-title__cta):not(:where(.account-menu > button[role='tab'])):focus-visible {
   outline: 2px solid var(--control-focus);
   outline-offset: 2px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html body :is(button, .cta, .cta-brands, .cta-secondary, .view-all, .countries-cloud a, .top-casino-jump-link, .page-intro a, .home-brand-view-all) {
+  html body :is(button, .cta, .cta-brands, .cta-secondary, .view-all, .countries-cloud a, .page-intro a, .home-brand-view-all) {
     transition: none;
   }
 }

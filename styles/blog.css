@@ -107,17 +107,10 @@ html:root .editorial-reading-heading .blog-article-meta > span {
   text-decoration-color: currentColor;
 }
 
-.blog-shell {
-  width: min(100%, var(--site-max-width));
-  margin: 0 auto;
-  padding: var(--section-padding-y-tight) var(--section-padding-x) var(--section-padding-y);
-}
-
 .blog-hero,
 .blog-article-header,
 .blog-article-body,
-.blog-article-aside,
-.blog-editorial-note {
+.blog-article-aside {
   border: 1px solid var(--surface-border);
   background: var(--surface-section);
   box-shadow: var(--shadow-soft);
@@ -128,8 +121,6 @@ html:root .editorial-reading-heading .blog-article-meta > span {
   border-radius: var(--radius-lg);
 }
 
-.blog-kicker,
-.blog-card-kicker,
 .blog-meta-label {
   color: var(--section-accent);
   font-size: var(--type-caption);
@@ -189,30 +180,6 @@ html:root .editorial-reading-heading .blog-article-meta > span {
   background: var(--surface-card-hover);
 }
 
-.blog-section-heading {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 20px;
-  margin: var(--section-gap) 0 var(--section-gap-tight);
-}
-
-.blog-section-heading h2 {
-  font-size: var(--type-title);
-  line-height: 1.1;
-}
-
-.blog-section-heading p {
-  max-width: 520px;
-  color: var(--text-muted);
-}
-
-.blog-card-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--grid-gap);
-}
-
 .blog-card {
   display: flex;
   min-height: 250px;
@@ -251,72 +218,6 @@ html:root .editorial-reading-heading .blog-article-meta > span {
 .blog-card p {
   margin-top: 14px;
   color: var(--text-muted);
-}
-
-.blog-card-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  color: var(--section-accent);
-  font-size: var(--type-ui);
-  font-weight: 800;
-  text-transform: uppercase;
-}
-
-.blog-editorial-note {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(230px, 0.7fr);
-  gap: var(--grid-gap);
-  margin-top: var(--section-gap);
-  padding: clamp(22px, 3vw, 36px);
-  border-radius: var(--radius-lg);
-}
-
-.blog-editorial-note h2 {
-  font-size: var(--type-title);
-}
-
-.blog-editorial-note p,
-.blog-editorial-note li {
-  color: var(--text-muted);
-}
-
-.blog-editorial-note p {
-  margin-top: 12px;
-}
-
-.blog-editorial-note ul {
-  display: grid;
-  gap: 8px;
-  align-content: start;
-}
-
-.blog-editorial-note li {
-  padding-left: 18px;
-  position: relative;
-}
-
-.blog-editorial-note li::before {
-  content: '';
-  position: absolute;
-  top: 0.72em;
-  left: 0;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--section-accent);
-}
-
-.blog-article-shell {
-  width: 100%;
-  margin: 0 auto;
-}
-
-body.blog-article-page .blog-shell {
-  width: 100%;
-  max-width: none;
-  padding: 18px 0 var(--section-padding-y);
 }
 
 .blog-article-header {
@@ -387,15 +288,6 @@ html:root .blog-article-meta > span {
   border-color: rgba(15, 23, 42, 0.16);
   background: #ffffff;
   color: #334155;
-}
-
-.blog-article-layout {
-  display: grid;
-  width: min(calc(100% - (var(--page-gutter) * 2)), 1280px);
-  grid-template-columns: minmax(0, 1fr) minmax(250px, 300px);
-  gap: var(--grid-gap);
-  margin: var(--section-gap) auto 0;
-  align-items: start;
 }
 
 .blog-article-body {
@@ -500,27 +392,12 @@ html:root .blog-article-meta > span {
     padding-top: 70px;
   }
 
-  .blog-card-grid,
-  .blog-editorial-note,
-  .blog-article-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .blog-section-heading {
-    display: block;
-  }
-
-  .blog-section-heading p {
-    margin-top: 10px;
-  }
-
   .blog-article-aside {
     position: static;
     order: -1;
   }
 
-  .blog-article-header,
-  .blog-article-layout {
+  .blog-article-header {
     width: calc(100% - (var(--page-gutter-mobile) * 2));
   }
 
@@ -554,15 +431,11 @@ html:root .blog-article-meta > span {
 }
 
 @media (max-width: 520px) {
-  .blog-shell {
-    padding-top: var(--section-padding-y-compact);
-  }
 
   .blog-hero,
   .blog-article-header,
   .blog-article-body,
-  .blog-article-aside,
-  .blog-editorial-note {
+  .blog-article-aside {
     border-radius: var(--radius-md);
   }
 

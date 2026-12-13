@@ -1378,12 +1378,6 @@ body[data-brand='Leon'] .timeline p {
   align-items: center;
 }
 
-.promo-copy-eyebrow {
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
 .promo-copy-title {
   display: inline-flex;
   align-items: center;
@@ -1504,7 +1498,6 @@ body[data-brand='Leon'] .timeline p {
 }
 
 /* chips for generated brand pages */
-.country-chip,
 .payment-chip {
   display: inline-flex;
   align-items: center;
@@ -1751,7 +1744,6 @@ html:root .promo-copy-meta span {
   border-color: var(--ui-border-subtle);
 }
 
-html:root .country-chip,
 html:root .payment-chip {
   background: var(--ui-surface-chip);
   border-color: var(--ui-border-subtle);
@@ -1908,15 +1900,6 @@ body.casinos-page .hero p {
   transform-origin: center;
 }
 
-.casino-card-heading {
-  grid-area: name;
-  display: flex;
-  align-items: center;
-  align-self: end;
-  gap: 10px;
-  min-width: 0;
-}
-
 /* Brand name */
 .casino-card h3 {
   font-size: var(--type-section);
@@ -1939,15 +1922,6 @@ body.casinos-page .hero p {
 }
 
 /* Footer holds actions only */
-.casino-card .casino-footer {
-  grid-area: actions;
-  display: flex;
-  flex-direction: row;
-  align-items: flex-end;
-  justify-content: flex-end;
-  gap: 8px;
-  margin-top: 0;
-}
 
 .casino-card .payment-icons {
   grid-area: payments;
@@ -2082,9 +2056,7 @@ body.home-page .content[data-country] .cards-main {
   gap: 22px;
 }
 
-body.home-page .home-stats,
-body.home-page .content[data-country],
-body.home-page .home-insight {
+body.home-page .content[data-country] {
   scroll-margin-top: calc(var(--header-height, 64px) + 28px);
 }
 
@@ -2162,12 +2134,6 @@ body.home-page .home-featured-casino-grid .card-img .casino-image {
   transform: scale(1);
 }
 
-body.home-page .home-featured-casino-grid .casino-card-heading {
-  align-self: stretch;
-  flex-wrap: wrap;
-  min-height: 42px;
-}
-
 body.home-page .home-featured-casino-grid .casino-card h3 {
   font-size: var(--type-subheading);
 }
@@ -2181,11 +2147,6 @@ body.home-page .home-featured-casino-grid .casino-bonus {
 body.home-page .home-featured-casino-grid .payment-icons {
   min-height: 20px;
   margin-top: 0;
-}
-
-body.home-page .home-featured-casino-grid .casino-footer {
-  width: 100%;
-  margin-top: auto;
 }
 
 body.home-page .home-featured-casino-grid .casino-actions {
@@ -2254,711 +2215,6 @@ body[data-page='top-casinos'] .content[data-country] .view-all-wrapper {
   body[data-page='top-casinos'] .content[data-country] .top-country-title {
     font-size: var(--type-title);
     padding-bottom: 18px;
-  }
-}
-
-/* =============================================================
-   What You Can Explore on SpinCresta - quieter stat band
-   ============================================================= */
-
-.home-stats-card {
-  background: var(--surface-section);
-  border: 1px solid var(--surface-border-strong);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-soft);
-  padding: var(--panel-padding);
-  gap: var(--section-gap-tight);
-}
-
-.home-stats-card .home-insight-head {
-  position: relative;
-  padding-bottom: 18px;
-  margin-bottom: 0;
-  border-bottom: 1px solid var(--border-soft);
-  align-items: flex-start;
-  text-align: left;
-}
-
-.home-stats-card .home-insight-head h2 {
-  font-size: var(--type-title);
-  line-height: 1.04;
-  letter-spacing: 0;
-  margin: 0;
-  font-weight: 600;
-}
-
-.home-stats-card .home-insight-head p {
-  font-size: var(--type-body);
-  line-height: 1.55;
-  color: var(--text-muted);
-  max-width: 64ch;
-  margin-top: 10px;
-}
-
-.home-stats-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0;
-}
-
-.home-stat-tile {
-  background: var(--surface-card);
-  border: none;
-  border-left: 1px solid var(--surface-border);
-  border-radius: 0;
-  box-shadow: none;
-  min-height: 0;
-  padding: 8px var(--card-padding);
-  gap: 8px;
-  position: relative;
-  transition: background 0.25s ease;
-}
-
-.home-stats-grid > .home-stat-tile:first-child {
-  border-left: none;
-  padding-left: var(--card-padding);
-}
-
-.home-stat-link {
-  text-decoration: none;
-}
-
-.home-stat-link:hover {
-  background: rgba(255, 255, 255, 0.025);
-  transform: none;
-  border-color: var(--border-soft);
-  box-shadow: none;
-}
-
-.home-stat-number {
-  font-size: var(--type-title);
-  line-height: 0.92;
-  font-weight: 600;
-  letter-spacing: 0;
-  color: var(--text-main);
-  background: none;
-  -webkit-text-fill-color: currentColor;
-  filter: none;
-  text-shadow: none;
-  font-variant-numeric: tabular-nums;
-}
-
-.home-stat-tile strong {
-  font-size: var(--type-caption);
-  font-weight: 700;
-  letter-spacing: 0;
-  text-transform: uppercase;
-  color: var(--section-accent);
-  margin-top: 4px;
-}
-
-.home-stat-tile span:last-child {
-  font-size: var(--type-ui);
-  line-height: 1.55;
-  color: var(--text-muted);
-}
-
-/* Hover arrow on link tiles */
-.home-stat-link::after {
-  content: '\2192';
-  position: absolute;
-  top: 14px;
-  right: 18px;
-  font-size: var(--type-subheading);
-  color: var(--text-muted);
-  opacity: 0;
-  transform: translateX(-6px);
-  transition:
-    opacity 0.25s ease,
-    transform 0.25s ease,
-    color 0.25s ease;
-}
-
-.home-stat-link:hover::after {
-  opacity: 1;
-  transform: none;
-  color: var(--gold, #ffdf00);
-}
-
-html:root .home-stat-link:hover {
-  background: rgba(15, 23, 42, 0.04);
-}
-
-@media (max-width: 768px) {
-  .home-stats-card {
-    padding: var(--section-padding-y-tight) var(--section-padding-x);
-    gap: var(--section-gap-tight);
-  }
-
-  .home-stats-grid {
-    grid-template-columns: 1fr;
-    gap: var(--section-gap-tight);
-  }
-
-  .home-stat-tile {
-    border-left: none;
-    border-top: 1px solid var(--border-soft);
-    padding: var(--card-padding) 0 0;
-  }
-
-  .home-stats-grid > .home-stat-tile:first-child {
-    border-top: none;
-    padding-top: 0;
-  }
-
-  .home-stat-link::after {
-    top: 4px;
-    right: 0;
-  }
-}
-
-/* =============================================================
-   New Reviews - vertical timeline feed
-   ============================================================= */
-
-.home-insight-new-brands .home-insight-card,
-body[data-country] .country-new-reviews .home-insight-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-soft);
-  border-radius: 20px;
-  box-shadow:
-    0 30px 78px rgba(15, 23, 42, 0.16), 0 12px 30px rgba(15, 23, 42, 0.1);
-  padding: var(--panel-padding-tight);
-  gap: var(--section-gap-tight);
-  backdrop-filter: none;
-}
-
-.home-insight-new-brands .home-insight-head {
-  position: relative;
-  padding-bottom: 18px;
-  margin-bottom: 0;
-  border-bottom: 1px solid var(--border-soft);
-  align-items: flex-start;
-  text-align: left;
-  gap: 6px;
-}
-
-.home-insight-new-brands .home-insight-head::before {
-  content: '';
-  display: inline-block;
-  width: 6px;
-  height: 6px;
-  border-radius: 999px;
-  background: rgba(148, 163, 184, 0.72);
-  box-shadow: 0 0 0 3px rgba(148, 163, 184, 0.1);
-  margin-bottom: 8px;
-}
-
-.home-insight-new-brands .home-insight-head h2 {
-  font-size: var(--type-title);
-  font-weight: 600;
-  letter-spacing: 0;
-  line-height: 1.1;
-  margin: 0;
-}
-
-.home-insight-new-brands .home-insight-head p {
-  font-size: var(--type-ui);
-  line-height: 1.55;
-  color: var(--text-muted);
-  margin-top: 6px;
-}
-
-/* Carousel container - no extra chrome */
-.home-new-brands-carousel {
-  overflow: hidden;
-  transition: height 0.68s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.home-new-brands-track {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-}
-
-/* Each new-review entry becomes a timeline row */
-.home-link-card {
-  position: relative;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 12px;
-  background: transparent;
-  border: none;
-  border-top: 1px solid var(--border-soft);
-  border-radius: 0;
-  box-shadow: none;
-  padding: 14px 8px 14px 22px;
-  min-height: 0;
-  transition:
-    background 0.25s ease,
-    border-color 0.25s ease,
-    opacity 0.25s ease;
-}
-
-.home-new-brands-track > .home-link-card:first-child {
-  border-top: none;
-}
-
-/* Timeline dot per row */
-.home-link-card::before {
-  content: '';
-  position: absolute;
-  left: 4px;
-  top: 50%;
-  width: 6px;
-  height: 6px;
-  border-radius: 999px;
-  background: rgba(148, 163, 184, 0.64);
-  transform: translateY(-50%);
-  box-shadow: 0 0 0 3px rgba(148, 163, 184, 0.09);
-  transition:
-    background 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.home-link-card:hover {
-  background: rgba(255, 255, 255, 0.022);
-  transform: none;
-  box-shadow: none;
-  border-color: var(--border-soft);
-}
-
-.home-link-card:hover::before {
-  background: rgba(226, 232, 240, 0.88);
-  box-shadow: 0 0 0 4px rgba(148, 163, 184, 0.12);
-}
-
-.home-link-brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex: 0 0 auto;
-}
-
-.home-link-logo {
-  width: 58px;
-  height: 34px;
-  object-fit: contain;
-  border-radius: 5px;
-  background: rgba(255, 255, 255, 0.04);
-  padding: 5px 7px;
-  border: 1px solid var(--border-soft);
-}
-
-.home-link-card strong {
-  font-size: var(--type-body);
-  font-weight: 600;
-  color: var(--text-main);
-  letter-spacing: 0;
-  line-height: 1.2;
-}
-
-.home-link-card > span:not(.home-link-brand) {
-  font-size: var(--type-caption);
-  line-height: 1.5;
-  color: var(--text-muted);
-  flex: 1 0 100%;
-  margin: 0;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.home-new-brands-carousel.is-carousel-active,
-.country-new-reviews-carousel.is-carousel-active {
-  overflow: hidden;
-  transition: height 0.68s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.home-new-brands-carousel.is-carousel-active .home-link-card,
-.country-new-reviews-carousel.is-carousel-active .home-link-card {
-  opacity: 1;
-  transform: none;
-  transition:
-    background 0.42s ease,
-    border-color 0.42s ease,
-    opacity 0.42s ease;
-}
-
-.home-new-brands-carousel.is-carousel-active .home-link-card.is-next,
-.country-new-reviews-carousel.is-carousel-active .home-link-card.is-next {
-  opacity: 1;
-}
-
-.home-new-brands-carousel.is-carousel-active .home-link-card.is-tail,
-.country-new-reviews-carousel.is-carousel-active .home-link-card.is-tail {
-  opacity: 1;
-}
-
-.home-new-brands-carousel.is-carousel-active .home-link-card.is-current,
-.country-new-reviews-carousel.is-carousel-active .home-link-card.is-current {
-  opacity: 1;
-  background: linear-gradient(90deg, rgba(148, 163, 184, 0.07), transparent 78%);
-  border-top-color: rgba(148, 163, 184, 0.2);
-  transform: none;
-}
-
-.home-new-brands-carousel.is-carousel-active .home-link-card.is-current::before,
-.country-new-reviews-carousel.is-carousel-active .home-link-card.is-current::before {
-  width: 6px;
-  height: 6px;
-  background: var(--text-main);
-  box-shadow:
-    0 0 0 4px rgba(148, 163, 184, 0.12), 0 0 18px rgba(148, 163, 184, 0.16);
-}
-
-.home-new-brands-carousel.is-carousel-active .home-link-card.is-current .home-link-logo,
-.country-new-reviews-carousel.is-carousel-active .home-link-card.is-current .home-link-logo {
-  border-color: rgba(226, 232, 240, 0.18);
-  box-shadow: none;
-}
-
-.home-new-brands-carousel.is-carousel-active .home-link-card.is-current strong,
-.country-new-reviews-carousel.is-carousel-active .home-link-card.is-current strong {
-  color: var(--text-main);
-}
-
-.link-carousel-controls {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid var(--border-soft);
-}
-
-.link-carousel-progress {
-  position: relative;
-  flex: 1 1 auto;
-  height: 3px;
-  border-radius: 999px;
-  overflow: hidden;
-  background: rgba(148, 163, 184, 0.14);
-}
-
-.link-carousel-progress span {
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: var(--carousel-progress, 0%);
-  border-radius: inherit;
-  background: linear-gradient(90deg, rgba(226, 232, 240, 0.9), rgba(148, 163, 184, 0.72));
-  box-shadow: none;
-  transition: width 0.68s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.link-carousel-buttons {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  flex: 0 0 auto;
-}
-
-.link-carousel-button {
-  position: relative;
-  width: 38px;
-  height: 34px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid rgba(148, 163, 184, 0.22);
-  border-radius: 999px;
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.012)), rgba(2, 6, 23, 0.16);
-  color: var(--text-main);
-  box-shadow:
-    none;
-  cursor: pointer;
-  transition:
-    border-color 0.2s ease,
-    background 0.2s ease,
-    color 0.2s ease,
-    transform 0.2s ease;
-}
-
-.link-carousel-button span::before {
-  content: '';
-  display: block;
-  width: 8px;
-  height: 8px;
-  border-top: 2px solid currentColor;
-  border-right: 2px solid currentColor;
-}
-
-.link-carousel-button[data-carousel-direction='-1'] span::before {
-  transform: rotate(-45deg) translateY(1px);
-}
-
-.link-carousel-button[data-carousel-direction='1'] span::before {
-  transform: rotate(135deg) translateY(1px);
-}
-
-.link-carousel-button:hover {
-  border-color: rgba(226, 232, 240, 0.44);
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.085), rgba(255, 255, 255, 0.02)), rgba(13, 15, 18, 0.48);
-  color: var(--text-main);
-  transform: translateY(-1px);
-}
-
-html:root .home-link-card:hover {
-  background: rgba(15, 23, 42, 0.025);
-}
-
-html:root .home-new-brands-carousel.is-carousel-active .home-link-card.is-current,
-html:root .country-new-reviews-carousel.is-carousel-active .home-link-card.is-current {
-  background: linear-gradient(90deg, rgba(15, 23, 42, 0.04), transparent 78%);
-  border-top-color: rgba(15, 23, 42, 0.12);
-}
-
-html:root .home-new-brands-carousel.is-carousel-active .home-link-card.is-current strong,
-html:root .country-new-reviews-carousel.is-carousel-active .home-link-card.is-current strong,
-html:root .link-carousel-button:hover {
-  color: #0f172a;
-}
-
-html:root .home-link-card::before {
-  background: rgba(100, 116, 139, 0.6);
-  box-shadow: 0 0 0 3px rgba(100, 116, 139, 0.08);
-}
-
-html:root .home-new-brands-carousel.is-carousel-active .home-link-card.is-current::before,
-html:root .country-new-reviews-carousel.is-carousel-active .home-link-card.is-current::before {
-  background: #0f172a;
-  box-shadow:
-    0 0 0 4px rgba(100, 116, 139, 0.1), 0 0 18px rgba(100, 116, 139, 0.12);
-}
-
-html:root .link-carousel-progress {
-  background: rgba(15, 23, 42, 0.08);
-}
-
-html:root .link-carousel-progress span {
-  background: linear-gradient(90deg, rgba(15, 23, 42, 0.72), rgba(100, 116, 139, 0.56));
-}
-
-html:root .link-carousel-button {
-  color: #0f172a;
-  border-color: rgba(15, 23, 42, 0.1);
-  background: var(--surface-card);
-  box-shadow:
-    0 8px 16px rgba(15, 23, 42, 0.07);
-}
-
-html:root .link-carousel-button:hover {
-  border-color: rgba(15, 23, 42, 0.16);
-  background: var(--surface-card-hover);
-}
-
-html:root .home-link-logo {
-  background:
-    radial-gradient(circle at top right, rgba(56, 189, 248, 0.14), transparent 40%),
-    linear-gradient(180deg, rgba(10, 15, 30, 0.98), rgba(20, 30, 52, 0.96));
-  border-color: rgba(15, 23, 42, 0.18);
-  box-shadow: none;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .link-carousel-progress span,
-  .home-new-brands-track,
-  .country-new-reviews-track,
-  .home-link-card {
-    transition-duration: 0.01ms;
-  }
-}
-
-@media (max-width: 768px) {
-  .home-insight-new-brands .home-insight-card {
-    padding: var(--panel-padding);
-  }
-
-  .home-link-card {
-    padding: 12px 4px 12px 20px;
-  }
-
-  .home-new-brands-carousel.is-carousel-active .home-link-card.is-current,
-  .country-new-reviews-carousel.is-carousel-active .home-link-card.is-current {
-    padding-left: 20px;
-  }
-
-  .link-carousel-controls {
-    gap: 10px;
-  }
-
-  .link-carousel-button {
-    width: 38px;
-    height: 34px;
-  }
-}
-
-@media (min-width: 1121px) and (max-height: 980px) {
-  body[data-country] .country-new-reviews .home-insight-card {
-    padding: var(--panel-padding-tight);
-    gap: var(--section-gap-tight);
-  }
-
-  body[data-country] .country-new-reviews .home-insight-head {
-    padding-bottom: 14px;
-    gap: 5px;
-  }
-
-  body[data-country] .country-new-reviews .home-insight-head::before {
-    margin-bottom: 5px;
-  }
-
-  body[data-country] .country-new-reviews .home-link-card {
-    padding: 12px 6px 12px 20px;
-  }
-
-  body[data-country] .country-new-reviews .link-carousel-controls {
-    margin-top: 10px;
-    padding-top: 10px;
-  }
-}
-
-/* =============================================================
-   How SpinCresta Helps Players Compare Casinos - editorial 2-col
-   ============================================================= */
-
-.home-global-guide {
-  margin: 18px 0 10px;
-  scroll-margin-top: calc(var(--header-height, 64px) + 28px);
-}
-
-.home-global-guide .home-insight-card {
-  background: var(--surface-section);
-  border: none;
-  border-top: 1px solid var(--border-soft);
-  border-bottom: 1px solid var(--border-soft);
-  border-radius: 0;
-  box-shadow: none;
-  padding: var(--section-padding-y-tight) var(--section-padding-x);
-  gap: var(--section-gap-tight);
-}
-
-.home-global-guide .home-insight-head {
-  border-bottom: 1px solid var(--border-soft);
-  padding-bottom: 20px;
-  margin-bottom: 0;
-  align-items: flex-start;
-  text-align: left;
-}
-
-.home-global-guide .home-insight-head h2 {
-  font-size: var(--type-title);
-  line-height: 1.04;
-  letter-spacing: 0;
-  font-weight: 600;
-  margin: 0;
-}
-
-.home-global-guide .home-insight-head p {
-  font-size: var(--type-body);
-  line-height: 1.6;
-  color: var(--text-muted);
-  max-width: 70ch;
-  margin-top: 12px;
-}
-
-.home-global-guide-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0;
-  counter-reset: rd-guide;
-}
-
-.home-global-guide .feature-card {
-  counter-increment: rd-guide;
-  position: relative;
-  background: var(--surface-card-soft);
-  border: none;
-  border-top: 1px solid var(--border-soft);
-  border-left: 1px solid var(--border-soft);
-  border-radius: 0;
-  box-shadow: none;
-  min-height: 0;
-  padding: var(--card-padding);
-  gap: 12px;
-  transition: background 0.25s ease;
-}
-
-.home-global-guide-grid > .feature-card:nth-child(-n + 2) {
-  border-top: none;
-}
-
-.home-global-guide-grid > .feature-card:nth-child(odd) {
-  border-left: none;
-}
-
-.home-global-guide .feature-card::before {
-  content: counter(rd-guide, decimal-leading-zero);
-  display: block;
-  font-size: var(--type-caption);
-  font-weight: 600;
-  letter-spacing: 0;
-  color: var(--section-accent);
-  font-variant-numeric: tabular-nums;
-  margin-bottom: 4px;
-}
-
-.home-global-guide .feature-card strong {
-  font-size: var(--type-subheading);
-  font-weight: 600;
-  line-height: 1.2;
-  color: var(--text-main);
-  letter-spacing: 0;
-  text-shadow: none;
-  padding-bottom: 14px;
-  margin-bottom: 4px;
-  border-bottom: 1px solid var(--border-soft);
-}
-
-.home-global-guide .feature-card span {
-  font-size: var(--type-ui);
-  line-height: 1.62;
-  color: var(--text-muted);
-}
-
-.home-global-guide .feature-card span + span {
-  margin-top: 10px;
-}
-
-.home-global-guide .feature-card:hover {
-  background: var(--surface-card-hover);
-}
-
-.home-global-guide .feature-card:hover::before {
-  color: var(--section-accent);
-  text-shadow: none;
-}
-
-html:root .home-global-guide .feature-card:hover {
-  background: var(--surface-card-hover);
-}
-
-@media (max-width: 768px) {
-  .home-global-guide .home-insight-card {
-    padding: var(--section-padding-y-tight) var(--section-padding-x);
-  }
-
-  .home-global-guide-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .home-global-guide .feature-card {
-    padding: var(--card-padding);
-    border-left: none;
-    border-top: 1px solid var(--border-soft);
-  }
-
-  .home-global-guide-grid > .feature-card:first-child {
-    border-top: none;
-  }
-
-  .home-global-guide-grid > .feature-card:nth-child(odd) {
-    padding-left: var(--card-padding);
   }
 }
 
@@ -3056,8 +2312,6 @@ html:root .casino-actions .cta-secondary:hover {
   color: #8a5e1f;
 }
 
-/* FOOTER SETTINGS (theme toggle from main.js) */
-
 /* "VIEW ALL" - secondary button with arrow */
 .view-all-wrapper {
   display: flex;
@@ -3116,108 +2370,6 @@ html:root .view-all:hover {
   background: rgba(15, 23, 42, 0.03);
   border-color: var(--gold, #ffdf00);
   color: #8a5e1f;
-}
-
-/* =============================================================
-   HOME COUNTRY JUMPS - unified with country chips
-   ============================================================= */
-
-.home-country-jumps {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 6px;
-  margin: 16px 0 28px;
-  padding: 0;
-  background: transparent;
-  border: none;
-}
-
-.home-country-jump {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 0;
-  padding: 8px 14px;
-  background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 4px;
-  box-shadow: none;
-  color: var(--text-main);
-  font-size: var(--type-ui);
-  font-weight: 500;
-  letter-spacing: 0;
-  text-decoration: none;
-  transition:
-    background 0.2s ease,
-    color 0.2s ease,
-    border-color 0.2s ease;
-}
-
-/* kill the sticker gloss inherited from core.css */
-.home-country-jump::before {
-  display: none;
-}
-
-.home-country-jump:hover {
-  background: rgba(255, 255, 255, 0.04);
-  border-color: var(--gold, #ffdf00);
-  color: var(--gold, #ffdf00);
-  transform: none;
-  box-shadow: none;
-}
-
-.home-country-jump .flag {
-  width: 18px;
-  height: 13px;
-  object-fit: cover;
-  border-radius: 2px;
-  flex: 0 0 auto;
-}
-
-.home-country-jump span {
-  line-height: 1.2;
-}
-
-/* "and others" - same shape, gold accent + arrow */
-.home-country-more {
-  color: var(--gold, #ffdf00);
-  border-color: rgba(255, 223, 0, 0.3);
-  background: rgba(255, 223, 0, 0.04);
-}
-
-.home-country-more::after {
-  content: '\2192';
-  margin-left: 2px;
-  transition: transform 0.2s ease;
-}
-
-.home-country-more:hover {
-  background: rgba(255, 223, 0, 0.1);
-  border-color: var(--gold, #ffdf00);
-  color: var(--gold, #ffdf00);
-}
-
-.home-country-more:hover::after {
-  transform: translateX(3px);
-}
-
-html:root .home-country-jump {
-  border-color: rgba(15, 23, 42, 0.12);
-}
-
-html:root .home-country-jump:hover {
-  background: rgba(15, 23, 42, 0.03);
-  color: #8a5e1f;
-  border-color: var(--gold, #ffdf00);
-}
-
-html:root .home-country-more {
-  color: #8a5e1f;
-  border-color: rgba(184, 134, 11, 0.35);
-  background: rgba(255, 223, 0, 0.07);
 }
 
 /* =============================================================
@@ -3378,8 +2530,6 @@ html:root .countries-cloud .country-link:hover {
 }
 
 @media (max-width: 768px) {
-  :root {
-  }
 
   .all-countries {
     width: calc(100% - 24px);
@@ -3512,15 +2662,6 @@ html:root .countries-cloud .country-link:hover {
 
 .footer-newsletter-copy {
   max-width: 680px;
-}
-
-.footer-newsletter-eyebrow {
-  display: block;
-  margin-bottom: 10px;
-  color: var(--section-accent);
-  font-size: var(--type-caption);
-  font-weight: 700;
-  letter-spacing: 0.14em;
 }
 
 .footer-newsletter h2 {
@@ -3828,9 +2969,6 @@ html:root .countries-cloud .country-link:hover {
   margin-block-start: 8px;
   font-size: var(--type-ui);
 }
-.footer .footer-brand-directory {
-  order: 2;
-}
 .footer > .container > p:first-of-type {
   order: 3;
 }
@@ -3959,22 +3097,6 @@ html:root .footer-socials > .footer-social:is(:hover, :focus-visible) {
 }
 
 /* Brand directory */
-.footer-brand-directory {
-  margin: 0;
-  padding-top: 32px;
-  border-top: 1px solid var(--border-soft);
-  position: relative;
-}
-
-.footer-brand-directory::before {
-  content: none;
-  display: block;
-  font-size: var(--type-caption);
-  font-weight: 700;
-  letter-spacing: 0;
-  color: var(--section-accent);
-  margin-bottom: 22px;
-}
 
 .footer-brand-grid {
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -4217,17 +3339,6 @@ body.brand-coming-soon-page .brand-coming-soon-meta span::before {
     font-size: var(--type-subheading);
   }
 
-  .casino-card-heading {
-    gap: 7px;
-    flex-wrap: wrap;
-  }
-
-  .casino-card .casino-footer {
-    align-items: flex-start;
-    justify-content: flex-start;
-    margin-top: 4px;
-  }
-
   .casino-card .payment-icons {
     justify-content: flex-start;
     max-width: 100%;
@@ -4465,7 +3576,6 @@ body:not(.home-page)
     .brand-countries,
     .brand-payments,
     .final-cta-glass,
-    .country-brand-summary-card,
     .payment-method-card
   ) {
   background: transparent;
@@ -4484,7 +3594,6 @@ body:not(.home-page)
     .brand-payments,
     .final-cta-glass,
     .country-brand-main,
-    .country-brand-side,
     .payment-methods-page .payment-methods-grid
   ) {
   padding: var(--section-padding-y-tight) var(--section-padding-x);
@@ -4499,8 +3608,7 @@ body:not(.home-page)
     .content-article > section:nth-of-type(even),
     .expert-review,
     .brand-payments,
-    .final-cta-glass,
-    .country-brand-side
+    .final-cta-glass
   ) {
   background: linear-gradient(180deg, var(--surface-section-alt) 0%, var(--surface-section-alt) 86%, transparent 100%);
 }
@@ -5356,7 +4464,7 @@ body:not(.home-page) :where(.features-grid, .premium-grid) {
   border: 0;
 }
 
-body:not(.home-page) :where(.feature-card, .payment-method-card, .country-brand-summary-card, .bonus-card) {
+body:not(.home-page) :where(.feature-card, .payment-method-card, .bonus-card) {
   padding: var(--card-padding);
   border: 1px solid var(--surface-border);
   border-radius: var(--radius-md);
@@ -5370,7 +4478,7 @@ body:not(.home-page) :where(.feature-card, .payment-method-card, .country-brand-
 }
 
 body:not(.home-page)
-  :where(.feature-card, .payment-method-card, .country-brand-summary-card, .bonus-card):hover {
+  :where(.feature-card, .payment-method-card, .bonus-card):hover {
   background: var(--surface-card-hover);
   border-color: var(--surface-border-strong);
   box-shadow: none;
@@ -5379,12 +4487,12 @@ body:not(.home-page)
 
 html:root
   body:not(.home-page)
-  :where(.feature-card, .payment-method-card, .country-brand-summary-card, .bonus-card):hover {
+  :where(.feature-card, .payment-method-card, .bonus-card):hover {
   background: var(--surface-card-hover);
 }
 
 body:not(.home-page)
-  :where(.feature-card strong, .payment-method-card h3, .country-brand-summary-card h3, .bonus-card h3) {
+  :where(.feature-card strong, .payment-method-card h3, .bonus-card h3) {
   color: var(--text-main);
   text-shadow: none;
   font-size: var(--type-subheading);
@@ -5397,7 +4505,6 @@ body:not(.home-page)
     .feature-card span,
     .feature-card p,
     .payment-method-card p,
-    .country-brand-summary-card p,
     .bonus-card p
   ) {
   color: var(--text-muted);
@@ -5447,7 +4554,6 @@ body:not(.home-page) :where(.timeline h3, .faq-card h3, .faq-card summary) {
   letter-spacing: 0;
 }
 
-
 body:not(.home-page) :where(table) {
   overflow: hidden;
   border-collapse: collapse;
@@ -5495,7 +4601,7 @@ body:not(.home-page) :where(.brand-countries .countries-container, .brand-paymen
 }
 
 body:not(.home-page)
-  :where(.brand-countries .flag-container, .country-chip, .payment-chip, .promo-copy-meta span) {
+  :where(.brand-countries .flag-container, .payment-chip, .promo-copy-meta span) {
   min-height: 36px;
   padding: 8px 12px;
   border: 1px solid var(--border-soft);
@@ -5507,7 +4613,7 @@ body:not(.home-page)
 }
 
 body:not(.home-page)
-  :where(.brand-countries .flag-container:hover, .country-chip:hover, .payment-chip:hover) {
+  :where(.brand-countries .flag-container:hover, .payment-chip:hover) {
   border-color: var(--gold, #ffdf00);
   color: var(--gold, #ffdf00);
   background: rgba(255, 255, 255, 0.025);
@@ -5515,7 +4621,7 @@ body:not(.home-page)
 
 html:root
   body:not(.home-page)
-  :where(.brand-countries .flag-container:hover, .country-chip:hover, .payment-chip:hover) {
+  :where(.brand-countries .flag-container:hover, .payment-chip:hover) {
   background: rgba(15, 23, 42, 0.025);
   color: #8a5e1f;
 }
@@ -5664,7 +4770,6 @@ html:root
       .brand-payments,
       .final-cta-glass,
       .country-brand-main,
-      .country-brand-side,
       .payment-methods-page .payment-methods-grid
     ) {
     padding: var(--section-padding-y-tight) var(--section-padding-x);
@@ -5674,7 +4779,7 @@ html:root
     grid-template-columns: 1fr;
   }
 
-  body:not(.home-page) :where(.feature-card, .payment-method-card, .country-brand-summary-card, .bonus-card) {
+  body:not(.home-page) :where(.feature-card, .payment-method-card, .bonus-card) {
     padding: var(--card-padding);
     border-left: 0;
     border-top: 1px solid var(--border-soft);
@@ -5868,27 +4973,11 @@ body[data-brand='Leon'] .hero-content.glass-card {
   overflow: visible;
 }
 
-body[data-brand] .hero.brand-hero-with-why,
-body[data-brand='Leon'] .hero.brand-hero-with-why {
-  display: grid;
-  grid-template-columns: var(--split-side-column) minmax(0, 1fr);
-  align-items: start;
-  gap: var(--split-gap);
-  overflow: visible;
-}
-
 body[data-brand] .hero h1,
-body[data-brand='Leon'] .hero h1,
-body[data-brand] .hero.brand-hero-with-why h1,
-body[data-brand='Leon'] .hero.brand-hero-with-why h1 {
+body[data-brand='Leon'] .hero h1 {
   max-width: 12ch;
   font-size: var(--type-title);
   line-height: 1;
-}
-
-body[data-brand] .hero.brand-hero-with-why .hero-subtitle,
-body[data-brand='Leon'] .hero.brand-hero-with-why .hero-subtitle {
-  max-width: 54ch;
 }
 
 body[data-brand] .hero-cta-wrapper {
@@ -6714,14 +5803,6 @@ body[data-brand].has-brand-sticky-layout
     padding-bottom: 34px;
   }
 
-  body[data-brand] .hero.brand-hero-with-why,
-  body[data-brand='Leon'] .hero.brand-hero-with-why {
-    display: block;
-    grid-template-columns: none;
-    gap: 0;
-    overflow: hidden;
-  }
-
   body.home-page .hero-banner {
     display: none;
   }
@@ -7065,11 +6146,6 @@ body[data-brand] .availability-tab-list {
     justify-self: center;
   }
 
-  .casino-card-heading {
-    align-self: end;
-    gap: 6px;
-  }
-
   .casino-card h3 {
     font-size: var(--type-body);
     line-height: 1.12;
@@ -7085,13 +6161,6 @@ body[data-brand] .availability-tab-list {
     width: 100%;
     min-width: 0;
     justify-content: flex-start;
-  }
-
-  .casino-card .casino-footer {
-    justify-self: end;
-    width: auto;
-    margin-top: 4px;
-    align-items: flex-end;
   }
 
   .casino-card .casino-actions,
@@ -7175,11 +6244,6 @@ body[data-brand] .availability-tab-list {
   body.home-page .home-featured-casino-grid .card-img img,
   body.home-page .home-featured-casino-grid .casino-image {
     transform: scale(1);
-  }
-
-  body.home-page .home-featured-casino-grid .casino-card-heading {
-    min-height: 34px;
-    gap: 5px;
   }
 
   body.home-page .home-featured-casino-grid .casino-card h3 {
@@ -7514,9 +6578,6 @@ body.casinos-page .casino-list-cta .cta {
 /* Brand-defined logo surfaces and scroll-return navigation */
 .casino-card .card-img,
 html:root .casino-card .card-img,
-html:root body[data-country] .country-hero-cards .casino-card .card-img,
-.home-link-logo,
-html:root .home-link-grid-vertical .home-link-logo,
 body.casinos-page .casino-list-logo,
 body.casinos-page .casino-list-row:nth-child(n) .casino-list-logo,
 html:root body.casinos-page .casino-list-logo,
@@ -7719,7 +6780,6 @@ body.casinos-page .hero .alpha-nav {
   }
 }
 
-/* Mobile country hero and home stats compaction */
 @media (max-width: 768px) {
   body.home-page main,
   body[data-page='top-casinos'] main,
@@ -7856,7 +6916,6 @@ body.casinos-page .hero .alpha-nav {
     overflow: hidden;
   }
 
-  body[data-country] .casino-card-heading,
   body[data-country] .casino-card .casino-bonus,
   body[data-country] .casino-card .payment-icons {
     min-width: 0;
@@ -7864,14 +6923,8 @@ body.casinos-page .hero .alpha-nav {
     overflow: hidden;
   }
 
-  body[data-country] .casino-card .casino-footer,
   body[data-country] .casino-card .casino-actions {
     max-width: 100%;
-  }
-
-  body[data-country] .casino-card .casino-footer {
-    justify-self: end;
-    width: auto;
   }
 
   body[data-country] .casino-card .casino-actions,
@@ -7888,428 +6941,16 @@ body.casinos-page .hero .alpha-nav {
     white-space: nowrap;
   }
 
-  body.home-page .home-stats-card {
-    padding: var(--panel-padding);
-    gap: var(--section-gap-tight);
-  }
-
-  body.home-page .home-stats-card .home-insight-head {
-    padding-bottom: 14px;
-  }
-
-  body.home-page .home-stats-card .home-insight-head h2 {
-    font-size: var(--type-title);
-    line-height: 1.05;
-  }
-
-  body.home-page .home-stats-card .home-insight-head p {
-    max-width: 34ch;
-    margin-top: 8px;
-    font-size: var(--type-ui);
-    line-height: 1.45;
-    overflow-wrap: break-word;
-    text-wrap: auto;
-  }
-
-  body.home-page .home-stats-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0;
-    border-top: 1px solid var(--border-soft);
-    border-bottom: 1px solid var(--border-soft);
-    overflow: hidden;
-  }
-
-  body.home-page .home-stat-tile,
-  body.home-page .home-stats-grid > .home-stat-tile:first-child {
-    align-items: center;
-    min-width: 0;
-    min-height: 0;
-    padding: 12px 10px;
-    border-top: 0;
-    border-left: 1px solid var(--border-soft);
-    text-align: center;
-    gap: 6px;
-  }
-
-  body.home-page .home-stats-grid > .home-stat-tile:first-child {
-    border-left: 0;
-  }
-
-  body.home-page .home-stat-number {
-    font-size: var(--type-title);
-    line-height: 0.92;
-  }
-
-  body.home-page .home-stat-tile strong {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    margin-top: 0;
-    font-size: var(--type-caption);
-    line-height: 1.22;
-    overflow-wrap: anywhere;
-    white-space: normal;
-  }
-
-  body.home-page .home-stat-tile span:last-child {
-    display: -webkit-box;
-    overflow: hidden;
-    font-size: var(--type-caption);
-    line-height: 1.35;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-  }
-
-  body.home-page .home-stat-link::after {
-    display: none;
-  }
-
-  body.home-page .home-country-jumps {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
-    width: 100%;
-    max-width: 100%;
-    margin: 14px 0 24px;
-    overflow: hidden;
-  }
-
-  body.home-page .home-country-jump {
-    justify-content: center;
-    min-width: 0;
-    padding: 7px 10px;
-    font-size: var(--type-caption);
-  }
-
-  body.home-page .home-country-more {
-    grid-column: 1 / -1;
-    justify-self: center;
-    width: auto;
-    min-width: min(100%, 136px);
-  }
-}
-
-/* Country page concept: hero text + top brand cards */
-body[data-country] .country-brand-summary {
-  display: none;
-}
-
-body[data-country] .country-brand-content-empty {
-  display: none;
-}
-
-body[data-country] .hero.country-hero-with-cards {
-  align-items: stretch;
-  overflow: visible;
-}
-
-body[data-country] .country-hero-rail {
-  display: flex;
-  flex-direction: column;
-  align-self: stretch;
-  min-width: 0;
-}
-
-body[data-country] .country-hero-cards {
-  position: relative;
-  min-width: 0;
-  width: 100%;
-}
-
-body[data-country] .country-hero-cards .section-head {
-  align-items: flex-start;
-  margin: 0 0 12px;
-  padding: 0;
-  text-align: left;
-}
-
-body[data-country] .country-hero-cards .section-head::before {
-  margin-left: 0;
-}
-
-body[data-country] .country-hero-cards .section-head h2 {
-  max-width: 18ch;
-  margin: 0;
-  padding-bottom: 14px;
-  font-size: var(--type-title);
-  line-height: 1.02;
-  text-align: left;
-}
-
-body[data-country] .country-hero-cards > .intro {
-  max-width: 62ch;
-  margin: 0 0 18px;
-  text-align: left;
-}
-
-body[data-country] .country-hero-cards .load-more-wrapper {
-  margin-top: 18px;
-  justify-content: flex-start;
-}
-
-body[data-country] .country-hero-cards .view-all {
-  min-width: 168px;
 }
 
 @media (min-width: 1121px) {
-  body[data-country] .hero .casino-card p.casino-bonus,
-  body[data-country] .hero .country-hero-cards .casino-card p.casino-bonus {
+  body[data-country] .hero .casino-card p.casino-bonus {
     max-width: none;
     color: var(--text-muted);
     font-size: var(--type-ui);
     line-height: 1.36;
   }
 
-  body[data-country] .hero.country-hero-with-cards {
-    grid-template-columns: minmax(320px, 380px) minmax(0, 1fr);
-    column-gap: clamp(28px, 2.5vw, 46px);
-    row-gap: 18px;
-    padding-bottom: clamp(52px, 6vw, 86px);
-  }
-
-  body[data-country] .hero.country-hero-with-cards .country-hero-rail {
-    position: relative;
-    isolation: isolate;
-    grid-column: 1;
-    grid-row: 1 / span 2;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .country-hero-cards {
-    display: contents;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content {
-    max-width: 380px;
-  }
-
-  body[data-country] .hero.country-hero-with-cards h1 {
-    max-width: 100%;
-    font-size: var(--type-title);
-    line-height: 1.03;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content .hero-flag {
-    display: none;
-  }
-
-  body[data-country] .country-hero-cards {
-    justify-self: stretch;
-    width: 100%;
-    max-width: none;
-    margin-left: auto;
-    padding-top: 4px;
-  }
-
-  body[data-country] .country-card-flag {
-    position: static;
-    grid-column: 2;
-    grid-row: 1;
-    align-self: start;
-    justify-self: end;
-    z-index: 4;
-    display: block;
-    width: 82px;
-    height: auto;
-    margin: 0;
-    border: 4px solid var(--bg-main);
-    border-radius: 6px;
-    background: #fff;
-    box-shadow:
-      0 16px 34px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(255, 255, 255, 0.15);
-    object-fit: contain;
-    pointer-events: none;
-  }
-
-  body[data-country] .country-hero-cards .section-head {
-    grid-column: 2;
-    grid-row: 1;
-    align-self: start;
-  }
-
-  body[data-country] .country-hero-cards > .intro {
-    grid-column: 2;
-    grid-row: 2;
-    align-self: start;
-  }
-
-  body[data-country] .country-hero-cards > .country-filter-bar {
-    grid-column: 1 / -1;
-    grid-row: 3;
-    width: 100%;
-    margin-top: clamp(16px, 2vw, 28px);
-  }
-
-  html:root body[data-country] .country-card-flag {
-    border-color: #fff;
-    box-shadow:
-      0 18px 34px rgba(15, 23, 42, 0.14), 0 0 0 1px rgba(15, 23, 42, 0.08);
-  }
-
-  body[data-country] .country-hero-cards .section-head,
-  body[data-country] .country-hero-cards > .intro {
-    padding-right: 104px;
-  }
-
-  body[data-country] .country-hero-rail {
-    gap: clamp(26px, 3vw, 42px);
-  }
-
-  body[data-country] .country-hero-side {
-    position: relative;
-    z-index: 2;
-    display: block;
-    max-width: var(--split-side-max);
-  }
-
-  body[data-country] .country-new-reviews {
-    display: block;
-    position: relative;
-    top: auto;
-    z-index: 3;
-  }
-
-  body[data-country] .country-new-reviews .home-insight-card {
-    padding: var(--panel-padding-tight);
-    background: var(--bg-surface);
-    border: 1px solid var(--border-soft);
-    border-radius: 20px;
-    box-shadow:
-      0 30px 78px rgba(15, 23, 42, 0.16), 0 12px 30px rgba(15, 23, 42, 0.1);
-    backdrop-filter: none;
-  }
-
-  body[data-country] .country-new-reviews .home-insight-head h2 {
-    font-size: var(--type-title);
-  }
-
-  body[data-country] .country-new-reviews .home-insight-head p {
-    font-size: var(--type-ui);
-    line-height: 1.5;
-  }
-
-  body[data-country] .country-hero-cards .casino-grid {
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 1120px) {
-  body[data-country] .hero.country-hero-with-cards {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 22px;
-  }
-
-  body[data-country] .country-hero-rail {
-    align-self: stretch;
-    gap: 0;
-  }
-
-  body[data-country] .country-hero-side {
-    display: none;
-  }
-
-  body[data-country] .country-hero-cards {
-    margin-top: 4px;
-  }
-
-  body[data-country] .country-card-flag {
-    display: none;
-  }
-}
-
-@media (max-width: 768px) {
-  body[data-country] .hero.country-hero-with-cards {
-    padding-top: 78px;
-    padding-bottom: 22px;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content {
-    align-items: center;
-    text-align: center;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero h1,
-  body[data-country] .hero.country-hero-with-cards h1,
-  body[data-country] .hero.country-hero-with-cards .hero-content > p {
-    text-align: center;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-flag {
-    margin-right: auto;
-    margin-left: auto;
-  }
-
-  body[data-country] .country-hero-cards .section-head {
-    align-items: center;
-    margin-top: 12px;
-    text-align: center;
-  }
-
-  body[data-country] .country-hero-cards .section-head::before {
-    margin-right: auto;
-    margin-left: auto;
-  }
-
-  body[data-country] .country-hero-cards .section-head h2 {
-    max-width: 15ch;
-    margin-right: auto;
-    margin-left: auto;
-    font-size: var(--type-title);
-    text-align: center;
-  }
-
-  body[data-country] .country-hero-cards > .intro {
-    max-width: 32ch;
-    margin-right: auto;
-    margin-left: auto;
-    text-align: center;
-  }
-
-  body[data-country] .country-hero-cards .load-more-wrapper {
-    justify-content: center;
-  }
-
-  body[data-country] .country-hero-cards .casino-card {
-    grid-template-columns: 28px 92px minmax(0, 1fr);
-    grid-template-areas:
-      'rank logo name'
-      'rank logo bonus'
-      '.    payments payments'
-      '.    actions actions';
-    gap: 6px 10px;
-    padding: 16px 8px;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .card-img,
-  html:root body[data-country] .country-hero-cards .casino-card .card-img {
-    width: 92px;
-    height: 72px;
-    padding: 9px 10px;
-  }
-
-  body[data-country] .country-hero-cards .casino-card-heading,
-  body[data-country] .country-hero-cards .casino-card .casino-bonus,
-  body[data-country] .country-hero-cards .casino-card .payment-icons {
-    min-width: 0;
-    overflow: hidden;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .casino-bonus {
-    overflow-wrap: anywhere;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .casino-footer,
-  body[data-country] .country-hero-cards .casino-card .casino-actions,
-  body[data-country] .country-hero-cards .casino-card .casino-actions.has-two-actions,
-  body[data-country] .country-hero-cards .casino-card .casino-actions.has-single-action {
-    justify-content: stretch;
-    width: 100%;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .casino-footer {
-    justify-self: stretch;
-  }
 }
 
 /* =============================================================
@@ -8317,9 +6958,7 @@ body[data-country] .country-hero-cards .view-all {
    Shared depth pass for cards, rows, controls, overlays, and badges.
    ============================================================= */
 
-body[data-brand] .hero-content.glass-card,
-.home-insight-new-brands .home-insight-card,
-body[data-country] .country-new-reviews .home-insight-card {
+body[data-brand] .hero-content.glass-card {
   box-shadow: var(--shadow-card);
   transition:
     box-shadow 0.24s ease,
@@ -8327,9 +6966,7 @@ body[data-country] .country-new-reviews .home-insight-card {
     background 0.24s ease;
 }
 
-body[data-brand] .hero-content.glass-card:hover,
-.home-insight-new-brands .home-insight-card:hover,
-body[data-country] .country-new-reviews .home-insight-card:hover {
+body[data-brand] .hero-content.glass-card:hover {
   box-shadow: var(--shadow-card);
   transform: none;
 }
@@ -8649,7 +7286,6 @@ body[data-country] .expert-body h3 {
   text-align: left;
 }
 
-body[data-country] .expert-criteria,
 body[data-country] .expert-methodology {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -8660,7 +7296,6 @@ body[data-country] .expert-methodology {
   counter-reset: expert-review-step;
 }
 
-body[data-country] .expert-criteria li,
 body[data-country] .expert-methodology li {
   position: relative;
   grid-column: span 2;
@@ -8680,7 +7315,6 @@ body[data-country] .expert-methodology li {
   overflow: hidden;
 }
 
-body[data-country] .expert-criteria li::before,
 body[data-country] .expert-methodology li::before {
   content: '0' counter(expert-review-step);
   position: absolute;
@@ -8713,20 +7347,6 @@ body[data-country] .expert-methodology li::after {
 
 body[data-country] .expert-methodology li:nth-child(n + 4) {
   grid-column: span 3;
-}
-
-body[data-country] .expert-platforms {
-  display: grid;
-  gap: 0;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-body[data-country] .expert-platforms li {
-  margin: 0;
-  padding: 13px 0;
-  border-top: 1px solid var(--border-soft);
 }
 
 body[data-country] .expert-disclaimer {
@@ -8858,7 +7478,6 @@ html:root body[data-country] .expert-header {
   }
 
   body[data-country] .expert-body,
-  body[data-country] .expert-criteria,
   body[data-country] .expert-methodology {
     grid-template-columns: 1fr;
   }
@@ -8913,7 +7532,6 @@ html:root body[data-country] .expert-header {
     padding: 0;
   }
 
-  body[data-country] .expert-criteria li,
   body[data-country] .expert-methodology li {
     min-height: 0;
     padding: 13px 14px 13px 47px;
@@ -9102,218 +7720,6 @@ body[data-page='moderator'] .moderation-user-access small { color: var(--text-mu
 }
 
 /* Country casino lists use compact vertical cards instead of horizontal rows. */
-body[data-country] .country-hero-cards .casino-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 14px;
-  width: 100%;
-  max-width: 100%;
-  border: 0;
-  counter-reset: none;
-  overflow: visible;
-}
-
-body[data-country] .country-hero-cards .casino-card {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  width: 100%;
-  min-width: 0;
-  min-height: 308px;
-  padding: 12px;
-  gap: 10px;
-  border: 1px solid var(--border-soft);
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.025);
-  box-shadow: none;
-  overflow: hidden;
-  transform: none;
-}
-
-body[data-country] .country-hero-cards .casino-card::before {
-  display: none;
-}
-
-body[data-country] .country-hero-cards .casino-card:hover {
-  background: rgba(255, 255, 255, 0.04);
-  border-color: var(--border-soft);
-  box-shadow: none;
-  transform: none;
-}
-
-html:root body[data-country] .country-hero-cards .casino-card {
-  background: rgba(255, 255, 255, 0.74);
-}
-
-html:root body[data-country] .country-hero-cards .casino-card:hover {
-  background: rgba(255, 255, 255, 0.9);
-}
-
-body[data-country] .country-hero-cards .casino-card .card-img,
-html:root body[data-country] .country-hero-cards .casino-card .card-img {
-  width: 100%;
-  height: 112px;
-  flex: 0 0 112px;
-  flex-basis: 112px;
-  min-height: 0;
-  margin: 0;
-  padding: 16px 18px;
-  border-radius: 8px;
-}
-
-body[data-country] .country-hero-cards .casino-card .card-img img,
-body[data-country] .country-hero-cards .casino-card .casino-image {
-  width: 100%;
-  height: 100%;
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
-  transform: scale(1);
-}
-
-body[data-country] .country-hero-cards .casino-card-heading {
-  display: flex;
-  align-items: center;
-  align-self: stretch;
-  flex-wrap: wrap;
-  gap: 6px;
-  min-height: 42px;
-  min-width: 0;
-}
-
-body[data-country] .country-hero-cards .casino-card h3 {
-  min-width: 0;
-  font-size: var(--type-subheading);
-}
-
-body[data-country] .country-hero-cards .casino-card .casino-bonus,
-body[data-country] .country-hero-cards .casino-card p.casino-bonus {
-  min-height: 36px;
-  color: var(--text-muted);
-  font-size: var(--type-caption);
-  line-height: 1.42;
-  -webkit-line-clamp: 2;
-}
-
-body[data-country] .country-hero-cards .casino-card .payment-icons {
-  justify-content: flex-start;
-  min-height: 20px;
-  margin-top: 0;
-}
-
-body[data-country] .country-hero-cards .casino-card .casino-footer {
-  width: 100%;
-  margin-top: auto;
-}
-
-body[data-country] .country-hero-cards .casino-card .casino-actions,
-body[data-country] .country-hero-cards .casino-card .casino-actions.has-two-actions,
-body[data-country] .country-hero-cards .casino-card .casino-actions.has-single-action {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  justify-content: stretch;
-  width: 100%;
-  gap: 6px;
-}
-
-body[data-country] .country-hero-cards .casino-card .casino-actions .cta {
-  width: 100%;
-  min-width: 0;
-  padding: 8px 9px;
-  font-size: var(--type-caption);
-}
-
-@media (max-width: 1180px) {
-  body[data-country] .country-hero-cards .casino-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 768px) {
-  body[data-country] .country-hero-cards .casino-grid {
-    gap: 10px;
-  }
-
-  body[data-country] .country-hero-cards .casino-card {
-    min-height: 262px;
-    padding: 9px;
-    gap: 7px;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .card-img,
-  html:root body[data-country] .country-hero-cards .casino-card .card-img {
-    width: 100%;
-    height: 76px;
-    flex: 0 0 76px;
-    flex-basis: 76px;
-    padding: 10px;
-  }
-
-  body[data-country] .country-hero-cards .casino-card-heading {
-    min-height: 34px;
-    gap: 5px;
-    justify-content: flex-start;
-  }
-
-  body[data-country] .country-hero-cards .casino-card h3 {
-    font-size: var(--type-ui);
-    line-height: 1.15;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .casino-status-badge,
-  body[data-country] .country-hero-cards .casino-card .top-rated-badge,
-  body[data-country] .country-hero-cards .casino-card .exclusive-badge,
-  body[data-country] .country-hero-cards .casino-card .new-badge {
-    min-height: 17px;
-    padding: 2px 5px;
-    font-size: var(--type-caption);
-  }
-
-  body[data-country] .country-hero-cards .casino-card .casino-bonus,
-  body[data-country] .country-hero-cards .casino-card p {
-    min-height: 40px;
-    font-size: var(--type-caption);
-    line-height: 1.35;
-    -webkit-line-clamp: 3;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .payment-icons {
-    gap: 4px;
-    min-height: 16px;
-    justify-content: flex-start;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .payment-icons img {
-    height: 13px;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .payment-more {
-    font-size: var(--type-caption);
-  }
-
-  body[data-country] .country-hero-cards .casino-card .casino-footer {
-    width: 100%;
-    justify-self: stretch;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .casino-actions,
-  body[data-country] .country-hero-cards .casino-card .casino-actions.has-two-actions,
-  body[data-country] .country-hero-cards .casino-card .casino-actions.has-single-action {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    justify-content: stretch;
-    width: 100%;
-    gap: 5px;
-  }
-
-  body[data-country] .country-hero-cards .casino-card .casino-actions .cta {
-    width: 100%;
-    min-width: 0;
-    min-height: 31px;
-    padding: 6px 4px;
-    font-size: var(--type-caption);
-  }
-}
 
 .cta,
 .cta-brands,
@@ -9335,8 +7741,7 @@ body.casinos-page .filter-btn.active:hover {
 .casino-actions .cta-secondary,
 .view-all,
 body.casinos-page .filter-btn,
-body.casinos-page .alpha-nav .view-all,
-.link-carousel-button {
+body.casinos-page .alpha-nav .view-all {
   box-shadow: var(--shadow-control);
 }
 
@@ -9344,8 +7749,7 @@ body.casinos-page .alpha-nav .view-all,
 .casino-actions .cta-secondary:hover,
 .view-all:hover,
 body.casinos-page .filter-btn:hover,
-body.casinos-page .alpha-nav .view-all:hover,
-.link-carousel-button:hover {
+body.casinos-page .alpha-nav .view-all:hover {
   box-shadow: var(--shadow-control);
 }
 
@@ -9401,12 +7805,12 @@ body.casinos-page .casino-list-row::before,
 }
 
 body:not(.home-page)
-  :where(.brand-countries .flag-container, .country-chip, .payment-chip, .promo-copy-meta span),
+  :where(.brand-countries .flag-container, .payment-chip, .promo-copy-meta span),
 body:not(.home-page) .promo-copy-title {
   box-shadow: var(--shadow-control);
 }
 
-body:not(.home-page) :where(.brand-countries .flag-container:hover, .country-chip:hover, .payment-chip:hover),
+body:not(.home-page) :where(.brand-countries .flag-container:hover, .payment-chip:hover),
 body:not(.home-page) .promo-copy-title:hover {
   box-shadow: var(--shadow-card);
 }
@@ -9445,16 +7849,11 @@ html:root .casino-card .new-badge {
 }
 
 body.home-page .casino-card,
-body.home-page .home-stat-link,
-body.home-page .home-link-card,
-body.home-page .home-insight .feature-card,
-body.home-page .home-global-guide .feature-card,
 body[data-brand] .casino-card,
 body[data-brand] .feature-card,
 body[data-brand] .bonus-card,
 body[data-brand] .faq-card,
 body[data-brand] .payment-method-card,
-body[data-brand] .country-brand-summary-card,
 body[data-brand] .brand-sticky-title__inner {
   transition:
     background 0.22s ease,
@@ -9464,16 +7863,11 @@ body[data-brand] .brand-sticky-title__inner {
 }
 
 body.home-page .casino-card:hover,
-body.home-page .home-stat-link:hover,
-body.home-page .home-link-card:hover,
-body.home-page .home-insight .feature-card:hover,
-body.home-page .home-global-guide .feature-card:hover,
 body[data-brand] .casino-card:hover,
 body[data-brand] .feature-card:hover,
 body[data-brand] .bonus-card:hover,
 body[data-brand] .faq-card:hover,
 body[data-brand] .payment-method-card:hover,
-body[data-brand] .country-brand-summary-card:hover,
 body[data-brand] .brand-sticky-title:hover .brand-sticky-title__inner {
   transform: none;
 }
@@ -9552,76 +7946,6 @@ body[data-brand] .brand-sticky-title:hover .brand-sticky-title__inner {
   box-shadow: var(--shadow-action-hover);
 }
 
-.top-casino-jump-nav {
-  position: sticky;
-  top: var(--header-height, 64px);
-  z-index: 18;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 6px;
-  width: min(100% - (var(--page-gutter) * 2), calc(var(--site-max-width) - (var(--page-gutter) * 2)));
-  margin: -12px auto 28px;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  overflow: visible;
-}
-
-.top-casino-jump-nav__links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 6px;
-  width: 100%;
-  overflow: visible;
-  scrollbar-width: none;
-}
-
-.top-casino-jump-nav__links::-webkit-scrollbar {
-  display: none;
-}
-
-.top-casino-jump-nav a {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  flex: 0 0 auto;
-  min-height: 0;
-  padding: 8px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 4px;
-  color: var(--text-main);
-  background: transparent;
-  box-shadow: none;
-  text-decoration: none;
-  font-size: var(--type-ui);
-  font-weight: 500;
-  line-height: 1.2;
-  letter-spacing: 0;
-  transition:
-    background 0.2s ease,
-    color 0.2s ease,
-    border-color 0.2s ease;
-}
-
-.top-casino-jump-nav .flag {
-  width: 18px;
-  height: 13px;
-  object-fit: cover;
-  border-radius: 2px;
-  flex: 0 0 auto;
-}
-
-.top-casino-jump-nav a span {
-  line-height: 1.2;
-}
-
 body[data-page='top-casinos'] .content[data-country],
 body[data-brand]
   :where(
@@ -9685,16 +8009,6 @@ body[data-brand]
   outline: none;
 }
 
-html:root .top-casino-jump-nav {
-  background: transparent;
-}
-
-html:root .top-casino-jump-nav a {
-  border-color: rgba(15, 23, 42, 0.12);
-  color: var(--text-main);
-  background: transparent;
-}
-
 @media (max-width: 768px) {
   .country-filter-bar {
     margin-bottom: 16px;
@@ -9717,14 +8031,6 @@ html:root .top-casino-jump-nav a {
     flex: 0 0 auto;
     min-height: 36px;
     padding: 9px 14px;
-  }
-
-  .top-casino-jump-nav {
-    width: min(
-      100% - (var(--page-gutter-mobile) * 2),
-      calc(var(--site-max-width) - (var(--page-gutter-mobile) * 2))
-    );
-    margin: -12px auto 22px;
   }
 
   body[data-brand] .hero .brand-hero-why .features-grid,
@@ -10034,12 +8340,6 @@ html:root .brand-risk-inline.is-temporarily-unavailable .brand-risk-inline__noti
   transform: scale(1);
 }
 
-.brand-risk-inline-grid .casino-card-heading {
-  align-self: stretch;
-  flex-wrap: wrap;
-  min-height: 38px;
-}
-
 .brand-risk-inline-grid .casino-card h3 {
   font-size: var(--type-body);
 }
@@ -10052,11 +8352,6 @@ html:root .brand-risk-inline.is-temporarily-unavailable .brand-risk-inline__noti
 
 .brand-risk-inline-grid .payment-icons {
   min-height: 20px;
-}
-
-.brand-risk-inline-grid .casino-footer {
-  width: 100%;
-  margin-top: auto;
 }
 
 .brand-risk-inline-grid .casino-actions,
@@ -10158,7 +8453,7 @@ html:root .brand-risk-inline-grid .casino-card {
    The homepage hero banner is intentionally excluded.
    ============================================================= */
 
-:where(.cta, .view-all, .filter-btn, .home-country-jump, .brand-country-toggle) {
+:where(.cta, .view-all, .filter-btn, .brand-country-toggle) {
   border-radius: 8px;
 }
 
@@ -10195,48 +8490,6 @@ body.home-page .hero p {
   text-align: left;
 }
 
-body.home-page .home-stats-card {
-  padding: clamp(24px, 3vw, 42px);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-soft);
-}
-
-body.home-page .home-stats-grid {
-  gap: 12px;
-}
-
-body.home-page .home-stat-tile {
-  min-height: 190px;
-  padding: clamp(22px, 2.4vw, 32px);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: var(--radius-md);
-  background: var(--surface-contrast);
-  color: var(--surface-contrast-text);
-  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.16);
-}
-
-body.home-page .home-stat-tile:first-child {
-  border-left: 1px solid rgba(255, 255, 255, 0.12);
-}
-
-body.home-page .home-stat-number,
-body.home-page .home-stat-tile strong {
-  color: var(--surface-contrast-text);
-}
-
-body.home-page .home-stat-tile strong {
-  color: var(--section-accent);
-}
-
-body.home-page .home-stat-tile span:last-child {
-  color: var(--surface-contrast-muted);
-}
-
-body.home-page .home-stat-link:hover {
-  background: var(--surface-card-hover);
-  border-color: var(--surface-border-strong);
-}
-
 body.home-page .home-featured-casino-grid > .casino-card {
   background: var(--surface-card);
   border: 1px solid var(--surface-border);
@@ -10254,35 +8507,6 @@ body.home-page .home-featured-casino-grid > .casino-card:hover {
   box-shadow: var(--shadow-hover);
 }
 
-body.home-page .home-global-guide .home-insight-card,
-body.home-page .home-insight-new-brands .home-insight-card {
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-soft);
-  overflow: hidden;
-}
-
-body.home-page .home-global-guide .feature-card {
-  background: var(--surface-card);
-  border-color: var(--surface-border);
-  transition:
-    background 0.22s ease,
-    border-color 0.22s ease,
-    transform 0.22s ease;
-}
-
-body.home-page .home-global-guide .feature-card:hover {
-  background: var(--surface-card-hover);
-  border-color: var(--surface-border-strong);
-  transform: translateY(-2px);
-}
-
-body.home-page .home-link-card {
-  min-height: 172px;
-  padding: 20px;
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-soft);
-}
-
 body:not(.home-page)
   :where(
     .features-section,
@@ -10293,7 +8517,6 @@ body:not(.home-page)
     .brand-payments,
     .final-cta-glass,
     .country-brand-main,
-    .country-brand-side,
     .payment-methods-page .payment-methods-grid
   ) {
   border-radius: var(--radius-lg);
@@ -10332,33 +8555,6 @@ body[data-country] .expert-card::before {
   display: none;
 }
 
-/* Light home stats: keep the emphasis without the hard black tile. */
-html:root body.home-page .home-stat-tile {
-  background: #f3f4f1;
-  color: #17201e;
-  border-color: rgba(15, 23, 42, 0.12);
-  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
-}
-
-html:root body.home-page .home-stat-tile:first-child {
-  background: #f7f7f4;
-}
-
-html:root body.home-page .home-stat-number {
-  color: #17201e;
-}
-
-html:root body.home-page .home-stat-tile span:last-child {
-  color: #52605b;
-}
-
-html:root body.home-page .home-stat-link:hover {
-  background: #eceee9;
-  color: #17201e;
-  border-color: rgba(15, 23, 42, 0.18);
-  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.1);
-}
-
 @media (max-width: 768px) {
   body.home-page .hero-content {
     align-items: center;
@@ -10375,10 +8571,6 @@ html:root body.home-page .home-stat-link:hover {
     max-width: 12ch;
   }
 
-  body.home-page .home-stat-tile {
-    min-height: 0;
-  }
-
   body:not(.home-page)
     :where(
       .features-section,
@@ -10389,7 +8581,6 @@ html:root body.home-page .home-stat-link:hover {
       .brand-payments,
       .final-cta-glass,
       .country-brand-main,
-      .country-brand-side,
       .payment-methods-page .payment-methods-grid
     ) {
     border-radius: var(--radius-md);
@@ -10864,8 +9055,7 @@ body.home-page .hero-content::before {
   display: none;
 }
 
-body.home-page .home-hero-kicker,
-body.home-page .home-section-kicker {
+body.home-page .home-hero-kicker {
   display: block;
   color: var(--section-accent);
   font-size: var(--type-caption);
@@ -10883,8 +9073,7 @@ body.home-page .home-hero-actions {
 }
 
 body.home-page .home-primary-action,
-body.home-page .home-secondary-action,
-body.home-page .home-section-cta > a {
+body.home-page .home-secondary-action {
   display: inline-flex;
   min-height: 48px;
   align-items: center;
@@ -10900,8 +9089,7 @@ body.home-page .home-section-cta > a {
   transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
 }
 
-body.home-page .home-primary-action,
-body.home-page .home-section-cta > a {
+body.home-page .home-primary-action {
   border-color: var(--section-accent);
   background: var(--section-accent);
   color: #111713;
@@ -10912,8 +9100,7 @@ body.home-page .home-secondary-action {
 }
 
 body.home-page .home-primary-action:hover,
-body.home-page .home-secondary-action:hover,
-body.home-page .home-section-cta > a:hover {
+body.home-page .home-secondary-action:hover {
   transform: translateY(-2px);
 }
 
@@ -10946,8 +9133,7 @@ body.home-page .home-showcase-heading {
   margin-bottom: clamp(24px, 3vw, 38px);
 }
 
-body.home-page .home-showcase-heading h2,
-body.home-page .home-insight-head h2 {
+body.home-page .home-showcase-heading h2 {
   max-width: 18ch;
   margin: 10px 0 0;
   color: var(--text-main);
@@ -10958,62 +9144,12 @@ body.home-page .home-insight-head h2 {
   text-wrap: balance;
 }
 
-body.home-page .home-showcase-heading > p,
-body.home-page .home-insight-head > p {
+body.home-page .home-showcase-heading > p {
   max-width: 64ch;
   margin: 0;
   color: var(--text-muted);
   font-size: var(--type-body);
   line-height: 1.68;
-}
-
-body.home-page .home-stats-card .home-insight-head {
-  display: grid;
-  max-width: none;
-  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1fr);
-  gap: 8px clamp(28px, 5vw, 72px);
-  align-items: end;
-  margin-bottom: 18px;
-  padding-bottom: 18px;
-}
-
-body.home-page .home-stats-card .home-insight-head h2 {
-  max-width: 18ch;
-  grid-column: 1;
-  margin: 0;
-  font-size: var(--type-title);
-}
-
-body.home-page .home-stats-card .home-section-kicker {
-  grid-column: 1;
-}
-
-body.home-page .home-stats-card .home-insight-head > p {
-  grid-row: 1 / span 2;
-  grid-column: 2;
-  align-self: end;
-  margin: 0;
-  font-size: var(--type-ui);
-  line-height: 1.55;
-}
-
-body.home-page .home-stats-card {
-  padding: clamp(20px, 2.4vw, 32px);
-}
-
-body.home-page .home-stats-card .home-stat-tile {
-  min-height: 138px;
-  padding: clamp(16px, 1.8vw, 22px);
-  gap: 6px;
-}
-
-body.home-page .home-stats-card .home-stat-number {
-  font-size: var(--type-title);
-}
-
-body.home-page .home-stats-card .home-stat-tile span:last-child {
-  font-size: var(--type-caption);
-  line-height: 1.42;
 }
 
 body.home-page .home-recommendation-grid {
@@ -11102,256 +9238,6 @@ html:root :is(body:is(.home-page, [data-country], .casinos-page), .brand-related
   line-height: 1.2;
   text-align: center;
   text-overflow: ellipsis;
-}
-
-body.home-page .home-recommendation-card {
-  position: relative;
-  display: flex;
-  min-width: 0;
-  min-height: 410px;
-  flex-direction: column;
-  padding: clamp(20px, 2.2vw, 30px);
-  overflow: hidden;
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius-lg);
-  background:
-    radial-gradient(circle at 100% 0%, rgba(255, 223, 0, 0.07), transparent 36%),
-    var(--surface-card);
-  box-shadow: var(--shadow-soft);
-  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
-}
-
-body.home-page .home-recommendation-card::after {
-  content: '';
-  position: absolute;
-  inset: auto 0 0;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, var(--section-accent), transparent);
-  opacity: 0;
-  transition: opacity 200ms ease;
-}
-
-body.home-page .home-recommendation-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--surface-border-strong);
-  box-shadow: var(--shadow-hover);
-}
-
-body.home-page .home-recommendation-card:hover::after,
-body.home-page .home-recommendation-card-featured::after {
-  opacity: 1;
-}
-
-body.home-page .home-recommendation-card-featured {
-  border-color: rgba(255, 223, 0, 0.42);
-}
-
-body.home-page .home-recommendation-topline {
-  display: flex;
-  min-height: 24px;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 20px;
-}
-
-body.home-page .home-rank {
-  color: var(--section-accent);
-  font-size: var(--type-ui);
-  font-weight: 850;
-  letter-spacing: 0.1em;
-}
-
-body.home-page .home-demand-tag {
-  color: var(--text-muted);
-  font-size: var(--type-caption);
-  font-weight: 750;
-  letter-spacing: 0.06em;
-  text-align: right;
-  text-transform: uppercase;
-}
-
-body.home-page .home-recommendation-logo {
-  display: grid;
-  width: 100%;
-  height: 78px;
-  place-items: center;
-  margin-bottom: 20px;
-  padding: 14px 18px;
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius-md);
-  background: var(--surface-card-soft);
-}
-
-body.home-page .home-recommendation-logo img {
-  display: block;
-  width: auto;
-  max-width: 82%;
-  height: auto;
-  max-height: 50px;
-  object-fit: contain;
-}
-
-body.home-page .home-recommendation-card h3 {
-  margin: 0 0 10px;
-  color: var(--text-main);
-  font-size: var(--type-section);
-  line-height: 1.1;
-}
-
-body.home-page .home-recommendation-card > p {
-  margin: 0;
-  color: var(--text-muted);
-  font-size: var(--type-ui);
-  line-height: 1.58;
-}
-
-body.home-page .home-brand-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  margin: 18px 0 22px;
-  padding: 0;
-  list-style: none;
-}
-
-body.home-page .home-brand-tags li {
-  padding: 6px 9px;
-  border: 1px solid var(--surface-border);
-  border-radius: 999px;
-  color: var(--text-muted);
-  font-size: var(--type-caption);
-  font-weight: 700;
-  line-height: 1;
-}
-
-body.home-page .home-recommendation-actions {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 8px;
-  margin-top: auto;
-}
-
-body.home-page .home-recommendation-actions-split {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-body.home-page .home-recommendation-actions a {
-  display: inline-flex;
-  min-height: 42px;
-  align-items: center;
-  justify-content: center;
-  padding: 9px 12px;
-  border: 1px solid var(--surface-border-strong);
-  border-radius: 8px;
-  color: var(--text-main);
-  font-size: var(--type-caption);
-  font-weight: 750;
-  line-height: 1.25;
-  text-align: center;
-  text-decoration: none;
-}
-
-body.home-page .home-recommendation-actions a:hover {
-  border-color: var(--section-accent);
-  color: var(--section-accent);
-}
-
-body.home-page .home-section-cta {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  margin-top: 18px;
-  padding: 22px 24px;
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius-lg);
-  background: var(--surface-card-soft);
-}
-
-body.home-page .home-section-cta > div {
-  display: grid;
-  gap: 5px;
-}
-
-body.home-page .home-section-cta strong {
-  color: var(--text-main);
-  font-size: var(--type-body);
-}
-
-body.home-page .home-section-cta span {
-  color: var(--text-muted);
-  font-size: var(--type-ui);
-}
-
-body.home-page .home-section-cta > a {
-  flex: 0 0 auto;
-}
-
-body.home-page .home-casino-gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-}
-
-body.home-page .home-casino-shot {
-  position: relative;
-  display: block;
-  min-width: 0;
-  min-height: 0;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius-lg);
-  background: var(--surface-card);
-  box-shadow: var(--shadow-soft);
-}
-
-body.home-page .home-casino-shot-wide {
-  grid-row: auto;
-}
-
-body.home-page .home-casino-shot img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  transition: transform 450ms ease, filter 300ms ease;
-}
-
-body.home-page .home-casino-shot::after {
-  content: '';
-  position: absolute;
-  inset: 38% 0 0;
-  background: linear-gradient(180deg, transparent, rgba(4, 7, 11, 0.93));
-  pointer-events: none;
-}
-
-body.home-page .home-casino-shot > span {
-  position: absolute;
-  z-index: 1;
-  right: 18px;
-  bottom: 16px;
-  left: 18px;
-  display: grid;
-  gap: 3px;
-  color: #fff;
-}
-
-body.home-page .home-casino-shot strong {
-  font-size: var(--type-subheading);
-  line-height: 1.1;
-}
-
-body.home-page .home-casino-shot small {
-  color: rgba(255, 255, 255, 0.72);
-  font-size: var(--type-caption);
-}
-
-body.home-page .home-casino-shot:hover img {
-  transform: scale(1.025);
-  filter: saturate(1.08);
 }
 
 :is(body.home-page, .country-new-games, .brand-related-reviews) .home-games-grid {
@@ -11622,11 +9508,9 @@ html:root body.home-page .home-secondary-action {
   background: rgba(15, 23, 42, 0.025);
 }
 
-html:root body.home-page .home-recommendation-card,
 html:root body:is(.home-page, [data-country]) .home-new-review-card,
 html:root body.home-page .home-game-card,
-html:root .home-method-grid article,
-html:root body.home-page .home-casino-shot {
+html:root .home-method-grid article {
   background-color: #fff;
 }
 
@@ -11653,10 +9537,6 @@ html:root body.home-page .home-casino-shot {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  body.home-page .home-casino-gallery-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   .home-method-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -11667,40 +9547,6 @@ html:root body.home-page .home-casino-shot {
 }
 
 @media (max-width: 768px) {
-  body.home-page .home-stats-card {
-    padding: 8px;
-    gap: 0;
-  }
-
-  body.home-page .home-stats-card .home-insight-head {
-    display: none;
-  }
-
-  body.home-page .home-stats-card .home-insight-head h2,
-  body.home-page .home-stats-card .home-section-kicker,
-  body.home-page .home-stats-card .home-insight-head > p {
-    grid-row: auto;
-    grid-column: 1;
-  }
-
-  body.home-page .home-stats-card .home-insight-head h2 {
-    font-size: var(--type-title);
-  }
-
-  body.home-page .home-stats-card .home-insight-head > p {
-    max-width: none;
-    font-size: var(--type-caption);
-    line-height: 1.45;
-  }
-
-  body.home-page .home-stats-card .home-stat-tile {
-    min-height: 0;
-    padding: 10px 8px;
-  }
-
-  body.home-page .home-stats-card .home-stat-number {
-    font-size: var(--type-title);
-  }
 
   body.home-page .home-hero-kicker {
     text-align: center;
@@ -11726,35 +9572,11 @@ html:root body.home-page .home-casino-shot {
     align-items: start;
   }
 
-  body.home-page .home-showcase-heading h2,
-  body.home-page .home-insight-head h2 {
+  body.home-page .home-showcase-heading h2 {
     max-width: none;
     font-size: var(--type-title);
   }
 
-  body.home-page .home-recommendation-card {
-    min-height: 0;
-  }
-
-  body.home-page .home-section-cta {
-    align-items: stretch;
-    flex-direction: column;
-  }
-
-  body.home-page .home-section-cta > a {
-    width: 100%;
-  }
-
-  body.home-page .home-casino-gallery-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: none;
-  }
-
-  body.home-page .home-casino-shot,
-  body.home-page .home-casino-shot-wide {
-    grid-row: auto;
-    aspect-ratio: 16 / 9;
-  }
 }
 
 @media (max-width: 560px) {
@@ -11786,24 +9608,15 @@ html:root body.home-page .home-casino-shot {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  body.home-page .home-casino-gallery-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   :is(body.home-page, .country-new-games, .brand-related-reviews) .home-game-card > span {
     padding: 11px;
   }
 
-  body.home-page .home-recommendation-actions-split {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
 
 /* Keep every editorial CTA in the site's original dark secondary-button style. */
 body.home-page .home-primary-action,
-body.home-page .home-secondary-action,
-body.home-page .home-section-cta > a,
-body.home-page .home-country-more {
+body.home-page .home-secondary-action {
   display: inline-flex;
   min-height: 36px;
   align-items: center;
@@ -11832,8 +9645,7 @@ body.home-page .home-country-more {
 }
 
 body.home-page .home-primary-action::after,
-body.home-page .home-secondary-action::after,
-body.home-page .home-section-cta > a::after {
+body.home-page .home-secondary-action::after {
   content: '\2192';
   font-size: var(--type-ui);
   font-weight: 500;
@@ -11843,11 +9655,7 @@ body.home-page .home-section-cta > a::after {
 body.home-page .home-primary-action:hover,
 body.home-page .home-primary-action:focus-visible,
 body.home-page .home-secondary-action:hover,
-body.home-page .home-secondary-action:focus-visible,
-body.home-page .home-section-cta > a:hover,
-body.home-page .home-section-cta > a:focus-visible,
-body.home-page .home-country-more:hover,
-body.home-page .home-country-more:focus-visible {
+body.home-page .home-secondary-action:focus-visible {
   border-color: var(--gold, #ffdf00);
   background: rgba(255, 255, 255, 0.035);
   color: var(--gold, #ffdf00);
@@ -11859,16 +9667,12 @@ body.home-page .home-country-more:focus-visible {
 body.home-page .home-primary-action:hover::after,
 body.home-page .home-primary-action:focus-visible::after,
 body.home-page .home-secondary-action:hover::after,
-body.home-page .home-secondary-action:focus-visible::after,
-body.home-page .home-section-cta > a:hover::after,
-body.home-page .home-section-cta > a:focus-visible::after {
+body.home-page .home-secondary-action:focus-visible::after {
   transform: translateX(3px);
 }
 
 html:root body.home-page .home-primary-action,
-html:root body.home-page .home-secondary-action,
-html:root body.home-page .home-section-cta > a,
-html:root body.home-page .home-country-more {
+html:root body.home-page .home-secondary-action {
   border-color: rgba(15, 23, 42, 0.2);
   background: transparent;
   color: var(--text-main);
@@ -11877,78 +9681,16 @@ html:root body.home-page .home-country-more {
 html:root body.home-page .home-primary-action:hover,
 html:root body.home-page .home-primary-action:focus-visible,
 html:root body.home-page .home-secondary-action:hover,
-html:root body.home-page .home-secondary-action:focus-visible,
-html:root body.home-page .home-section-cta > a:hover,
-html:root body.home-page .home-section-cta > a:focus-visible,
-html:root body.home-page .home-country-more:hover,
-html:root body.home-page .home-country-more:focus-visible {
+html:root body.home-page .home-secondary-action:focus-visible {
   border-color: var(--gold, #ffdf00);
   background: rgba(15, 23, 42, 0.025);
   color: #8a5e1f;
 }
 
-/* Desktop coverage band: editorial heading and both figures share one row. */
-@media (min-width: 1025px) {
-  body.home-page .home-stats-card {
-    display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.72fr) minmax(0, 0.72fr);
-    gap: 12px;
-    align-items: stretch;
-  }
-
-  body.home-page .home-stats-card .home-insight-head {
-    display: flex;
-    flex-direction: column;
-    grid-column: 1;
-    align-items: flex-start;
-    justify-content: flex-start;
-    gap: 10px;
-    min-width: 0;
-    margin: 0;
-    padding: clamp(16px, 1.8vw, 22px);
-    border-bottom: 0;
-    text-align: left;
-  }
-
-  body.home-page .home-stats-card .home-insight-head h2,
-  body.home-page .home-stats-card .home-section-kicker,
-  body.home-page .home-stats-card .home-insight-head > p {
-    grid-row: auto;
-    grid-column: auto;
-    width: 100%;
-  }
-
-  body.home-page .home-stats-card .home-insight-head h2 {
-    max-width: 16ch;
-    font-size: var(--type-title);
-  }
-
-  body.home-page .home-stats-card .home-insight-head > p {
-    max-width: 48ch;
-    align-self: auto;
-    font-size: var(--type-ui);
-    line-height: 1.5;
-  }
-
-  body.home-page .home-stats-grid {
-    grid-column: 2 / 4;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    min-width: 0;
-  }
-
-  body.home-page .home-stats-card .home-stat-tile {
-    min-height: 100%;
-  }
-}
-
 /* Editorial links keep the original button treatment without decorative arrows. */
 .view-all::after,
-.home-country-more::after,
 body.home-page .home-primary-action::after,
-body.home-page .home-secondary-action::after,
-body.home-page .home-section-cta > a::after,
-body.home-page .home-stat-link::after {
+body.home-page .home-secondary-action::after {
   content: none;
   display: none;
 }
@@ -11971,17 +9713,6 @@ body[data-page='top-casinos'] .hero-content {
   gap: 20px;
   max-width: 620px;
   text-align: left;
-}
-
-body[data-page='top-casinos'] .top-casinos-hero-kicker,
-body[data-page='top-casinos'] .top-casinos-section-kicker {
-  display: block;
-  color: var(--section-accent);
-  font-size: var(--type-caption);
-  font-weight: 800;
-  line-height: 1.2;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
 }
 
 body[data-page='top-casinos'] .hero h1 {
@@ -12015,8 +9746,7 @@ body[data-page='top-casinos'] .top-casinos-hero-actions {
   margin-top: 4px;
 }
 
-body[data-page='top-casinos'] .top-casinos-hero-actions a,
-body[data-page='top-casinos'] .top-casino-jump-toggle {
+body[data-page='top-casinos'] .top-casinos-hero-actions a {
   appearance: none;
   display: inline-flex;
   min-height: 38px;
@@ -12040,104 +9770,12 @@ body[data-page='top-casinos'] .top-casino-jump-toggle {
 }
 
 body[data-page='top-casinos'] .top-casinos-hero-actions a:hover,
-body[data-page='top-casinos'] .top-casinos-hero-actions a:focus-visible,
-body[data-page='top-casinos'] .top-casino-jump-toggle:hover,
-body[data-page='top-casinos'] .top-casino-jump-toggle:focus-visible {
+body[data-page='top-casinos'] .top-casinos-hero-actions a:focus-visible {
   border-color: var(--gold, #ffdf00);
   background: rgba(255, 255, 255, 0.035);
   color: var(--gold, #ffdf00);
   outline: none;
   transform: translateY(-1px);
-}
-
-body[data-page='top-casinos'] .top-casino-jump-nav {
-  position: relative;
-  top: auto;
-  z-index: 1;
-  display: block;
-  width: 100%;
-  margin: 0 auto clamp(42px, 5vw, 68px);
-  padding-block: clamp(22px, 2.8vw, 34px);
-  padding-inline: max(var(--page-gutter), calc((100% - var(--site-max-width)) / 2 + var(--page-gutter)));
-  border: 1px solid var(--surface-border-strong);
-  border-radius: var(--radius-lg);
-  background: var(--surface-section);
-  box-shadow: var(--shadow-soft);
-  overflow: hidden;
-}
-
-body[data-page='top-casinos'] .top-casino-jump-nav__head {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 18px 30px;
-  align-items: end;
-  margin-bottom: 20px;
-  padding-bottom: 20px;
-  border-bottom: 1px solid var(--border-soft);
-}
-
-body[data-page='top-casinos'] .top-casino-jump-nav__head h2 {
-  max-width: 18ch;
-  margin: 8px 0 0;
-  color: var(--text-main);
-  font-size: var(--type-title);
-  font-weight: 650;
-  line-height: 1.02;
-  letter-spacing: -0.025em;
-  text-wrap: balance;
-}
-
-body[data-page='top-casinos'] .top-casino-jump-nav__head p {
-  max-width: 62ch;
-  margin: 10px 0 0;
-  color: var(--text-muted);
-  font-size: var(--type-ui);
-  line-height: 1.55;
-}
-
-body[data-page='top-casinos'] .top-casino-jump-nav__links {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 8px;
-  width: 100%;
-}
-
-.top-casino-jump-nav:not(.is-expanded) .top-casino-jump-link:nth-child(n + 13) {
-  display: none;
-}
-
-body[data-page='top-casinos'] .top-casino-jump-nav a {
-  justify-content: flex-start;
-  width: 100%;
-  min-width: 0;
-  min-height: 44px;
-  padding: 9px 11px;
-  border: 1px solid var(--surface-border);
-  border-radius: 8px;
-  background: var(--surface-card);
-  color: var(--text-main);
-  font-size: var(--type-caption);
-  font-weight: 600;
-  text-align: left;
-}
-
-body[data-page='top-casinos'] .top-casino-jump-nav a[data-featured='true'] {
-  border-color: var(--surface-border-strong);
-  background: var(--surface-card-hover);
-}
-
-body[data-page='top-casinos'] .top-casino-jump-nav .flag {
-  width: 20px;
-  height: 15px;
-  flex: 0 0 20px;
-  border-radius: 3px;
-}
-
-body[data-page='top-casinos'] .top-casino-jump-nav a span {
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 
 body[data-page='top-casinos'] .content-area.container {
@@ -12210,20 +9848,6 @@ body[data-page='top-casinos'] .top-casinos-method-card {
   color: var(--surface-contrast-text);
 }
 
-body[data-page='top-casinos'] .top-casinos-method-card-wide {
-  grid-column: span 2;
-}
-
-body[data-page='top-casinos'] .top-casinos-method-index {
-  display: block;
-  margin-bottom: 28px;
-  color: var(--section-accent);
-  font-size: var(--type-caption);
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: 0.14em;
-}
-
 body[data-page='top-casinos'] .top-casinos-method-card h3 {
   margin: 0 0 10px;
   color: var(--surface-contrast-text);
@@ -12243,16 +9867,12 @@ body[data-page='top-casinos'] .top-casinos-method-card a {
   color: var(--section-accent);
 }
 
-html:root body[data-page='top-casinos'] .top-casinos-hero-actions a,
-html:root body[data-page='top-casinos'] .top-casino-jump-toggle {
+html:root body[data-page='top-casinos'] .top-casinos-hero-actions a {
   border-color: rgba(15, 23, 42, 0.2);
   color: var(--text-main);
 }
 
 @media (max-width: 1024px) {
-  body[data-page='top-casinos'] .top-casino-jump-nav {
-    padding-inline: var(--page-gutter-mobile);
-  }
 
   body[data-page='top-casinos'] .hero {
     min-height: 420px;
@@ -12263,21 +9883,10 @@ html:root body[data-page='top-casinos'] .top-casino-jump-toggle {
     max-width: 720px;
   }
 
-  body[data-page='top-casinos'] .top-casino-jump-nav__links {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .top-casino-jump-nav:not(.is-expanded) .top-casino-jump-link:nth-child(n + 7) {
-    display: none;
-  }
-
   body[data-page='top-casinos'] .top-casinos-method-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  body[data-page='top-casinos'] .top-casinos-method-card-wide {
-    grid-column: span 2;
-  }
 }
 
 @media (max-width: 768px) {
@@ -12312,31 +9921,16 @@ html:root body[data-page='top-casinos'] .top-casino-jump-toggle {
     width: 100%;
   }
 
-  body[data-page='top-casinos'] .top-casino-jump-nav {
-    margin-bottom: 46px;
-    padding-block: 18px;
-  }
-
-  body[data-page='top-casinos'] .top-casino-jump-nav__head,
   body[data-page='top-casinos'] .top-casinos-method-head {
     grid-template-columns: minmax(0, 1fr);
     align-items: start;
-  }
-
-  body[data-page='top-casinos'] .top-casino-jump-toggle {
-    width: 100%;
-  }
-
-  body[data-page='top-casinos'] .top-casino-jump-nav__links {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   body[data-page='top-casinos'] .top-casinos-method-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  body[data-page='top-casinos'] .top-casinos-method-card,
-  body[data-page='top-casinos'] .top-casinos-method-card-wide {
+  body[data-page='top-casinos'] .top-casinos-method-card {
     grid-column: auto;
     min-height: 0;
   }
@@ -12389,153 +9983,6 @@ html:root body[data-page='top-casinos'] .top-casino-jump-toggle {
     max-height: 430px !important;
   }
 
-  body[data-page='top-casinos'] .top-casino-jump-nav {
-    margin-top: clamp(24px, 3vw, 40px);
-  }
-}
-
-/* Country-specific casino homepage previews. */
-body[data-country] .country-casino-gallery {
-  padding-top: clamp(46px, 6vw, 76px);
-  padding-bottom: clamp(46px, 6vw, 76px);
-}
-
-body[data-country] .country-casino-gallery-head {
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1fr);
-  gap: 24px clamp(30px, 5vw, 72px);
-  align-items: end;
-  margin-bottom: clamp(24px, 3vw, 38px);
-}
-
-body[data-country] .country-casino-gallery-kicker {
-  display: block;
-  color: var(--section-accent);
-  font-size: var(--type-caption);
-  font-weight: 800;
-  line-height: 1.2;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-body[data-country] .country-casino-gallery-head h2 {
-  max-width: 18ch;
-  margin: 10px 0 0;
-  color: var(--text-main);
-  font-size: var(--type-title);
-  font-weight: 650;
-  line-height: 1.02;
-  letter-spacing: -0.025em;
-  text-wrap: balance;
-}
-
-body[data-country] .country-casino-gallery-head > p {
-  max-width: 64ch;
-  margin: 0;
-  color: var(--text-muted);
-  font-size: var(--type-body);
-  line-height: 1.68;
-}
-
-body[data-country] .country-casino-gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-}
-
-body[data-country] .country-casino-shot {
-  position: relative;
-  display: block;
-  min-width: 0;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius-lg);
-  background: var(--surface-card);
-  box-shadow: var(--shadow-soft);
-}
-
-body[data-country] .country-casino-shot img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  transition: transform 450ms ease, filter 300ms ease;
-}
-
-body[data-country] .country-casino-shot::after {
-  content: '';
-  position: absolute;
-  inset: 38% 0 0;
-  background: linear-gradient(180deg, transparent, rgba(4, 7, 11, 0.93));
-  pointer-events: none;
-}
-
-body[data-country] .country-casino-shot > span {
-  position: absolute;
-  z-index: 1;
-  right: 18px;
-  bottom: 16px;
-  left: 18px;
-  display: grid;
-  gap: 3px;
-  color: #fff;
-}
-
-body[data-country] .country-casino-shot strong {
-  font-size: var(--type-subheading);
-  line-height: 1.1;
-}
-
-body[data-country] .country-casino-shot small {
-  color: rgba(255, 255, 255, 0.72);
-  font-size: var(--type-caption);
-}
-
-body[data-country] .country-casino-shot:hover img,
-body[data-country] .country-casino-shot:focus-visible img {
-  transform: scale(1.025);
-  filter: saturate(1.08);
-}
-
-body[data-country] .country-casino-shot:focus-visible {
-  outline: 2px solid var(--section-accent);
-  outline-offset: 3px;
-}
-
-@media (max-width: 1024px) {
-  body[data-country] .country-casino-gallery-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 768px) {
-  body[data-country] .country-casino-gallery {
-    padding-top: 42px;
-    padding-bottom: 42px;
-  }
-
-  body[data-country] .country-casino-gallery-head {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 14px;
-  }
-
-  body[data-country] .country-casino-gallery-head h2 {
-    max-width: none;
-    font-size: var(--type-title);
-  }
-
-  body[data-country] .country-casino-gallery-head > p {
-    font-size: var(--type-ui);
-    line-height: 1.55;
-  }
-}
-
-@media (max-width: 560px) {
-  body[data-country] .country-casino-gallery-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
 
 /* Country-specific new game releases, using the compact New Reviews visual language. */
@@ -12557,16 +10004,6 @@ body[data-country] .country-new-games-head {
   margin-bottom: clamp(24px, 3vw, 38px);
 }
 
-body[data-country] .country-new-games-kicker {
-  display: block;
-  color: var(--section-accent);
-  font-size: var(--type-caption);
-  font-weight: 800;
-  line-height: 1.2;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
 body[data-country] .country-new-games-head h2 {
   max-width: 18ch;
   margin: 10px 0 0;
@@ -12584,108 +10021,6 @@ body[data-country] .country-new-games-head > p {
   color: var(--text-muted);
   font-size: var(--type-body);
   line-height: 1.68;
-}
-
-body[data-country] .country-new-games-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 12px;
-}
-
-body[data-country] .country-new-games.is-sparse .country-new-games-grid {
-  grid-template-columns: repeat(var(--country-game-count), minmax(0, 210px));
-  justify-content: start;
-}
-
-body[data-country] .country-new-game-card {
-  display: grid;
-  min-width: 0;
-  grid-template-rows: auto minmax(64px, auto);
-  overflow: hidden;
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius-md);
-  background: var(--surface-card);
-  color: var(--text-main);
-  text-decoration: none;
-  box-shadow: var(--shadow-soft);
-  scroll-snap-align: start;
-  transition:
-    transform 180ms ease,
-    border-color 180ms ease,
-    box-shadow 180ms ease;
-}
-
-body[data-country] .country-new-game-card:hover,
-body[data-country] .country-new-game-card:focus-visible {
-  border-color: var(--section-accent);
-  box-shadow: var(--shadow-hover);
-  transform: translateY(-3px);
-}
-
-body[data-country] .country-new-game-card:focus-visible {
-  outline: 2px solid var(--section-accent);
-  outline-offset: 3px;
-}
-
-body[data-country] .country-new-game-art {
-  display: grid;
-  min-width: 0;
-  aspect-ratio: 1 / 1;
-  place-items: center;
-  padding: 7px;
-  overflow: hidden;
-  border-bottom: 1px solid var(--surface-border);
-  background: var(--surface-card-soft);
-}
-
-body[data-country] .country-new-game-art img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  max-width: 100%;
-  max-height: 100%;
-  object-fit: contain;
-  object-position: center;
-}
-
-body[data-country] .country-new-game-copy {
-  display: flex;
-  min-width: 0;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-  padding: 10px 9px;
-  text-align: center;
-}
-
-body[data-country] .country-new-game-copy strong {
-  display: -webkit-box;
-  overflow: hidden;
-  color: var(--text-main);
-  font-size: var(--type-caption);
-  font-weight: 750;
-  line-height: 1.25;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-}
-
-body[data-country] .country-new-game-copy small {
-  display: block;
-  max-width: 100%;
-  overflow: hidden;
-  color: var(--text-muted);
-  font-size: var(--type-caption);
-  line-height: 1.2;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-@media (max-width: 1024px) {
-  body[data-country] .country-new-games-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 768px) {
@@ -12709,24 +10044,6 @@ body[data-country] .country-new-game-copy small {
     line-height: 1.55;
   }
 
-  body[data-country] .country-new-games-grid,
-  body[data-country] .country-new-games.is-sparse .country-new-games-grid {
-    grid-template-columns: none;
-    grid-auto-flow: column;
-    grid-auto-columns: minmax(158px, 44vw);
-    justify-content: start;
-    gap: 10px;
-    padding: 2px 2px 12px;
-    overflow-x: auto;
-    overscroll-behavior-inline: contain;
-    scroll-snap-type: inline proximity;
-    scrollbar-color: var(--surface-border-strong) transparent;
-    scrollbar-width: thin;
-  }
-
-  body[data-country] .country-new-game-card {
-    grid-template-rows: auto minmax(60px, auto);
-  }
 }
 
 /* =============================================================
@@ -12738,14 +10055,6 @@ body.author-page {
   background:
     radial-gradient(circle at 75% 6%, rgba(107, 174, 142, 0.1), transparent 28%),
     var(--bg-main);
-}
-
-.author-shell {
-  display: grid;
-  gap: clamp(54px, 7vw, 92px);
-  width: 100%;
-  margin: 0 auto;
-  padding: 0 0 clamp(70px, 8vw, 110px);
 }
 
 .author-hero {
@@ -12762,49 +10071,6 @@ body.author-page {
   box-shadow: none;
 }
 
-.author-photo {
-  position: relative;
-  grid-row: 1;
-  grid-column: 2;
-  width: min(100%, 290px);
-  aspect-ratio: 1;
-  justify-self: center;
-  overflow: hidden;
-  border: 4px solid color-mix(in srgb, var(--author-accent) 70%, #ffffff 30%);
-  border-radius: 50%;
-  background: #11181b;
-  box-shadow:
-    0 0 0 14px color-mix(in srgb, var(--author-accent) 9%, transparent), 0 30px 70px rgba(0, 0, 0, 0.36);
-}
-
-.author-photo img {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  display: block;
-  width: 220%;
-  max-width: none;
-  height: 220%;
-  object-fit: cover;
-  transform: translate(-54%, -31%);
-}
-
-.author-hero-copy {
-  grid-row: 1;
-  grid-column: 1;
-  max-width: 720px;
-}
-
-.author-kicker {
-  display: block;
-  color: var(--author-accent);
-  font-size: var(--type-caption);
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  line-height: 1.25;
-  text-transform: uppercase;
-}
-
 .author-hero h1 {
   margin: 12px 0 10px;
   color: var(--text-main);
@@ -12812,14 +10078,6 @@ body.author-page {
   font-weight: 650;
   line-height: 0.98;
   letter-spacing: -0.035em;
-}
-
-.author-hero-copy > p:not(.author-role) {
-  max-width: 58ch;
-  margin: 20px 0 0;
-  color: var(--text-muted);
-  font-size: var(--type-subheading);
-  line-height: 1.65;
 }
 
 .author-role {
@@ -12864,13 +10122,6 @@ body.author-page {
   outline: none;
 }
 
-.author-content {
-  display: grid;
-  width: min(calc(100% - (var(--page-gutter) * 2)), 1280px);
-  gap: clamp(28px, 4vw, 46px);
-  margin: 0 auto;
-}
-
 .author-intro {
   display: grid;
   grid-template-columns: minmax(0, 0.86fr) minmax(320px, 0.72fr);
@@ -12878,7 +10129,6 @@ body.author-page {
   align-items: end;
 }
 
-.author-intro .author-kicker,
 .author-intro h2 {
   grid-column: 1;
 }
@@ -12988,13 +10238,7 @@ html:root body.author-page .author-standard {
 }
 
 @media (max-width: 768px) {
-  .author-shell {
-    width: 100%;
-    gap: 54px;
-    padding-top: 0;
-  }
 
-  .author-content,
   .author-standard,
   .author-background {
     width: calc(100% - (var(--page-gutter-mobile) * 2));
@@ -13013,23 +10257,10 @@ html:root body.author-page .author-standard {
     text-align: center;
   }
 
-  .author-hero-copy {
-    grid-row: 1;
-    grid-column: 1;
-    justify-self: center;
-  }
-
-  .author-photo {
-    grid-row: 2;
-    grid-column: 1;
-    width: min(64vw, 220px);
-  }
-
   .author-actions {
     justify-content: center;
   }
 
-  .author-intro .author-kicker,
   .author-intro h2,
   .author-intro > p {
     grid-row: auto;
@@ -13060,139 +10291,10 @@ html:root body.author-page .author-standard {
    Country hero editorial composition
    ============================================================= */
 @media (min-width: 1121px) {
-  body[data-country] .hero.country-hero-with-cards {
-    grid-template-columns: minmax(420px, 0.72fr) minmax(0, 1.28fr);
-    column-gap: clamp(24px, 2.5vw, 42px);
-    row-gap: 0;
-    align-items: stretch;
-    padding-top: clamp(106px, 8vw, 128px);
-    background:
-      radial-gradient(circle at 8% 8%, rgba(56, 189, 248, 0.075), transparent 26%),
-      radial-gradient(circle at 92% 4%, rgba(255, 223, 0, 0.045), transparent 24%);
-  }
-
-  body[data-country] .hero.country-hero-with-cards .country-hero-rail {
-    position: relative;
-    isolation: isolate;
-    justify-content: center;
-    min-height: 350px;
-    padding: clamp(28px, 3vw, 42px);
-    overflow: hidden;
-    border: 1px solid var(--surface-border);
-    border-radius: 20px;
-    background:
-      linear-gradient(145deg, rgba(255, 255, 255, 0.055), transparent 42%),
-      var(--surface-card-soft);
-    box-shadow: var(--shadow-soft);
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content {
-    position: relative;
-    z-index: 1;
-    justify-content: center;
-    gap: 20px;
-    width: 100%;
-    max-width: none;
-  }
-
-  body[data-country] .hero.country-hero-with-cards h1 {
-    max-width: 13ch;
-    font-size: var(--type-title) !important;
-    line-height: 0.98;
-    letter-spacing: -0.045em;
-    text-wrap: balance;
-  }
-
-  body[data-country] .country-hero-cards .section-head h2::before {
-    margin-bottom: 14px;
-    text-align: left;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content > p {
-    max-width: 42ch;
-    font-size: var(--type-body);
-    line-height: 1.58;
-  }
-
-  body[data-country] .country-hero-cards .section-head {
-    position: relative;
-    align-self: stretch;
-    min-height: 0;
-    margin: 0;
-    padding: clamp(30px, 3vw, 42px) 124px 14px clamp(28px, 3vw, 42px);
-    border: 1px solid var(--surface-border);
-    border-bottom: 0;
-    border-radius: 20px 20px 0 0;
-    background:
-      linear-gradient(150deg, rgba(255, 255, 255, 0.045), transparent 48%),
-      var(--surface-card-soft);
-    box-shadow: var(--shadow-soft);
-  }
-
-  body[data-country] .country-hero-cards .section-head::before {
-    margin: 0 0 14px;
-    color: var(--section-accent);
-  }
-
-  body[data-country] .country-hero-cards .section-head h2 {
-    max-width: 21ch;
-    padding: 0;
-    border: 0;
-    font-size: var(--type-title) !important;
-    line-height: 1.02;
-    letter-spacing: -0.035em;
-    text-align: left;
-    text-wrap: balance;
-  }
-
-  body[data-country] .country-hero-cards > .intro {
-    align-self: stretch;
-    max-width: none;
-    min-height: 0;
-    margin: 0;
-    padding: 4px clamp(28px, 3vw, 42px) clamp(30px, 3vw, 42px);
-    border: 1px solid var(--surface-border);
-    border-top: 0;
-    border-radius: 0 0 20px 20px;
-    background: var(--surface-card-soft);
-    color: var(--text-muted);
-    box-shadow: var(--shadow-soft);
-    font-size: var(--type-body);
-    line-height: 1.62;
-    text-align: left;
-  }
-
-  body[data-country] .country-card-flag {
-    align-self: start;
-    width: 72px;
-    margin: clamp(30px, 3vw, 42px) clamp(28px, 3vw, 42px) 0 0;
-    padding: 0;
-    border: 0;
-    border-radius: 4px;
-    background: transparent;
-    box-shadow: none;
-  }
-
-  body[data-country] .country-hero-cards > .country-filter-bar {
-    margin-top: clamp(24px, 2.6vw, 38px);
-    margin-bottom: 18px;
-    padding: 10px;
-    border: 1px solid var(--surface-border);
-    border-radius: 12px;
-    background: var(--surface-card-soft);
-    box-shadow: var(--shadow-soft);
-  }
 
   body[data-country] .country-filter-bar__controls {
     gap: 6px;
   }
-}
-
-html:root body[data-country] .hero.country-hero-with-cards .country-hero-rail,
-html:root body[data-country] .country-hero-cards .section-head,
-html:root body[data-country] .country-hero-cards > .intro,
-html:root body[data-country] .country-hero-cards > .country-filter-bar {
-  background-color: rgba(255, 255, 255, 0.72);
 }
 
 /* Private review moderation reuses the account and home editorial system. */
@@ -13211,7 +10313,6 @@ body[data-page='moderator'] .moderation-hero .hero-content {
 body[data-page='moderator'] .account-auth-control {
   margin-left: auto;
 }
-
 
 body[data-page='moderator'] .moderation-toolbar {
   display: flex;
@@ -14102,7 +11203,6 @@ html:root body[data-brand] .brand-availability-widget::before {
   }
 }
 
-
 @media (max-width: 768px) {
   body[data-brand] .brand-info-pair,
   body[data-brand]
@@ -14458,389 +11558,6 @@ body[data-brand] [data-feedback-compose-toggle][hidden] {
    Country hero showcase
    Shared composition for every localized country page.
    ============================================================= */
-@media (min-width: 1121px) {
-  body[data-country] .hero.country-hero-with-cards {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 0;
-    row-gap: 0;
-    padding-top: 88px;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .country-hero-rail {
-    grid-column: 1 / -1;
-    grid-row: 1;
-    justify-self: center;
-    width: min(100%, 1280px);
-    height: clamp(300px, 25vw, 380px);
-    min-height: 0 !important;
-    justify-content: center;
-    padding: max(66px, calc(var(--header-height, 68px) - 4px)) clamp(40px, 5vw, 72px)
-      clamp(58px, 5vw, 76px);
-    overflow: hidden;
-    border: 1px solid rgba(148, 163, 184, 0.28);
-    border-radius: 24px;
-    background:
-      radial-gradient(circle at 82% 24%, rgba(56, 189, 248, 0.2), transparent 28%),
-      radial-gradient(circle at 92% 88%, rgba(255, 223, 0, 0.12), transparent 32%),
-      linear-gradient(135deg, #10191d 0%, #101416 48%, #080a0b 100%);
-    box-shadow:
-      0 28px 72px rgba(0, 0, 0, 0.26);
-  }
-
-  body[data-country] .hero.country-hero-with-cards .country-hero-rail::before {
-    content: '';
-    position: absolute;
-    inset: -52px;
-    z-index: 0;
-    background-image: var(--country-hero-flag-image), var(--country-hero-flag-image);
-    background-repeat: no-repeat;
-    background-position: -9% 36%, 109% 70%;
-    background-size: 42% auto, 36% auto;
-    filter: blur(34px) saturate(0.9);
-    opacity: 0.14;
-    transform: scale(1.06);
-    pointer-events: none;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content {
-    position: relative;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: 'title flag' 'copy flag';
-    align-items: center;
-    gap: 12px clamp(32px, 4vw, 64px);
-    width: 100%;
-    max-width: none;
-  }
-
-  body[data-country] .hero.country-hero-with-cards h1 {
-    grid-area: title;
-    max-width: 22ch;
-    margin: 0;
-    color: #f8fafc;
-    font-size: var(--type-title) !important;
-    line-height: 0.98;
-    text-align: left;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content > p {
-    grid-area: copy;
-    max-width: 58ch;
-    margin: 0;
-    color: #aebbd0;
-    font-size: var(--type-subheading);
-    line-height: 1.55;
-    text-align: left;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content .hero-flag {
-    grid-area: flag;
-    display: block;
-    width: clamp(112px, 10vw, 156px);
-    max-height: 124px;
-    margin: 0;
-    padding: 10px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    border-radius: 14px;
-    background: rgba(255, 255, 255, 0.92);
-    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.3);
-    object-fit: contain;
-  }
-
-  body[data-country] .country-hero-cards .country-card-flag {
-    display: none;
-  }
-
-  body[data-country] .country-hero-cards .section-head,
-  body[data-country] .country-hero-cards > .intro {
-    min-height: 134px;
-    margin-top: -36px;
-    background: var(--surface-card);
-    box-shadow:
-      0 24px 60px rgba(0, 0, 0, 0.22);
-  }
-
-  body[data-country] .country-hero-cards .section-head {
-    grid-column: 1;
-    grid-row: 2;
-    justify-self: end;
-    width: min(calc(100% - 24px), 616px);
-    margin-left: 0;
-    padding: 18px clamp(24px, 3vw, 42px) 16px;
-    border: 1px solid var(--surface-border);
-    border-right: 0;
-    border-radius: 20px 0 0 20px;
-  }
-
-  body[data-country] .country-hero-cards .section-head::before {
-    margin: 0 0 12px;
-  }
-
-  body[data-country] .country-hero-cards .section-head h2 {
-    max-width: 21ch;
-    padding: 0;
-    border: 0;
-    font-size: var(--type-title) !important;
-    line-height: 1.04;
-  }
-
-  body[data-country] .country-hero-cards > .intro {
-    grid-column: 2;
-    grid-row: 2;
-    display: flex;
-    max-width: none;
-    width: min(calc(100% - 24px), 616px);
-    align-items: center;
-    justify-self: start;
-    margin-right: 0;
-    padding: clamp(22px, 2.6vw, 38px);
-    border: 1px solid var(--surface-border);
-    border-left-color: var(--border-soft);
-    border-radius: 0 20px 20px 0;
-    font-size: var(--type-body);
-    line-height: 1.62;
-  }
-
-  body[data-country] .country-hero-cards > .country-filter-bar {
-    grid-column: 1 / -1;
-    grid-row: 3;
-    margin-top: clamp(30px, 3vw, 44px);
-  }
-
-  body[data-country] .country-hero-cards > .casino-grid {
-    grid-column: 1 / -1;
-    grid-row: 4;
-  }
-
-  body[data-country] .country-hero-cards > .load-more-wrapper {
-    grid-column: 1 / -1;
-    grid-row: 5;
-  }
-
-  body[data-country] .country-hero-cards > .country-review-directory {
-    grid-column: 1 / -1;
-    grid-row: 6;
-  }
-}
-
-html:root body[data-country] .country-hero-cards .section-head,
-html:root body[data-country] .country-hero-cards > .intro {
-  background: rgba(255, 255, 255, 0.98);
-  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.13);
-}
-
-@media (max-width: 1120px) {
-  body[data-country] .hero.country-hero-with-cards .country-hero-rail {
-    justify-content: center;
-    padding: max(66px, calc(var(--header-height, 68px) - 4px)) clamp(30px, 6vw, 52px)
-      clamp(30px, 6vw, 52px);
-    overflow: hidden;
-    border: 1px solid rgba(148, 163, 184, 0.28);
-    border-radius: 20px;
-    background:
-      radial-gradient(circle at 84% 18%, rgba(56, 189, 248, 0.18), transparent 28%),
-      radial-gradient(circle at 94% 90%, rgba(255, 223, 0, 0.1), transparent 34%),
-      linear-gradient(135deg, #10191d 0%, #101416 52%, #080a0b 100%);
-    box-shadow: 0 22px 54px rgba(0, 0, 0, 0.24);
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: 'title flag' 'copy flag';
-    align-items: center;
-    gap: 12px clamp(28px, 4vw, 48px);
-    width: 100%;
-    max-width: none;
-  }
-
-  body[data-country] .hero.country-hero-with-cards h1 {
-    grid-area: title;
-    max-width: 22ch;
-    font-size: var(--type-title) !important;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content > p {
-    grid-area: copy;
-    max-width: 58ch;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content .hero-flag {
-    grid-area: flag;
-    width: clamp(96px, 10vw, 128px);
-    max-height: 96px;
-    margin: 0;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content h1 {
-    color: #f8fafc;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content > p {
-    color: #aebbd0;
-  }
-
-  body[data-country] .country-hero-cards {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0;
-  }
-
-  body[data-country] .country-hero-cards .section-head,
-  body[data-country] .country-hero-cards > .intro {
-    max-width: none;
-    width: 100%;
-    margin: 0;
-    border: 1px solid var(--surface-border);
-    background: var(--surface-card);
-  }
-
-  body[data-country] .country-hero-cards .section-head {
-    padding: 28px 28px 12px;
-    border-bottom: 0;
-    border-radius: 18px 18px 0 0;
-  }
-
-  body[data-country] .country-hero-cards > .intro {
-    padding: 0 28px 28px;
-    border-top: 0;
-    border-radius: 0 0 18px 18px;
-  }
-}
-
-@media (max-width: 768px) {
-  body[data-country] .hero.country-hero-with-cards {
-    gap: 16px;
-    padding-top: 102px;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .country-hero-rail {
-    padding: 16px 16px 18px;
-    border-radius: 16px;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content {
-    gap: 10px;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content .hero-flag {
-    width: 58px;
-    max-height: 42px;
-    margin: 0 auto;
-    padding: 4px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    border-radius: 7px;
-    background: rgba(255, 255, 255, 0.92);
-  }
-
-  body[data-country] .hero.country-hero-with-cards h1 {
-    max-width: 18ch;
-    font-size: var(--type-title) !important;
-  }
-
-  body[data-country] .hero.country-hero-with-cards .hero-content > p {
-    max-width: 34ch;
-    font-size: var(--type-ui);
-    line-height: 1.45;
-  }
-
-  body[data-country] .country-hero-cards {
-    margin-top: 0;
-  }
-
-  body[data-country] .country-hero-cards .section-head {
-    margin-top: 0;
-    padding: 18px 16px 8px;
-  }
-
-  body[data-country] .country-hero-cards .section-head h2 {
-    max-width: 20ch;
-    padding-bottom: 10px;
-    font-size: var(--type-section) !important;
-  }
-
-  body[data-country] .country-hero-cards > .intro {
-    max-width: none;
-    padding: 0 16px 18px;
-    font-size: var(--type-ui);
-    line-height: 1.45;
-  }
-}
-
-@media (min-width: 1121px) {
-
-  body[data-country] .country-hero-cards .section-head {
-    background:
-      radial-gradient(circle at 92% 110%, rgba(168, 205, 185, 0.2), transparent 42%),
-      linear-gradient(145deg, color-mix(in srgb, var(--surface-card) 92%, var(--section-accent) 8%), var(--surface-card));
-  }
-
-  body[data-country] .country-hero-cards .section-head::before {
-    position: relative;
-    z-index: 2;
-    display: inline-flex;
-    width: max-content;
-    min-height: 26px;
-    align-items: center;
-    margin: 0 0 12px;
-    padding: 5px 10px;
-    border: 1px solid color-mix(in srgb, var(--section-accent) 42%, transparent);
-    border-radius: 999px;
-    background: color-mix(in srgb, var(--section-accent) 12%, transparent);
-    color: var(--section-accent);
-    font-size: var(--type-caption);
-    letter-spacing: 0.14em;
-  }
-
-  body[data-country] .country-hero-cards .section-head::after {
-    content: '';
-    position: absolute;
-    right: -70px;
-    bottom: -118px;
-    z-index: -1;
-    width: 210px;
-    height: 210px;
-    border: 1px solid color-mix(in srgb, var(--section-accent) 24%, transparent);
-    border-radius: 50%;
-    box-shadow: 0 0 0 28px color-mix(in srgb, var(--section-accent) 4%, transparent);
-    pointer-events: none;
-  }
-
-  body[data-country] .country-hero-cards .section-head h2 {
-    position: relative;
-    z-index: 1;
-  }
-
-  body[data-country] .country-hero-cards > .intro {
-    gap: clamp(18px, 2vw, 28px);
-    border-left: 0;
-    background: linear-gradient(115deg, color-mix(in srgb, var(--surface-card) 96%, var(--section-accent) 4%), var(--surface-card));
-    color: var(--text-muted);
-  }
-
-  body[data-country] .country-hero-cards > .intro::before {
-    content: none;
-    flex: 0 0 4px;
-    width: 4px;
-    height: clamp(54px, 4vw, 68px);
-    border-radius: 999px;
-    background: linear-gradient(180deg, var(--section-accent), var(--gold));
-    box-shadow: 0 0 20px color-mix(in srgb, var(--section-accent) 30%, transparent);
-  }
-}
-
-html:root body[data-country] .country-hero-cards .section-head {
-  background:
-    radial-gradient(circle at 92% 110%, rgba(109, 155, 132, 0.14), transparent 42%),
-    linear-gradient(145deg, #ffffff, #f7faf8);
-}
-
-html:root body[data-country] .country-hero-cards > .intro {
-  background: linear-gradient(115deg, #f7faf9, #ffffff 58%);
-}
-
-/* Dark country heroes stay neutral so flag colours do not turn into muddy haze. */
 
 /* Country Expert Review — editorial dossier with a readable mobile fallback. */
 @media (min-width: 1001px) {
@@ -15469,205 +12186,14 @@ html:root body[data-country] .country-hero-cards > .intro {
   }
 }
 
-/* =============================================================
-   Homepage video hero
-   Country-style media rail with the discovery overview integrated below.
-   ============================================================= */
-body.home-page .hero.home-video-hero {
-  position: relative;
-  isolation: isolate;
-  display: flex;
-  width: calc(100% - (var(--page-gutter) * 2));
-  max-width: 1280px;
-  min-height: clamp(390px, 31vw, 430px);
-  align-items: flex-start;
-  justify-content: flex-start;
-  margin: 18px auto 0;
-  padding: clamp(42px, 4.4vw, 64px) clamp(40px, 5vw, 72px) clamp(76px, 6.4vw, 94px);
-  overflow: hidden;
-  border: 1px solid rgba(148, 163, 184, 0.28);
-  border-radius: 24px;
-  background: #0d1214;
-  box-shadow:
-    0 28px 72px rgba(0, 0, 0, 0.26);
-}
-
-body.home-page .hero.home-video-hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background:
-    linear-gradient(90deg, rgba(6, 10, 12, 0.94) 0%, rgba(6, 10, 12, 0.76) 42%, rgba(6, 10, 12, 0.2) 72%, rgba(6, 10, 12, 0.06) 100%),
-    linear-gradient(180deg, rgba(5, 8, 10, 0.1), rgba(5, 8, 10, 0.3));
-  pointer-events: none;
-}
-
-body.home-page .hero.home-video-hero::after {
-  content: '';
-  position: absolute;
-  inset: auto 0 0;
-  z-index: 1;
-  height: 34%;
-  background: linear-gradient(180deg, transparent, rgba(5, 8, 10, 0.24));
-  pointer-events: none;
-}
-
-body.home-page .home-hero-video {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  overflow: hidden;
-  background: #0d1214;
-}
-
-body.home-page .home-hero-video video {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  filter: saturate(1.06) contrast(1.02);
-}
-
-body.home-page .hero.home-video-hero .hero-content {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  width: min(64%, 760px);
-  max-width: 760px;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 10px;
-  text-align: left;
-}
-
-body.home-page .hero.home-video-hero .home-hero-kicker {
-  color: #a8d8bc;
-  text-align: left;
-}
-
-body.home-page .hero.home-video-hero h1 {
-  max-width: 14ch;
-  color: #f8fafc;
-  font-size: var(--type-title);
-  line-height: 0.98;
-  letter-spacing: -0.045em;
-  text-align: left;
-  text-shadow: 0 5px 28px rgba(0, 0, 0, 0.32);
-}
-
-body.home-page .hero.home-video-hero p {
-  max-width: 56ch;
-  color: rgba(226, 232, 240, 0.82);
-  font-size: var(--type-body);
-  line-height: 1.55;
-  text-align: left;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.4);
-}
-
-body.home-page .hero.home-video-hero .home-hero-actions {
-  justify-content: flex-start;
-  margin-top: 4px;
-}
-
-body.home-page .hero.home-video-hero :is(.home-primary-action, .home-secondary-action) {
-  border-color: rgba(255, 255, 255, 0.3);
-  background: rgba(8, 12, 14, 0.42);
-  color: #f8fafc;
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
-}
-
-body.home-page .hero.home-video-hero :is(.home-primary-action, .home-secondary-action):is(:hover, :focus-visible) {
-  border-color: var(--gold, #ffdf00);
-  background: rgba(8, 12, 14, 0.62);
-  color: var(--gold, #ffdf00);
-}
-
 body.home-page .home-country-hero + .content-area {
   padding-block-start: clamp(12px, 1.8vw, 24px);
 }
 
-@media (max-width: 1024px) {
-  body.home-page .hero.home-video-hero {
-    display: flex;
-    width: calc(100% - (var(--page-gutter-mobile) * 2));
-    min-height: 430px;
-    margin-top: 18px;
-    padding: 42px clamp(26px, 6vw, 48px) 78px;
-  }
-
-  body.home-page .hero.home-video-hero .hero-content {
-    width: min(70%, 620px);
-  }
-
-}
-
 @media (max-width: 768px) {
-  body.home-page .hero.home-video-hero {
-    min-height: 470px;
-    align-items: flex-start;
-    margin-top: 18px;
-    padding: 38px 20px 74px;
-    border-radius: 20px;
-  }
-
-  body.home-page .hero.home-video-hero::before {
-    background:
-      linear-gradient(90deg, rgba(6, 10, 12, 0.8) 0%, rgba(6, 10, 12, 0.56) 64%, rgba(6, 10, 12, 0.26) 100%),
-      linear-gradient(0deg, rgba(5, 8, 10, 0.58), rgba(5, 8, 10, 0.12) 72%);
-  }
-
-  body.home-page .home-hero-video video {
-    object-position: center;
-  }
-
-  body.home-page .hero.home-video-hero .hero-content {
-    width: 100%;
-    max-width: none;
-    align-items: flex-start;
-    gap: 13px;
-    text-align: left;
-  }
-
-  body.home-page .hero.home-video-hero .home-hero-kicker {
-    text-align: left;
-  }
-
-  body.home-page .hero.home-video-hero h1 {
-    max-width: 11ch;
-    font-size: var(--type-title);
-    text-align: left;
-  }
-
-  body.home-page .hero.home-video-hero p {
-    max-width: 34ch;
-    font-size: var(--type-body);
-    line-height: 1.48;
-    text-align: left;
-  }
-
-  body.home-page .hero.home-video-hero .home-hero-actions {
-    display: grid;
-    width: 100%;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 8px;
-    justify-content: stretch;
-  }
-
-  body.home-page .hero.home-video-hero :is(.home-primary-action, .home-secondary-action) {
-    width: 100%;
-  }
 
   body.home-page .content-area {
     --home-section-gap: 50px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  body.home-page .home-hero-video video {
-    animation: none;
   }
 }
 
@@ -15675,9 +12201,6 @@ body.home-page .home-country-hero + .content-area {
    Unified hero/header overlap
    Keep the legacy country frame under the header and brand titles below it.
    ============================================================= */
-body[data-country] .hero.country-hero-with-cards {
-  padding-top: 18px;
-}
 
 body[data-brand].has-brand-sticky-layout
   .brand-sticky-review-layout:has(> .brand-profile-showcase) {
@@ -15803,41 +12326,6 @@ html:root :is(body.home-page, body[data-country], body[data-brand]) {
   --unified-hero-lower-shadow: 0 24px 58px rgba(15, 23, 42, 0.12);
 }
 
-body.home-page .hero.home-video-hero,
-body[data-country] .hero.country-hero-with-cards .country-hero-rail {
-  height: var(--unified-hero-media-height);
-  min-height: var(--unified-hero-media-height) !important;
-  border-radius: 0 0 24px 24px;
-}
-
-body.home-page .hero.home-video-hero {
-  padding-top: clamp(66px, 5vw, 72px);
-  padding-bottom: clamp(28px, 3.2vw, 44px);
-}
-
-body.home-page .hero.home-video-hero::before {
-  background:
-    linear-gradient(90deg, rgba(6, 10, 12, 0.62) 0%, rgba(6, 10, 12, 0.34) 48%, rgba(6, 10, 12, 0.1) 100%),
-    linear-gradient(180deg, rgba(5, 8, 10, 0.04), rgba(5, 8, 10, 0.16));
-}
-
-body.home-page .hero.home-video-hero::after {
-  display: none;
-}
-
-body.home-page .home-hero-video video {
-  filter: brightness(1.06) saturate(1.1) contrast(1.02);
-}
-
-body[data-country] .country-hero-cards .section-head,
-body[data-country] .country-hero-cards > .intro {
-  border-color: var(--unified-hero-lower-border);
-  background: var(--unified-hero-lower-bg) !important;
-  box-shadow: var(--unified-hero-lower-shadow);
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
-}
-
 @media (max-width: 768px) {
   :is(body.home-page, body[data-country], body[data-brand]) {
     --unified-hero-media-height: 420px;
@@ -15846,38 +12334,6 @@ body[data-country] .country-hero-cards > .intro {
 
   html:root :is(body.home-page, body[data-country], body[data-brand]) {
     --unified-hero-lower-bg: var(--surface-panel);
-  }
-
-  body.home-page .hero.home-video-hero,
-  body[data-country] .hero.country-hero-with-cards .country-hero-rail {
-    border-radius: 0 0 18px 18px;
-  }
-
-  body.home-page .hero.home-video-hero {
-    padding: 66px 20px 24px;
-  }
-
-  body.home-page .hero.home-video-hero .hero-content {
-    gap: 10px;
-  }
-
-  body.home-page .hero.home-video-hero h1 {
-    font-size: var(--type-title);
-  }
-
-  body.home-page .hero.home-video-hero p {
-    font-size: var(--type-ui);
-    line-height: 1.42;
-  }
-
-  body.home-page .hero.home-video-hero .home-hero-actions {
-    gap: 7px;
-  }
-
-  body.home-page .hero.home-video-hero :is(.home-primary-action, .home-secondary-action) {
-    min-height: 40px;
-    padding-top: 9px;
-    padding-bottom: 9px;
   }
 
 }
@@ -16510,55 +12966,6 @@ body.casinos-page .hero.container .alpha-nav .view-all {
   backdrop-filter: none;
 }
 
-:is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-insight-card {
-  position: absolute;
-  right: clamp(24px, 3.5vw, 52px);
-  bottom: clamp(24px, 3vw, 40px);
-  z-index: 2;
-  width: min(39%, 460px);
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 18px;
-  background: linear-gradient(145deg, rgba(28, 34, 38, 0.72), rgba(17, 22, 25, 0.56));
-  box-shadow:
-    0 24px 58px rgba(0, 0, 0, 0.22);
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
-}
-
-:is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stats-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0;
-}
-
-:is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stat-tile {
-  min-height: 132px;
-  gap: 4px;
-  padding: 18px;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-}
-
-:is(body.home-page[data-page='partners'], body.home-page[data-page='about'])
-  .hero.container .home-stat-tile + .home-stat-tile {
-  border-left: 1px solid rgba(255, 255, 255, 0.14);
-}
-
-:is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stat-number {
-  color: #f8fafc;
-  font-size: var(--type-title);
-}
-
-:is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stat-tile strong {
-  color: #a8d8bc;
-}
-
-:is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stat-tile span:last-child {
-  display: none;
-}
-
 /* Responsible-gambling essentials stay visible as four concise glass notes. */
 body.home-page[data-page='responsible-gambling'] .hero.container > .hero-content {
   width: min(48%, 590px);
@@ -16603,11 +13010,6 @@ body.home-page[data-page='responsible-gambling'] .hero.container > .faq-grid p {
 }
 
 /* The blog uses its existing semantic hero, now inside the same media frame. */
-body.blog-page[data-page='blog'] .blog-shell {
-  width: 100%;
-  max-width: none;
-  padding-top: 18px;
-}
 
 body.blog-page[data-page='blog'] .blog-hero {
   position: relative;
@@ -16638,13 +13040,9 @@ body.blog-page[data-page='blog'] .blog-hero {
     0 28px 72px rgba(0, 0, 0, 0.26);
 }
 
-body.blog-page[data-page='blog'] .blog-hero :is(.blog-kicker, h1, p, .blog-hero-links) {
+body.blog-page[data-page='blog'] .blog-hero :is(h1, p, .blog-hero-links) {
   position: relative;
   z-index: 1;
-}
-
-body.blog-page[data-page='blog'] .blog-hero > .blog-kicker {
-  display: none;
 }
 
 body.blog-page[data-page='blog'] .blog-hero h1 {
@@ -16729,10 +13127,6 @@ body.blog-page[data-page='blog'] .blog-hero .blog-hero-links a {
     margin-top: 18px;
     padding: 96px 20px 26px;
     border-radius: 0 0 18px 18px;
-  }
-
-  body.blog-page[data-page='blog'] .blog-shell {
-    padding-top: 0;
   }
 
   :is(
@@ -16856,23 +13250,6 @@ body.blog-page[data-page='blog'] .blog-hero .blog-hero-links a {
     display: none;
   }
 
-  :is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-insight-card {
-    display: none;
-  }
-
-  :is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stat-tile {
-    min-height: 78px;
-    padding: 10px;
-  }
-
-  :is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stat-number {
-    font-size: var(--type-title);
-  }
-
-  :is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stat-tile strong {
-    font-size: var(--type-caption);
-  }
-
   body.home-page[data-page='responsible-gambling'] .hero.container > .hero-content {
     width: 100%;
     padding-bottom: 0;
@@ -16968,11 +13345,6 @@ body[data-page='top-casinos'] .hero.container > .hero-content {
   text-align: left;
 }
 
-body[data-page='top-casinos'] .hero.container .top-casinos-hero-kicker {
-  color: #a8d8bc;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.72);
-}
-
 body[data-page='top-casinos'] .hero.container h1 {
   max-width: 13ch;
   margin: 0;
@@ -17010,23 +13382,10 @@ body[data-page='top-casinos'] .hero.container .top-casinos-hero-actions a {
   backdrop-filter: none;
 }
 
-body[data-page='top-casinos'] .hero.container .top-casinos-hero-primary {
-  border-color: var(--gold);
-  background: var(--gold);
-  color: #191400;
-  box-shadow: 0 12px 26px rgba(255, 223, 0, 0.18);
-}
-
 body[data-page='top-casinos'] .hero.container .top-casinos-hero-actions a:hover,
 body[data-page='top-casinos'] .hero.container .top-casinos-hero-actions a:focus-visible {
   border-color: var(--gold);
   color: var(--gold);
-}
-
-body[data-page='top-casinos'] .hero.container .top-casinos-hero-primary:hover,
-body[data-page='top-casinos'] .hero.container .top-casinos-hero-primary:focus-visible {
-  background: #ffe51e;
-  color: #191400;
 }
 
 @media (max-width: 768px) {
@@ -17053,10 +13412,6 @@ body[data-page='top-casinos'] .hero.container .top-casinos-hero-primary:focus-vi
     width: 100%;
     max-width: none;
     gap: 12px;
-  }
-
-  body[data-page='top-casinos'] .hero.container .top-casinos-hero-kicker {
-    display: none;
   }
 
   body[data-page='top-casinos'] .hero.container h1 {
@@ -17343,7 +13698,7 @@ body[data-page='top-casinos'] .hero.container > .hero-content {
   position: static;
 }
 
-body[data-page='top-casinos'] .hero.container > .hero-content > :is(.top-casinos-hero-kicker, h1, p) {
+body[data-page='top-casinos'] .hero.container > .hero-content > :is(h1, p) {
   position: relative;
   z-index: 2;
 }
@@ -17437,24 +13792,6 @@ body.home-page[data-page='privacy'] .hero.container .home-hero-actions {
 :is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container {
   margin-bottom: 150px;
   overflow: visible;
-}
-
-:is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-insight-card {
-  top: calc(100% - 20px);
-  right: 24px;
-  bottom: auto;
-  left: 24px;
-  width: auto;
-  max-width: none;
-  min-height: 100px;
-  border-color: var(--editorial-hero-rail-border);
-  background: var(--editorial-hero-rail-bg);
-  box-shadow: var(--editorial-hero-rail-shadow);
-}
-
-:is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stat-tile {
-  min-height: 100px;
-  padding: 14px 28px;
 }
 
 /* Responsible gambling: the key rules form the lower section. */
@@ -17718,25 +14055,6 @@ body.blog-page[data-page='blog'][data-page] .blog-hero-links {
     margin-bottom: 112px;
   }
 
-  :is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-insight-card {
-    display: block;
-    top: calc(100% - 14px);
-    right: 10px;
-    left: 10px;
-    min-height: 84px;
-    border-radius: 18px;
-  }
-
-  :is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stats-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  :is(body.home-page[data-page='partners'], body.home-page[data-page='about']) .hero.container .home-stat-tile {
-    min-height: 82px;
-    padding: 10px 12px;
-  }
-
   body.home-page[data-page='responsible-gambling'] .hero.container {
     margin-bottom: 120px;
   }
@@ -17929,35 +14247,6 @@ body.home-page[data-page='responsible-gambling'] .safe-play-rules-grid .faq-card
   margin-bottom: 120px;
 }
 
-:is(
-    body.home-page[data-page='partners'][data-page],
-    body.home-page[data-page='about'][data-page]
-  ) .hero.container .home-insight-card {
-  top: calc(100% - 18px);
-  height: 112px;
-  min-height: 112px;
-  max-height: 112px;
-  padding: 0;
-}
-
-:is(
-    body.home-page[data-page='partners'][data-page],
-    body.home-page[data-page='about'][data-page]
-  ) .hero.container .home-stats-grid {
-  height: 110px;
-}
-
-:is(
-    body.home-page[data-page='partners'][data-page],
-    body.home-page[data-page='about'][data-page]
-  ) .hero.container .home-stat-tile {
-  height: 110px;
-  min-height: 110px;
-  max-height: 110px;
-  justify-content: center;
-  padding: 14px clamp(22px, 3vw, 38px);
-}
-
 @media (max-width: 768px) {
   :is(
       body.home-page[data-page='partners'][data-page],
@@ -17966,28 +14255,6 @@ body.home-page[data-page='responsible-gambling'] .safe-play-rules-grid .faq-card
     margin-bottom: 98px;
   }
 
-  :is(
-      body.home-page[data-page='partners'][data-page],
-      body.home-page[data-page='about'][data-page]
-    ) .hero.container .home-insight-card {
-    top: calc(100% - 14px);
-    height: 86px;
-    min-height: 86px;
-    max-height: 86px;
-  }
-
-  :is(
-      body.home-page[data-page='partners'][data-page],
-      body.home-page[data-page='about'][data-page]
-    ) .hero.container .home-stats-grid,
-  :is(
-      body.home-page[data-page='partners'][data-page],
-      body.home-page[data-page='about'][data-page]
-    ) .hero.container .home-stat-tile {
-    height: 84px;
-    min-height: 84px;
-    max-height: 84px;
-  }
 }
 
 /* About: keep the existing calls to action inside the lower metric rail.
@@ -18023,20 +14290,9 @@ body.home-page[data-page='about'][data-page] .hero.container .home-hero-actions 
   white-space: normal;
 }
 
-body.home-page[data-page='about'][data-page] .hero.container .home-stats-grid {
-  margin-left: calc(var(--about-rail-actions-width) + 44px);
-  border-left: 1px solid var(--editorial-hero-rail-border);
-}
-
 @media (max-width: 768px) {
   body.home-page[data-page='about'][data-page] .hero.container {
     margin-bottom: 148px;
-  }
-
-  body.home-page[data-page='about'][data-page] .hero.container .home-insight-card {
-    height: 136px;
-    min-height: 136px;
-    max-height: 136px;
   }
 
   body.home-page[data-page='about'][data-page] .hero.container .home-hero-actions {
@@ -18055,21 +14311,6 @@ body.home-page[data-page='about'][data-page] .hero.container .home-stats-grid {
     line-height: 1.12;
   }
 
-  body.home-page[data-page='about'][data-page] .hero.container .home-stats-grid {
-    height: 82px;
-    min-height: 82px;
-    max-height: 82px;
-    margin-top: 54px;
-    margin-left: 0;
-    border-top: 1px solid var(--editorial-hero-rail-border);
-    border-left: 0;
-  }
-
-  body.home-page[data-page='about'][data-page] .hero.container .home-stat-tile {
-    height: 80px;
-    min-height: 80px;
-    max-height: 80px;
-  }
 }
 
 /* =============================================================
@@ -18153,33 +14394,6 @@ body.author-page .author-hero.hero.container::after {
   backdrop-filter: none;
 }
 
-body.author-page .author-hero-copy.hero-content {
-  position: static !important;
-  z-index: 4 !important;
-  grid-row: 1;
-  grid-column: 1;
-  width: 100%;
-  max-width: 720px;
-}
-
-body.author-page .author-hero-copy > :not(.author-actions),
-body.author-page .author-photo {
-  position: relative;
-  z-index: 2;
-}
-
-body.author-page .author-photo {
-  grid-row: 1;
-  grid-column: 2;
-  width: min(100%, 240px);
-}
-
-@media (min-width: 769px) {
-  body.author-page .author-photo {
-    transform: translateY(-8px);
-  }
-}
-
 body.author-page .author-actions {
   position: absolute;
   top: calc(100% + 7px);
@@ -18248,27 +14462,6 @@ html:root body[data-page='online-casinos'] .country-directory-info-card {
     display: block;
     margin-bottom: 44px;
     overflow: visible;
-  }
-
-  body.author-page .author-hero-copy.hero-content {
-    position: static !important;
-    width: 55% !important;
-    max-width: 200px !important;
-    align-items: flex-start;
-    justify-self: start !important;
-    text-align: left;
-  }
-
-  body.author-page .author-hero-copy.hero-content h1,
-  body.author-page .author-hero-copy.hero-content > p {
-    text-align: left;
-  }
-
-  body.author-page .author-photo {
-    position: absolute;
-    top: 112px;
-    right: 20px;
-    width: 124px;
   }
 
   body.author-page .author-hero.hero.container::after {
@@ -18355,9 +14548,6 @@ html body :is(
   .availability-tabs,
   .faq-card,
   .expert-card,
-  .home-insight-card,
-  .home-link-card,
-  .home-stat-tile,
   .country-directory-editorial,
   .country-directory-info-card,
   .account-auth-dialog,
@@ -18390,8 +14580,7 @@ html body .footer {
 html body :is(
   .view-all,
   .casino-actions .cta-secondary,
-  .countries-cloud a,
-  .home-country-jump
+  .countries-cloud a
 )::before {
   content: none;
 }
@@ -18494,14 +14683,24 @@ body:is(.home-page, [data-country]) .home-country-hero {
   overflow-wrap: anywhere;
 }
 
-.home-country-hero-heading .site-search--home {
+/* Match the search field's flex slot before the homepage module attaches it. */
+@media (scripting: enabled) {
+  body.home-page:not([data-page]) #globalLoader ~ main .home-country-hero-heading:not(:has(.site-search--home))::after {
+    content: "";
+    block-size: var(--pill-field-height);
+  }
+}
+
+.home-country-hero-heading .site-search--home,
+.home-country-hero-heading::after {
   flex: 1 1 350px;
   min-width: 0;
   max-width: 620px;
 }
 
 @media (max-width: 760px) {
-  .home-country-hero-heading .site-search--home {
+  .home-country-hero-heading .site-search--home,
+  .home-country-hero-heading::after {
     flex-basis: 100%;
     max-width: none;
   }
@@ -18777,9 +14976,40 @@ html:root body.home-page #home-brand-carousel.is-resetting { scroll-snap-type: n
 
 #home-brand-carousel > .home-market-empty { grid-column: 1; }
 
-:is(.home-market-bar, .home-market-catalog-footer, .home-new-reviews)[hidden],
-.home-recommendations[data-selected-country] > .home-section-cta {
+.home-new-reviews[hidden] {
   display: none;
+}
+
+/* Reserve space only until cards or the empty state replace the initial grid. */
+@media (scripting: enabled) {
+  #globalLoader ~ main #home-brand-carousel:empty {
+    min-block-size: clamp(37.5rem, 24rem + 20vw, 46rem);
+    border: 0;
+  }
+
+  #globalLoader ~ main .home-brand-toolbar-actions:not(:has(.home-brand-carousel-controls))::after {
+    content: "";
+    inline-size: 96px;
+    block-size: var(--pill-action-height, 44px);
+  }
+
+  #globalLoader ~ main :is(.country-catalog-results #brand-cards, .top-casino-rankings):not(:has(> *)) {
+    min-block-size: 100svh;
+  }
+
+  #globalLoader ~ main .casino-grid:has(> .collection-review-links) {
+    min-block-size: 20rem;
+  }
+
+  #globalLoader ~ main .collection-review-links {
+    visibility: hidden;
+  }
+}
+
+@media (scripting: enabled) and (max-width: 1279px) {
+  #globalLoader ~ main .casino-grid:has(> .collection-review-links) {
+    min-block-size: 100svh;
+  }
 }
 
 .home-country-directory {

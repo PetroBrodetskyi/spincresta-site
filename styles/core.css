@@ -176,7 +176,7 @@ body {
 
 /* Text links stay recognizable in long-form content, including after a visit.
    Keep this fallback below the specificity of buttons, menus and card links. */
-:where(main, .content-article, .content-review, .editorial-article-prose, .home-global-guide, .site-faq-content)
+:where(main, .content-article, .content-review, .editorial-article-prose, .site-faq-content)
   :where(p, li, dd, td, figcaption, blockquote, .feature-card)
   :where(a:any-link:not([class], nav *, header *, footer *)) {
   color: var(--editorial-blue, #164586);
@@ -185,7 +185,7 @@ body {
   text-underline-offset: .17em;
 }
 
-:where(main, .content-article, .content-review, .editorial-article-prose, .home-global-guide, .site-faq-content)
+:where(main, .content-article, .content-review, .editorial-article-prose, .site-faq-content)
   :where(p, li, dd, td, figcaption, blockquote, .feature-card)
   :where(a:any-link:not([class], nav *, header *, footer *):is(:hover, :focus-visible)) {
   text-decoration-thickness: .12em;
@@ -1221,11 +1221,6 @@ html:root .account-auth-dialog {
   }
 }
 
-.hero-main {
-  display: flex;
-  gap: 20px;
-}
-
 .hero-content {
   display: flex;
   flex-direction: column;
@@ -1260,28 +1255,6 @@ html:root .account-auth-dialog {
   .hero-banner {
     display: none;
   }
-}
-
-/* =====================
-   BANNERS
-===================== */
-.main-banner {
-  display: flex;
-  justify-content: center;
-  padding: 20px;
-  gap: 40px;
-  /* box-shadow: var(--shadow-hover);
-  border-radius: var(--radius-lg); */
-  margin-bottom: 20px;
-}
-
-.title-banner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-weight: 800;
-  gap: 20px;
 }
 
 /* =====================
@@ -1737,8 +1710,7 @@ html:root .account-auth-dialog {
 }
 
 .view-all::before,
-.casino-actions .cta-secondary::before,
-.home-country-jump::before {
+.casino-actions .cta-secondary::before {
   content: '';
   position: absolute;
   inset: 1px 1px auto;
@@ -1764,8 +1736,7 @@ html:root .account-auth-dialog {
 }
 
 .view-all:hover::before,
-.casino-actions .cta-secondary:hover::before,
-.home-country-jump:hover::before {
+.casino-actions .cta-secondary:hover::before {
   background:
     linear-gradient(
       180deg,
@@ -2119,16 +2090,6 @@ html:root .account-auth-dialog {
 }
 
 /* =====================
-   MAIN LAYOUT WITH SIDEBAR
-===================== */
-.main-layout {
-  display: grid;
-  grid-template-columns: var(--split-side-column) minmax(0, 1fr);
-  gap: var(--split-gap);
-  align-items: start;
-}
-
-/* =====================
    CONTENT AREA
 ===================== */
 .content-area {
@@ -2140,9 +2101,6 @@ html:root .account-auth-dialog {
    RESPONSIVE
 ===================== */
 @media (max-width: 1024px) {
-  .main-layout {
-    grid-template-columns: 1fr;
-  }
 
   .sidebar {
     display: none;
@@ -2168,11 +2126,6 @@ html:root .account-auth-dialog {
 /* =====================
    FEATURES GRID (Why Choose & Highlights)
 ===================== */
-.features-container {
-  display: flex;
-  flex-direction: column;
-  gap: var(--section-gap-tight);
-}
 
 .features-grid {
   display: grid;
@@ -2266,8 +2219,17 @@ html:root .account-auth-dialog {
 
 /* If the module fails with scripting enabled, keep the static directories
    accessible. Normal startup still removes this overlay on DOMContentLoaded. */
-body:is(.home-page:not([data-page]), [data-country]) #globalLoader {
+body:is(.home-page:not([data-page]), [data-country], [data-page='top-casinos'], [data-page='top-rated'], [data-page='new-casinos'], [data-page='exclusive-offers']) #globalLoader {
   animation: expose-static-directory 0s 4s forwards;
+}
+
+/* A failed entry script never starts the normal loader fade. */
+#globalLoader:not(.hidden) ~ main .collection-review-links {
+  animation: expose-review-links 0s 4s forwards;
+}
+
+@keyframes expose-review-links {
+  to { visibility: visible; }
 }
 
 @keyframes expose-static-directory {
@@ -2317,13 +2279,6 @@ body:is(.home-page:not([data-page]), [data-country]) #globalLoader {
   color: var(--text-muted);
   white-space: nowrap;
   flex-shrink: 0;
-}
-
-.casino-footer {
-  margin-top: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
 }
 
 .casino-actions {
@@ -2583,48 +2538,7 @@ tbody tr:hover {
   transition: background 0.3s ease;
 }
 
-.top-slots-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 32px;
-  margin-top: 2.5rem;
-}
-
-.top-slot-card {
-  background: var(--surface-card);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  border: 1px solid var(--surface-border);
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease,
-    border-color 0.3s ease;
-  backdrop-filter: none;
-  text-align: center;
-  padding: 1.5rem;
-}
-
-.top-slot-card:hover {
-  transform: translateY(-16px) scale(1.03);
-  box-shadow: var(--shadow-hover);
-  border-color: var(--gold);
-}
-
-.top-slot-card h3 {
-  margin: 1rem 0 0.8rem;
-  color: var(--text-main);
-}
-
-.top-slot-card p {
-  color: var(--text-muted);
-  font-size: var(--type-body);
-  line-height: 1.5;
-}
-
 @media (max-width: 768px) {
-  .top-slots-grid {
-    grid-template-columns: 1fr;
-  }
   th,
   td {
     padding: 10px 12px;
@@ -2684,12 +2598,6 @@ tbody tr:hover {
   display: block;
 }
 
-.footer-brand-directory {
-  margin-top: 40px;
-  padding-top: 32px;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-}
-
 .footer-brand-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -2743,24 +2651,8 @@ tbody tr:hover {
   line-height: 1.3;
 }
 
-.expert-criteria,
-.expert-platforms,
 .expert-methodology {
   margin-top: 15px;
-}
-
-.expert-platforms li {
-  margin-bottom: 8px;
-}
-
-.expert-platforms a {
-  font-weight: 600;
-  text-decoration: none;
-  color: var(--gold);
-}
-
-.expert-platforms a:hover {
-  text-decoration: underline;
 }
 
 .expert-disclaimer {
@@ -2816,7 +2708,6 @@ body[data-country] .expert-body h3 {
   margin-bottom: 0;
 }
 
-body[data-country] .expert-criteria,
 body[data-country] .expert-methodology {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -2826,7 +2717,6 @@ body[data-country] .expert-methodology {
   list-style: none;
 }
 
-body[data-country] .expert-criteria li,
 body[data-country] .expert-methodology li {
   padding: 14px 16px;
   border-radius: var(--radius-lg);
@@ -2834,15 +2724,6 @@ body[data-country] .expert-methodology li {
     linear-gradient(180deg, rgba(255, 255, 255, 0.022), rgba(255, 255, 255, 0.008)), rgba(255, 255, 255, 0.01);
   border: 1px solid var(--border-glass);
   color: var(--text-muted);
-}
-
-body[data-country] .expert-platforms {
-  margin-top: 10px;
-  padding-left: 20px;
-}
-
-body[data-country] .expert-platforms li {
-  margin-bottom: 10px;
 }
 
 body[data-country] .expert-disclaimer {
@@ -2892,226 +2773,6 @@ body[data-country] .content-article .timeline a[href*='/responsible-gambling/'] 
   }
 }
 
-.home-insight {
-  margin: 4px 0 2px;
-}
-
-.home-stats {
-  margin: 4px 0 2px;
-}
-
-.home-top-insights {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) var(--split-side-column);
-  gap: var(--split-gap);
-  align-items: start;
-  margin: var(--section-gap-tight) 0 0;
-}
-
-.home-top-insights-single {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-.home-top-main {
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.home-top-main > .home-stats,
-.home-top-main > .home-country-jumps,
-.home-top-main > .content {
-  margin: 0;
-}
-
-.home-top-main > .content {
-  min-width: 0;
-}
-
-.home-top-main > .content .cards-main {
-  gap: 14px;
-}
-
-.home-country-editorial {
-  display: grid;
-  grid-template-columns: var(--split-side-column) minmax(0, 1fr);
-  gap: var(--split-gap);
-  align-items: start;
-  margin: var(--section-gap-tight) 0 0;
-}
-
-.home-country-editorial > .home-insight,
-.home-country-editorial > .home-country-editorial-main {
-  margin: 0;
-}
-
-.home-country-editorial > .home-insight {
-  grid-column: 1;
-}
-
-.home-country-editorial-side .home-insight-card {
-  height: auto;
-}
-
-.home-country-editorial-main {
-  grid-column: 2;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-}
-
-.home-country-editorial-main > .content {
-  margin: 0;
-}
-
-.home-secondary-editorial {
-  display: grid;
-  grid-template-columns: var(--split-side-column) minmax(0, 1fr);
-  gap: var(--split-gap);
-  align-items: start;
-  margin: var(--section-gap-tight) 0 0;
-}
-
-.home-secondary-editorial-side {
-  grid-column: 1;
-  min-width: 0;
-  width: 100%;
-  max-width: var(--split-side-max);
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-}
-
-.home-secondary-editorial-side > .home-insight {
-  margin: 0;
-}
-
-.home-secondary-editorial-side .home-insight-card {
-  height: auto;
-}
-
-.home-secondary-editorial-main {
-  grid-column: 2;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-}
-
-.home-secondary-editorial-main > .content {
-  margin: 0;
-}
-
-.home-uk-review-layout {
-  display: grid;
-  grid-template-columns: var(--split-side-column) minmax(0, 1fr);
-  gap: var(--split-gap);
-  align-items: start;
-  margin: var(--section-gap-tight) 0 0;
-}
-
-.home-uk-review-sidebar {
-  min-width: 0;
-  width: 100%;
-  max-width: var(--split-side-max);
-}
-
-.home-uk-review-sidebar > .home-insight,
-.home-uk-review-main {
-  margin: 0;
-}
-
-.home-uk-review-sidebar .home-insight-card {
-  height: auto;
-}
-
-.home-uk-review-main {
-  min-width: 0;
-}
-
-.home-uk-review-main .cards-main {
-  gap: 18px;
-}
-
-.home-top-insights .home-stats,
-.home-top-insights .home-insight {
-  margin: 0;
-}
-
-.home-insight-side .home-insight-card {
-  height: auto;
-}
-
-.home-insight-new-brands {
-  width: 100%;
-  max-width: var(--split-side-max);
-  justify-self: end;
-}
-
-.home-insight-new-brands .home-insight-card {
-  gap: 18px;
-  padding-bottom: 38px;
-}
-
-.home-new-brands-carousel {
-  position: relative;
-  overflow: hidden;
-}
-
-.home-link-grid-vertical {
-  grid-template-columns: 1fr;
-  gap: 14px;
-}
-
-.home-new-brands-track {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  will-change: transform;
-  transition: transform 0.56s ease;
-}
-
-.home-link-grid-vertical .home-link-card {
-  min-height: 0;
-  padding: 16px 18px;
-  gap: 10px;
-}
-
-.home-link-grid-vertical .home-link-card strong {
-  font-size: var(--type-body);
-}
-
-.home-link-grid-vertical .home-link-card > span:not(.home-link-brand) {
-  font-size: var(--type-body);
-  line-height: 1.55;
-}
-
-.home-link-brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-width: 0;
-  line-height: 1.2;
-}
-
-.home-link-logo {
-  width: 26px;
-  height: 26px;
-  flex: 0 0 26px;
-  object-fit: contain;
-}
-
-.home-link-grid-vertical .home-link-logo {
-  width: 76px;
-  height: 36px;
-  flex: 0 0 76px;
-  box-sizing: border-box;
-  padding: 6px 9px;
-  border-radius: 10px;
-}
-
 .country-brand-stage {
   display: grid;
   grid-template-columns: var(--split-side-column) minmax(0, 1fr);
@@ -3119,79 +2780,8 @@ body[data-country] .content-article .timeline a[href*='/responsible-gambling/'] 
   align-items: start;
 }
 
-.country-brand-side {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-  min-width: 0;
-}
-
 .country-brand-main {
   min-width: 0;
-}
-
-.country-brand-summary {
-  margin-top: 0;
-}
-
-.country-brand-summary-card {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  padding: 22px 26px;
-  border-radius: var(--radius-lg);
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01)), rgba(255, 255, 255, 0.015);
-  border: 1px solid var(--border-glass);
-  box-shadow: var(--shadow-soft);
-}
-
-.country-brand-summary-number {
-  font-size: var(--type-title);
-  line-height: 0.95;
-  font-weight: 800;
-  color: var(--text-main);
-  text-shadow: 0 0 18px rgba(255, 215, 0, 0.12);
-  flex: 0 0 auto;
-}
-
-.country-brand-summary-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  min-width: 0;
-}
-
-.country-brand-summary-copy strong {
-  font-size: var(--type-subheading);
-  color: var(--text-main);
-}
-
-.country-brand-summary-copy span {
-  color: var(--text-muted);
-  font-size: var(--type-body);
-  line-height: 1.58;
-}
-
-.country-new-reviews {
-  margin: 0;
-}
-
-.country-new-reviews .home-insight-card {
-  gap: 18px;
-}
-
-.country-new-reviews-carousel {
-  position: relative;
-  overflow: hidden;
-}
-
-.country-new-reviews-track {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  will-change: transform;
-  transition: transform 0.56s ease;
 }
 
 @media (min-width: 1121px) {
@@ -3201,348 +2791,13 @@ body[data-country] .content-article .timeline a[href*='/responsible-gambling/'] 
 }
 
 @media (max-width: 1120px) {
-  .home-top-insights {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-
-  .home-top-main {
-    gap: 12px;
-  }
-
-  .home-insight-new-brands {
-    max-width: none;
-    justify-self: stretch;
-  }
-
-  .home-country-editorial {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    margin: 6px 0 10px;
-  }
-
-  .home-country-editorial > .home-insight,
-  .home-country-editorial-main {
-    grid-column: 1;
-  }
-
-  .home-country-editorial-main {
-    gap: 16px;
-  }
-
-  .home-secondary-editorial {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    margin: 6px 0 10px;
-  }
-
-  .home-secondary-editorial-side {
-    grid-column: 1;
-    max-width: none;
-    gap: 16px;
-  }
-
-  .home-secondary-editorial-main {
-    grid-column: 1;
-    gap: 16px;
-  }
-
-  .home-uk-review-layout {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    margin: 6px 0 10px;
-  }
-
-  .home-uk-review-sidebar {
-    max-width: none;
-  }
 
   .country-brand-stage {
     grid-template-columns: 1fr;
   }
 
-  .country-brand-side {
-    gap: 16px;
-  }
-
-  .country-brand-summary {
-    margin-top: 18px;
-  }
-
-  .country-brand-summary-card {
-    gap: 16px;
-    padding: 18px 20px;
-  }
-
-  .country-new-reviews {
-    display: none;
-  }
-
-  .home-new-brands-carousel {
-    overflow: hidden;
-  }
-
-  .country-new-reviews-carousel {
-    overflow: visible;
-    height: auto;
-  }
-
-  .country-new-reviews-track {
-    transform: none;
-    transition: none;
-  }
 }
 
-@media (max-width: 768px) {
-  .country-brand-summary {
-    display: none;
-  }
-}
-
-.home-country-jumps {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 4px 0 14px;
-}
-
-.page-responsible .content-article .title,
-.page-privacy .content-article .title,
-.page-about .content-article .title {
-  margin-bottom: 26px;
-}
-
-.page-responsible .content-article .timeline,
-.page-privacy .content-article .timeline,
-.page-about .content-article .timeline {
-  padding-left: 0;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-  align-items: stretch;
-}
-
-.page-responsible .content-article .timeline::before,
-.page-responsible .content-article .timeline::after,
-.page-privacy .content-article .timeline::before,
-.page-privacy .content-article .timeline::after,
-.page-about .content-article .timeline::before,
-.page-about .content-article .timeline::after {
-  content: none;
-  display: none;
-}
-
-.page-responsible .content-article .timeline > div,
-.page-privacy .content-article .timeline > div,
-.page-about .content-article .timeline > div {
-  min-height: 100%;
-  padding: 22px 24px;
-  border-radius: var(--radius-lg);
-  background: #0d0f12;
-  border: 1px solid rgba(255, 215, 0, 0.18);
-  box-shadow: var(--shadow-soft);
-}
-
-.page-responsible .content-article .timeline > div h3,
-.page-privacy .content-article .timeline > div h3,
-.page-about .content-article .timeline > div h3 {
-  margin-top: 0;
-}
-
-.page-responsible .content-article .timeline a,
-.page-responsible .content-article .timeline a:visited,
-.page-privacy .content-article .timeline a,
-.page-privacy .content-article .timeline a:visited,
-.page-about .content-article .timeline a,
-.page-about .content-article .timeline a:visited {
-  color: var(--text-main);
-}
-
-@media (max-width: 1120px) {
-  .page-responsible .content-article .timeline,
-  .page-privacy .content-article .timeline,
-  .page-about .content-article .timeline {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-.home-country-jump {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 14px;
-  border-radius: 999px;
-  text-decoration: none;
-  color: var(--sticker-color);
-  background: var(--surface-graphite-gradient);
-  border: 1px solid rgba(148, 163, 184, 0.16);
-  box-shadow:
-    0 8px 18px rgba(0, 0, 0, 0.14);
-  overflow: hidden;
-  isolation: isolate;
-  transition:
-    transform 0.22s ease,
-    border-color 0.22s ease,
-    box-shadow 0.22s ease,
-    background 0.22s ease;
-}
-
-.home-country-jump:hover {
-  transform: translateY(-2px);
-  background: var(--surface-graphite-gradient-hover);
-  border-color: rgba(191, 219, 254, 0.24);
-  box-shadow:
-    0 12px 24px rgba(0, 0, 0, 0.2);
-}
-
-.home-country-jump span {
-  color: var(--sticker-color);
-}
-
-.home-country-more {
-  color: var(--text-muted);
-}
-
-.home-country-more span {
-  color: var(--text-muted);
-}
-
-.home-stats-card {
-  display: flex;
-  flex-direction: column;
-  gap: var(--section-gap-tight);
-  padding: var(--panel-padding);
-  border-radius: var(--radius-lg);
-  background: var(--surface-section);
-  border: 1px solid var(--surface-border-strong);
-  box-shadow: var(--shadow-soft);
-}
-
-.home-stats-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--grid-gap);
-}
-
-.home-stat-tile {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  min-height: 220px;
-  padding: var(--card-padding);
-  border-radius: var(--radius-lg);
-  background: var(--surface-card);
-  border: 1px solid var(--surface-border);
-  box-shadow: var(--shadow-soft);
-}
-
-.home-stat-link {
-  text-decoration: none;
-  color: inherit;
-  transition:
-    transform 0.22s ease,
-    box-shadow 0.22s ease,
-    border-color 0.22s ease;
-}
-
-.home-stat-link:hover {
-  transform: translateY(-4px);
-  border-color: var(--border-soft);
-  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.12);
-}
-
-.home-stat-number {
-  font-size: var(--type-title);
-  line-height: 0.95;
-  font-weight: 700;
-  color: var(--text-main);
-  text-shadow: none;
-}
-
-.home-stat-tile strong {
-  color: var(--text-main);
-  font-size: var(--type-subheading);
-}
-
-.home-stat-tile span:last-child {
-  color: var(--text-muted);
-}
-
-.home-insight-card {
-  display: flex;
-  flex-direction: column;
-  gap: var(--section-gap-tight);
-  padding: var(--panel-padding);
-  border-radius: var(--radius-lg);
-  background: var(--surface-section-alt);
-  border: 1px solid var(--surface-border-strong);
-  box-shadow: var(--shadow-soft);
-}
-
-.home-insight-head {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  max-width: 880px;
-}
-
-.home-insight-head h2 {
-  font-size: var(--type-section);
-  line-height: 1.16;
-}
-
-.home-insight-head p {
-  color: var(--text-muted);
-  font-size: var(--type-body);
-  line-height: 1.55;
-}
-
-.home-insight .feature-card {
-  min-height: 180px;
-  padding: var(--card-padding);
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-soft);
-}
-
-.home-insight .feature-card strong {
-  color: var(--text-main);
-  font-size: var(--type-subheading);
-}
-
-.home-insight .feature-card span {
-  color: var(--text-muted);
-}
-
-.home-global-guide {
-  margin: 18px 0 8px;
-}
-
-.home-global-guide .home-insight-card {
-  gap: 22px;
-}
-
-.home-global-guide .features-grid {
-  margin-top: 0;
-}
-
-.home-global-guide-grid {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.home-global-guide .feature-card {
-  min-height: 0;
-}
-
-.home-global-guide .feature-card span + span {
-  margin-top: 6px;
-}
-
-.home-global-guide a,
-.home-global-guide a:visited,
 .feature-card strong a,
 .feature-card strong a:visited,
 .feature-card [data-partner-program-link] a,
@@ -3552,10 +2807,6 @@ body[data-country] .content-article .timeline a[href*='/responsible-gambling/'] 
   font-weight: 700;
 }
 
-.home-global-guide a:hover {
-  color: var(--gold);
-}
-
 .feature-card strong a:hover,
 .feature-card strong a:focus-visible,
 .feature-card [data-partner-program-link] a,
@@ -3563,201 +2814,7 @@ body[data-country] .content-article .timeline a[href*='/responsible-gambling/'] 
   color: var(--section-accent);
 }
 
-@media (max-width: 1280px) {
-  .home-global-guide-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-.home-link-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 20px;
-}
-
-.home-link-card {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  min-height: 190px;
-  padding: 22px;
-  text-decoration: none;
-  color: var(--text-main);
-  background: var(--surface-card-soft);
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-soft);
-  transition:
-    transform 0.22s ease,
-    box-shadow 0.22s ease,
-    border-color 0.22s ease;
-}
-
-.home-link-card:hover {
-  transform: translateY(-4px);
-  border-color: var(--border-soft);
-  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.12);
-}
-
-.home-link-card strong {
-  color: var(--text-main);
-  font-size: var(--type-subheading);
-}
-
-.home-link-card span {
-  color: var(--text-muted);
-}
-
-.home-insight-actions {
-  display: flex;
-  justify-content: center;
-}
-
-.home-inline-cta {
-  min-width: 220px;
-  padding: 12px 20px;
-}
-
 @media (max-width: 768px) {
-  .home-country-jumps {
-    gap: 8px;
-    margin: 2px 0 12px;
-  }
-
-  .home-country-jump {
-    padding: 8px 12px;
-    justify-content: center;
-  }
-
-  .home-stats-card {
-    padding: 18px 14px;
-    gap: 18px;
-  }
-
-  .home-top-insights {
-    grid-template-columns: 1fr;
-    gap: 14px;
-    margin: 4px 0 12px;
-  }
-
-  .home-top-main {
-    gap: 10px;
-  }
-
-  .home-stats-card .home-insight-head,
-  .home-insight-card .home-insight-head {
-    align-items: center;
-    text-align: center;
-    margin-inline: auto;
-  }
-
-  .home-stats-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    overflow: visible;
-    padding-bottom: 0;
-    scroll-snap-type: none;
-  }
-
-  .home-stat-tile {
-    flex: none;
-    min-width: 0;
-    min-height: auto;
-    padding: 14px 12px;
-    gap: 8px;
-    scroll-snap-align: none;
-  }
-
-  .home-stat-number {
-    font-size: var(--type-title);
-  }
-
-  .home-stat-tile strong {
-    font-size: var(--type-body);
-    line-height: 1.25;
-  }
-
-  .home-stat-tile span:last-child {
-    font-size: var(--type-ui);
-    line-height: 1.45;
-  }
-
-  .home-insight-card {
-    padding: 18px 14px;
-    gap: 18px;
-  }
-
-  .home-insight-head p {
-    font-size: var(--type-ui);
-  }
-
-  .home-insight .features-grid,
-  .home-link-grid {
-    display: flex;
-    gap: 14px;
-    overflow-x: auto;
-    padding-bottom: 6px;
-    scroll-snap-type: x proximity;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .home-insight .feature-card,
-  .home-link-card {
-    flex: 0 0 78%;
-    min-height: auto;
-    padding: 16px;
-    scroll-snap-align: start;
-  }
-
-  .home-link-grid-vertical {
-    display: flex;
-    gap: 14px;
-    overflow-x: auto;
-    padding-bottom: 6px;
-    scroll-snap-type: x proximity;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .home-link-grid-vertical .home-link-card {
-    flex: 0 0 78%;
-    min-height: auto;
-    padding: 16px;
-    scroll-snap-align: start;
-  }
-
-  .home-new-brands-track.home-link-grid-vertical {
-    flex-direction: column;
-    overflow: visible;
-    padding-bottom: 0;
-    scroll-snap-type: none;
-    -webkit-overflow-scrolling: auto;
-  }
-
-  .home-new-brands-track.home-link-grid-vertical .home-link-card {
-    flex: none;
-    min-width: 0;
-    padding: 14px 16px;
-    scroll-snap-align: none;
-  }
-
-  .home-stats-grid::-webkit-scrollbar,
-  .home-insight .features-grid::-webkit-scrollbar,
-  .home-link-grid::-webkit-scrollbar {
-    height: 6px;
-  }
-
-  .home-stats-grid::-webkit-scrollbar-thumb,
-  .home-insight .features-grid::-webkit-scrollbar-thumb,
-  .home-link-grid::-webkit-scrollbar-thumb {
-    background: rgba(255, 255, 255, 0.12);
-    border-radius: 999px;
-  }
-
-  .footer-brand-directory {
-    margin-top: 28px;
-    padding-top: 24px;
-  }
 
   .footer-brand-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3788,7 +2845,6 @@ body[data-country] .content-article .timeline a[href*='/responsible-gambling/'] 
     gap: 14px;
   }
 
-  body[data-country] .expert-criteria,
   body[data-country] .expert-methodology {
     grid-template-columns: 1fr;
     gap: 10px;
@@ -3808,24 +2864,6 @@ body[data-country] .content-article .timeline a[href*='/responsible-gambling/'] 
     padding: 16px 16px 16px 18px;
   }
 
-  .page-responsible .content-article .title,
-  .page-privacy .content-article .title,
-  .page-about .content-article .title {
-    margin-bottom: 20px;
-  }
-
-  .page-responsible .content-article .timeline,
-  .page-privacy .content-article .timeline,
-  .page-about .content-article .timeline {
-    grid-template-columns: 1fr;
-    gap: 14px;
-  }
-
-  .page-responsible .content-article .timeline > div,
-  .page-privacy .content-article .timeline > div,
-  .page-about .content-article .timeline > div {
-    padding: 16px 16px 18px;
-  }
 }
 
 html:root body {
@@ -3850,8 +2888,6 @@ html:root .header-container {
 }
 
 html:root .countries-cloud a,
-html:root .home-country-jump,
-html:root .country-chip,
 html:root .payment-chip {
   background: rgba(255, 255, 255, 0.94);
   border-color: rgba(15, 23, 42, 0.06);
@@ -3864,7 +2900,6 @@ html:root .countries-cloud a::before {
   content: none;
 }
 
-html:root .home-country-jump,
 html:root .casino-actions .cta-secondary,
 html:root .view-all {
   background: var(--surface-card);
@@ -3874,7 +2909,6 @@ html:root .view-all {
     0 10px 22px rgba(15, 23, 42, 0.08);
 }
 
-html:root .home-country-jump::before,
 html:root .casino-actions .cta-secondary::before,
 html:root .view-all::before {
   background:
@@ -3886,18 +2920,10 @@ html:root .view-all::before {
     );
 }
 
-html:root .countries-cloud a:hover,
-html:root .home-country-jump:hover {
+html:root .countries-cloud a:hover {
   background: #ffffff;
   border-color: rgba(15, 23, 42, 0.1);
   color: var(--text-main);
-  box-shadow:
-    0 14px 28px rgba(15, 23, 42, 0.11);
-}
-
-html:root .home-country-jump:hover {
-  background: var(--surface-card-hover);
-  border-color: rgba(15, 23, 42, 0.12);
   box-shadow:
     0 14px 28px rgba(15, 23, 42, 0.11);
 }
@@ -3932,10 +2958,6 @@ html:root .footer-social:hover {
     0 8px 18px rgba(0, 0, 0, 0.22);
 }
 
-html:root .footer-brand-directory {
-  border-top-color: rgba(255, 255, 255, 0.08);
-}
-
 html:root .footer-brand-column a {
   color: #94a3b8;
 }
@@ -3964,22 +2986,10 @@ html:root .loader {
   border-top-color: var(--accent);
 }
 
-html:root .home-stats-card,
-html:root .home-insight-card {
-  background: var(--surface-section);
-  border-color: var(--surface-border-strong);
-  box-shadow: var(--shadow-soft);
-}
-
 html:root .casino-card,
 html:root .bonus-card,
-html:root .top-slot-card,
 html:root .payment-methods-page .payment-method-card,
 html:root .faq-card,
-html:root .country-brand-summary-card,
-html:root .page-responsible .content-article .timeline > div,
-html:root .page-privacy .content-article .timeline > div,
-html:root .page-about .content-article .timeline > div,
 html:root body[data-country] .expert-card,
 html:root body[data-country] .content-article .timeline > div {
   background: linear-gradient(180deg, var(--ui-surface-elevated), var(--ui-surface-elevated-alt));
@@ -4010,15 +3020,6 @@ html:root .casino-card .card-img .casino-image {
   filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.22));
 }
 
-html:root .home-link-grid-vertical .home-link-logo {
-  background:
-    radial-gradient(circle at top right, rgba(56, 189, 248, 0.16), transparent 34%),
-    radial-gradient(circle at top left, rgba(255, 223, 0, 0.12), transparent 28%),
-    linear-gradient(180deg, rgba(10, 15, 30, 0.98), rgba(20, 30, 52, 0.94));
-  box-shadow:
-    0 10px 22px rgba(15, 23, 42, 0.1);
-}
-
 html:root body.casinos-page .casino-list-row,
 html:root body.casinos-page .casino-list-logo {
   background: linear-gradient(180deg, var(--ui-surface-elevated), var(--ui-surface-elevated-alt));
@@ -4040,26 +3041,6 @@ html:root tbody tr:nth-child(even) {
 
 html:root tbody tr:hover {
   background: rgba(56, 189, 248, 0.08);
-}
-
-html:root .home-stat-tile,
-html:root .home-link-card,
-html:root .home-insight .feature-card {
-  background: var(--surface-card);
-  border-color: var(--surface-border);
-  box-shadow:
-    var(--ui-shadow-neo-outline), var(--ui-shadow-neo-glow), var(--shadow-soft);
-}
-
-html:root .home-stat-link:hover,
-html:root .home-link-card:hover,
-html:root .home-insight .feature-card:hover {
-  box-shadow:
-    0 0 0 1px rgba(15, 23, 42, 0.06), 0 18px 42px rgba(15, 23, 42, 0.12);
-}
-
-html:root .home-stat-number {
-  text-shadow: none;
 }
 
 html:root .casino-actions .cta-secondary {

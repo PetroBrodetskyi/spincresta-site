@@ -37,10 +37,12 @@ for (const [locale, copy] of Object.entries(HOME_LABELS)) {
     assert.doesNotMatch(hero, /href="#recommended-brands"/);
     assert.ok(!hero.includes(`href="/${prefix}top-casinos/"`), 'no duplicate rankings button above the country list');
     const recommendations = html.match(/<section[^>]*id="recommended-brands"[^>]*>[\s\S]*?<\/section>/)?.[0];
-    assert.ok(recommendations?.includes(`href="/${prefix}top-casinos/"`), 'rankings link remains available alongside the cards');
+    assert.doesNotMatch(recommendations, /home-section-cta/);
+    assert.equal(recommendations.split(`href="/${prefix}top-casinos/"`).length - 1, 2, 'desktop and mobile rankings links');
+    assert.match(recommendations, /class="home-market-bar home-brand-toolbar"[\s\S]*?class="home-brand-view-all"[^>]*>[\s\S]*?id="home-brand-carousel"[\s\S]*?class="home-market-catalog-footer home-market-catalog-footer--mobile-default"/);
     assert.doesNotMatch(html, /home-casino-gallery|casino-gallery-title/);
     assert.doesNotMatch(html, /class="home-stats"|id="site(?:Country|Brand)Count"/);
-    assert.match(html, /<\/nav>\s*<\/section>\s*<div class="content-area container">\s*<section class="home-showcase-section home-recommendations" id="recommended-brands" aria-label="[^"]+">\s*<div class="casino-grid home-featured-casino-grid home-recommendation-grid">/);
+    assert.match(html, /<\/nav>\s*<\/section>\s*<div class="content-area container">\s*<section class="home-showcase-section home-recommendations" id="recommended-brands" aria-label="[^"]+">\s*<div class="home-market-bar home-brand-toolbar">/);
     assert.ok(html.includes(`id="recommended-brands" aria-label="${copy[0]}"`));
     const hrefs = [...hero.matchAll(/class="country-link" href="([^"]+)"/g)].map(([, href]) => href);
     assert.deepEqual(hrefs, COUNTRIES.map(country => `/${prefix}online-casinos/${country.slug}/`));
@@ -84,6 +86,15 @@ test('homepage copy pass removes the recommendation introduction without touchin
     'id="recommended-brands">\n          <div class="home-showcase-heading"><div><h2>Compare online casinos</h2></div><p>Legacy introduction.</p></div>\n\n');
   assert.notEqual(fixture, html);
   assert.equal(polishHomepageLabels(fixture, 'en'), html);
+});
+
+test('regeneration replaces the old rankings banner with the final carousel controls', () => {
+  const html = fs.readFileSync(new URL('index.html', root), 'utf8');
+  const legacy = html.replace(/<div class="home-market-bar home-brand-toolbar">[\s\S]*?(?=\n        <\/section>)/,
+    '<div class="casino-grid home-featured-casino-grid home-recommendation-grid"></div>' +
+    '<div class="home-section-cta"><a href="/top-casinos/">Show top casinos</a></div>');
+  assert.notEqual(legacy, html);
+  assert.equal(polishHomepageLabels(legacy, 'en'), html);
 });
 
 test('homepage copy pass removes the redundant recommendation shortcut but keeps the rankings link', () => {

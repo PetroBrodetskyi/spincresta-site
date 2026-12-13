@@ -64,7 +64,7 @@
       content="ऑनलाइन कैसीनो समीक्षा, बोनस शर्तें, भुगतान, निकासी और देश गाइड की तुलना करें। जमा करने से पहले वर्तमान उपलब्धता और ज़िम्मेदारी से खेलने के टूल की जांच करें।"
     />
     <meta property="og:image" content="https://spincresta.com/favicon.png" />
-    <link rel="stylesheet" href="/styles.css?v=20261213-card-entry-stable-nav" />
+    <link rel="stylesheet" href="/styles.css?v=20261213-static-toolbar-stable-nav" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -277,12 +277,15 @@
       </section>
       <div class="content-area container">
         <section class="home-showcase-section home-recommendations" id="recommended-brands" aria-label="सुझाए गए कैसीनो">
-          <div class="casino-grid home-featured-casino-grid home-recommendation-grid">
+          <div class="home-market-bar home-brand-toolbar">
+            <h2 id="home-brand-carousel-title" tabindex="-1" aria-live="polite">सुझाए गए कैसीनो</h2>
+            <div class="home-brand-toolbar-actions">
+              <a class="home-brand-view-all" href="/hi/top-casinos/">टॉप कैसीनो दिखाएँ</a>
+            </div>
           </div>
-
-          <div class="home-section-cta">
-            <div><strong>संपूर्ण रैंकिंग खोज रहे हैं?</strong><span>एक समर्पित पृष्ठ पर सभी देश-विशिष्ट कैसीनो रैंकिंग खोजें।</span></div>
-            <a href="/hi/top-casinos/">टॉप कैसीनो दिखाएँ</a>
+          <div class="casino-grid home-featured-casino-grid home-recommendation-grid" id="home-brand-carousel" role="group" aria-labelledby="home-brand-carousel-title"></div>
+          <div class="home-market-catalog-footer home-market-catalog-footer--mobile-default">
+            <a class="home-brand-view-all home-market-catalog-link" href="/hi/top-casinos/">टॉप कैसीनो दिखाएँ</a>
           </div>
         </section>
 
@@ -399,6 +402,6 @@
 </div>
     </footer>
 
-    <script type="module" src="/scripts/main.js?v=20261213-card-entry"></script>
+    <script type="module" src="/scripts/main.js?v=20261213-static-toolbar"></script>
   </body>
 </html>

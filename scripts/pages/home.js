@@ -400,26 +400,15 @@ export const initHomePage = context => {
     const countries = new Map(COUNTRIES.map(country => [country.slug, country.code.toUpperCase()]));
     let selectedLink = null;
 
-    const bar = document.createElement('div');
-    const title = document.createElement('h2');
-    const toolbar = document.createElement('div');
+    const title = section.querySelector('#home-brand-carousel-title');
+    const toolbar = section.querySelector('.home-brand-toolbar-actions');
+    const topCatalogLink = toolbar?.querySelector('a');
+    const catalogFooter = section.querySelector('.home-market-catalog-footer');
+    const bottomCatalogLink = catalogFooter?.querySelector('a');
+    if (!title || !topCatalogLink || !bottomCatalogLink) return;
     const controls = document.createElement('div');
-    const all = section.querySelector('.home-section-cta > a');
-    const catalogFooter = document.createElement('div');
-    const defaultTitle = section.getAttribute('aria-label');
-    bar.className = 'home-market-bar home-brand-toolbar';
-    catalogFooter.className = 'home-market-catalog-footer';
-    catalogFooter.hidden = true;
-    toolbar.className = 'home-brand-toolbar-actions';
     controls.className = 'home-brand-carousel-controls';
     controls.hidden = true;
-    title.id = 'home-brand-carousel-title';
-    title.tabIndex = -1;
-    title.textContent = defaultTitle;
-    title.setAttribute('aria-live', 'polite');
-    grid.id = 'home-brand-carousel';
-    grid.setAttribute('role', 'group');
-    grid.setAttribute('aria-labelledby', title.id);
     const arrow = (direction, label) => {
       const button = document.createElement('button');
       button.type = 'button';
@@ -430,31 +419,8 @@ export const initHomePage = context => {
     };
     const previous = arrow('previous', localeText('Previous brands', 'Vorherige Anbieter', 'Marcas anteriores', 'Marchi precedenti', 'Poprzednie marki', 'Попередні бренди', 'Marcas anteriores', 'Marques précédentes', 'पिछले ब्रांड', 'Edelliset brändit'));
     const next = arrow('next', localeText('Next brands', 'Nächste Anbieter', 'Marcas siguientes', 'Marchi successivi', 'Następne marki', 'Наступні бренди', 'Próximas marcas', 'Marques suivantes', 'अगले ब्रांड', 'Seuraavat brändit'));
-    const makeCatalogLink = () => {
-      const link = document.createElement('a');
-      link.className = 'home-brand-view-all home-market-catalog-link';
-      link.hidden = true;
-      return link;
-    };
-    const topCatalogLink = makeCatalogLink();
-    const bottomCatalogLink = makeCatalogLink();
-    if (all) {
-      const original = all.closest('.home-section-cta');
-      all.className = 'home-brand-view-all';
-      bottomCatalogLink.href = all.href;
-      bottomCatalogLink.textContent = all.textContent;
-      bottomCatalogLink.hidden = false;
-      catalogFooter.classList.add('home-market-catalog-footer--mobile-default');
-      catalogFooter.hidden = false;
-      toolbar.append(all);
-      original.remove();
-    }
     controls.append(previous, next);
-    toolbar.append(topCatalogLink, controls);
-    bar.append(title, toolbar);
-    grid.before(bar);
-    catalogFooter.append(bottomCatalogLink);
-    grid.after(catalogFooter);
+    toolbar.append(controls);
     syncHomeBrandTrack = bindHomeBrandTrack(grid, controls, previous, next);
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -482,7 +448,7 @@ export const initHomePage = context => {
       const brands = getHomeRecommendationBrands(code, { limit: Infinity });
       catalogFooter.classList.remove('home-market-catalog-footer--mobile-default');
       catalogFooter.hidden = false;
-      if (all) all.hidden = true;
+      topCatalogLink.classList.add('home-market-catalog-link');
       renderHomeRecommendationCards(brands);
       renderHomeNewReviews(code);
       jump.show();

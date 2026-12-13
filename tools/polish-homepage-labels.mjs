@@ -62,12 +62,24 @@ export function polishHomepageLabels(html, locale) {
   result = result.replace(/^[ \t]*<div class="home-country-hero-actions">\s*<\/div>\r?\n/gm, '');
   result = result.replace(/^[ \t]*<span class="home-section-kicker">[^<]*<\/span>\r?\n/gm, '');
   result = result.replace(/<span class="home-section-kicker">[^<]*<\/span>/g, '');
+  const root = locale === 'en' ? '/' : `/${locale}/`;
+  const title = escapeHtml(copy[0]);
+  const rankingLabel = escapeHtml(topCasinoLabels[locale]);
+  // Ship the same toolbar and mobile link that the country filter updates.
   result = replaceOne(result,
-    /(<section class="home-showcase-section home-recommendations" id="recommended-brands")(?: aria-label="[^"]*")?>(?:\s*<div class="home-showcase-heading">\s*<div>\s*<h2>[^<]*<\/h2>\s*<\/div>\s*<p>[\s\S]*?<\/p>\s*<\/div>)?\s*(?=<div class="casino-grid\b)/,
-    (_, start) => `${start} aria-label="${escapeHtml(copy[0])}">\n          `, 'recommendations grid');
-  result = replaceOne(result,
-    /(<div class="home-section-cta">[\s\S]*?<a href="\/(?:[a-z]{2}\/)?top-casinos\/">)[^<]*(<\/a>)/,
-    (_, start, end) => start + escapeHtml(topCasinoLabels[locale]) + end, 'top-casinos button');
+    /<section class="home-showcase-section home-recommendations" id="recommended-brands"[^>]*>(?:(?!<\/section>)[\s\S])*?<div class="casino-grid home-featured-casino-grid home-recommendation-grid"[^>]*>\s*<\/div>[\s\S]*?<\/section>/,
+    () => `<section class="home-showcase-section home-recommendations" id="recommended-brands" aria-label="${title}">
+          <div class="home-market-bar home-brand-toolbar">
+            <h2 id="home-brand-carousel-title" tabindex="-1" aria-live="polite">${title}</h2>
+            <div class="home-brand-toolbar-actions">
+              <a class="home-brand-view-all" href="${root}top-casinos/">${rankingLabel}</a>
+            </div>
+          </div>
+          <div class="casino-grid home-featured-casino-grid home-recommendation-grid" id="home-brand-carousel" role="group" aria-labelledby="home-brand-carousel-title"></div>
+          <div class="home-market-catalog-footer home-market-catalog-footer--mobile-default">
+            <a class="home-brand-view-all home-market-catalog-link" href="${root}top-casinos/">${rankingLabel}</a>
+          </div>
+        </section>`, 'recommendations grid');
   for (const [index, id] of ['new-reviews-title', 'new-games-title', 'editorial-method-title'].entries()) {
     result = replaceOne(result, new RegExp(`(<h2 id="${id}">)[^<]*(<\\/h2>)`),
       (_, start, end) => start + escapeHtml(copy[index + 1]) + end, id);
@@ -80,7 +92,6 @@ export function polishHomepageLabels(html, locale) {
       .replace(/(?<=href=")\/icons\/ui\/review-method\.svg(?:\?[^"#]*)?(?=#)/g, SITE_ICON_SPRITE),
     'editorial method section');
   const [before, checklist, between, guides, after] = methodLinks[locale].map(escapeHtml);
-  const root = locale === 'en' ? '/' : `/${locale}/`;
   result = replaceOne(result,
     /(<h2 id="editorial-method-title">[^<]*<\/h2><\/div>\s*<p>)[\s\S]*?(<\/p>)/,
     (_, open, close) => open + before + `<a href="${root}blog/how-to-choose-an-online-casino/">${checklist}</a>`

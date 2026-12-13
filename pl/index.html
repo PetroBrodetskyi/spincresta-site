@@ -64,7 +64,7 @@
       content="Porównaj kasyna online, bonusy, płatności, wypłaty i przewodniki po krajach. Przed rejestracją sprawdź dostępność i aktualne warunki."
     />
     <meta property="og:image" content="https://spincresta.com/favicon.png" />
-    <link rel="stylesheet" href="/styles.css?v=20261213-card-entry-stable-nav" />
+    <link rel="stylesheet" href="/styles.css?v=20261213-static-toolbar-stable-nav" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -277,12 +277,15 @@
       </section>
       <div class="content-area container">
         <section class="home-showcase-section home-recommendations" id="recommended-brands" aria-label="Polecane kasyna">
-          <div class="casino-grid home-featured-casino-grid home-recommendation-grid">
+          <div class="home-market-bar home-brand-toolbar">
+            <h2 id="home-brand-carousel-title" tabindex="-1" aria-live="polite">Polecane kasyna</h2>
+            <div class="home-brand-toolbar-actions">
+              <a class="home-brand-view-all" href="/pl/top-casinos/">Pokaż najlepsze kasyna</a>
+            </div>
           </div>
-
-          <div class="home-section-cta">
-            <div><strong>Szukasz wszystkich rankingów?</strong><span>Wszystkie rankingi kasyn według krajów znajdziesz na jednej stronie.</span></div>
-            <a href="/pl/top-casinos/">Pokaż najlepsze kasyna</a>
+          <div class="casino-grid home-featured-casino-grid home-recommendation-grid" id="home-brand-carousel" role="group" aria-labelledby="home-brand-carousel-title"></div>
+          <div class="home-market-catalog-footer home-market-catalog-footer--mobile-default">
+            <a class="home-brand-view-all home-market-catalog-link" href="/pl/top-casinos/">Pokaż najlepsze kasyna</a>
           </div>
         </section>
 
@@ -406,6 +409,6 @@
 </div>
     </footer>
 
-    <script type="module" src="/scripts/main.js?v=20261213-card-entry"></script>
+    <script type="module" src="/scripts/main.js?v=20261213-static-toolbar"></script>
   </body>
 </html>
