@@ -1,7 +1,7 @@
 ﻿// =====================
 // IMPORTS
 // =====================
-import { BRANDS } from './brands.js?v=20261205-mafia';
+import { BRANDS } from './brands.js?v=20261214-rioace';
 import { COUNTRIES } from './countries.js';
 import { getFeaturedHomeBrands } from './featured-brands.js?v=20261119-shared-search';
 import { initFaqSections } from './faq.js?v=20261119-faq-layout';
@@ -45,14 +45,14 @@ const loadPageModules = async () => {
   const hasCasinoCards = isHomePage || isCountryPage || isTopCasinosPage || document.querySelector('.casino-grid') ||
     (isBrandPage && findBrandByPageKey(document.body.dataset.brand)?.notRecommended);
   const cardScreenshotsReady = hasCasinoCards
-    ? import('./brand-homepage-screenshots.js?v=20261205-mafia').then(module => {
+    ? import('./brand-homepage-screenshots.js?v=20261214-rioace').then(module => {
         BRAND_HOMEPAGE_SCREENSHOTS = module.BRAND_HOMEPAGE_SCREENSHOTS || {};
       }).catch(() => {})
     : Promise.resolve();
 
   if (isHomePage || isCountryPage) {
     const [gamesModule, homeModule, mediaModule] = await Promise.all([
-      import('./brand-new-games.js?v=20261212-rolletto'),
+      import('./brand-new-games.js?v=20261214-rioace'),
       import('./pages/home.js?v=20261213-static-toolbar'),
       isCountryPage ? import('./pages/country-media.js?v=20261122-compact-reviews') : null,
     ]);
@@ -63,8 +63,8 @@ const loadPageModules = async () => {
 
   if (isBrandPage) {
     const [snapshotsModule, gamesModule, pageModule, feedbackModule, relatedModule] = await Promise.all([
-      import('./brand-snapshot-configs.js?v=20261213-casino-snapshots'),
-      import('./brand-new-games.js?v=20261212-rolletto'),
+      import('./brand-snapshot-configs.js?v=20261214-rioace'),
+      import('./brand-new-games.js?v=20261214-rioace'),
       import('./pages/brand.js?v=20261210-social-sweeps-snapshot'),
       import('./pages/brand-feedback.js?v=20261121-feedback-availability'),
       import('./pages/related-brand-reviews.js?v=20261123-full-width'),
@@ -377,7 +377,7 @@ const SITE_LOCALE = DOCUMENT_LANGUAGE.startsWith('de')
 let brandBonusTranslations = {};
 const brandBonusTranslationsReady = SITE_LOCALE === 'en'
   ? Promise.resolve()
-  : import(`./brand-bonus-translations/${SITE_LOCALE}.js?v=20261205-mafia`)
+  : import(`./brand-bonus-translations/${SITE_LOCALE}.js?v=20261214-rioace`)
       .then(module => {
         brandBonusTranslations = module.default || {};
       })
@@ -2427,7 +2427,8 @@ const getBrandAlternatives = brand => {
   const addCandidate = candidate => {
     const detailPath = getBrandDetailPath(candidate);
     const nameKey = normalizeBrandKey(candidate?.name);
-    if (!candidate || candidate.notRecommended || !candidate.hasDetailPage || !detailPath || !candidate.image) return;
+    if (!candidate || candidate.notRecommended || candidate.temporarilyUnavailable || candidate.reviewComingSoon ||
+        !candidate.hasDetailPage || !detailPath || !candidate.image || !candidate.urlCasino) return;
     if (usedKeys.has(detailPath) || usedKeys.has(nameKey)) return;
     usedKeys.add(detailPath);
     usedKeys.add(nameKey);
@@ -2492,14 +2493,14 @@ const insertBrandRiskInlineNotice = brand => {
   notice.className = 'brand-risk-inline';
   notice.classList.toggle('is-temporarily-unavailable', Boolean(brand?.temporarilyUnavailable));
   notice.setAttribute('role', 'note');
-  notice.innerHTML = `
+  notice.innerHTML = `${brand.availabilityLabelOnly ? '' : `
     <div class="brand-risk-inline__notice">
       <img class="brand-risk-inline__icon" src="${icon}" alt="" aria-hidden="true" loading="lazy" decoding="async" />
       <div class="brand-risk-inline__copy">
         <strong>${escapeHtml(copy.cta)}</strong>
         <p>${escapeHtml(copy.notice)}</p>
       </div>
-    </div>
+    </div>`}
     ${
       alternatives.length
         ? `<div class="brand-risk-inline__alternatives">
@@ -2561,7 +2562,7 @@ const applyNotRecommendedBrandPage = brand => {
     cta.innerHTML = getBlockedCtaMarkup(brand);
   });
 
-  if (!brand.availabilityLabelOnly) insertBrandRiskInlineNotice(brand);
+  insertBrandRiskInlineNotice(brand);
 };
 
 const applyNotRecommendedCasinoRows = () => {

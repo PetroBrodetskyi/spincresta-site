@@ -22,11 +22,13 @@ import { ripperHeadline } from './ripper-review-copy.mjs';
 import { buzzluckCopy } from './buzzluck-review-copy.mjs';
 import { highNoonCopy } from './highnooncasino-review-copy.mjs';
 import { rollettoCopy } from './rolletto-review-copy.mjs';
+import { luckywaveCopy } from './luckywave-review-copy.mjs';
 import { cryptoReelsHeadline } from './cryptoreels-review-copy.mjs';
 import { aladdinsGoldHeadline } from './aladdinsgold-review-copy.mjs';
 import { clubWorldHeadline } from './clubworld-review-copy.mjs';
 import { hadesbetCopy } from './hadesbet-review-copy.mjs';
 import { mafiaCopy } from './mafia-review-copy.mjs';
+import { rioaceCopy } from './rioace-review-copy.mjs';
 
 const ROOT = process.cwd();
 const LOCALES = ['de', 'es', 'it', 'pl', 'uk', 'pt', 'fr', 'hi', 'fi'];
@@ -95,10 +97,12 @@ for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][ripperHeadline
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][buzzluckCopy.en[0][3]] = buzzluckCopy[locale][0][3];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][highNoonCopy.en[0][3]] = highNoonCopy[locale][0][3];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][rollettoCopy.en.headline] = rollettoCopy[locale].headline;
+for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][luckywaveCopy.en[0][3]] = luckywaveCopy[locale][0][3];
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][cryptoReelsHeadline('en')] = cryptoReelsHeadline(locale);
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][clubWorldHeadline('en')] = clubWorldHeadline(locale);
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][hadesbetCopy.en.bonus] = hadesbetCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][mafiaCopy.en.bonus] = mafiaCopy[locale].bonus;
+for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][rioaceCopy.en.bonus] = rioaceCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][socialSweepsCopy.en.bonus] = socialSweepsCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][PAMPAS_BONUS] = PAMPAS_COPY[locale].short;
 BONUS_TRANSLATION_OVERRIDES.uk['Up to 8,000 €/$ + 500 free spins'] = 'До 8 000 €/$ + 500 фриспінів';

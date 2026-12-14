@@ -165,5 +165,7 @@ export default {
   "Up to CHF 14,000 + 300 free spins": "Bis zu CHF 14’000 und 300 Freispiele",
   "Up to CHF 15,000 + 300 free spins": "Bis zu CHF 15’000 + 300 Freispiele",
   "100% up to €500 + 200 free spins": "100 % bis 500 € und 200 Freispiele",
-  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 Gratis-SC + 600.000 Gold Coins beim ersten Kauf für 30 US-Dollar"
+  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 Gratis-SC + 600.000 Gold Coins beim ersten Kauf für 30 US-Dollar",
+  "Up to €2,200 and 350 free spins across five deposits": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen",
+  "100% up to €2,000 / £2,000 on the first deposit": "100 % bis zu 2.000 € / 2.000 £ auf die erste Einzahlung"
 };

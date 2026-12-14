@@ -5,6 +5,15 @@ const socialSweepsProviders = '3-oaks bgaming booming-games delulu dicelab-slots
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
 const byReview = Object.freeze({
+  rioace: [
+    'pragmatic-play hacksaw-gaming playson bgaming belatra iconic21 imagine-live evolution netent play-n-go',
+    'playtech evoplay betgames betsoft-gaming 1x2gaming 3-oaks amatic amusnet apollo-games barbara-bang betsolutions',
+    'booming-games big-time-gaming caleta-gaming ct-interactive endorphina eurasian-gaming ezugi fugaso galaxsys',
+    'gamebeat gameart gamzix golden-race habanero inout iron-dog ka-gaming kalamba-games kiron-interactive',
+    'mancala mascot microgaming netgame nolimit-city onetouch onlyplay platipus pg-soft push-gaming quickspin',
+    'red-rake red-tiger relax-gaming ruby-play spinmatic spinomenal spribe thunderkick thunderspin tom-horn',
+    'voltent yggdrasil booongo novomatic penguin-king',
+  ].join(' '),
   chanced: socialSweepsProviders + ' print-studios redwood rogue',
   punt: socialSweepsProviders + ' peter-and-sons red-tiger',
   duckyluck: 'dicelab-slots fresh-deck-studios dragon-gaming rival arrows-edge betsoft-gaming wingo felix-gaming saucify qora-gaming',

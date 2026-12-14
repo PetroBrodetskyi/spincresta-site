@@ -34,7 +34,10 @@ for (const [i, lang] of locales.entries()) {
   const d = socialSweepsDetails[lang];
   const loc = (...strings) => strings[i];
   const t = key => reviewSectionLabel(key, loc);
-  const [reviewed, , , , , , , , , , , , , , , , , , , topic, detail, , , , , pros, cons] = labels[lang][3].split('|');
+  const fields = labels[lang][3].split('|');
+  const [reviewed] = fields;
+  const [topic, detail] = fields.slice(20, 22);
+  const [pros, cons] = fields.slice(26, 28);
   const culture = { en:'en-US', pt:'pt-PT' }[lang] || lang;
   const titles = loc('Games', 'Spiele', 'Juegos', 'Giochi', 'Gry', 'Ігри', 'Jogos', 'Jeux', 'गेम', 'Pelit');
   const redemption = loc('Prize redemption', 'Gewinne einlösen', 'Canje de premios', 'Riscatto dei premi', 'Odbiór nagród', 'Отримання призів', 'Resgate de prémios', 'Échange contre des prix', 'इनाम लेना', 'Palkintojen lunastus');

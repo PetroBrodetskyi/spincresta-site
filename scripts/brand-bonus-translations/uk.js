@@ -165,5 +165,7 @@ export default {
   "Up to CHF 14,000 + 300 free spins": "До 14 000 CHF і 300 фріспінів",
   "Up to CHF 15,000 + 300 free spins": "До 15 000 CHF і 300 фріспінів",
   "100% up to €500 + 200 free spins": "100% до €500 і 200 фріспінів",
-  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 безкоштовних SC і 600 000 Gold Coins за першу покупку на 30 доларів США"
+  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 безкоштовних SC і 600 000 Gold Coins за першу покупку на 30 доларів США",
+  "Up to €2,200 and 350 free spins across five deposits": "До 2 200 € і 350 фріспінів за п’ять депозитів",
+  "100% up to €2,000 / £2,000 on the first deposit": "100% до 2 000 € / 2 000 £ на перший депозит"
 };

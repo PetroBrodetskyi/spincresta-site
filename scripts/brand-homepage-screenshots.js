@@ -2,6 +2,7 @@
 // Keys match the review slug used by BRANDS.urlDetail.
 export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
 {
+  "rioace": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1795956126/spincresta/brands/rioace/main-page/rioace-page_wcyvoi.webp",
   "bitgames": "https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto,w_1600/v1795470589/spincresta/brands/bitgames/main-page/bitgames-page_wa7rqa",
   "coldbet": "https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto,w_1600/v1795368823/spincresta/brands/coldbet/main-page/coldbet-page_rvg4co",
   "betrepublic": "https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto,w_1600/v1795353144/spincresta/brands/betrepublic/main-page/betrepublic-page_x8pi68",

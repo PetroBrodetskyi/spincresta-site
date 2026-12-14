@@ -14601,7 +14601,7 @@ html body :is(.content[data-country] .casino-grid, .casino-grid, .brand-risk-inl
 }
 
 @media (min-width: 768px) {
-  html body :is(.content[data-country] .casino-grid, .casino-grid, .brand-risk-inline-grid):is(.casino-catalog-grid, :has(> .casino-catalog-card)) {
+  html body :is(.content[data-country] .casino-grid, .casino-grid):is(.casino-catalog-grid, :has(> .casino-catalog-card)) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
@@ -14613,7 +14613,7 @@ html body :is(.content[data-country] .casino-grid, .casino-grid, .brand-risk-inl
 }
 
 @media (min-width: 1280px) {
-  html body :is(.content[data-country] .casino-grid, .casino-grid, .brand-risk-inline-grid):is(.casino-catalog-grid, :has(> .casino-catalog-card)) {
+  html body :is(.content[data-country] .casino-grid, .casino-grid):is(.casino-catalog-grid, :has(> .casino-catalog-card)) {
     grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }

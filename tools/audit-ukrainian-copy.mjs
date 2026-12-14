@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import fs from 'node:fs';
+import { withoutFirstBrandLabel } from './audit-brand-labels.mjs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
@@ -80,7 +81,7 @@ for (const file of files) {
   }
 
   if (relative !== 'brands/first/index.html' && relative !== 'casinos-and-betting/index.html') {
-    const firstMatches = [...html.matchAll(/\bFirst\b/g)];
+    const firstMatches = [...withoutFirstBrandLabel(html).matchAll(/\bFirst\b/g)];
     if (firstMatches.length) errors.push(`${relative}: untranslated First marker (${firstMatches.length})`);
   }
 }

@@ -1,4 +1,15 @@
 export const BRAND_NEW_GAMES = {
+  rioace: [
+    ['Chests of Cai Shen Infinity', 1795956099, 'chests-of-cai-shen-infinity_njltln'],
+    ['Jewels of Ra', 1795956102, 'jewels-of-ra_dxrelg'],
+    ['Khonsu Merge Up', 1795956104, 'khonsu-merge-up_bb2ooo'],
+    ['Leopatra Bonus Combo', 1795956107, 'leopatra-bonus-combo_zgzeyi'],
+    ['Wild Cash Gold', 1795956110, 'wild-cash-gold_fjoolr'],
+    ['Willy Wildwing', 1795956113, 'willy-wildwing_qckgyn'],
+  ].map(([name, version, id]) => ({
+    name,
+    image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/rioace/new-games/rioace-new-game-${id}.webp`,
+  })),
   rolletto: [
     ['3 Fortune Nuts', 1797081821, '3-fortune-nuts_idcf2p'],
     ['3 Luxury Piggies', 1797081822, '3-luxury-piggies_xnfigy'],

@@ -707,11 +707,43 @@ const hadesbetSnapshotOverrides = {
   fi: { 'Live games': 'Livepelit', 'Live shows': 'Livepelishow’t', 'Other live games': 'Muut livepelit', 'Instant win': 'Pikavoittopelit', 'Horse racing': 'Hevoskilpailut', 'Visible now:': 'Valikoimassa:', 'Not surfaced:': 'Ei löydy valikoimasta:' },
 };
 
+const extendedSportsLabels = Object.fromEntries(Object.entries({
+  de: ['Rugby', 'Radsport', 'Darts', 'Golf', 'Futsal', 'Windhundrennen', 'Schach', 'Biathlon'],
+  es: ['Rugby', 'Ciclismo', 'Dardos', 'Golf', 'Fútbol sala', 'Carreras de galgos', 'Ajedrez', 'Biatlón'],
+  it: ['Rugby', 'Ciclismo', 'Freccette', 'Golf', 'Calcio a 5', 'Corse di levrieri', 'Scacchi', 'Biathlon'],
+  pl: ['Rugby', 'Kolarstwo', 'Dart', 'Golf', 'Futsal', 'Wyścigi chartów', 'Szachy', 'Biathlon'],
+  uk: ['Регбі', 'Велоспорт', 'Дартс', 'Гольф', 'Футзал', 'Собачі перегони', 'Шахи', 'Біатлон'],
+  pt: ['Râguebi', 'Ciclismo', 'Setas', 'Golfe', 'Futsal', 'Corridas de galgos', 'Xadrez', 'Biatlo'],
+  fr: ['Rugby', 'Cyclisme', 'Fléchettes', 'Golf', 'Futsal', 'Courses de lévriers', 'Échecs', 'Biathlon'],
+  hi: ['रग्बी', 'साइकिलिंग', 'डार्ट्स', 'गोल्फ़', 'फ़ुटसाल', 'ग्रेहाउंड रेसिंग', 'शतरंज', 'बायथलॉन'],
+  fi: ['Rugby', 'Pyöräily', 'Tikanheitto', 'Golf', 'Futsal', 'Vinttikoirakilpailut', 'Shakki', 'Ampumahiihto'],
+}).map(([locale, names]) => [locale, Object.fromEntries(
+  ['Rugby', 'Cycling', 'Darts', 'Golf', 'Futsal', 'Greyhound racing', 'Chess', 'Biathlon'].map((name, i) => [name, names[i]]),
+)]));
+
+const rioaceSports = [
+  'Football', 'Basketball', 'Tennis', 'American football', 'Ice hockey', 'Volleyball',
+  'Chess', 'Handball', 'Table tennis', 'Baseball', 'Boxing', 'Rugby', 'MMA', 'Darts',
+  'Futsal', 'Cricket', 'Snooker', 'Golf', 'Cycling', 'Biathlon', 'Motorsport', 'eSports',
+];
+
 export const BRAND_SNAPSHOT_CONFIGS = {
   buzzluck: casinoSnapshot(sharedRtgGames),
   highnooncasino: casinoSnapshot([...sharedRtgGames, 'Scratch cards']),
   manhattanslots: casinoSnapshot(sharedRtgGames),
   ripper: casinoSnapshot(['Slots', 'Roulette', 'Scratch cards', 'Crash games']),
+  rioace: {
+    ...createGamesLiveBettingConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Crash games'],
+      ['Live shows', 'Live blackjack', 'Live roulette', 'Other live games'],
+      rioaceSports,
+      { betting: [...rioaceSports, 'Virtual sports', 'Horse racing', 'Greyhound racing'] },
+    ),
+    labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [
+      lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] },
+    ])),
+    showTabNotes: false,
+  },
   rolletto: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Poker'],
@@ -719,19 +751,7 @@ export const BRAND_SNAPSHOT_CONFIGS = {
       [...BETTING_CATEGORIES, 'MMA', 'Rugby', 'Cycling', 'Darts', 'Golf', 'Futsal', 'Horse racing', 'Greyhound racing'],
       { betting: [...BETTING_CATEGORIES, 'MMA', 'Rugby', 'Cycling', 'Darts', 'Golf', 'Futsal', 'Horse racing', 'Greyhound racing', 'Chess', 'Biathlon'] },
     ),
-    labels: Object.fromEntries(Object.entries({
-      de: ['Rugby', 'Radsport', 'Darts', 'Golf', 'Futsal', 'Windhundrennen', 'Schach', 'Biathlon'],
-      es: ['Rugby', 'Ciclismo', 'Dardos', 'Golf', 'Fútbol sala', 'Carreras de galgos', 'Ajedrez', 'Biatlón'],
-      it: ['Rugby', 'Ciclismo', 'Freccette', 'Golf', 'Calcio a 5', 'Corse di levrieri', 'Scacchi', 'Biathlon'],
-      pl: ['Rugby', 'Kolarstwo', 'Dart', 'Golf', 'Futsal', 'Wyścigi chartów', 'Szachy', 'Biathlon'],
-      uk: ['Регбі', 'Велоспорт', 'Дартс', 'Гольф', 'Футзал', 'Собачі перегони', 'Шахи', 'Біатлон'],
-      pt: ['Râguebi', 'Ciclismo', 'Setas', 'Golfe', 'Futsal', 'Corridas de galgos', 'Xadrez', 'Biatlo'],
-      fr: ['Rugby', 'Cyclisme', 'Fléchettes', 'Golf', 'Futsal', 'Courses de lévriers', 'Échecs', 'Biathlon'],
-      hi: ['रग्बी', 'साइकिलिंग', 'डार्ट्स', 'गोल्फ़', 'फ़ुटसाल', 'ग्रेहाउंड रेसिंग', 'शतरंज', 'बायथलॉन'],
-      fi: ['Rugby', 'Pyöräily', 'Tikanheitto', 'Golf', 'Futsal', 'Vinttikoirakilpailut', 'Shakki', 'Ampumahiihto'],
-    }).map(([locale, names]) => [locale, Object.fromEntries(
-      ['Rugby', 'Cycling', 'Darts', 'Golf', 'Futsal', 'Greyhound racing', 'Chess', 'Biathlon'].map((name, i) => [name, names[i]]),
-    )])),
+    labels: extendedSportsLabels,
     notes: {
       en: 'Based on the public catalog. Categories not shown here may depend on the market or account.',
       de: 'Grundlage ist der öffentliche Katalog. Weitere Kategorien können vom Land oder Konto abhängen.',

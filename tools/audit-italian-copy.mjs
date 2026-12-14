@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import fs from 'node:fs';
+import { withoutFirstBrandLabel } from './audit-brand-labels.mjs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
@@ -57,7 +58,8 @@ for (const file of files) {
   for (const [label, pattern] of forbidden) {
     if (label === 'untranslated First marker' && ['brands/first/index.html', 'casinos-and-betting/index.html'].includes(relative)) continue;
     const flags = pattern.flags.includes('g') ? pattern.flags : `${pattern.flags}g`;
-    const matches = [...html.matchAll(new RegExp(pattern.source, flags))];
+    const input = label === 'untranslated First marker' ? withoutFirstBrandLabel(html) : html;
+    const matches = [...input.matchAll(new RegExp(pattern.source, flags))];
     if (matches.length) errors.push(`${relative}: ${label} (${matches.length})`);
   }
 }

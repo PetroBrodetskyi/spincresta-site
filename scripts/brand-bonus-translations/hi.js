@@ -165,5 +165,7 @@ export default {
   "Up to CHF 14,000 + 300 free spins": "14,000 CHF तक और 300 फ़्री स्पिन",
   "Up to CHF 15,000 + 300 free spins": "15,000 CHF तक और 300 फ़्री स्पिन",
   "100% up to €500 + 200 free spins": "100% बोनस, अधिकतम €500 और 200 फ़्री स्पिन",
-  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "30 अमेरिकी डॉलर की पहली खरीद पर 60 मुफ़्त SC और 6,00,000 Gold Coins"
+  "60 free SC + 600,000 Gold Coins on your first $30 purchase": "30 अमेरिकी डॉलर की पहली खरीद पर 60 मुफ़्त SC और 6,00,000 Gold Coins",
+  "Up to €2,200 and 350 free spins across five deposits": "पहली पाँच बार पैसे जमा करने पर कुल €2,200 तक और 350 फ़्री स्पिन",
+  "100% up to €2,000 / £2,000 on the first deposit": "पहली जमा पर 2,000 € / 2,000 £ तक 100% बोनस"
 };

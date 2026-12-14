@@ -70,6 +70,8 @@ for (const [slug] of published) {
 }
 
 for (const [name, title, category, slug] of gameExamples) {
+  // Keep the verified example on file, but omit it while its brand is paused.
+  if (BRANDS.some(b => b.urlDetail === `brands/${slug}.html` && b.temporarilyUnavailable)) continue;
   if (!published.has(slug) || !categories.includes(category) || !active('en', slug).includes(esc(title))) {
     throw new Error('Unverified provider example: ' + title + ' (' + slug + ')');
   }

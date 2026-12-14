@@ -78,7 +78,7 @@ for (const [i, lang] of locales.entries()) {
     ? `${percentage.format(percent)}, ${number.format(amount)} ${currencies} ${upTo}`
     : `${percentage.format(percent)} ${upTo} ${number.format(amount)} ${currencies}`;
   const deposit = loc('Deposit', 'Einzahlung', 'Depósito', 'Deposito', 'Wpłata', 'Депозит', 'Depósito', 'Dépôt', 'जमा', 'Talletus');
-  const cashMin = loc('Cashier minimum', 'Mindestbetrag an der Kasse', 'Mínimo de caja', 'Minimo in cassa', 'Minimum w kasjerze', 'Мінімум у касі', 'Mínimo de caixa', 'Minimum en caisse', 'कैशियर की न्यूनतम रकम', 'Kassan vähimmäissumma');
+  const cashMin = loc('Cashier minimum', 'Mindestbetrag an der Kasse', 'Mínimo de caja', 'Minimo in cassa', 'Minimum w kasjerze', 'Мінімум у касі', 'Mínimo de caixa', 'Minimum en caisse', 'न्यूनतम जमा राशि', 'Kassan vähimmäissumma');
   const casinoPackage = loc('Casino welcome package', 'Casino-Willkommenspaket', 'Paquete de bienvenida de casino', 'Pacchetto di benvenuto casinò', 'Pakiet powitalny kasyna', 'Вітальний пакет казино', 'Pacote de boas-vindas de casino', 'Offre de bienvenue casino', 'कैसीनो का स्वागत पैकेज', 'Kasinon tervetuliaispaketti');
   const license = loc('Curaçao registry', 'Register Curaçao', 'Registro de Curazao', 'Registro di Curaçao', 'Rejestr Curaçao', 'Реєстр Кюрасао', 'Registo de Curaçau', 'Registre de Curaçao', 'कुरासाओ का रजिस्टर', 'Curaçaon rekisteri');
   const galleryAlt = loc('Rolletto casino and sportsbook homepage', 'Startseite von Rolletto', 'Página de inicio de Rolletto', 'Pagina iniziale di Rolletto', 'Strona główna Rolletto', 'Головна сторінка Rolletto', 'Página inicial da Rolletto', 'Page d’accueil de Rolletto', 'Rolletto का होमपेज', 'Rolleton etusivu');

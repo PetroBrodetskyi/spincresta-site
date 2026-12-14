@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import fs from 'node:fs';
+import { withoutFirstBrandLabel } from './audit-brand-labels.mjs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
@@ -50,7 +51,8 @@ for (const file of files) {
 
   for (const [label, pattern] of forbidden) {
     if (label === 'English translation marker' && allowedFirstFiles.has(relative)) continue;
-    const matches = [...html.matchAll(new RegExp(pattern.source, pattern.flags))];
+    const input = label === 'English translation marker' ? withoutFirstBrandLabel(html) : html;
+    const matches = [...input.matchAll(new RegExp(pattern.source, pattern.flags))];
     if (matches.length) errors.push(`${relative}: ${label} (${matches.length})`);
   }
 }
