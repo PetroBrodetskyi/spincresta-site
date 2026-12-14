@@ -8,12 +8,12 @@ import { syncUnavailableBrandMarkup, unavailableLabel } from './sync-brand-avail
 const brand = BRANDS.find(({ urlDetail }) => urlDetail === 'brands/luckywave.html');
 const read = path => readFileSync(path, 'utf8');
 
-test('LuckyWave keeps its indexable review and a label-only availability pause', () => {
-  assert.ok(brand.hasDetailPage && brand.temporarilyUnavailable && brand.notRecommended && brand.availabilityLabelOnly);
+test('LuckyWave keeps its indexable review while unavailable', () => {
+  assert.ok(brand.hasDetailPage && brand.temporarilyUnavailable && brand.notRecommended);
   assert.equal(brand.urlCasino, '');
 });
 
-test('Paused reviews keep four distinct active alternatives even without a notice', () => {
+test('Every paused review shows the standard notice above four distinct active alternatives', () => {
   const main = read('scripts/main.js');
   const source = main.slice(main.indexOf('const getBrandAlternatives ='), main.indexOf('const applyNotRecommendedCasinoRows ='));
   for (const paused of BRANDS.filter(b => b.temporarilyUnavailable)) {
@@ -30,12 +30,11 @@ test('Paused reviews keep four distinct active alternatives even without a notic
       }),
     };
     runInNewContext(source + '\napplyNotRecommendedBrandPage(paused);', {
-      BRANDS, paused, document, SITE_LOCALE: 'en', UNAVAILABLE_BRAND_COPY: { en: {} },
+      BRANDS, paused, document, SITE_LOCALE: 'en', UNAVAILABLE_BRAND_COPY: { en: { notice: 'Availability notice' } },
       UNAVAILABLE_BRAND_ICON: '', getBrandDetailPath: b => b.urlDetail,
       normalizeBrandKey: name => name.toLowerCase(), escapeHtml: String, createCasinoCard: b => b,
     });
-    assert.equal(panel.innerHTML.includes('brand-risk-inline__notice'), !paused.availabilityLabelOnly);
-    assert.ok(panel.innerHTML.includes('brand-risk-inline-grid'));
+    assert.match(panel.innerHTML, /brand-risk-inline__notice[\s\S]*<p>Availability notice<\/p>[\s\S]*brand-risk-inline-grid/);
     assert.equal(cards.length, 4);
     assert.equal(new Set(cards.map(b => b.name)).size, 4);
     for (const b of cards) {

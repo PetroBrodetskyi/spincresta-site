@@ -2695,7 +2695,6 @@ export const BRANDS = [
     payments: ['visa', 'mastercard', 'banktransfer', 'bitcoin', 'tether', 'ethereum', 'dogecoin', 'litecoin', 'bitcoincash'],
     notRecommended: true,
     temporarilyUnavailable: true,
-    availabilityLabelOnly: true,
     hasDetailPage: true,
   },
   {

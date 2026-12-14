@@ -2493,14 +2493,14 @@ const insertBrandRiskInlineNotice = brand => {
   notice.className = 'brand-risk-inline';
   notice.classList.toggle('is-temporarily-unavailable', Boolean(brand?.temporarilyUnavailable));
   notice.setAttribute('role', 'note');
-  notice.innerHTML = `${brand.availabilityLabelOnly ? '' : `
+  notice.innerHTML = `
     <div class="brand-risk-inline__notice">
       <img class="brand-risk-inline__icon" src="${icon}" alt="" aria-hidden="true" loading="lazy" decoding="async" />
       <div class="brand-risk-inline__copy">
         <strong>${escapeHtml(copy.cta)}</strong>
         <p>${escapeHtml(copy.notice)}</p>
       </div>
-    </div>`}
+    </div>
     ${
       alternatives.length
         ? `<div class="brand-risk-inline__alternatives">
