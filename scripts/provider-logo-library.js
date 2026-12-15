@@ -154,6 +154,11 @@ export const providerLogoPath = id => Object.hasOwn(providerNames, id)
   : '';
 
 const textOnlyProviderNames = Object.freeze({
+  'igt': 'IGT', 'egt': 'EGT', 'apex': 'APEX', 'ainsworth': 'Ainsworth',
+  'merkur': 'Merkur', 'kajot': 'Kajot', 'zitro': 'Zitro', 'igrosoft': 'Igrosoft',
+  'egaming': 'E-gaming', 'jili': 'JILI', 'elk-studios': 'ELK Studios',
+  'scientific-games': 'Scientific Games', 'firekirin': 'Fire Kirin',
+  'vegas': 'Vegas', 'ib': 'IB',
   'spinlogic-gaming': 'SpinLogic Gaming',
   'amusnet': 'Amusnet', 'betgames': 'BetGames', 'ezugi': 'Ezugi',
   'gamzix': 'Gamzix', 'microgaming': 'Microgaming',

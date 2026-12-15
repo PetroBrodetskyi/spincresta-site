@@ -721,7 +721,7 @@ const extendedSportsLabels = Object.fromEntries(Object.entries({
   ['Rugby', 'Cycling', 'Darts', 'Golf', 'Futsal', 'Greyhound racing', 'Chess', 'Biathlon'].map((name, i) => [name, names[i]]),
 )]));
 
-const casinosoSports = [
+const casinosoAndTigrebetSports = [
   'Football', 'Basketball', 'Tennis', 'eSports', 'Ice hockey', 'Volleyball', 'Handball',
   'American football', 'Australian rules football', 'Bandy', 'Baseball', 'Boxing', 'Darts',
   'Cricket', 'Floorball', 'Futsal', 'Golf', 'Rugby', 'Snooker', 'Table tennis', 'Water polo',
@@ -737,12 +737,28 @@ const rioaceSports = [
 ];
 
 export const BRAND_SNAPSHOT_CONFIGS = {
+  tigrebet: {
+    ...createGamesLiveBettingConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Video poker', 'Bingo', 'Live games', 'Keno', 'Crash games', 'Megaways', 'Bonus buy'],
+      ['Live games'],
+      casinosoAndTigrebetSports,
+      {
+        games: [...GAME_CATEGORIES, 'Megaways', 'Bonus buy'],
+        live: ['Live games', ...LIVE_GAME_CATEGORIES.filter(label => label !== 'Other live games')],
+        betting: [...casinosoAndTigrebetSports, 'Virtual sports', 'Horse racing', 'MMA'],
+      },
+    ),
+    labels: Object.fromEntries(Object.entries(swissSnapshotLabels).map(([lang, labels]) => [
+      lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang], Bandy: bandyLabels[lang] },
+    ])),
+    showTabNotes: false,
+  },
   casinoso: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Live games', 'Poker', 'Crash games'],
       ['Live baccarat', 'Live blackjack', 'Live dice games', 'Live poker', 'Live roulette'],
-      casinosoSports,
-      { betting: [...casinosoSports, 'Virtual sports', 'Horse racing', 'MMA'] },
+      casinosoAndTigrebetSports,
+      { betting: [...casinosoAndTigrebetSports, 'Virtual sports', 'Horse racing', 'MMA'] },
     ),
     labels: Object.fromEntries(Object.entries(swissSnapshotLabels).map(([lang, labels]) => [
       lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang], Bandy: bandyLabels[lang] },

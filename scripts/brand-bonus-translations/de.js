@@ -168,5 +168,6 @@ export default {
   "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 Gratis-SC + 600.000 Gold Coins beim ersten Kauf für 30 US-Dollar",
   "Up to €2,200 and 350 free spins across five deposits": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen",
   "100% up to €2,000 / £2,000 on the first deposit": "100 % bis zu 2.000 € / 2.000 £ auf die erste Einzahlung",
-  "Separate welcome offers for casino games and sports betting": "Separate Willkommensangebote für Casino und Sportwetten"
+  "Separate welcome offers for casino games and sports betting": "Separate Willkommensangebote für Casino und Sportwetten",
+  "Up to R$4,500 in deposit bonuses + 220 free spins": "Bis zu 4.500 Real Einzahlungsbonus und 220 Freispiele"
 };

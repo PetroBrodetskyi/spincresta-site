@@ -1,4 +1,15 @@
 export const BRAND_NEW_GAMES = {
+  tigrebet: [
+    ['Chili Coins', 1797354090, 'chili-coins_yd76rd'],
+    ['Golden Teapot', 1797354079, 'golden-teapot_c1xrri'],
+    ['4 African Drums', 1797353947, '4-african-drums_trruk5'],
+    ['Magic Apple 2', 1797353947, 'magic-apple-2_sowuw0'],
+    ['4 Wolf Drums', 1797353947, '4-wolf-drums_igrmn2'],
+    ['Rush for Gold', 1797353947, 'rush-for-gold_bjzvef'],
+  ].map(([name, version, id]) => ({
+    name,
+    image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/tigrebet/new-games/tigrebet-new-game-${id}.webp`,
+  })),
   casinoso: [
     ['Legend of Atlantis', 'legend-of-atlantis_p3ifej'],
     ['Jungle Spin', 'jungle-spin_fw8nds'],

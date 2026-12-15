@@ -1,10 +1,15 @@
-import { resolveReviewProviders } from './provider-logo-library.js?v=20261128-ripper';
+import { resolveReviewProviders } from './provider-logo-library.js?v=20261215-tigrebet';
 
 const socialSweepsProviders = '3-oaks bgaming booming-games delulu dicelab-slots edgelabs enjoy-gaming evolution ezugi fugaso gaming-corps hacksaw-gaming iconic21 kendoo koala liberty-spins m2play n2 nolimit-city penguin-king playson reel-riot relax-gaming ruby-play shady-lady slotmill toucan-royale true-labs';
 
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
 const byReview = Object.freeze({
+  tigrebet: [
+    'amatic igt egt aristocrat microgaming quickspin scientific-games wazdan apex apollo-games merkur',
+    'habanero vegas ainsworth pragmatic-play play-n-go ib kajot pg-soft ruby-play firekirin novomatic',
+    'netent igrosoft egt-digital zitro elk-studios booming-games egaming jili 3-oaks hacksaw-gaming playson amusnet',
+  ].join(' '),
   casinoso: 'platipus bgaming booongo novomatic playson pg-soft netent nolimit-city red-tiger turbo-games 100hp-gaming 1spin4win iconic21 habanero 77-gaming avatarux ruby-play aviatrix gamzix',
   rioace: [
     'pragmatic-play hacksaw-gaming playson bgaming belatra iconic21 imagine-live evolution netent play-n-go',

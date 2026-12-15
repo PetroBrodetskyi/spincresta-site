@@ -50,6 +50,20 @@ export const BRANDS = [
     hasDetailPage: true,
   },
   {
+    name: 'Tigrebet',
+    bonus: 'Up to R$4,500 in deposit bonuses + 220 free spins',
+    cta: 'Play Now',
+    urlDetail: 'brands/tigrebet.html',
+    reviewUpdatedAt: '2026-12-15T19:00:00Z',
+    urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=129294',
+    image: 'images/tigrebet.png',
+    bgColor: '#0D2519',
+    countries: ['BR'],
+    payments: ['pix'],
+    isNew: true,
+    hasDetailPage: true,
+  },
+  {
     name: 'DudeSpin',
     bonus: 'Casino Welcome Package - 300% up to €2,000 + 150 Free Spins',
     cta: 'Play Now',
@@ -2037,7 +2051,6 @@ export const BRANDS = [
       'cardano',
       'tron',
     ],
-    isNew: true,
     hasDetailPage: true,
   },
   {

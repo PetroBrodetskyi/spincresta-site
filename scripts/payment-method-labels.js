@@ -7,7 +7,7 @@ const paymentNames = Object.freeze({
   flexepin: 'Flexepin', googlepay: 'Google Pay', interac: 'Interac', jeton: 'Jeton',
   litecoin: 'Litecoin', maestro: 'Maestro', mastercard: 'Mastercard', mercadopago: 'Mercado Pago',
   mifinity: 'MiFinity', monero: 'Monero', naranjax: 'Naranja X', neosurf: 'Neosurf', neteller: 'Neteller',
-  payop: 'Payop', paypal: 'PayPal', paysafecard: 'PaysafeCard', skrill: 'Skrill', solana: 'Solana',
+  payop: 'Payop', paypal: 'PayPal', paysafecard: 'PaysafeCard', pix: 'Pix', skrill: 'Skrill', solana: 'Solana',
   sticpay: 'STICPAY', tether: 'Tether (USDT)', tron: 'TRON', trustly: 'Trustly', usdc: 'USDC',
   visa: 'Visa', webmoney: 'WebMoney', wirecard: 'Wirecard', xrp: 'XRP', zimpler: 'Zimpler',
 });
