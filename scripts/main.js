@@ -1,7 +1,7 @@
 ﻿// =====================
 // IMPORTS
 // =====================
-import { BRANDS } from './brands.js?v=20261214-rioace';
+import { BRANDS } from './brands.js?v=20261215-casinoso';
 import { COUNTRIES } from './countries.js';
 import { getFeaturedHomeBrands } from './featured-brands.js?v=20261119-shared-search';
 import { initFaqSections } from './faq.js?v=20261119-faq-layout';
@@ -45,14 +45,14 @@ const loadPageModules = async () => {
   const hasCasinoCards = isHomePage || isCountryPage || isTopCasinosPage || document.querySelector('.casino-grid') ||
     (isBrandPage && findBrandByPageKey(document.body.dataset.brand)?.notRecommended);
   const cardScreenshotsReady = hasCasinoCards
-    ? import('./brand-homepage-screenshots.js?v=20261214-rioace').then(module => {
+    ? import('./brand-homepage-screenshots.js?v=20261215-casinoso').then(module => {
         BRAND_HOMEPAGE_SCREENSHOTS = module.BRAND_HOMEPAGE_SCREENSHOTS || {};
       }).catch(() => {})
     : Promise.resolve();
 
   if (isHomePage || isCountryPage) {
     const [gamesModule, homeModule, mediaModule] = await Promise.all([
-      import('./brand-new-games.js?v=20261214-rioace'),
+      import('./brand-new-games.js?v=20261215-casinoso'),
       import('./pages/home.js?v=20261213-static-toolbar'),
       isCountryPage ? import('./pages/country-media.js?v=20261122-compact-reviews') : null,
     ]);
@@ -63,8 +63,8 @@ const loadPageModules = async () => {
 
   if (isBrandPage) {
     const [snapshotsModule, gamesModule, pageModule, feedbackModule, relatedModule] = await Promise.all([
-      import('./brand-snapshot-configs.js?v=20261214-rioace'),
-      import('./brand-new-games.js?v=20261214-rioace'),
+      import('./brand-snapshot-configs.js?v=20261215-casinoso'),
+      import('./brand-new-games.js?v=20261215-casinoso'),
       import('./pages/brand.js?v=20261210-social-sweeps-snapshot'),
       import('./pages/brand-feedback.js?v=20261121-feedback-availability'),
       import('./pages/related-brand-reviews.js?v=20261123-full-width'),
@@ -377,7 +377,7 @@ const SITE_LOCALE = DOCUMENT_LANGUAGE.startsWith('de')
 let brandBonusTranslations = {};
 const brandBonusTranslationsReady = SITE_LOCALE === 'en'
   ? Promise.resolve()
-  : import(`./brand-bonus-translations/${SITE_LOCALE}.js?v=20261214-rioace`)
+  : import(`./brand-bonus-translations/${SITE_LOCALE}.js?v=20261215-casinoso`)
       .then(module => {
         brandBonusTranslations = module.default || {};
       })

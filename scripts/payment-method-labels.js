@@ -12,26 +12,28 @@ const paymentNames = Object.freeze({
   visa: 'Visa', webmoney: 'WebMoney', wirecard: 'Wirecard', xrp: 'XRP', zimpler: 'Zimpler',
 });
 
-// Bank transfers and courier checks are payment types, not brands.
+// Payment types, not individual brands.
+const typeKeys = ['banktransfer', 'couriercheck', 'qr', 'crypto'];
 const paymentTypes = Object.freeze({
-  en: ['Bank transfer', 'Courier check'],
-  de: ['Banküberweisung', 'Kurierscheck'],
-  es: ['Transferencia bancaria', 'Cheque por mensajería'],
-  it: ['Bonifico bancario', 'Assegno tramite corriere'],
-  pl: ['Przelew bankowy', 'Czek kurierski'],
-  uk: ['Банківський переказ', 'Чек із доставкою кур’єром'],
-  pt: ['Transferência bancária', 'Cheque por correio expresso'],
-  fr: ['Virement bancaire', 'Chèque par coursier'],
-  hi: ['बैंक ट्रांसफ़र', 'कूरियर चेक'],
-  fi: ['Pankkisiirto', 'Kuriirisekki'],
+  en: ['Bank transfer', 'Courier check', 'QR payment', 'Cryptocurrency'],
+  de: ['Banküberweisung', 'Kurierscheck', 'QR-Code-Zahlung', 'Kryptowährung'],
+  es: ['Transferencia bancaria', 'Cheque por mensajería', 'Pago con código QR', 'Criptomonedas'],
+  it: ['Bonifico bancario', 'Assegno tramite corriere', 'Pagamento con codice QR', 'Criptovalute'],
+  pl: ['Przelew bankowy', 'Czek kurierski', 'Płatność kodem QR', 'Kryptowaluty'],
+  uk: ['Банківський переказ', 'Чек із доставкою кур’єром', 'Оплата за QR-кодом', 'Криптовалюта'],
+  pt: ['Transferência bancária', 'Cheque por correio expresso', 'Pagamento por código QR', 'Criptomoedas'],
+  fr: ['Virement bancaire', 'Chèque par coursier', 'Paiement par code QR', 'Cryptomonnaies'],
+  hi: ['बैंक ट्रांसफ़र', 'कूरियर चेक', 'QR कोड से भुगतान', 'क्रिप्टोकरेंसी'],
+  fi: ['Pankkisiirto', 'Kuriirisekki', 'QR-maksu', 'Kryptovaluutat'],
 });
 
 export function paymentMethodLabel(method, locale = 'en') {
   const key = String(method).trim().toLowerCase();
-  if (key === 'banktransfer' || key === 'couriercheck') {
+  const typeIndex = typeKeys.indexOf(key);
+  if (typeIndex !== -1) {
     const language = locale.toLowerCase().split('-')[0];
     const names = Object.hasOwn(paymentTypes, language) ? paymentTypes[language] : paymentTypes.en;
-    return names[key === 'banktransfer' ? 0 : 1];
+    return names[typeIndex];
   }
   return Object.hasOwn(paymentNames, key) ? paymentNames[key] : '';
 }

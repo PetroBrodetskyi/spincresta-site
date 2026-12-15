@@ -721,6 +721,15 @@ const extendedSportsLabels = Object.fromEntries(Object.entries({
   ['Rugby', 'Cycling', 'Darts', 'Golf', 'Futsal', 'Greyhound racing', 'Chess', 'Biathlon'].map((name, i) => [name, names[i]]),
 )]));
 
+const casinosoSports = [
+  'Football', 'Basketball', 'Tennis', 'eSports', 'Ice hockey', 'Volleyball', 'Handball',
+  'American football', 'Australian rules football', 'Bandy', 'Baseball', 'Boxing', 'Darts',
+  'Cricket', 'Floorball', 'Futsal', 'Golf', 'Rugby', 'Snooker', 'Table tennis', 'Water polo',
+];
+const bandyLabels = {
+  en: 'Bandy', de: 'Bandy', es: 'Bandy', it: 'Bandy', pl: 'Bandy', uk: 'Хокей з м’ячем',
+  pt: 'Bandy', fr: 'Bandy', hi: 'बैंडी', fi: 'Jääpallo',
+};
 const rioaceSports = [
   'Football', 'Basketball', 'Tennis', 'American football', 'Ice hockey', 'Volleyball',
   'Chess', 'Handball', 'Table tennis', 'Baseball', 'Boxing', 'Rugby', 'MMA', 'Darts',
@@ -728,6 +737,18 @@ const rioaceSports = [
 ];
 
 export const BRAND_SNAPSHOT_CONFIGS = {
+  casinoso: {
+    ...createGamesLiveBettingConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Live games', 'Poker', 'Crash games'],
+      ['Live baccarat', 'Live blackjack', 'Live dice games', 'Live poker', 'Live roulette'],
+      casinosoSports,
+      { betting: [...casinosoSports, 'Virtual sports', 'Horse racing', 'MMA'] },
+    ),
+    labels: Object.fromEntries(Object.entries(swissSnapshotLabels).map(([lang, labels]) => [
+      lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang], Bandy: bandyLabels[lang] },
+    ])),
+    showTabNotes: false,
+  },
   buzzluck: casinoSnapshot(sharedRtgGames),
   highnooncasino: casinoSnapshot([...sharedRtgGames, 'Scratch cards']),
   manhattanslots: casinoSnapshot(sharedRtgGames),

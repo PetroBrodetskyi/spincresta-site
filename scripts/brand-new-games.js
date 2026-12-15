@@ -1,4 +1,15 @@
 export const BRAND_NEW_GAMES = {
+  casinoso: [
+    ['Legend of Atlantis', 'legend-of-atlantis_p3ifej'],
+    ['Jungle Spin', 'jungle-spin_fw8nds'],
+    ['Baccarat Pro', 'baccarat-pro_mkdk3t'],
+    ['Cleo’s Gold', 'cleos-gold_ptqwtf'],
+    ['Fruity Sevens', 'fruity-sevens_eyg3fi'],
+    ['Blackjack', 'blackjack_slg80z'],
+  ].map(([name, id]) => ({
+    name,
+    image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1797354013/spincresta/brands/casinoso/new-games/casinoso-new-game-${id}.webp`,
+  })),
   rioace: [
     ['Chests of Cai Shen Infinity', 1795956099, 'chests-of-cai-shen-infinity_njltln'],
     ['Jewels of Ra', 1795956102, 'jewels-of-ra_dxrelg'],

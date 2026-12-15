@@ -167,5 +167,6 @@ export default {
   "100% up to €500 + 200 free spins": "100 % enintään 500 € ja 200 ilmaiskierrosta",
   "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 ilmaista SC-kolikkoa ja 600 000 Gold Coins -kolikkoa ensimmäisellä 30 dollarin ostolla",
   "Up to €2,200 and 350 free spins across five deposits": "Viidellä talletuksella yhteensä jopa 2 200 € ja 350 ilmaiskierrosta",
-  "100% up to €2,000 / £2,000 on the first deposit": "100 % enintään 2 000 € / 2 000 £ ensimmäiselle talletukselle"
+  "100% up to €2,000 / £2,000 on the first deposit": "100 % enintään 2 000 € / 2 000 £ ensimmäiselle talletukselle",
+  "Separate welcome offers for casino games and sports betting": "Erilliset tervetulotarjoukset kasinopeleihin ja vedonlyöntiin"
 };

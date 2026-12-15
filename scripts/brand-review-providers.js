@@ -5,6 +5,7 @@ const socialSweepsProviders = '3-oaks bgaming booming-games delulu dicelab-slots
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
 const byReview = Object.freeze({
+  casinoso: 'platipus bgaming booongo novomatic playson pg-soft netent nolimit-city red-tiger turbo-games 100hp-gaming 1spin4win iconic21 habanero 77-gaming avatarux ruby-play aviatrix gamzix',
   rioace: [
     'pragmatic-play hacksaw-gaming playson bgaming belatra iconic21 imagine-live evolution netent play-n-go',
     'playtech evoplay betgames betsoft-gaming 1x2gaming 3-oaks amatic amusnet apollo-games barbara-bang betsolutions',

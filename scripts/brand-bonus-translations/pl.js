@@ -167,5 +167,6 @@ export default {
   "100% up to €500 + 200 free spins": "100% do 500 € i 200 darmowych spinów",
   "60 free SC + 600,000 Gold Coins on your first $30 purchase": "60 darmowych SC i 600 000 Gold Coins przy pierwszym zakupie za 30 USD",
   "Up to €2,200 and 350 free spins across five deposits": "Do 2 200 € i 350 darmowych spinów za pięć wpłat",
-  "100% up to €2,000 / £2,000 on the first deposit": "100% do 2 000 € / 2 000 £ na pierwszą wpłatę"
+  "100% up to €2,000 / £2,000 on the first deposit": "100% do 2 000 € / 2 000 £ na pierwszą wpłatę",
+  "Separate welcome offers for casino games and sports betting": "Osobne oferty powitalne w kasynie i zakładach sportowych"
 };
