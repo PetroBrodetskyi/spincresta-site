@@ -20,21 +20,24 @@ jobs:
 
     steps:
       - name: Check out site
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
-          node-version: 20
+          node-version: 24
+          package-manager-cache: false
 
-      - name: Wait for Vercel deployment
-        run: sleep 90
+      - name: Test IndexNow delivery
+        run: node --test tools/test-indexnow.mjs
 
       - name: Submit changed URLs to IndexNow
         env:
           INDEXNOW_HOST: spincresta.com
+          INDEXNOW_DEPLOY_WAIT_MS: 90000
           INDEXNOW_KEY_LOCATION: https://spincresta.com/4f6c73cc63b84633ad627127be893da7.txt
           INDEXNOW_BEFORE_SHA: ${{ github.event.before }}
           INDEXNOW_AFTER_SHA: ${{ github.sha }}

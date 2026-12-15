@@ -1,12 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { submitBatches } from './indexnow-client.mjs';
 
 const DEFAULT_KEY = '4f6c73cc63b84633ad627127be893da7';
 const DEFAULT_HOST = 'spincresta.com';
 const DEFAULT_ENDPOINT = 'https://api.indexnow.org/indexnow';
 const DEFAULT_DELAY_MS = 100;
-const MAX_RETRIES = 3;
 
 const args = new Set(process.argv.slice(2));
 const dryRun = args.has('--dry-run');
@@ -114,47 +114,17 @@ const readChangedUrls = (range, sitemapUrls) => {
   return [...changedUrls];
 };
 
-const createSubmissionUrl = url => {
-  const submissionUrl = new URL(endpoint);
-  submissionUrl.searchParams.set('url', url);
-  submissionUrl.searchParams.set('key', key);
-  submissionUrl.searchParams.set('keyLocation', keyLocation);
-  return submissionUrl;
-};
-
-const retryDelay = response => {
-  const retryAfter = Number(response.headers.get('retry-after'));
-  return Number.isFinite(retryAfter) && retryAfter > 0
-    ? Math.min(retryAfter * 1000, 60_000)
-    : 1000;
-};
-
-const submitUrl = async url => {
-  for (let attempt = 1; attempt <= MAX_RETRIES; attempt += 1) {
-    const response = await fetch(createSubmissionUrl(url), {
-      headers: { Accept: 'application/json' },
-    });
-    const responseText = await response.text();
-    if (response.ok) return;
-
-    const canRetry = response.status === 429 || response.status >= 500;
-    if (!canRetry || attempt === MAX_RETRIES) {
-      throw new Error(`IndexNow submission failed for ${url} (${response.status}): ${responseText}`);
-    }
-    await sleep(retryDelay(response) * attempt);
-  }
-};
-
 const submitUrls = async urls => {
-  for (const [index, url] of urls.entries()) {
-    if (dryRun) {
-      console.log(`[dry-run] URL ${index + 1}/${urls.length}: ${url}`);
-    } else {
-      await submitUrl(url);
-      console.log(`IndexNow accepted URL ${index + 1}/${urls.length}: ${url}`);
-    }
-    if (!dryRun && index < urls.length - 1 && delayMs > 0) await sleep(delayMs);
+  if (dryRun) {
+    urls.forEach((url, index) => console.log(`[dry-run] URL ${index + 1}/${urls.length}: ${url}`));
+    return;
   }
+  const deploymentWait = Number(process.env.INDEXNOW_DEPLOY_WAIT_MS || 0);
+  if (deploymentWait > 0) {
+    console.log('Waiting for the site deployment before submitting URLs.');
+    await sleep(deploymentWait);
+  }
+  await submitBatches(urls, { host, key, keyLocation, endpoint, delayMs });
 };
 
 try {
@@ -176,6 +146,7 @@ try {
   if (!urls.length) console.log('No changed public URLs to submit.');
   else await submitUrls(urls);
 } catch (error) {
-  console.error(error instanceof Error ? error.message : error);
+  const message = error instanceof Error ? error.message : String(error);
+  console.error(process.env.GITHUB_ACTIONS ? '::error::' + message.replaceAll('%', '%25').replaceAll('\r', '%0D').replaceAll('\n', '%0A') : message);
   process.exitCode = 1;
 }
