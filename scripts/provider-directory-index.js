@@ -184,6 +184,7 @@ export const providerDirectoryIndex = Object.freeze({
   "redrake": "redrake",
   "redtiger": "redtiger",
   "redwood": "redwood",
+  "reelplay": "reelplay",
   "reelriot": "reelriot",
   "reevo": "reevo",
   "relaxgaming": "relaxgaming",

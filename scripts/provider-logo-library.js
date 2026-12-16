@@ -161,6 +161,7 @@ const textOnlyProviderNames = Object.freeze({
   'games-global': 'Games Global', 'betradar': 'Betradar', 'salsa': 'Salsa Technology',
   'ho-gaming': 'HoGaming', 'backseat': 'Backseat Gaming', 'conceptgaming': 'Concept Gaming',
   'seven-rings': '7 Rings Gaming', 'xpro-gaming': 'XPG', 'spinocchio': 'Spinocchio',
+  'reelplay': 'ReelPlay',
   'luckystreak': 'LuckyStreak', 'simpleplay': 'SimplePlay', 'vivo-gaming': 'Vivo Gaming',
   'asia-gaming': 'Asia Gaming', 'sa-gaming': 'SA Gaming',
   'igt': 'IGT', 'egt': 'EGT', 'apex': 'APEX', 'ainsworth': 'Ainsworth',

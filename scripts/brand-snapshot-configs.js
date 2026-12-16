@@ -737,6 +737,18 @@ const rioaceSports = [
 ];
 
 export const BRAND_SNAPSHOT_CONFIGS = {
+  lollyspins: {
+    ...createGamesLiveBettingConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Poker', 'Baccarat', 'Jackpot games', 'Live games', 'Craps and dice', 'Crash games'],
+      ['Live shows', 'Live baccarat', 'Live poker', 'Live blackjack', 'Live roulette', 'Other live games'],
+      ['Football', 'Basketball', 'Tennis', 'Volleyball', 'Ice hockey', 'Baseball', 'American football', 'Handball', 'Darts', 'eSports'],
+      { betting: [...BETTING_CATEGORIES, 'Darts'] },
+    ),
+    labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [
+      lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] },
+    ])),
+    showTabNotes: false,
+  },
   casabet: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Video poker', 'Baccarat', 'Jackpot games', 'Live games', 'Craps and dice', 'Crash games'],

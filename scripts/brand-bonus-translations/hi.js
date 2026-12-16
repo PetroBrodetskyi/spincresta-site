@@ -171,5 +171,6 @@ export default {
   "Separate welcome offers for casino games and sports betting": "कसीनो और खेलों पर दाँव के लिए अलग-अलग स्वागत ऑफ़र",
   "Up to R$4,500 in deposit bonuses + 220 free spins": "जमा पर 4,500 रियाल तक का बोनस और 220 मुफ़्त स्पिन",
   "Up to €2,000 + 300 free spins across three deposits": "पहली तीन जमाओं पर 2,000 यूरो तक और 300 मुफ़्त स्पिन",
-  "Up to €2,200 + 350 free spins on five deposits": "पहली पाँच बार पैसे जमा करने पर कुल €2,200 तक और 350 फ़्री स्पिन"
+  "Up to €2,200 + 350 free spins on five deposits": "पहली पाँच बार पैसे जमा करने पर कुल €2,200 तक और 350 फ़्री स्पिन",
+  "Five deposits: up to €2,200 plus 350 free spins": "पाँच बार जमा करने पर कुल €2,200 तक और 350 फ़्री स्पिन"
 };

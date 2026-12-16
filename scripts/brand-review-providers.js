@@ -1,10 +1,21 @@
-import { resolveReviewProviders } from './provider-logo-library.js?v=20261216-casabet';
+import { resolveReviewProviders } from './provider-logo-library.js?v=20261216-lollyspins';
 
 const socialSweepsProviders = '3-oaks bgaming booming-games delulu dicelab-slots edgelabs enjoy-gaming evolution ezugi fugaso gaming-corps hacksaw-gaming iconic21 kendoo koala liberty-spins m2play n2 nolimit-city penguin-king playson reel-riot relax-gaming ruby-play shady-lady slotmill toucan-royale true-labs';
 
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
 const byReview = Object.freeze({
+  lollyspins: [
+    'pragmatic-play hacksaw-gaming penguin-king sons-of-wins booongo amusnet bgaming play-n-go playson elk-studios',
+    'evolution novomatic nolimit-city pragmatic-live inout yggdrasil belatra fugaso netgame endorphina',
+    'toucan-royale shady-lady vortex seven-rings aviatrix happy-duck avatarux gamzix imagine-live delulu',
+    'voltent netent thunderkick big-time-gaming creedroomz barbara-bang 1spin4win mancala betsoft-gaming fazi',
+    'playtech hazzo turbo-games galaxsys popiplay spinomenal mascot gameiq gaming-corps quickspin',
+    'games-global iconic21 winfinity pateplay evoplay ka-gaming 100hp-gaming red-tiger dreamplay spinocchio',
+    'betradar kiron-interactive gamomat bf-games tom-horn ruby-play simpleplay thunderspin asia-gaming sa-gaming',
+    'iron-dog betgames ho-gaming backseat spinmatic conceptgaming apollo-games luckystreak salsa stakelogic',
+    'spribe reelplay ezugi habanero vivo-gaming gameart booming-games xpro-gaming',
+  ].join(' '),
   casabet: [
     'pragmatic-play hacksaw-gaming octoplay sons-of-wins booongo amusnet bgaming play-n-go playson elk-studios',
     'novomatic pragmatic-live inout yggdrasil belatra fugaso netgame endorphina toucan-royale shady-lady',

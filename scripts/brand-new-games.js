@@ -1,4 +1,15 @@
 export const BRAND_NEW_GAMES = {
+  lollyspins: [
+    ['Solar Strike Hold the Spin', 1795956686, 'solar-strike-hold-the-spin_mvassf'],
+    ['Wild Parrot Charms', 1795956682, 'wild-parrot-charms_xy7re4'],
+    ['Marlin Masters Frozen Frenzy', 1795956679, 'marlin-masters-frozen-frenzy_zvqarl'],
+    ['Wild Cash Gold', 1795956675, 'wild-cash-gold_lvzdb6'],
+    ['Big Bass Christmas Blast 1000', 1795956672, 'big-bass-christmas-blast-1000__q9hfst'],
+    ['Rune Beasts Deep Trenches', 1795956669, 'rune-beasts-deep-trenches_nvptq1'],
+  ].map(([name, version, id]) => ({
+    name,
+    image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/lollyspins/new-games/lollyspins-new-game-${id}.webp`,
+  })),
   casabet: [
     ['Wild Parrot Charms', 1795955491, 'wild-parrot-charms_qtdczc'],
     ["Triple Tumblin' Totems", 1795955489, 'triple-tumblin-totems_owxtn5'],

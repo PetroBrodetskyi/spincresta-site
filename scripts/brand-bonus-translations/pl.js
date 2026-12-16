@@ -171,5 +171,6 @@ export default {
   "Separate welcome offers for casino games and sports betting": "Osobne oferty powitalne w kasynie i zakładach sportowych",
   "Up to R$4,500 in deposit bonuses + 220 free spins": "Do 4500 reali w bonusach za wpłaty i 220 darmowych spinów",
   "Up to €2,000 + 300 free spins across three deposits": "Do 2 000 € i 300 darmowych spinów za trzy wpłaty",
-  "Up to €2,200 + 350 free spins on five deposits": "Do 2 200 € i 350 darmowych spinów za pięć wpłat"
+  "Up to €2,200 + 350 free spins on five deposits": "Do 2 200 € i 350 darmowych spinów za pięć wpłat",
+  "Five deposits: up to €2,200 plus 350 free spins": "Do 2200 € i 350 darmowych spinów za pięć wpłat"
 };
