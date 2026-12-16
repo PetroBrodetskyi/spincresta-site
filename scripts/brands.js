@@ -191,6 +191,19 @@ export const BRANDS = [
     hasDetailPage: true,
   },
   {
+    name: 'Betflare',
+    bonus: 'Up to €2,000 + 300 free spins across three deposits',
+    cta: 'Play Now',
+    urlDetail: 'brands/betflare.html',
+    reviewUpdatedAt: '2026-12-15T19:24:00Z',
+    urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=126447',
+    image: 'images/betflare.svg',
+    bgColor: '#1C1C1C',
+    countries: ['DE', 'PL', 'NO', 'AT', 'IT', 'SE', 'GR', 'CA', 'PT'],
+    payments: ['visa', 'mastercard', 'revolut', 'googlepay', 'applepay', 'mifinity', 'neteller', 'skrill'],
+    hasDetailPage: true,
+  },
+  {
     name: '20Bet',
     bonus: '100% up to €120 + 120 Free Spins',
     bonusByCountry: {

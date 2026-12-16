@@ -121,10 +121,11 @@ export function buildMarketReview({ slug, copy, insertBefore, editorial }) {
     const article = key => articles.find(row => row.includes(`href="${route(lang, key)}"`));
     const existingRow = article(slug);
     const reference = article(templateSlug);
-    const type = articles.find(row => row.includes('data-type="casino-betting"')).match(/<p class="casino-bonus">[\s\S]*?<\/p>/)[0];
+    const listingType = details.some(html => html.includes('data-review-section="sports"')) ? 'casino-betting' : 'casino';
+    const type = articles.find(row => row.includes(`data-type="${listingType}"`)).match(/<p class="casino-bonus">[\s\S]*?<\/p>/)[0];
     const values = [null, c.bonus, countries.map(x => x.name).join(', ')];
     let field = 0;
-    const updated = forBrand(reference).replace(template.bgColor, brand.bgColor).replace('data-type="casino"', 'data-type="casino-betting"')
+    const updated = forBrand(reference).replace(template.bgColor, brand.bgColor).replace('data-type="casino"', `data-type="${listingType}"`)
       .replace(/(<p class="casino-bonus">\s*<strong>[^<]+<\/strong>\s*)[\s\S]*?(\s*<\/p>)/g,
         (_, a, b) => field++ === 0 ? type : a + esc(values[field - 1]) + b);
     if (field !== 3) throw Error(`Invalid directory template: ${lang}`);

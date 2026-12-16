@@ -2,6 +2,7 @@
 // Keys match the review slug used by BRANDS.urlDetail.
 export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
 {
+  "betflare": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1795954924/spincresta/brands/betflare/main-page/betflare-page_earufk.webp",
   "tigrebet": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1797353222/spincresta/brands/tigrebet/main-page/tigrebet-page_d0qafe.webp",
   "casinoso": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1797357296/spincresta/brands/casinoso/main-page/casinoso-page_wq0w0f.webp",
   "rioace": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1795956126/spincresta/brands/rioace/main-page/rioace-page_wcyvoi.webp",

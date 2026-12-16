@@ -1,5 +1,5 @@
-import { getReviewProviders } from '../brand-review-providers.js?v=20261215-tigrebet';
-import { providerLogoPath } from '../provider-logo-library.js?v=20261215-tigrebet';
+import { getReviewProviders } from '../brand-review-providers.js?v=20261215-betflare';
+import { providerLogoPath } from '../provider-logo-library.js?v=20261215-betflare';
 import { siteIconMarkup } from '../site-icons.js?v=20261123-brand-providers';
 import { bindManualCardStrip } from '../scrolling-card-strip.js?v=20261123-provider-strip';
 import { reviewSectionLabel } from './brand-review-order.js?v=20261123-provider-strip';
@@ -63,7 +63,7 @@ export function initBrandProviderStrips(root = document) {
     controls: section.querySelector('[data-strip-controls]'),
   }));
   if (!strips.length) return;
-  import('../provider-directory-index.js?v=20261215-tigrebet').then(({ providerDirectoryIndex }) => {
+  import('../provider-directory-index.js?v=20261215-betflare').then(({ providerDirectoryIndex }) => {
     for (const section of strips) {
       const doc = section.ownerDocument;
       const lang = doc.body.dataset.language || doc.documentElement.lang.split('-')[0] || 'en';

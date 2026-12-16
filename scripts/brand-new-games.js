@@ -1,4 +1,15 @@
 export const BRAND_NEW_GAMES = {
+  betflare: [
+    ['Wild in the Box', 1795954947, 'wild-in-the-box_zafjii'],
+    ['Sticky Mystery Hold N Link', 1795954945, 'sticky-mystery-hold-n-link_fi52bh'],
+    ['Keno', 1795954943, 'keno_rrssha'],
+    ['Flip the Bird Max Chaos', 1795954941, 'flip-the-bird-max-chaos_m31ito'],
+    ['Bonsai Gold 3 Hold & Win', 1795954939, 'bonsai-gold-3-hold-win_imnbvi'],
+    ['Angry Monkey', 1795954937, 'angry-monkey_bjoyiz'],
+  ].map(([name, version, id]) => ({
+    name,
+    image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/betflare/new-games/betflare-new-game-${id}.webp`,
+  })),
   tigrebet: [
     ['Chili Coins', 1797354090, 'chili-coins_yd76rd'],
     ['Golden Teapot', 1797354079, 'golden-teapot_c1xrri'],

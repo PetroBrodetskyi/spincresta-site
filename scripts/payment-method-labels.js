@@ -1,5 +1,6 @@
 // Use the names customers see in their wallet or cashier, not the asset IDs.
 const paymentNames = Object.freeze({
+  revolut: 'Revolut',
   americanexpress: 'American Express', applepay: 'Apple Pay', astropay: 'AstroPay',
   bci: 'BCI', binance: 'Binance', bitcoin: 'Bitcoin', bitcoincash: 'Bitcoin Cash',
   bitcoinlightning: 'Bitcoin Lightning', cardano: 'Cardano', cashapp: 'Cash App',

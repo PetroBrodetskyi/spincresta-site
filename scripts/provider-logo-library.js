@@ -154,6 +154,14 @@ export const providerLogoPath = id => Object.hasOwn(providerNames, id)
   : '';
 
 const textOnlyProviderNames = Object.freeze({
+  'sons-of-wins': 'Sons of Wins', 'pragmatic-live': 'Pragmatic Play Live', 'happy-duck': 'Happy Duck',
+  'creedroomz': 'CreedRoomz', 'gameiq': 'GameIQ', 'hazzo': 'Hazzo', 'popok': 'PopOK Gaming',
+  'pascal-gaming': 'Pascal Gaming', 'dreamplay': 'Dream Play', 'stakelogic': 'Stakelogic',
+  'games-global': 'Games Global', 'betradar': 'Betradar', 'salsa': 'Salsa Technology',
+  'ho-gaming': 'HoGaming', 'backseat': 'Backseat Gaming', 'conceptgaming': 'Concept Gaming',
+  'seven-rings': '7 Rings Gaming', 'xpro-gaming': 'XPG', 'spinocchio': 'Spinocchio',
+  'luckystreak': 'LuckyStreak', 'simpleplay': 'SimplePlay', 'vivo-gaming': 'Vivo Gaming',
+  'asia-gaming': 'Asia Gaming', 'sa-gaming': 'SA Gaming',
   'igt': 'IGT', 'egt': 'EGT', 'apex': 'APEX', 'ainsworth': 'Ainsworth',
   'merkur': 'Merkur', 'kajot': 'Kajot', 'zitro': 'Zitro', 'igrosoft': 'Igrosoft',
   'egaming': 'E-gaming', 'jili': 'JILI', 'elk-studios': 'ELK Studios',

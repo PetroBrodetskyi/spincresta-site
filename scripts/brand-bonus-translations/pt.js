@@ -169,5 +169,6 @@ export default {
   "Up to €2,200 and 350 free spins across five deposits": "Até 2 200 € e 350 jogadas grátis em cinco depósitos",
   "100% up to €2,000 / £2,000 on the first deposit": "100% até 2 000 € / 2 000 £ no primeiro depósito",
   "Separate welcome offers for casino games and sports betting": "Ofertas de boas-vindas distintas para casino e apostas desportivas",
-  "Up to R$4,500 in deposit bonuses + 220 free spins": "Até R$ 4.500 em bónus de depósito + 220 jogadas grátis"
+  "Up to R$4,500 in deposit bonuses + 220 free spins": "Até R$ 4.500 em bónus de depósito + 220 jogadas grátis",
+  "Up to €2,000 + 300 free spins across three deposits": "Até 2 000 € e 300 jogadas grátis em três depósitos"
 };

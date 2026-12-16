@@ -1,10 +1,22 @@
-import { resolveReviewProviders } from './provider-logo-library.js?v=20261215-tigrebet';
+import { resolveReviewProviders } from './provider-logo-library.js?v=20261215-betflare';
 
 const socialSweepsProviders = '3-oaks bgaming booming-games delulu dicelab-slots edgelabs enjoy-gaming evolution ezugi fugaso gaming-corps hacksaw-gaming iconic21 kendoo koala liberty-spins m2play n2 nolimit-city penguin-king playson reel-riot relax-gaming ruby-play shady-lady slotmill toucan-royale true-labs';
 
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
 const byReview = Object.freeze({
+  betflare: [
+    'pragmatic-play hacksaw-gaming penguin-king sons-of-wins booongo amusnet bgaming play-n-go playson elk-studios',
+    'evolution novomatic nolimit-city pragmatic-live inout yggdrasil belatra fugaso netgame endorphina',
+    'toucan-royale shady-lady vortex 100hp-gaming imagine-live aviatrix happy-duck avatarux gamzix delulu',
+    'formula-spin voltent netent thunderkick big-time-gaming creedroomz barbara-bang 1spin4win mancala betsoft-gaming',
+    'turbo-games onlyplay galaxsys popiplay spinomenal mascot winfinity ruby-play quickspin spribe',
+    'gameiq gaming-corps hazzo popok ka-gaming pascal-gaming dreamplay stakelogic games-global red-tiger',
+    'iconic21 playtech gamebeat pateplay iron-dog habanero evoplay betradar kiron-interactive betgames',
+    'salsa apollo-games ho-gaming spinmatic smartsoft backseat conceptgaming peter-and-sons seven-rings live-games',
+    'xpro-gaming spinocchio luckystreak winspinity simpleplay the-hood bf-games red-rake vivo-gaming asia-gaming',
+    'sa-gaming booming-games gameart thunderspin tom-horn',
+  ].join(' '),
   tigrebet: [
     'amatic igt egt aristocrat microgaming quickspin scientific-games wazdan apex apollo-games merkur',
     'habanero vegas ainsworth pragmatic-play play-n-go ib kajot pg-soft ruby-play firekirin novomatic',

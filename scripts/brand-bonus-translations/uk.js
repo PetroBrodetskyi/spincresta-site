@@ -169,5 +169,6 @@ export default {
   "Up to €2,200 and 350 free spins across five deposits": "До 2 200 € і 350 фріспінів за п’ять депозитів",
   "100% up to €2,000 / £2,000 on the first deposit": "100% до 2 000 € / 2 000 £ на перший депозит",
   "Separate welcome offers for casino games and sports betting": "Окремі вітальні пропозиції для казино та ставок на спорт",
-  "Up to R$4,500 in deposit bonuses + 220 free spins": "До 4 500 реалів бонусами за депозити та 220 безкоштовних обертань"
+  "Up to R$4,500 in deposit bonuses + 220 free spins": "До 4 500 реалів бонусами за депозити та 220 безкоштовних обертань",
+  "Up to €2,000 + 300 free spins across three deposits": "До 2 000 € і 300 безкоштовних обертань за три депозити"
 };

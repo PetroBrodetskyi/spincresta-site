@@ -737,6 +737,13 @@ const rioaceSports = [
 ];
 
 export const BRAND_SNAPSHOT_CONFIGS = {
+  betflare: {
+    ...createGamesLiveConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Video poker', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Keno', 'Crash games'],
+      ['Live shows', 'Live baccarat', 'Live blackjack', 'Other live games', 'Live roulette'],
+    ),
+    showTabNotes: false,
+  },
   tigrebet: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Video poker', 'Bingo', 'Live games', 'Keno', 'Crash games', 'Megaways', 'Bonus buy'],
