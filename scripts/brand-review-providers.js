@@ -1,10 +1,20 @@
-import { resolveReviewProviders } from './provider-logo-library.js?v=20261215-betflare';
+import { resolveReviewProviders } from './provider-logo-library.js?v=20261216-casabet';
 
 const socialSweepsProviders = '3-oaks bgaming booming-games delulu dicelab-slots edgelabs enjoy-gaming evolution ezugi fugaso gaming-corps hacksaw-gaming iconic21 kendoo koala liberty-spins m2play n2 nolimit-city penguin-king playson reel-riot relax-gaming ruby-play shady-lady slotmill toucan-royale true-labs';
 
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
 const byReview = Object.freeze({
+  casabet: [
+    'pragmatic-play hacksaw-gaming octoplay sons-of-wins booongo amusnet bgaming play-n-go playson elk-studios',
+    'novomatic pragmatic-live inout yggdrasil belatra fugaso netgame endorphina toucan-royale shady-lady',
+    'vortex aviatrix happy-duck avatarux seven-rings gamzix imagine-live voltent netent delulu',
+    'thunderkick creedroomz barbara-bang 1spin4win mancala betsoft-gaming iconic21 fazi pateplay dreamplay',
+    'turbo-games onlyplay galaxsys popiplay spinomenal gaming-corps mascot hazzo games-global winfinity',
+    'ruby-play quickspin 100hp-gaming kiron-interactive pascal-gaming popok evoplay red-tiger peter-and-sons backseat',
+    'spinocchio salsa apollo-games ho-gaming spinmatic conceptgaming live-games xpro-gaming ka-gaming playtech',
+    'iron-dog simpleplay bf-games red-rake habanero vivo-gaming asia-gaming sa-gaming booming-games gameart thunderspin',
+  ].join(' '),
   betflare: [
     'pragmatic-play hacksaw-gaming penguin-king sons-of-wins booongo amusnet bgaming play-n-go playson elk-studios',
     'evolution novomatic nolimit-city pragmatic-live inout yggdrasil belatra fugaso netgame endorphina',

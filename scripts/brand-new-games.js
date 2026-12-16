@@ -1,4 +1,15 @@
 export const BRAND_NEW_GAMES = {
+  casabet: [
+    ['Wild Parrot Charms', 1795955491, 'wild-parrot-charms_qtdczc'],
+    ["Triple Tumblin' Totems", 1795955489, 'triple-tumblin-totems_owxtn5'],
+    ['Triple 5s Megacharged', 1795955486, 'triple-5s-megacharged_zfailt'],
+    ['Solar Strike Hold the Spin', 1795955483, 'solar-strike-hold-the-spin_eplpp1'],
+    ['Pulsar', 1795955481, 'pulsar_arteyg'],
+    ['Piggy Vault', 1795955478, 'piggy-vault_mdrzww'],
+  ].map(([name, version, id]) => ({
+    name,
+    image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/casabet/new-games/casabet-new-game-${id}.webp`,
+  })),
   betflare: [
     ['Wild in the Box', 1795954947, 'wild-in-the-box_zafjii'],
     ['Sticky Mystery Hold N Link', 1795954945, 'sticky-mystery-hold-n-link_fi52bh'],

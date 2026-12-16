@@ -170,5 +170,6 @@ export default {
   "100% up to €2,000 / £2,000 on the first deposit": "100% fino a 2.000 € / 2.000 £ sul primo deposito",
   "Separate welcome offers for casino games and sports betting": "Offerte di benvenuto distinte per casinò e scommesse sportive",
   "Up to R$4,500 in deposit bonuses + 220 free spins": "Fino a 4.500 real in bonus sui depositi e 220 giri gratis",
-  "Up to €2,000 + 300 free spins across three deposits": "Fino a 2.000 € e 300 giri gratis su tre depositi"
+  "Up to €2,000 + 300 free spins across three deposits": "Fino a 2.000 € e 300 giri gratis su tre depositi",
+  "Up to €2,200 + 350 free spins on five deposits": "Fino a 2.200 € e 350 giri gratis su cinque depositi"
 };

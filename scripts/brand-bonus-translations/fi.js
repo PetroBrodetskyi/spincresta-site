@@ -170,5 +170,6 @@ export default {
   "100% up to €2,000 / £2,000 on the first deposit": "100 % enintään 2 000 € / 2 000 £ ensimmäiselle talletukselle",
   "Separate welcome offers for casino games and sports betting": "Erilliset tervetulotarjoukset kasinopeleihin ja vedonlyöntiin",
   "Up to R$4,500 in deposit bonuses + 220 free spins": "Jopa 4 500 realia talletusbonuksia ja 220 ilmaiskierrosta",
-  "Up to €2,000 + 300 free spins across three deposits": "Jopa 2 000 € ja 300 ilmaiskierrosta kolmella talletuksella"
+  "Up to €2,000 + 300 free spins across three deposits": "Jopa 2 000 € ja 300 ilmaiskierrosta kolmella talletuksella",
+  "Up to €2,200 + 350 free spins on five deposits": "Viidellä talletuksella yhteensä jopa 2 200 € ja 350 ilmaiskierrosta"
 };
