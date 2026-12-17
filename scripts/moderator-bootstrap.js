@@ -1,4 +1,4 @@
-import { initModeratorPage } from './pages/moderator.js?v=20261217-public-name';
+import { initModeratorPage } from './pages/moderator.js?v=20261217-threads';
 
 const startModerator = () => {
   initModeratorPage().catch(() => {

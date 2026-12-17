@@ -982,6 +982,7 @@ export const initAccountAuth = async (locale, favoriteOptions = {}) => {
         return data.session?.access_token || '';
       },
       getState: () => ({
+        userId: currentUser?.id || null,
         signedIn: Boolean(currentUser),
         registrationComplete: Boolean(currentProfile?.registration_completed_at),
         role: currentAccess.role,

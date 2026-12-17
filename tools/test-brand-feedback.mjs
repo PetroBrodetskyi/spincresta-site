@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { afterEach, test } from 'node:test';
-import { fetchPublicFeedback, fetchFeedbackVotes, buildFeedbackStructuredData, initBrandFeedback, renderRatingOptions, renderRatingTeaser } from '../scripts/pages/brand-feedback.js';
+import { fetchPublicFeedback, fetchFeedbackVotes, buildFeedbackStructuredData, renderReviewCard, initBrandFeedback, renderRatingOptions, renderRatingTeaser } from '../scripts/pages/brand-feedback.js';
 
 const originalFetch = globalThis.fetch;
 afterEach(() => {
@@ -10,6 +10,36 @@ afterEach(() => {
   delete globalThis.window;
 });
 const empty = { ok: true, summary: { averageRating: 0, ratingCount: 0, reviewCount: 0 }, reviews: [] };
+
+test('only the author after a brand reply or an assigned representative can join a published discussion', () => {
+  const review = { id: '1', status: 'approved', body: 'Review text', isOwn: true };
+  const form = /data-review-reply-form/;
+  assert.doesNotMatch(renderReviewCard(review, 'en', true), form);
+  const other = { ...review, isOwn: false };
+  assert.match(renderReviewCard(other, 'en', true), form);
+  assert.doesNotMatch(renderReviewCard(other, 'en'), form);
+  for (const status of ['pending', 'rejected']) {
+    assert.doesNotMatch(renderReviewCard({ ...other, status }, 'en', true), form);
+  }
+  const replies = [
+    { id: 'r1', author: { displayName: 'GETX', role: 'brand_representative' }, body: 'First official reply' },
+    { id: 'r2', author: { displayName: '<Player>', role: 'review_author' }, body: '<img onerror=alert()>' },
+    { id: 'r3', author: { displayName: 'GETX', role: 'brand_representative' }, body: 'Another brand reply' },
+  ];
+  const labels = new Set();
+  for (const locale of ['en', 'de', 'es', 'fr', 'it', 'pt', 'pl', 'uk', 'hi', 'fi']) {
+    const html = renderReviewCard({ ...review, replies }, locale);
+    assert.match(html, form);
+    assert.doesNotMatch(html, /<img|<Player>|undefined/);
+    assert.equal(html.match(/brand-representative-badge/g).length, 2);
+    assert.equal(html.match(/data-vote-target="reply"/g).length, 3);
+    assert.ok(html.indexOf('First official reply') < html.indexOf('&lt;Player&gt;'));
+    assert.ok(html.indexOf('&lt;Player&gt;') < html.indexOf('Another brand reply'));
+    labels.add(html.match(/review-author-label">([^<]+)/)[1]);
+    assert.doesNotMatch(renderReviewCard({ ...other, replies }, locale), form);
+  }
+  assert.equal(labels.size, 10);
+});
 
 test('empty review masthead has outlined stars, plain copy and no numeric placeholder', () => {
   const markup = renderRatingTeaser(empty.summary, 'en');

@@ -109,17 +109,30 @@ const REVIEW_STATUS_COPY = {
   fi: { pending: 'Kokemuksesi odottaa tarkistusta', rejected: 'Kokemustasi ei julkaistu' },
 };
 
+const THREAD_COPY = {
+  en: { author: 'Review author', label: 'Reply to the brand', placeholder: 'Write a public reply…', sent: 'Your reply has been published.' },
+  de: { author: 'Verfasser der Bewertung', label: 'Dem Anbieter antworten', placeholder: 'Öffentliche Antwort schreiben…', sent: 'Ihre Antwort wurde veröffentlicht.' },
+  es: { author: 'Autor de la reseña', label: 'Responder a la marca', placeholder: 'Escribe una respuesta pública…', sent: 'Se ha publicado tu respuesta.' },
+  it: { author: 'Autore della recensione', label: 'Rispondi al brand', placeholder: 'Scrivi una risposta pubblica…', sent: 'La tua risposta è stata pubblicata.' },
+  pl: { author: 'Autor opinii', label: 'Odpowiedz przedstawicielowi marki', placeholder: 'Napisz publiczną odpowiedź…', sent: 'Twoja odpowiedź została opublikowana.' },
+  uk: { author: 'Автор відгуку', label: 'Відповісти представнику бренду', placeholder: 'Напишіть публічну відповідь…', sent: 'Вашу відповідь опубліковано.' },
+  pt: { author: 'Autor da opinião', label: 'Responder à marca', placeholder: 'Escreva uma resposta pública…', sent: 'A sua resposta foi publicada.' },
+  fr: { author: 'Auteur de l’avis', label: 'Répondre à la marque', placeholder: 'Rédigez une réponse publique…', sent: 'Votre réponse a été publiée.' },
+  hi: { author: 'समीक्षा लेखक', label: 'ब्रांड को जवाब दें', placeholder: 'अपना जवाब लिखें। इसे सभी पढ़ सकेंगे।', sent: 'आपका जवाब प्रकाशित हो गया है।' },
+  fi: { author: 'Arvostelun kirjoittaja', label: 'Vastaa kasinon edustajalle', placeholder: 'Kirjoita julkinen vastaus…', sent: 'Vastauksesi on julkaistu.' },
+};
+
 const REPLY_COPY = {
-  en: { badge: 'Official brand representative', title: 'Official response', label: 'Reply to this review', placeholder: 'Write a helpful official response…', submit: 'Publish response', sending: 'Publishing…', sent: 'Your official response is now published.', invalid: 'Write at least 10 characters.', failed: 'The response could not be published. Please try again.' },
-  de: { badge: 'Offizielle Markenvertretung', title: 'Offizielle Antwort', label: 'Auf diesen Beitrag antworten', placeholder: 'Schreiben Sie eine hilfreiche offizielle Antwort…', submit: 'Antwort veröffentlichen', sending: 'Wird veröffentlicht…', sent: 'Ihre offizielle Antwort wurde veröffentlicht.', invalid: 'Schreiben Sie mindestens 10 Zeichen.', failed: 'Die Antwort konnte nicht veröffentlicht werden.' },
-  es: { badge: 'Representante oficial de la marca', title: 'Respuesta oficial', label: 'Responder a esta reseña', placeholder: 'Escribe una respuesta oficial útil…', submit: 'Publicar respuesta', sending: 'Publicando…', sent: 'Tu respuesta oficial ya está publicada.', invalid: 'Escribe al menos 10 caracteres.', failed: 'No se pudo publicar la respuesta.' },
-  it: { badge: 'Rappresentante ufficiale del brand', title: 'Risposta ufficiale', label: 'Rispondi a questa recensione', placeholder: 'Scrivi una risposta ufficiale utile…', submit: 'Pubblica risposta', sending: 'Pubblicazione…', sent: 'La risposta ufficiale è stata pubblicata.', invalid: 'Scrivi almeno 10 caratteri.', failed: 'Impossibile pubblicare la risposta.' },
-  pl: { badge: 'Oficjalny przedstawiciel marki', title: 'Oficjalna odpowiedź', label: 'Odpowiedz na tę recenzję', placeholder: 'Napisz pomocną oficjalną odpowiedź…', submit: 'Opublikuj odpowiedź', sending: 'Publikowanie…', sent: 'Oficjalna odpowiedź została opublikowana.', invalid: 'Wpisz co najmniej 10 znaków.', failed: 'Nie udało się opublikować odpowiedzi.' },
-  uk: { badge: 'Офіційний представник бренду', title: 'Офіційна відповідь', label: 'Відповісти на цей відгук', placeholder: 'Напишіть корисну офіційну відповідь…', submit: 'Опублікувати відповідь', sending: 'Публікуємо…', sent: 'Офіційну відповідь опубліковано.', invalid: 'Напишіть щонайменше 10 символів.', failed: 'Не вдалося опублікувати відповідь.' },
-  pt: { badge: 'Representante oficial da marca', title: 'Resposta oficial', label: 'Responder a esta opinião', placeholder: 'Escreva uma resposta oficial útil…', submit: 'Publicar resposta', sending: 'A publicar…', sent: 'A resposta oficial foi publicada.', invalid: 'Escreva pelo menos 10 caracteres.', failed: 'Não foi possível publicar a resposta.' },
-  fr: { badge: 'Représentant officiel de la marque', title: 'Réponse officielle', label: 'Répondre à cet avis', placeholder: 'Rédigez une réponse officielle utile…', submit: 'Publier la réponse', sending: 'Publication…', sent: 'La réponse officielle est publiée.', invalid: 'Écrivez au moins 10 caractères.', failed: 'Impossible de publier la réponse.' },
-  hi: { badge: 'आधिकारिक ब्रांड प्रतिनिधि', title: 'आधिकारिक जवाब', label: 'इस समीक्षा का जवाब दें', placeholder: 'एक उपयोगी आधिकारिक जवाब लिखें…', submit: 'जवाब प्रकाशित करें', sending: 'प्रकाशित हो रहा है…', sent: 'आधिकारिक जवाब प्रकाशित हो गया है।', invalid: 'कम से कम 10 अक्षर लिखें।', failed: 'जवाब प्रकाशित नहीं हो सका।' },
-  fi: { badge: 'Brändin virallinen edustaja', title: 'Virallinen vastaus', label: 'Vastaa tähän kokemukseen', placeholder: 'Kirjoita hyödyllinen virallinen vastaus…', submit: 'Julkaise vastaus', sending: 'Julkaistaan…', sent: 'Virallinen vastaus on julkaistu.', invalid: 'Kirjoita vähintään 10 merkkiä.', failed: 'Vastausta ei voitu julkaista.' },
+  en: { badge: 'Official brand representative', label: 'Reply to this review', placeholder: 'Write a helpful official response…', submit: 'Publish response', sending: 'Publishing…', invalid: 'Write at least 10 characters.', failed: 'The response could not be published. Please try again.' },
+  de: { badge: 'Offizielle Markenvertretung', label: 'Auf diesen Beitrag antworten', placeholder: 'Schreiben Sie eine hilfreiche offizielle Antwort…', submit: 'Antwort veröffentlichen', sending: 'Wird veröffentlicht…', invalid: 'Schreiben Sie mindestens 10 Zeichen.', failed: 'Die Antwort konnte nicht veröffentlicht werden.' },
+  es: { badge: 'Representante oficial de la marca', label: 'Responder a esta reseña', placeholder: 'Escribe una respuesta oficial útil…', submit: 'Publicar respuesta', sending: 'Publicando…', invalid: 'Escribe al menos 10 caracteres.', failed: 'No se pudo publicar la respuesta.' },
+  it: { badge: 'Rappresentante ufficiale del brand', label: 'Rispondi a questa recensione', placeholder: 'Scrivi una risposta ufficiale utile…', submit: 'Pubblica risposta', sending: 'Pubblicazione…', invalid: 'Scrivi almeno 10 caratteri.', failed: 'Impossibile pubblicare la risposta.' },
+  pl: { badge: 'Oficjalny przedstawiciel marki', label: 'Odpowiedz na tę recenzję', placeholder: 'Napisz pomocną oficjalną odpowiedź…', submit: 'Opublikuj odpowiedź', sending: 'Publikowanie…', invalid: 'Wpisz co najmniej 10 znaków.', failed: 'Nie udało się opublikować odpowiedzi.' },
+  uk: { badge: 'Офіційний представник бренду', label: 'Відповісти на цей відгук', placeholder: 'Напишіть корисну офіційну відповідь…', submit: 'Опублікувати відповідь', sending: 'Публікуємо…', invalid: 'Напишіть щонайменше 10 символів.', failed: 'Не вдалося опублікувати відповідь.' },
+  pt: { badge: 'Representante oficial da marca', label: 'Responder a esta opinião', placeholder: 'Escreva uma resposta oficial útil…', submit: 'Publicar resposta', sending: 'A publicar…', invalid: 'Escreva pelo menos 10 caracteres.', failed: 'Não foi possível publicar a resposta.' },
+  fr: { badge: 'Représentant officiel de la marque', label: 'Répondre à cet avis', placeholder: 'Rédigez une réponse officielle utile…', submit: 'Publier la réponse', sending: 'Publication…', invalid: 'Écrivez au moins 10 caractères.', failed: 'Impossible de publier la réponse.' },
+  hi: { badge: 'आधिकारिक ब्रांड प्रतिनिधि', label: 'इस समीक्षा का जवाब दें', placeholder: 'एक उपयोगी आधिकारिक जवाब लिखें…', submit: 'जवाब प्रकाशित करें', sending: 'प्रकाशित हो रहा है…', invalid: 'कम से कम 10 अक्षर लिखें।', failed: 'जवाब प्रकाशित नहीं हो सका।' },
+  fi: { badge: 'Brändin virallinen edustaja', label: 'Vastaa tähän kokemukseen', placeholder: 'Kirjoita hyödyllinen virallinen vastaus…', submit: 'Julkaise vastaus', sending: 'Julkaistaan…', invalid: 'Kirjoita vähintään 10 merkkiä.', failed: 'Vastausta ei voitu julkaista.' },
 };
 
 const VOTE_COPY = {
@@ -306,7 +319,12 @@ const renderVoteControls = (targetType, targetId, votes, voteCopy) => {
   </div>`;
 };
 
-const renderReviewCard = (review, copy, locale, statusCopy, canReply = false, replyCopy = REPLY_COPY.en, voteCopy = VOTE_COPY.en) => {
+export const renderReviewCard = (review, locale, canReply = false) => {
+  const copy = COPY[locale] || COPY.en;
+  const statusCopy = REVIEW_STATUS_COPY[locale] || REVIEW_STATUS_COPY.en;
+  const replyCopy = REPLY_COPY[locale] || REPLY_COPY.en;
+  const threadCopy = THREAD_COPY[locale] || THREAD_COPY.en;
+  const voteCopy = VOTE_COPY[locale] || VOTE_COPY.en;
   const author = review.author?.displayName || copy.anonymous;
   const avatar = review.author?.avatarUrl
     ? `<img src="${escapeHtml(review.author.avatarUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" />`
@@ -327,14 +345,26 @@ const renderReviewCard = (review, copy, locale, statusCopy, canReply = false, re
     : '';
   const replies = Array.isArray(review.replies) ? review.replies : [];
   const repliesHtml = replies.map(reply => {
-    const replyAuthor = reply.author?.displayName || replyCopy.badge;
+    const byPlayer = reply.author?.role === 'review_author';
+    const replyAuthor = reply.author?.displayName || (byPlayer ? author : replyCopy.badge);
     const replyDate = reply.createdAt
-      ? new Intl.DateTimeFormat(locale, { dateStyle: 'medium' }).format(new Date(reply.createdAt))
+      ? new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(reply.createdAt))
       : '';
-    return `<div class="brand-feedback-official-reply"><span class="brand-representative-badge">${escapeHtml(replyCopy.badge)}</span><h4>${escapeHtml(replyCopy.title)}</h4><div class="brand-feedback-reply-author"><strong>${escapeHtml(replyAuthor)}</strong><time>${escapeHtml(replyDate)}</time></div><p>${escapeHtml(reply.body)}</p>${renderVoteControls('reply', reply.id, reply.votes, voteCopy)}</div>`;
+    return `<div class="brand-feedback-reply ${byPlayer ? 'is-author' : 'brand-feedback-official-reply'}">
+      <span class="${byPlayer ? 'review-author-label' : 'brand-representative-badge'}">${escapeHtml(byPlayer ? threadCopy.author : replyCopy.badge)}</span>
+      <div class="brand-feedback-reply-author"><strong>${escapeHtml(replyAuthor)}</strong><time>${escapeHtml(replyDate)}</time></div>
+      <p>${escapeHtml(reply.body)}</p>
+      ${renderVoteControls('reply', reply.id, reply.votes, voteCopy)}
+    </div>`;
   }).join('');
-  const replyForm = canReply && review.status !== 'pending' && review.status !== 'rejected'
-    ? `<form class="brand-feedback-reply-form" data-review-reply-form data-review-id="${escapeHtml(review.id)}"><label><span>${escapeHtml(replyCopy.label)}</span><textarea name="body" rows="3" minlength="10" maxlength="3000" placeholder="${escapeHtml(replyCopy.placeholder)}" required></textarea></label><button type="submit">${escapeHtml(replyCopy.submit)}</button><small role="status" aria-live="polite"></small></form>`
+  const published = !review.status || review.status === 'approved';
+  const allowed = review.isOwn ? replies.some(reply => reply.author?.role === 'brand_representative') : canReply;
+  const prompt = review.isOwn ? threadCopy : replyCopy;
+  const replyForm = published && allowed
+    ? `<form class="brand-feedback-reply-form" data-review-reply-form data-review-id="${escapeHtml(review.id)}">
+        <label><span>${escapeHtml(prompt.label)}</span><textarea name="body" rows="3" minlength="10" maxlength="3000" placeholder="${escapeHtml(prompt.placeholder)}" required></textarea></label>
+        <button type="submit">${escapeHtml(replyCopy.submit)}</button><small role="status" aria-live="polite"></small>
+      </form>`
     : '';
   return `
     <article class="brand-feedback-review${review.isOwn ? ' is-own-review' : ''}" id="player-review-${escapeHtml(review.id)}">
@@ -514,10 +544,18 @@ const renderReviews = (section, payload, copy, teaserCopy, locale, teaserLink, c
     return;
   }
 
-  const statusCopy = REVIEW_STATUS_COPY[locale] || REVIEW_STATUS_COPY.en;
-  const replyCopy = REPLY_COPY[locale] || REPLY_COPY.en;
-  const voteCopy = VOTE_COPY[locale] || VOTE_COPY.en;
-  list.innerHTML = reviews.map(review => renderReviewCard(review, copy, locale, statusCopy, canReply, replyCopy, voteCopy)).join('');
+  // Publishing in one discussion should not clear a draft or retry key in another.
+  const drafts = new Map();
+  list.querySelectorAll?.('[data-review-reply-form]').forEach(form => {
+    if (form.elements.body.value) drafts.set(form.dataset.reviewId, form);
+  });
+  list.innerHTML = reviews.map(review => renderReviewCard(review, locale, canReply)).join('');
+  if (drafts.size) {
+    list.querySelectorAll('[data-review-reply-form]').forEach(form => {
+      const draft = drafts.get(form.dataset.reviewId);
+      if (draft) form.replaceWith(draft);
+    });
+  }
 };
 
 export const initBrandFeedback = async ({ brand, brandName = '', brandImage = '', locale = 'en' }) => {
@@ -527,7 +565,6 @@ export const initBrandFeedback = async ({ brand, brandName = '', brandImage = ''
   const copy = COPY[locale] || COPY.en;
   const loadCopy = FEEDBACK_LOAD_COPY[locale] || FEEDBACK_LOAD_COPY.en;
   const teaserCopy = TEASER_COPY[locale] || TEASER_COPY.en;
-  const reviewStatusCopy = REVIEW_STATUS_COPY[locale] || REVIEW_STATUS_COPY.en;
   const replyCopy = REPLY_COPY[locale] || REPLY_COPY.en;
   const voteCopy = VOTE_COPY[locale] || VOTE_COPY.en;
   const section = createBrandFeedbackSection(brand, locale);
@@ -597,7 +634,11 @@ export const initBrandFeedback = async ({ brand, brandName = '', brandImage = ''
   window.addEventListener('spincresta:account-ready', syncAuth);
   syncAuth();
 
-  const loadFeedback = async ({ fresh = false } = {}) => {
+  const linkedId = window.location.hash.match(/^#player-review-([a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12})$/i)?.[1];
+  let scrolledToReview = false;
+  let loadVersion = 0;
+  const loadFeedback = async ({ fresh = Boolean(linkedId) } = {}) => {
+    const version = ++loadVersion;
     const requestUrl = new URL(feedbackEndpoint());
     requestUrl.searchParams.set('brand', brand);
     requestUrl.searchParams.set('limit', '10');
@@ -606,6 +647,7 @@ export const initBrandFeedback = async ({ brand, brandName = '', brandImage = ''
       cache: fresh ? 'no-store' : 'default',
       headers: { Accept: 'application/json' },
     });
+    if (version !== loadVersion) return;
     const list = section.querySelector('[data-feedback-list]');
     if (!payload) {
       // A missing catalogue entry is not a zero rating. Keep the review
@@ -623,6 +665,18 @@ export const initBrandFeedback = async ({ brand, brandName = '', brandImage = ''
       brandImage,
       locale,
     });
+    const ownReview = await Promise.resolve(accountBridge()?.getOwnReview?.(brand)).catch(() => null);
+    // Notification links and the author's discussion can fall outside the first ten reviews.
+    const ownId = ownReview?.status === 'approved' ? ownReview.id : null;
+    for (const id of new Set([linkedId, ownId])) {
+      if (!id || payload.reviews.some(review => review.id === id)) continue;
+      const threadUrl = new URL(requestUrl);
+      threadUrl.searchParams.set('reviewId', id);
+      threadUrl.searchParams.set('_', String(Date.now()));
+      const thread = await fetchPublicFeedback(threadUrl, { cache: 'no-store' }).catch(() => null);
+      const review = thread?.reviews.find(item => item.id === id);
+      if (review) payload.reviews.push(review);
+    }
     const voteRequestUrl = new URL(votesEndpoint());
     voteRequestUrl.searchParams.set('brand', brand);
     if (fresh) voteRequestUrl.searchParams.set('_', String(Date.now()));
@@ -637,8 +691,12 @@ export const initBrandFeedback = async ({ brand, brandName = '', brandImage = ''
         },
       });
     }
-    payload.reviews = (payload.reviews || []).map(review => ({
+    if (version !== loadVersion) return;
+    const state = accountBridge()?.getState?.() || {};
+    const registered = state.signedIn && state.registrationComplete;
+    payload.reviews = payload.reviews.map(review => ({
       ...review,
+      isOwn: Boolean(registered && review.id === ownId),
       votes: votePayload.reviews?.[review.id] || null,
       replies: (review.replies || []).map(reply => ({
         ...reply,
@@ -646,24 +704,23 @@ export const initBrandFeedback = async ({ brand, brandName = '', brandImage = ''
       })),
     }));
     const access = accountBridge()?.getAccountAccess?.() || {};
-    const canReply = Boolean(access.representative && (access.brands || []).some(item => item.slug === brand));
+    const canReply = Boolean(registered && access.representative && (access.brands || []).some(item => item.slug === brand));
     renderReviews(section, payload, copy, teaserCopy, locale, teaserLink, canReply);
-    const ownReview = await Promise.resolve(accountBridge()?.getOwnReview?.(brand)).catch(() => null);
+    if (linkedId && !scrolledToReview) {
+      const linked = document.getElementById('player-review-' + linkedId);
+      if (linked) {
+        linked.scrollIntoView({ block: 'start' });
+        scrolledToReview = true;
+      }
+    }
     if (ownReview && !section.querySelector(`#player-review-${ownReview.id}`)) {
       const list = section.querySelector('[data-feedback-list]');
       if (list?.querySelector('.brand-feedback-empty')) list.replaceChildren();
-      list?.insertAdjacentHTML('afterbegin', renderReviewCard(
-        { ...ownReview, isOwn: true },
-        copy,
-        locale,
-        reviewStatusCopy,
-        false,
-        replyCopy,
-        voteCopy
-      ));
+      list?.insertAdjacentHTML('afterbegin', renderReviewCard({ ...ownReview, isOwn: true }, locale));
     }
   };
 
+  const attempts = new WeakMap();
   section.addEventListener('submit', async event => {
     const replyForm = event.target.closest?.('[data-review-reply-form]');
     if (!replyForm) return;
@@ -673,23 +730,34 @@ export const initBrandFeedback = async ({ brand, brandName = '', brandImage = ''
     const button = replyForm.querySelector('button');
     const body = textarea.value.trim();
     if (body.length < 10) { message.textContent = replyCopy.invalid; textarea.focus(); return; }
-    const token = await accountBridge()?.getAccessToken?.();
-    if (!token) { accountBridge()?.openSignIn?.(); return; }
+    if (button.disabled) return;
     button.disabled = true;
+    textarea.readOnly = true;
     button.textContent = replyCopy.sending;
     message.textContent = '';
     try {
+      const token = await accountBridge()?.getAccessToken?.();
+      if (!replyForm.isConnected) return;
+      if (!token) { accountBridge()?.openSignIn?.(); return; }
+      // A retry after a lost response must not create another message or email.
+      if (attempts.get(replyForm)?.body !== body) {
+        attempts.set(replyForm, { body, requestId: crypto.randomUUID() });
+      }
       const response = await fetch(document.documentElement.dataset.brandRepliesEndpoint || DEFAULT_REPLIES_ENDPOINT, {
         method: 'POST',
         headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ reviewId: replyForm.dataset.reviewId, body }),
+        body: JSON.stringify({ reviewId: replyForm.dataset.reviewId, ...attempts.get(replyForm) }),
       });
       if (!response.ok) throw new Error('reply_failed');
-      message.textContent = replyCopy.sent;
-      await loadFeedback({ fresh: true });
+      attempts.delete(replyForm);
+      textarea.value = '';
+      message.textContent = (THREAD_COPY[locale] || THREAD_COPY.en).sent;
+      await loadFeedback({ fresh: true }).catch(showFeedbackLoadError);
     } catch {
       message.textContent = replyCopy.failed;
+    } finally {
       button.disabled = false;
+      textarea.readOnly = false;
       button.textContent = replyCopy.submit;
     }
   });
@@ -748,9 +816,24 @@ export const initBrandFeedback = async ({ brand, brandName = '', brandImage = ''
     list.innerHTML = `<p class="brand-feedback-empty">${escapeHtml(loadCopy.failed)}</p>`;
   };
 
-  window.addEventListener('spincresta:account-ready', () => {
+  // Token refreshes and favorite changes also emit account-state. Keep unsent replies intact.
+  const accessKey = () => {
+    const state = accountBridge()?.getState?.() || {};
+    return JSON.stringify([state.userId, state.signedIn, state.registrationComplete, state.representative, state.brands]);
+  };
+  let lastAccess = accessKey();
+  const refreshAccess = event => {
+    const key = accessKey();
+    if (event?.type === 'spincresta:account-state' && key === lastAccess) return;
+    lastAccess = key;
+    section.querySelectorAll?.('[data-review-reply-form], .is-own-review .brand-feedback-own-status').forEach(item => {
+      if (item.matches('form')) item.remove();
+      else item.closest('.is-own-review')?.remove();
+    });
     loadFeedback({ fresh: true }).catch(showFeedbackLoadError);
-  }, { once: true });
+  };
+  window.addEventListener('spincresta:account-ready', refreshAccess, { once: true });
+  window.addEventListener('spincresta:account-state', refreshAccess);
 
   try {
     await loadFeedback();

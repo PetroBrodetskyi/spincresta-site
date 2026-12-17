@@ -151,7 +151,7 @@ const reviewCard = (review, onModerate) => {
 
   deleteReview.addEventListener('click', async () => {
     const confirmed = window.confirm(
-      'Permanently delete this written player review? Its separate star rating will remain. Any official responses attached to this review will also be deleted.'
+      'Permanently delete this written player review? Its separate star rating will remain. All replies to this review will also be deleted.'
     );
     if (!confirmed) return;
     approve.disabled = true;
@@ -174,11 +174,12 @@ const reviewCard = (review, onModerate) => {
   const replies = Array.isArray(review.replies) ? review.replies : [];
   if (replies.length) {
     const replySection = createElement('section', 'moderation-replies');
-    replySection.append(createElement('h3', '', 'Official brand responses'));
+    replySection.append(createElement('h3', '', 'Review discussion'));
     replies.forEach(reply => {
       const replyCard = createElement('article', 'moderation-reply-card');
       const replyHeader = createElement('div', 'moderation-reply-header');
-      const replyAuthor = createElement('strong', '', reply.author?.displayName || 'Brand representative');
+      const role = reply.author?.role === 'review_author' ? 'Review author' : 'Brand representative';
+      const replyAuthor = createElement('strong', '', reply.author?.displayName ? `${reply.author.displayName} · ${role}` : role);
       replyHeader.append(replyAuthor, createElement('time', '', formatDate(reply.createdAt)));
       const replyBody = createElement('p', '', reply.body);
       const replyActions = createElement('div', 'moderation-reply-actions');
@@ -186,9 +187,48 @@ const reviewCard = (review, onModerate) => {
       deleteReply.type = 'button';
       const replyMessage = createElement('span', 'moderation-card-message');
       replyMessage.setAttribute('role', 'status');
+      const editor = createElement('textarea', '');
+      editor.setAttribute('aria-label', 'Edit reply');
+      editor.maxLength = 3000;
+      editor.rows = 4;
+      const edit = createElement('button', 'moderation-action', 'Edit reply');
+      const cancel = createElement('button', 'moderation-action', 'Cancel');
+      edit.type = cancel.type = 'button';
+      const setEditing = editing => {
+        editor.hidden = cancel.hidden = !editing;
+        replyBody.hidden = deleteReply.hidden = editing;
+        edit.textContent = editing ? 'Save reply' : 'Edit reply';
+        replyMessage.textContent = '';
+        if (editing) {
+          editor.value = replyBody.textContent;
+          editor.focus();
+        }
+      };
+      setEditing(false);
+      cancel.addEventListener('click', () => setEditing(false));
+      edit.addEventListener('click', async () => {
+        if (editor.hidden) return setEditing(true);
+        const body = editor.value.trim();
+        if (body.length < 10 || body.length > 3000) {
+          replyMessage.textContent = 'Enter 10 to 3,000 characters.';
+          editor.focus();
+          return;
+        }
+        edit.disabled = cancel.disabled = editor.disabled = true;
+        replyMessage.textContent = 'Saving…';
+        try {
+          await onModerate(review.id, 'edit_reply', '', '', body, reply.id);
+          replyBody.textContent = body;
+          setEditing(false);
+        } catch (error) {
+          replyMessage.textContent = error instanceof Error ? error.message : 'Could not save reply.';
+        } finally {
+          edit.disabled = cancel.disabled = editor.disabled = false;
+        }
+      });
       deleteReply.addEventListener('click', async () => {
-        if (!window.confirm('Permanently delete this official brand response?')) return;
-        deleteReply.disabled = true;
+        if (!window.confirm('Permanently delete this reply?')) return;
+        edit.disabled = deleteReply.disabled = true;
         replyMessage.textContent = 'Deleting response…';
         try {
           await onModerate(review.id, 'delete_reply', '', '', '', reply.id);
@@ -196,11 +236,11 @@ const reviewCard = (review, onModerate) => {
           if (!replySection.querySelector('.moderation-reply-card')) replySection.remove();
         } catch (error) {
           replyMessage.textContent = error instanceof Error ? error.message : 'Could not delete response.';
-          deleteReply.disabled = false;
+          edit.disabled = deleteReply.disabled = false;
         }
       });
-      replyActions.append(deleteReply, replyMessage);
-      replyCard.append(replyHeader, replyBody, replyActions);
+      replyActions.append(edit, cancel, deleteReply, replyMessage);
+      replyCard.append(replyHeader, replyBody, editor, replyActions);
       replySection.append(replyCard);
     });
     article.append(replySection);
@@ -697,7 +737,7 @@ export const initModeratorPage = async () => {
     const responseBody = await response.json().catch(() => ({}));
     if (!response.ok) {
       if (responseBody.error === 'review_not_found') throw new Error('This review no longer exists.');
-      if (responseBody.error === 'reply_not_found') throw new Error('This official response no longer exists.');
+      if (responseBody.error === 'reply_not_found') throw new Error('This reply no longer exists.');
       throw new Error(action.startsWith('delete_')
         ? 'Could not delete this content. Please try again.'
         : 'Could not update this review. Please try again.');
@@ -706,7 +746,8 @@ export const initModeratorPage = async () => {
       approve: 'Review approved and published.',
       reject: 'Review rejected.',
       delete_review: 'Written player review permanently deleted. Its star rating was kept.',
-      delete_reply: 'Official brand response permanently deleted.',
+      edit_reply: 'Reply updated.',
+      delete_reply: 'Reply permanently deleted.',
     };
     showNotice(notices[action] || 'Moderation action completed.', 'success');
   };

@@ -7,7 +7,7 @@ import { getFeaturedHomeBrands } from './featured-brands.js?v=20261119-shared-se
 import { initFaqSections } from './faq.js?v=20261119-faq-layout';
 import { initFooterNewsletter } from './footer-newsletter.js?v=20261206-search-snippet';
 import { layoutFooter } from './footer-layout.js?v=20261213-external-links';
-import { initAccountAuth, prepareAccountHeader } from './account-auth.js?v=20261124-static-header';
+import { initAccountAuth, prepareAccountHeader } from './account-auth.js?v=20261217-threads';
 import { headerSearchIcon } from './header-controls.js?v=20261124-static-header';
 import { bindMobileEditorialCards } from './editorial-accordion.js?v=20261125-country-guides';
 import { initSiteIcons, siteIconMarkup } from './site-icons.js?v=20261124-provider-cards';
@@ -66,7 +66,7 @@ const loadPageModules = async () => {
       import('./brand-snapshot-configs.js?v=20261217-getx'),
       import('./brand-new-games.js?v=20261217-getx'),
       import('./pages/brand.js?v=20261217-getx'),
-      import('./pages/brand-feedback.js?v=20261121-feedback-availability'),
+      import('./pages/brand-feedback.js?v=20261217-threads'),
       import('./pages/related-brand-reviews.js?v=20261123-full-width'),
     ]);
     BRAND_SNAPSHOT_CONFIGS = snapshotsModule.BRAND_SNAPSHOT_CONFIGS || {};
