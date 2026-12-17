@@ -173,5 +173,6 @@ export default {
   "Up to €2,000 + 300 free spins across three deposits": "До 2 000 € і 300 безкоштовних обертань за три депозити",
   "Up to €2,200 + 350 free spins on five deposits": "До 2 200 € і 350 фріспінів за п’ять депозитів",
   "Five deposits: up to €2,200 plus 350 free spins": "До 2 200 € і 350 фріспінів за п’ять депозитів",
-  "Up to €2,200 and 350 free spins over five deposits": "До 2 200 € і 350 фріспінів за п’ять депозитів"
+  "Up to €2,200 and 350 free spins over five deposits": "До 2 200 € і 350 фріспінів за п’ять депозитів",
+  "Up to €1,000 over three deposits in eligible markets": "До 1 000 € за три депозити в країнах, де діє акція"
 };

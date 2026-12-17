@@ -173,5 +173,6 @@ export default {
   "Up to €2,000 + 300 free spins across three deposits": "Bis zu 2.000 € und 300 Freispiele für drei Einzahlungen",
   "Up to €2,200 + 350 free spins on five deposits": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen",
   "Five deposits: up to €2,200 plus 350 free spins": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen",
-  "Up to €2,200 and 350 free spins over five deposits": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen"
+  "Up to €2,200 and 350 free spins over five deposits": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen",
+  "Up to €1,000 over three deposits in eligible markets": "Bis zu 1.000 € für drei Einzahlungen in teilnahmeberechtigten Ländern"
 };

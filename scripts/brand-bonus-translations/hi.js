@@ -173,5 +173,6 @@ export default {
   "Up to €2,000 + 300 free spins across three deposits": "पहली तीन जमाओं पर 2,000 यूरो तक और 300 मुफ़्त स्पिन",
   "Up to €2,200 + 350 free spins on five deposits": "पहली पाँच बार पैसे जमा करने पर कुल €2,200 तक और 350 फ़्री स्पिन",
   "Five deposits: up to €2,200 plus 350 free spins": "पाँच बार जमा करने पर कुल €2,200 तक और 350 फ़्री स्पिन",
-  "Up to €2,200 and 350 free spins over five deposits": "पाँच बार जमा करने पर कुल €2,200 तक और 350 फ़्री स्पिन"
+  "Up to €2,200 and 350 free spins over five deposits": "पाँच बार जमा करने पर कुल €2,200 तक और 350 फ़्री स्पिन",
+  "Up to €1,000 over three deposits in eligible markets": "जहाँ यह ऑफ़र लागू है, वहाँ तीन बार पैसे जमा करने पर कुल €1,000 तक"
 };

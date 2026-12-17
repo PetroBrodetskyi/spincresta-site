@@ -1,10 +1,17 @@
-import { resolveReviewProviders } from './provider-logo-library.js?v=20261216-spinko-2';
+import { resolveReviewProviders } from './provider-logo-library.js?v=20261217-peaches';
 
 const socialSweepsProviders = '3-oaks bgaming booming-games delulu dicelab-slots edgelabs enjoy-gaming evolution ezugi fugaso gaming-corps hacksaw-gaming iconic21 kendoo koala liberty-spins m2play n2 nolimit-city penguin-king playson reel-riot relax-gaming ruby-play shady-lady slotmill toucan-royale true-labs';
 
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
 const byReview = Object.freeze({
+  casinopeaches: [
+    'evolution novomatic playson hacksaw-gaming kitsune booongo onlyplay evoplay bgaming habanero avatarux gamzix',
+    'wild-sheep inout naga-games spinlogic-gaming woohoo-games netgame gaming-corps fantasma mobilots gameart iconic21',
+    'onetouch amatic nolimit-city dragoon-soft amusnet platipus peter-and-sons shady-lady winfinity pg-soft quickspin netent gamomat merkur',
+    'fair-game-studio xstudios apparat-gaming qora-gaming popiplay spribe red-tiger ka-gaming voltent bigpot-gaming betsoft-gaming',
+    'live-vegas sentient endorphina ct-interactive kalamba-games',
+  ].join(' '),
   'spinko-2': [
     'pragmatic-play hacksaw-gaming penguin-king sons-of-wins amusnet 3-oaks playson novomatic bgaming gamzix',
     'happy-duck backseat netgame thunderkick galaxsys spinomenal barbara-bang yggdrasil belatra mancala',

@@ -33,7 +33,7 @@ function save(path, html) {
 }
 
 // Share the approved Mafia layout, directory entry and SEO output across market reviews.
-export function buildMarketReview({ slug, copy, insertBefore, editorial }) {
+export function buildMarketReview({ slug, copy, insertBefore, editorial, published }) {
   const brand = find(slug);
   const template = find(templateSlug);
   const screenshot = BRAND_HOMEPAGE_SCREENSHOTS[slug];
@@ -109,7 +109,7 @@ export function buildMarketReview({ slug, copy, insertBefore, editorial }) {
     const html = source.replace(graphPattern, (_, start, data, end) => {
       const graph = JSON.parse(data)['@graph'];
       const webpage = graph.find(node => node['@type'] === 'WebPage');
-      Object.assign(webpage, { name: c.title, description, datePublished: date, dateModified: date, image: screenshot });
+      Object.assign(webpage, { name: c.title, description, datePublished: published || date, dateModified: date, image: screenshot });
       graph.find(node => node['@type'] === 'BreadcrumbList').itemListElement.at(-1).name = c.h1;
       graph.find(node => node['@type'] === 'FAQPage').mainEntity = qa.map(({ name, answer }) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text: answer } }));
       return start + JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll('<', '\\u003c') + end;

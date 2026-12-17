@@ -173,5 +173,6 @@ export default {
   "Up to €2,000 + 300 free spins across three deposits": "Jopa 2 000 € ja 300 ilmaiskierrosta kolmella talletuksella",
   "Up to €2,200 + 350 free spins on five deposits": "Viidellä talletuksella yhteensä jopa 2 200 € ja 350 ilmaiskierrosta",
   "Five deposits: up to €2,200 plus 350 free spins": "Jopa 2 200 € ja 350 ilmaiskierrosta viidellä talletuksella",
-  "Up to €2,200 and 350 free spins over five deposits": "Viidestä talletuksesta yhteensä jopa 2 200 € ja 350 ilmaiskierrosta"
+  "Up to €2,200 and 350 free spins over five deposits": "Viidestä talletuksesta yhteensä jopa 2 200 € ja 350 ilmaiskierrosta",
+  "Up to €1,000 over three deposits in eligible markets": "Enintään 1 000 € kolmesta talletuksesta tarjouksen piiriin kuuluvissa maissa"
 };

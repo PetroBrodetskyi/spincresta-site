@@ -3614,14 +3614,16 @@ export const BRANDS = [
   },
   {
     name: 'Casino Peaches',
-    bonus: '100% Welcome Bonus up to €1,000 on Your First Deposit',
+    bonus: 'Up to €1,000 over three deposits in eligible markets',
     cta: 'Play Now',
     urlDetail: 'brands/casinopeaches.html',
+    reviewUpdatedAt: '2026-12-17T08:17:00Z',
     urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=121220',
     image: 'images/casinopeaches.png',
     bgColor: '#232441',
     top: ['UK'],
     countries: ['UK', 'IE', 'NL', 'SE', 'ES', 'IT', 'DE'],
+    payments: ['visa', 'mastercard', 'banktransfer', 'skrill', 'neteller', 'interac'],
     hasDetailPage: true,
   },
   {
