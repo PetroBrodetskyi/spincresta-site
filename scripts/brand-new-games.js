@@ -1,4 +1,15 @@
 export const BRAND_NEW_GAMES = {
+  'spinko-2': [
+    ['Pump+', 1797452809, 'pump-plus'],
+    ['Royal Bet Chess', 1797452809, 'royal-bet-chess'],
+    ['Le Santa Hold & Win', 1797452810, 'le-santa-hold-win'],
+    ['Donny Dough OG', 1797452809, 'donny-dough-og'],
+    ['Mad Santa Triple Christmas', 1797452810, 'mad-santa-triple-christmas'],
+    ['Gates of Paradise', 1797452810, 'gates-of-paradise'],
+  ].map(([name, version, id]) => ({
+    name,
+    image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/spinko2/new-games/spinko2-new-game-${id}.webp`,
+  })),
   lollyspins: [
     ['Solar Strike Hold the Spin', 1795956686, 'solar-strike-hold-the-spin_mvassf'],
     ['Wild Parrot Charms', 1795956682, 'wild-parrot-charms_xy7re4'],

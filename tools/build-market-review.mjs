@@ -87,7 +87,10 @@ export function buildMarketReview({ slug, copy, insertBefore, editorial }) {
       section('suitability', reviewCards([[t('overview'), c.fit], [checklist, c.before]])),
       section('faq', '<div class="timeline">' + qa.map(({ name, answer }) => h3(name) + `<p>${esc(answer)}</p>`).join('') + '</div>'),
     ];
-    const source = forBrand(read('.' + route(lang, templateSlug) + 'index.html'));
+    // Two offers can share a display name. Resolve the page by slug in that case.
+    const pageKey = BRANDS.some(item => item !== brand && item.name === brand.name) ? slug : brand.name;
+    const source = forBrand(read('.' + route(lang, templateSlug) + 'index.html'))
+      .replace(/(<body\b[^>]*\bdata-brand=")[^"]+"/, (_, start) => start + esc(pageKey) + '"');
     const heroPattern = /<section class="hero container">[\s\S]*?<\/section>/;
     const bodyPattern = /<section class="hero container">[\s\S]*?<main class="content-review">[\s\S]*?<\/main>/;
     const graphPattern = /(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/;

@@ -34,6 +34,7 @@ import { tigrebetCopy } from './tigrebet-review-copy.mjs';
 import { betflareCopy } from './betflare-review-copy.mjs';
 import { casabetCopy } from './casabet-review-copy.mjs';
 import { lollyspinsCopy } from './lollyspins-review-copy.mjs';
+import { spinkoCopy } from './spinko-2-review-copy.mjs';
 
 const ROOT = process.cwd();
 const LOCALES = ['de', 'es', 'it', 'pl', 'uk', 'pt', 'fr', 'hi', 'fi'];
@@ -113,6 +114,7 @@ for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][tigrebetCopy.e
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][betflareCopy.en.bonus] = betflareCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][casabetCopy.en.bonus] = casabetCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][lollyspinsCopy.en.bonus] = lollyspinsCopy[locale].bonus;
+for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][spinkoCopy.en.bonus] = spinkoCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][socialSweepsCopy.en.bonus] = socialSweepsCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][PAMPAS_BONUS] = PAMPAS_COPY[locale].short;
 BONUS_TRANSLATION_OVERRIDES.uk['Up to 8,000 €/$ + 500 free spins'] = 'До 8 000 €/$ + 500 фриспінів';

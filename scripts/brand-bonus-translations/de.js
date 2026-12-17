@@ -172,5 +172,6 @@ export default {
   "Up to R$4,500 in deposit bonuses + 220 free spins": "Bis zu 4.500 Real Einzahlungsbonus und 220 Freispiele",
   "Up to €2,000 + 300 free spins across three deposits": "Bis zu 2.000 € und 300 Freispiele für drei Einzahlungen",
   "Up to €2,200 + 350 free spins on five deposits": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen",
-  "Five deposits: up to €2,200 plus 350 free spins": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen"
+  "Five deposits: up to €2,200 plus 350 free spins": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen",
+  "Up to €2,200 and 350 free spins over five deposits": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen"
 };

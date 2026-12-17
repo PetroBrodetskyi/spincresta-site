@@ -1,10 +1,15 @@
-import { resolveReviewProviders } from './provider-logo-library.js?v=20261216-lollyspins';
+import { resolveReviewProviders } from './provider-logo-library.js?v=20261216-spinko-2';
 
 const socialSweepsProviders = '3-oaks bgaming booming-games delulu dicelab-slots edgelabs enjoy-gaming evolution ezugi fugaso gaming-corps hacksaw-gaming iconic21 kendoo koala liberty-spins m2play n2 nolimit-city penguin-king playson reel-riot relax-gaming ruby-play shady-lady slotmill toucan-royale true-labs';
 
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
 const byReview = Object.freeze({
+  'spinko-2': [
+    'pragmatic-play hacksaw-gaming penguin-king sons-of-wins amusnet 3-oaks playson novomatic bgaming gamzix',
+    'happy-duck backseat netgame thunderkick galaxsys spinomenal barbara-bang yggdrasil belatra mancala',
+    'fugaso pascal-gaming aviatrix pragmatic-live creedroomz iconic21 winfinity xpro-gaming ho-gaming',
+  ].join(' '),
   lollyspins: [
     'pragmatic-play hacksaw-gaming penguin-king sons-of-wins booongo amusnet bgaming play-n-go playson elk-studios',
     'evolution novomatic nolimit-city pragmatic-live inout yggdrasil belatra fugaso netgame endorphina',

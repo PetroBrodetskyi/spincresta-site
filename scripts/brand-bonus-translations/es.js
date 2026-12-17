@@ -172,5 +172,6 @@ export default {
   "Up to R$4,500 in deposit bonuses + 220 free spins": "Hasta 4500 reales en bonos por depósito y 220 giros gratis",
   "Up to €2,000 + 300 free spins across three deposits": "Hasta 2.000 € y 300 giros gratis en tres depósitos",
   "Up to €2,200 + 350 free spins on five deposits": "Hasta 2.200 € y 350 giros gratis en cinco depósitos",
-  "Five deposits: up to €2,200 plus 350 free spins": "Hasta 2.200 € y 350 giros gratis en cinco depósitos"
+  "Five deposits: up to €2,200 plus 350 free spins": "Hasta 2.200 € y 350 giros gratis en cinco depósitos",
+  "Up to €2,200 and 350 free spins over five deposits": "Hasta 2.200 € y 350 giros gratis en cinco depósitos"
 };

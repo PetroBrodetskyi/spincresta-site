@@ -2,6 +2,7 @@
 // Keys match the review slug used by BRANDS.urlDetail.
 export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
 {
+  "spinko-2": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1795957570/spincresta/brands/spinko2/main-page/spinko2-page_afusim.webp",
   "lollyspins": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1795956653/spincresta/brands/lollyspins/main-page/lollyspins-page_jeuaol.webp",
   "casabet": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1795955465/spincresta/brands/casabet/main-page/casabet-page_hoabqa.webp",
   "betflare": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1795954924/spincresta/brands/betflare/main-page/betflare-page_earufk.webp",

@@ -172,5 +172,6 @@ export default {
   "Up to R$4,500 in deposit bonuses + 220 free spins": "Jopa 4 500 realia talletusbonuksia ja 220 ilmaiskierrosta",
   "Up to €2,000 + 300 free spins across three deposits": "Jopa 2 000 € ja 300 ilmaiskierrosta kolmella talletuksella",
   "Up to €2,200 + 350 free spins on five deposits": "Viidellä talletuksella yhteensä jopa 2 200 € ja 350 ilmaiskierrosta",
-  "Five deposits: up to €2,200 plus 350 free spins": "Jopa 2 200 € ja 350 ilmaiskierrosta viidellä talletuksella"
+  "Five deposits: up to €2,200 plus 350 free spins": "Jopa 2 200 € ja 350 ilmaiskierrosta viidellä talletuksella",
+  "Up to €2,200 and 350 free spins over five deposits": "Viidestä talletuksesta yhteensä jopa 2 200 € ja 350 ilmaiskierrosta"
 };
