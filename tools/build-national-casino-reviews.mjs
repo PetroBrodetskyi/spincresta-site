@@ -84,10 +84,10 @@ for (const locale of locales) {
   const catalogFile=`${prefix(locale)}casinos-and-betting/index.html`;
   let catalog=fs.readFileSync(catalogFile,'utf8');
   const rowPattern = slug => new RegExp(`<article class="casino-list-row"[^>]*data-brand-slug="${slug}">[\\s\\S]*?<\\/article>`);
-  const sourceRow=catalog.match(rowPattern('planbet'))?.[0];
+  const sourceRow=catalog.match(rowPattern('casinova'))?.[0];
   if (!sourceRow) throw new Error(`${locale}: catalogue template missing`);
-  let row=sourceRow.replaceAll('Planbet','National Casino').replaceAll('planbet','national-casino')
-    .replaceAll('offer_id=127363','offer_id=127266').replaceAll('#1F2528','#292526');
+  let row=sourceRow.replaceAll('Casinova','National Casino').replaceAll('casinova','national-casino')
+    .replace(/href="https?:[^"]+"/g, () => `href="${esc(brand.urlCasino)}"`).replaceAll('#1E1F2B', brand.bgColor);
   const names=new Intl.DisplayNames([locale],{type:'region'});
   const countries=brand.countries.map(code => names.of(code)).join(', ');
   let para=0;
@@ -98,7 +98,7 @@ for (const locale of locales) {
   });
   if (para !== 3) throw new Error(`${locale}: catalogue fields changed`);
   catalog=rowPattern('national-casino').test(catalog) ? catalog.replace(rowPattern('national-casino'),row)
-    : catalog.replace(rowPattern('planbet'),sourceRow+'\n            '+row);
+    : catalog.replace(rowPattern('casinova'),sourceRow+'\n            '+row);
   catalog=catalog.replaceAll('20261004-20bet-1','20261004-national-casino-1').replaceAll('20261004-pinco-1','20261004-national-casino-1');
   fs.writeFileSync(catalogFile,catalog);
   console.log(`Built ${output} and catalogue row`);

@@ -8,14 +8,14 @@ import { PLANBET_COPY } from './planbet-review-copy.mjs';
 
 const locales = ['en','de','es','it','pl','uk','pt','fr','hi','fi'];
 const brand = BRANDS.find(item => item.name === 'Planbet');
-assert.equal(brand.urlCasino, 'https://armadaapp.media-412.com/click?pid=3862&offer_id=127363');
+assert.equal(brand.urlCasino, '');
 assert.equal(brand.bgColor, '#1F2528');
 assert.equal(brand.bonus, 'Up to €1,500 + 150 Free Spins over 4 Deposits');
 assert.equal(brand.image, 'images/planbet.svg');
 assert(fs.existsSync(brand.image));
 assert.deepEqual(brand.countries, ['AL','AD','AT','BD','BJ','BR','BG','BF','BI','CA','TD','CG','CD','HR','DK','FO','GH','GR','GL','HU','IS','IN','JP','KE','LI','LU','MX','MD','MC','ME','NA','NP','NE','NG','MK','NO','PK','PG','PE','PH','PL','RO','SM','SL','SI','ES','LK','CH','TZ','TH','TG']);
 assert.equal(brand.hasDetailPage, true);
-assert(!brand.notRecommended && !brand.temporarilyUnavailable);
+assert(brand.notRecommended && brand.temporarilyUnavailable);
 assert.deepEqual(brand.payments, [], 'No universal cashier methods independently verified');
 assert.equal(BRAND_NEW_GAMES.planbet.length, 6);
 assert.equal(new Set(BRAND_NEW_GAMES.planbet.map(game => game.image)).size, 6);
@@ -51,7 +51,7 @@ for (const locale of locales) {
   assert.deepEqual(graph.find(node => node['@type'] === 'FAQPage').mainEntity.map(node => [node.name,node.acceptedAnswer.text]), faq, `${file}: FAQ schema mismatch`);
   assert(graph.some(node => node['@type'] === 'Article' && node.dateModified === '2026-10-03'), file);
   for (const href of [...html.matchAll(/<a[^>]*href="(https?:[^\"]+)"/g)].map(match => decode(match[1]))) {
-    const allowed = [brand.urlCasino,'https://t.me/spincresta','https://x.com/SpinCresta'];
+    const allowed = ['https://t.me/spincresta','https://x.com/SpinCresta'];
     assert(href.startsWith('https://spincresta.com/') || allowed.includes(href), `${file}: unexpected outbound link ${href}`);
   }
   const catalog = fs.readFileSync(`${prefix}casinos-and-betting/index.html`, 'utf8');

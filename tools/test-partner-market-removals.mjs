@@ -13,7 +13,7 @@ const brandFor = slug => BRANDS.find(brand => brand.urlDetail === `brands/${slug
 test('partner removals exclude the seven brands from PT and DE country catalogs and rankings', () => {
   for (const slug of slugs) {
     const brand = brandFor(slug);
-    assert.ok(brand.hasDetailPage && brand.urlCasino && brand.countries.includes('CA'), slug);
+    assert.ok(brand.hasDetailPage && brand.countries.includes('CA'), slug);
     for (const code of Object.keys(markets)) {
       assert.ok(!brand.countries.includes(code), slug);
       assert.ok(!brand.top?.includes(code), slug);
@@ -35,16 +35,15 @@ test('partner removals exclude the seven brands from PT and DE country catalogs 
   }
 });
 
-test('all localized directory rows are synchronized, and direct review links remain active', () => {
+test('localized directory markets stay synchronized and review URLs retain their canonical links', () => {
   execFileSync(process.execPath, ['tools/sync-brand-market-removals.mjs', '--countries=DE,PT', ...slugs]);
   for (const lang of locales) {
     const prefix = lang === 'en' ? '' : lang + '/';
     for (const slug of slugs) {
       const html = readFileSync(`${prefix}brands/${slug}/index.html`, 'utf8');
       assert.ok(html.includes(`rel="canonical" href="https://spincresta.com/${prefix}brands/${slug}/"`), `${lang}/${slug}`);
-      const ctas = [...html.matchAll(/<a\b(?=[^>]*class="cta-brands")[^>]*href="([^"]+)"/g)]
-        .map(([, href]) => href.replaceAll('&amp;', '&'));
-      assert.deepEqual([...new Set(ctas)], [brandFor(slug).urlCasino], `${lang}/${slug}`);
+      assert.match(html, /class="cta-brands cta-blocked" type="button" disabled/);
+      assert.doesNotMatch(html, /offer_id=|<a\b[^>]*class="cta-brands"/);
     }
   }
 });

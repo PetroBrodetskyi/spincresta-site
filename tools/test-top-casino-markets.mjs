@@ -57,16 +57,18 @@ test('the sixth mobile card follows the desktop ranking and stays within the sam
   assert.deepEqual(topCasinosForCountry(brands, 'XX', 6), []);
 });
 
-test('brands without a country promotion stay eligible for the ordinary order', () => {
-  const regularBrands = ['22bet', 'azurslot', '22bit', 'betlabel', 'koifortune', '22casino', 'planbet', 'safecasino'];
-  for (const slug of regularBrands) {
+test('paused brands keep their review pages but rank below active casinos', () => {
+  const ranking = topCasinosForCountry(BRANDS, 'CA', BRANDS.length);
+  const lastActive = ranking.findLastIndex(brand => !brand.notRecommended && !brand.temporarilyUnavailable);
+  assert.ok(lastActive >= 0);
+  for (const slug of ['22bet', 'azurslot', '22bit', 'betlabel', 'koifortune', '22casino', 'planbet', 'safecasino']) {
     const brand = BRANDS.find(entry => entry.urlDetail === `brands/${slug}.html`);
-    assert.ok(brand?.hasDetailPage && brand.countries.length > 0 && brand.urlCasino, slug);
+    assert.ok(brand?.hasDetailPage && brand.notRecommended && brand.temporarilyUnavailable, slug);
+    assert.equal(brand.urlCasino, '', slug);
+    assert.ok(ranking.indexOf(brand) > lastActive, slug);
     assert.equal(brand.countryPagePriority, undefined, slug);
     assert.ok(!brand.top?.length, slug);
   }
-  assert.ok(topCasinosForCountry(BRANDS, 'CA', BRANDS.length).some(brand => brand.urlDetail === 'brands/safecasino.html'));
-  assert.ok(!topCasinosForCountry(BRANDS, 'CA').some(brand => regularBrands.some(slug => brand.urlDetail === `brands/${slug}.html`)));
 });
 
 test('Casinova has ranking priority for Canada only', () => {

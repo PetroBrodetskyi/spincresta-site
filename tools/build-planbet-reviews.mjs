@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { PLANBET_COPY } from './planbet-review-copy.mjs';
+import { syncUnavailableBrandMarkup } from './sync-brand-availability.mjs';
 import { BRANDS } from '../scripts/brands.js';
 import { BRAND_HOMEPAGE_SCREENSHOTS } from '../scripts/brand-homepage-screenshots.js';
 
@@ -9,6 +10,7 @@ import { BRAND_HOMEPAGE_SCREENSHOTS } from '../scripts/brand-homepage-screenshot
 const locales = ['en', 'de', 'es', 'it', 'pl', 'uk', 'pt', 'fr', 'hi', 'fi'];
 const prefix = locale => locale === 'en' ? '' : `${locale}/`;
 const brand = BRANDS.find(item => item.name === 'Planbet');
+const template = BRANDS.find(item => item.urlDetail === 'brands/casinado.html');
 const screenshot = BRAND_HOMEPAGE_SCREENSHOTS.planbet;
 const esc = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
 const bonuses = {
@@ -28,14 +30,20 @@ const sectionPattern = id => new RegExp(`<section class="container" id="${id}">[
 const title = (html, id) => html.match(sectionPattern(id))?.[0].match(/<h2 class="title">(.*?)<\/h2>/)?.[1];
 const cards = rows => `<div class="features-grid premium-grid">${rows.map(([heading, text]) => `<article class="feature-card glass-card"><h3>${esc(heading)}</h3><p>${esc(text)}</p></article>`).join('')}</div>`;
 const table = (heads, rows) => `<div class="table-wrap"><table><thead><tr>${heads.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map(value => `<td>${esc(value)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-if (!brand || !screenshot) throw new Error('Planbet registry must be configured first');
+if (!brand || !screenshot || !template?.urlCasino) throw new Error('Missing Planbet or Casinado registry data');
+
+function syncActions(html, locale) {
+  if (brand.temporarilyUnavailable && brand.notRecommended) return syncUnavailableBrandMarkup(html, brand, locale);
+  if (!brand.urlCasino) throw new Error('Missing Planbet affiliate destination');
+  return html.replaceAll(esc(template.urlCasino), esc(brand.urlCasino))
+    .replaceAll(template.urlCasino, esc(brand.urlCasino));
+}
 
 for (const locale of locales) {
   const c = PLANBET_COPY[locale];
   let html = fs.readFileSync(`${prefix(locale)}brands/casinado/index.html`, 'utf8')
     .replaceAll(BRAND_HOMEPAGE_SCREENSHOTS.casinado, screenshot)
     .replaceAll('Casinado', 'Planbet').replaceAll('casinado', 'planbet')
-    .replaceAll('offer_id=124854', 'offer_id=127363')
     .replaceAll('width="3024" height="1660"', 'width="1600" height="837"')
     .replaceAll('20261003-casinado-1', '20261003-planbet-1');
   if (locale === 'fi') html = html.replaceAll('Planbetn', 'Planbetin').replaceAll('Planbetsta', 'Planbetista');
@@ -82,7 +90,7 @@ for (const locale of locales) {
   if (/Casinado|casinado|VikingLuck|vikingluck|Champions Cup|Collections|Interac|7\.19|€500|Planbetn|Planbetsta/.test(html)) throw new Error(`${locale}: template facts leaked`);
   const output = `${prefix(locale)}brands/planbet/index.html`;
   fs.mkdirSync(path.dirname(output), {recursive:true});
-  fs.writeFileSync(output, html);
+  fs.writeFileSync(output, syncActions(html, locale));
 
   // The existing catalogue is the static, crawlable discovery path for reviews.
   const catalogFile = `${prefix(locale)}casinos-and-betting/index.html`;
@@ -91,7 +99,7 @@ for (const locale of locales) {
   const sourceRow = catalog.match(rowPattern('casinado'))?.[0];
   if (!sourceRow) throw new Error(`${locale}: catalogue template row missing`);
   let row = sourceRow.replaceAll('Casinado', 'Planbet').replaceAll('casinado', 'planbet')
-    .replaceAll('offer_id=124854', 'offer_id=127363').replaceAll('#1C2738', '#1F2528').replace('data-type="casino"', 'data-type="casino-betting"');
+    .replaceAll('#1C2738', '#1F2528').replace('data-type="casino"', 'data-type="casino-betting"');
   const typeParagraph = catalog.match(rowPattern('casinova'))?.[0].match(/<p class="casino-bonus">[\s\S]*?<\/p>/)?.[0];
   if (!typeParagraph) throw new Error(`${locale}: native casino/sports type label missing`);
   row = row.replace(/<p class="casino-bonus">[\s\S]*?<\/p>/, typeParagraph);
@@ -103,6 +111,7 @@ for (const locale of locales) {
     return index === 1 ? `${open} ${esc(bonuses[locale])}${close}` : index === 2 ? `${open} ${esc(countries)}${close}` : whole;
   });
   if (para !== 3) throw new Error(`${locale}: catalogue row fields changed`);
+  row = syncActions(row, locale);
   catalog = rowPattern('planbet').test(catalog) ? catalog.replace(rowPattern('planbet'), row) : catalog.replace(rowPattern('casinado'), sourceRow + '\n            ' + row);
   catalog = catalog.replaceAll('20261003-casinado-1', '20261003-planbet-1');
   fs.writeFileSync(catalogFile, catalog);

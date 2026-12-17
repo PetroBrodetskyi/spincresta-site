@@ -58,7 +58,7 @@ test('country catalog links include the localized country name in all ten langua
 const featuredSlugs = [
   'onlywin', 'fraga-ar', 'spinboss', 'stonevegas', 'lizaro',
   'zarbet', 'trino', 'gamblezen', '10bet', 'spinrise',
-  'pinco', 'ybets', 'dazard', '22bet',
+  'pinco', 'ybets', 'dazard',
   'casinado', 'magneticslots', 'goldenstar', 'moonwin', 'mrpunter',
 ];
 
