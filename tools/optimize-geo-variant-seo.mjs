@@ -8,7 +8,6 @@ const ROOT = process.cwd();
 const entries = {
   it: {
     'brands/betzino-fr/index.html': ['Betzino Francia 2026: recensione, bonus e pagamenti', 'Betzino Francia: bonus, giochi, pagamenti, prelievi, verifica KYC e disponibilità per i giocatori francesi. Controlla le condizioni aggiornate.'],
-    'brands/casinopeaches-fr/index.html': ['Casino Peaches Francia 2026: recensione e bonus', 'Casino Peaches Francia: bonus, giochi, pagamenti, prelievi, verifica KYC e disponibilità per i giocatori francesi. Controlla le condizioni aggiornate.'],
     'brands/fortunica-es/index.html': ['Fortunica Spagna 2026: recensione, bonus e pagamenti', 'Fortunica Spagna: bonus, giochi, pagamenti, prelievi, verifica KYC e disponibilità per i giocatori spagnoli. Controlla le condizioni aggiornate.'],
     'brands/fortunica-nl/index.html': ['Fortunica Paesi Bassi 2026: recensione e bonus', 'Fortunica Paesi Bassi: bonus, giochi, pagamenti, prelievi, verifica KYC e disponibilità per i giocatori olandesi. Controlla le condizioni aggiornate.'],
     'brands/fortunica-uk/index.html': ['Fortunica Regno Unito 2026: recensione e bonus', 'Fortunica Regno Unito: bonus, giochi, pagamenti, prelievi, verifica KYC e disponibilità per i giocatori britannici. Controlla le condizioni aggiornate.'],
@@ -21,7 +20,6 @@ const entries = {
   },
   pl: {
     'brands/betzino-fr/index.html': ['Betzino Francja 2026 | Recenzja, bonusy i wypłaty', 'Betzino Francja: bonusy, gry, płatności, wypłaty, KYC i dostępność dla graczy z Francji. Przed grą sprawdź aktualne warunki.'],
-    'brands/casinopeaches-fr/index.html': ['Casino Peaches Francja 2026 | Recenzja i bonusy', 'Casino Peaches Francja: bonusy, gry, płatności, wypłaty, KYC i dostępność dla graczy z Francji. Przed grą sprawdź aktualne warunki.'],
     'brands/fortunica-es/index.html': ['Fortunica Hiszpania 2026 | Recenzja i bonusy', 'Fortunica Hiszpania: bonusy, gry, płatności, wypłaty, KYC i dostępność dla graczy z Hiszpanii. Przed grą sprawdź aktualne warunki.'],
     'brands/fortunica-nl/index.html': ['Fortunica Holandia 2026 | Recenzja i bonusy', 'Fortunica Holandia: bonusy, gry, płatności, wypłaty, KYC i dostępność dla graczy z Holandii. Przed grą sprawdź aktualne warunki.'],
     'brands/fortunica-uk/index.html': ['Fortunica Wielka Brytania 2026 | Recenzja i bonusy', 'Fortunica Wielka Brytania: bonusy, gry, płatności, wypłaty, KYC i dostępność dla graczy z Wielkiej Brytanii. Sprawdź aktualne warunki.'],
@@ -34,7 +32,6 @@ const entries = {
   },
   uk: {
     'brands/betzino-fr/index.html': ['Betzino Франція: огляд 2026 | Бонуси та виплати', 'Betzino Франція: бонуси, ігри, способи оплати, виплати, KYC та доступність для гравців із Франції. Перед грою перевірте актуальні умови.'],
-    'brands/casinopeaches-fr/index.html': ['Casino Peaches Франція: огляд 2026 | Бонуси', 'Casino Peaches Франція: бонуси, ігри, способи оплати, виплати, KYC та доступність для гравців із Франції. Перевірте актуальні умови.'],
     'brands/fortunica-es/index.html': ['Fortunica Іспанія: огляд 2026 | Бонуси та виплати', 'Fortunica Іспанія: бонуси, ігри, способи оплати, виплати, KYC та доступність для гравців з Іспанії. Перед грою перевірте актуальні умови.'],
     'brands/fortunica-nl/index.html': ['Fortunica Нідерланди: огляд 2026 | Бонуси', 'Fortunica Нідерланди: бонуси, ігри, способи оплати, виплати, KYC та доступність для гравців із Нідерландів. Перевірте актуальні умови.'],
     'brands/fortunica-uk/index.html': ['Fortunica Велика Британія: огляд 2026 | Бонуси', 'Fortunica Велика Британія: бонуси, ігри, способи оплати, виплати, KYC та доступність для гравців із Великої Британії. Перевірте актуальні умови.'],

@@ -307,7 +307,41 @@ const emailContact = email => {
   return contact;
 };
 
-const userCard = (user, brands, onSaveRole) => {
+const representativeNameEditor = (user, onSave) => {
+  const editor = createElement('details', 'moderation-name-editor');
+  const toggle = createElement('summary', '', 'Edit public name');
+  const form = document.createElement('form');
+  const label = createElement('label', '', 'Public name for all replies');
+  const input = document.createElement('input');
+  input.required = true;
+  input.minLength = 2;
+  input.maxLength = 60;
+  input.value = user.displayName;
+  label.append(input);
+  const submit = createElement('button', 'moderation-button', 'Save name');
+  submit.type = 'submit';
+  const message = createElement('small');
+  message.setAttribute('role', 'status');
+  form.append(label, submit, message);
+  editor.append(toggle, form);
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (submit.disabled) return;
+    submit.disabled = true;
+    message.textContent = 'Saving…';
+    try {
+      await onSave({ userId: user.userId, action: 'renameRepresentative', displayName: input.value.trim() });
+    } catch (error) {
+      message.textContent = error.message === 'invalid_display_name'
+        ? 'Enter a public name of 2–60 characters.'
+        : 'Could not save the name. Refresh and try again.';
+      submit.disabled = false;
+    }
+  });
+  return editor;
+};
+
+const userCard = (user, brands, onSave) => {
   const row = createElement('article', 'moderation-user-card');
   const identityCell = createElement('header', 'moderation-user-card-heading');
   const identity = createElement('div', 'moderation-user-identity');
@@ -326,6 +360,7 @@ const userCard = (user, brands, onSaveRole) => {
   if (user.role === 'moderator') labels.append(createElement('span', '', 'Moderator'));
   if (Array.isArray(user.representativeBrands) && user.representativeBrands.length) labels.append(createElement('span', '', 'Brand representative'));
   identityText.append(labels);
+  if (user.representativeBrands?.length) identityText.append(representativeNameEditor(user, onSave));
   identity.append(identityText);
   identityCell.append(identity);
 
@@ -424,7 +459,7 @@ const userCard = (user, brands, onSaveRole) => {
     save.disabled = true;
     message.textContent = 'Saving…';
     try {
-      await onSaveRole(user.userId, roleSelect.value, brandSlugs);
+      await onSave({ userId: user.userId, role: roleSelect.value, brandSlugs });
       brandPicker.open = false;
       message.textContent = 'Saved';
     } catch { message.textContent = 'Could not save'; save.disabled = false; }
@@ -578,19 +613,20 @@ export const initModeratorPage = async () => {
     if (!response.ok) return showAccess('The registered-user directory is temporarily unavailable. Please try again.');
     const users = Array.isArray(body.users) ? body.users : [];
     availableBrands = Array.isArray(body.brands) ? body.brands : [];
-    const saveRole = async (userId, role, brandSlugs) => {
-      if (!isCurrent()) throw new Error('role_request_expired');
-      const roleResponse = await fetch(usersEndpoint, {
+    const saveUser = async payload => {
+      if (!isCurrent()) throw new Error('request_expired');
+      const result = await fetch(usersEndpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
-        body: JSON.stringify({ userId, role, brandSlugs }),
+        body: JSON.stringify(payload),
       });
-      if (!roleResponse.ok || !isCurrent()) throw new Error('role_update_failed');
+      const data = await result.json().catch(() => ({}));
+      if (!result.ok || !data.ok || !isCurrent()) throw new Error(data.error || 'update_failed');
       usersLoaded = false;
       await loadUsers({ force: true });
-      showNotice('Brand representative access updated.', 'success');
+      showNotice(payload.action === 'renameRepresentative' ? 'Public name updated.' : 'Brand representative access updated.', 'success');
     };
-    users.forEach(user => usersList.append(userCard(user, availableBrands, saveRole)));
+    users.forEach(user => usersList.append(userCard(user, availableBrands, saveUser)));
     const count = body.pagination?.total ?? users.length;
     userTotal.textContent = `${count} ${count === 1 ? 'user' : 'users'}`;
     usersEmpty.textContent = 'No registered users found.';

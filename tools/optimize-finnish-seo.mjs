@@ -112,6 +112,7 @@ let descriptionUpdates = 0;
 for (const file of files) {
   let html = fs.readFileSync(file, 'utf8');
   const route = pagePath(file);
+  if (/\/brands\/(?:casinopeaches-fr|getx)\/$/.test(route)) continue;
   const currentTitle = plain(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] || '');
   const descriptionTag = html.match(/<meta\b(?=[^>]*\bname=['"]description['"])[^>]*>/i)?.[0] || '';
   const currentDescription = decode(descriptionTag.match(/\bcontent=(['"])([\s\S]*?)\1/i)?.[2] || '');

@@ -12,7 +12,6 @@ const heading = /<h2\b[^>]*>([\s\S]*?)<\/h2>/;
 // review, e.g. the JeetCity and MoonWin wallet names. Move only those.
 const keepInCashier = new Map([
   ['dazard', 'Payments, Withdrawals &amp; Verification'],
-  ['getx', 'Payments, Withdrawals &amp; KYC'],
   ['goldenstar', 'Payments, Currencies &amp; Withdrawal Timing'],
   ['jeetcity', 'Payments, Withdrawals &amp; KYC'],
   ['moonwin', 'Payments, Withdrawals &amp; KYC'],

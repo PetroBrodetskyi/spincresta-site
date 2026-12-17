@@ -2397,7 +2397,15 @@ export const BRAND_NEW_GAMES = {
       { name: 'Pig of Thunder', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784473189/spincresta/brands/betzino-fr/new-games/betzino-new-game-pig-of-thunder_vnwbya.webp' },
       { name: 'Pizzarea 51', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784473177/spincresta/brands/betzino-fr/new-games/betzino-new-game-pizzarea-51_jpykgw.webp' },
     ],
-    casinopeachesfr: [
+    getx: [
+      { name: 'Book of Santa 2', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1797159373/spincresta/brands/getx/new-games/getx-new-game-book-of-santa-2.webp' },
+      { name: 'Le Gift Grabber', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1797159373/spincresta/brands/getx/new-games/getx-new-game-le-gift-grabber.webp' },
+      { name: 'Electric Coins 3 Ultimate Running Wins', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1797159372/spincresta/brands/getx/new-games/getx-new-game-electric-coins-3-ultimate-running-wins.webp' },
+      { name: 'Sugar MegaRush', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1797159372/spincresta/brands/getx/new-games/getx-new-game-sugar-megarush.webp' },
+      { name: 'Falling Pickaxe GETX', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1797159372/spincresta/brands/getx/new-games/getx-new-game-falling-pickaxe-getx.webp' },
+      { name: 'Sweet Bonanza Xmas 2500', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1797159372/spincresta/brands/getx/new-games/getx-new-game-sweet-bonanza-xmas-2500.webp' },
+    ],
+    'casinopeaches-fr': [
       { name: '25 Red Hot 7 Clover Link', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784473468/spincresta/brands/casinopeaches-fr/casinopeaches-new-game-25-red-hot-7-clover-link_sf4bvp.webp' },
       { name: '3 Rockin Penguins', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784473440/spincresta/brands/casinopeaches-fr/casinopeaches-new-game-3-rockin-penguins_tfhp58.webp' },
       { name: 'Behind Bars: Masterplan', image: 'https://res.cloudinary.com/drj61gmd2/image/upload/v1784473479/spincresta/brands/casinopeaches-fr/casinopeaches-new-game-behind-bars-masterplan_y3k5kf.webp' },

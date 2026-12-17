@@ -736,19 +736,22 @@ const rioaceSports = [
   'Futsal', 'Cricket', 'Snooker', 'Golf', 'Cycling', 'Biathlon', 'Motorsport', 'eSports',
 ];
 
+const peachesConfig = {
+  ...createGamesLiveBettingConfig(
+    ['Slots', 'Roulette', 'Blackjack', 'Video poker', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Crash games'],
+    ['Live baccarat', 'Live blackjack', 'Live roulette', 'Other live games'],
+    ['Football', 'Basketball', 'Tennis', 'Ice hockey', 'Cricket', 'American football', 'Darts', 'eSports'],
+    { betting: [...BETTING_CATEGORIES, 'Darts'] },
+  ),
+  labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [
+    lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] },
+  ])),
+  showTabNotes: false,
+};
+
 export const BRAND_SNAPSHOT_CONFIGS = {
-  casinopeaches: {
-    ...createGamesLiveBettingConfig(
-      ['Slots', 'Roulette', 'Blackjack', 'Video poker', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Crash games'],
-      ['Live baccarat', 'Live blackjack', 'Live roulette', 'Other live games'],
-      ['Football', 'Basketball', 'Tennis', 'Ice hockey', 'Cricket', 'American football', 'Darts', 'eSports'],
-      { betting: [...BETTING_CATEGORIES, 'Darts'] },
-    ),
-    labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [
-      lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] },
-    ])),
-    showTabNotes: false,
-  },
+  casinopeaches: peachesConfig,
+  'casinopeaches-fr': peachesConfig,
   'spinko-2': {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Crash games'],

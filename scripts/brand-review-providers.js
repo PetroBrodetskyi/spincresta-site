@@ -4,14 +4,17 @@ const socialSweepsProviders = '3-oaks bgaming booming-games delulu dicelab-slots
 
 // Selected names from each brand's own review or operator catalog, not a global list.
 // A studio in the logo library is not automatically attributed to any casino.
+const peachesProviders = [
+  'evolution novomatic playson hacksaw-gaming kitsune booongo onlyplay evoplay bgaming habanero avatarux gamzix',
+  'wild-sheep inout naga-games spinlogic-gaming woohoo-games netgame gaming-corps fantasma mobilots gameart iconic21',
+  'onetouch amatic nolimit-city dragoon-soft amusnet platipus peter-and-sons shady-lady winfinity pg-soft quickspin netent gamomat merkur',
+  'fair-game-studio xstudios apparat-gaming qora-gaming popiplay spribe red-tiger ka-gaming voltent bigpot-gaming betsoft-gaming',
+  'live-vegas sentient endorphina ct-interactive kalamba-games',
+].join(' ');
 const byReview = Object.freeze({
-  casinopeaches: [
-    'evolution novomatic playson hacksaw-gaming kitsune booongo onlyplay evoplay bgaming habanero avatarux gamzix',
-    'wild-sheep inout naga-games spinlogic-gaming woohoo-games netgame gaming-corps fantasma mobilots gameart iconic21',
-    'onetouch amatic nolimit-city dragoon-soft amusnet platipus peter-and-sons shady-lady winfinity pg-soft quickspin netent gamomat merkur',
-    'fair-game-studio xstudios apparat-gaming qora-gaming popiplay spribe red-tiger ka-gaming voltent bigpot-gaming betsoft-gaming',
-    'live-vegas sentient endorphina ct-interactive kalamba-games',
-  ].join(' '),
+  casinopeaches: peachesProviders,
+  'casinopeaches-fr': peachesProviders,
+  getx: 'pragmatic-play pg-soft hacksaw-gaming belatra endorphina 100hp-gaming playson bgaming 1spin4win tada-gaming',
   'spinko-2': [
     'pragmatic-play hacksaw-gaming penguin-king sons-of-wins amusnet 3-oaks playson novomatic bgaming gamzix',
     'happy-duck backseat netgame thunderkick galaxsys spinomenal barbara-bang yggdrasil belatra mancala',

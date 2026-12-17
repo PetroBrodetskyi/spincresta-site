@@ -1,9 +1,9 @@
 import { buildMarketReview } from './build-market-review.mjs';
 import { peachesCopy } from './casinopeaches-review-copy.mjs';
+import { franceCopy } from './casinopeaches-fr-review-copy.mjs';
 
-buildMarketReview({
-  slug: 'casinopeaches',
-  copy: peachesCopy,
+for (const [slug, copy] of [['casinopeaches', peachesCopy], ['casinopeaches-fr', franceCopy]]) buildMarketReview({
+  slug, copy,
   published: '2026-03-09',
   editorial({ c, section, table, p, h3, currencyLocale, deposits, withdrawals }) {
     const [stage, rate, cap, welcome, minimum, limit, rollover] = c.headers;

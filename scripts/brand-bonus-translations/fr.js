@@ -174,5 +174,7 @@ export default {
   "Up to €2,200 + 350 free spins on five deposits": "Jusqu’à 2 200 € et 350 tours gratuits sur cinq dépôts",
   "Five deposits: up to €2,200 plus 350 free spins": "Jusqu’à 2 200 € et 350 tours gratuits sur cinq dépôts",
   "Up to €2,200 and 350 free spins over five deposits": "Jusqu’à 2 200 € et 350 tours gratuits sur cinq dépôts",
-  "Up to €1,000 over three deposits in eligible markets": "Jusqu’à 1 000 € sur trois dépôts dans les pays concernés"
+  "Up to €1,000 over three deposits in eligible markets": "Jusqu’à 1 000 € sur trois dépôts dans les pays concernés",
+  "No welcome bonus for residents of France": "Pas de bonus de bienvenue pour les résidents français",
+  "350% and 250 free spins across five deposits": "350 % et 250 tours gratuits sur cinq dépôts"
 };

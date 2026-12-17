@@ -10524,6 +10524,20 @@ body[data-page='moderator'] .moderation-review-controls label {
   font-weight: 700;
 }
 
+body[data-page='moderator'] .moderation-name-editor summary {
+  cursor: pointer;
+  font-size: var(--type-caption);
+  text-decoration: underline;
+}
+
+body[data-page='moderator'] .moderation-name-editor form {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: var(--type-caption);
+}
+
+body[data-page='moderator'] .moderation-name-editor input,
 body[data-page='moderator'] .moderation-review-content input,
 body[data-page='moderator'] .moderation-review-content textarea,
 body[data-page='moderator'] .moderation-review-controls textarea {
