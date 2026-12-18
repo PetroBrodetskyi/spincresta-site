@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/styles.css?v=20261119-light-profile-guide-static-header-stable-nav" />
     <link rel="stylesheet" href="/styles/blog.css?v=20261119-light-profile-guide-static-header" />
     <link rel="stylesheet" href="/styles/news.css?v=20261218-shared-editorial" />
-    <script type="module" src="/scripts/pages/article-feedback.js?v=20261218-article-feedback"></script>
+    <script type="module" src="/scripts/pages/article-feedback.js?v=20261218-article-layout"></script>
     <link rel="icon" type="image/png" href="/favicon-64.png" />
   </head>
   <body class="blog-article-page" data-article="first-player-review" data-page="articles" data-language="fr">
@@ -95,19 +95,21 @@
     <header class="account-dashboard-heading editorial-reading-heading">
       <h1 id="news-title"><svg class="site-icon site-icon--heading" width="24" height="24" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261217-news#news"></use></svg> Notre premier avis de joueur : Robert raconte son expérience sur GETX</h1>
       <p class="news-lead">Cinq étoiles. Mais combien de temps le retrait a-t-il pris ?</p>
-      <div class="blog-article-meta">
+      <div class="article-meta-row">
+          <div class="blog-article-meta">
           <span><span class="blog-meta-label">Publié</span> <time datetime="2026-12-17">17 décembre 2026</time></span>
           <span data-article-updated><span class="blog-meta-label">Mis à jour</span> <time datetime="2026-12-18">18 décembre 2026</time></span>
           <span><span class="blog-meta-label">Auteur</span> Rédaction de SpinCresta</span>
           <span><span class="blog-meta-label">Temps de lecture</span> <time datetime="PT1M">1 minute</time></span>
         </div>
-      <a class="brand-rating-teaser article-rating-teaser" href="#article-feedback" data-article-rating-teaser hidden></a>
+          <a class="brand-rating-teaser article-rating-teaser" href="#article-feedback" data-article-rating-teaser hidden></a>
+        </div>
     </header>
     <div class="account-layout">
       <aside class="account-sidebar editorial-contents"><p id="contents">Sommaire</p><nav class="account-menu" aria-labelledby="contents" data-editorial-contents>
       <a href="#section-1" aria-current="location"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#review"></use></svg><span>Ce que les étoiles ne disent pas</span></a>
 <a href="#section-2"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg><span>La discussion reste ouverte</span></a>
-      <a href="#article-feedback" data-article-feedback-nav><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg><span>Notes et commentaires des lecteurs</span></a></nav></aside>
+      <a href="#article-feedback" data-article-feedback-nav><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#star"></use></svg><span>Notez cet article</span></a></nav></aside>
       <div class="account-panel editorial-article-prose article-prose">
       <p class="article-introduction">Le 17 décembre, Robert a donné cinq étoiles à GETX. Son avis est en espagnol. Un détail a retenu notre attention : il utilise un portefeuille en USDT pour ses retraits.</p>
       <section><h2 id="section-1">Ce que les étoiles ne disent pas</h2>
@@ -119,11 +121,11 @@
       <p><a href="/fr/brands/getx/#player-review-ce7d493c-61c1-461f-ab36-eb0b6714a11c">Lire l’avis de Robert sur la page de GETX</a></p>
       <a class="cta-secondary" href="/fr/articles/">Tous les articles</a>
       </div>
-    </div>
-    </article><section class="brand-player-feedback article-feedback container" id="article-feedback" data-article-feedback="first-player-review" aria-labelledby="article-feedback-title">
-      <div class="brand-feedback-heading"><div><h2 id="article-feedback-title"><svg class="site-icon site-icon--heading" width="24" height="24" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg> Notes et commentaires des lecteurs</h2><p>Les lecteurs inscrits peuvent noter l’article et participer à la discussion. Les commentaires et les réponses sont vérifiés avant publication.</p></div></div>
+      <section class="brand-player-feedback article-feedback" id="article-feedback" data-article-feedback="first-player-review" aria-label="Notes et commentaires des lecteurs">
       <p class="brand-feedback-empty">Chargement des commentaires…</p>
-    </section><section class="article-related container" aria-labelledby="related"><h2 id="related">Autres articles</h2><div class="news-grid"><article class="news-card" data-article-category="igaming"><div class="news-art news-art--illustration"><img src="/images/articles/game-providers.png" alt="" loading="lazy" /></div>
+    </section>
+    </div>
+    </article><section class="article-related container" aria-labelledby="related"><h2 id="related">Autres articles</h2><div class="news-grid"><article class="news-card" data-article-category="igaming"><div class="news-art news-art--illustration"><img src="/images/articles/game-providers.png" alt="" loading="lazy" /></div>
       <div class="news-copy"><h3><a href="/fr/articles/how-casino-game-providers-work/">Fournisseurs de jeux de casino : comment fonctionnent-ils ?</a></h3><div class="news-meta"><span>iGaming</span><time datetime="2026-12-18">18 décembre 2026</time></div></div></article>
 <article class="news-card" data-article-category="guides"><div class="news-art news-art--illustration"><img src="/images/articles/casino-checklist.png" alt="" loading="lazy" /></div>
       <div class="news-copy"><h3><a href="/fr/blog/how-to-choose-an-online-casino/">Comment choisir un casino en ligne : une liste de contrôle pratique</a></h3><div class="news-meta"><span>Guides</span><time datetime="2026-07-22">22 juillet 2026</time></div></div></article></div></section>

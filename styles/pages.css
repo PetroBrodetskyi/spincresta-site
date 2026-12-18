@@ -14591,7 +14591,7 @@ html body :is(
   content: none;
 }
 
-body:is([data-brand], [data-article]) .brand-feedback-compose h3 {
+body:is([data-brand], [data-article]) .brand-feedback-compose :is(h2, h3) {
   margin: 0;
   font-size: var(--type-subheading);
   font-weight: 750;

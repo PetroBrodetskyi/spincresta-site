@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/styles.css?v=20261119-light-profile-guide-static-header-stable-nav" />
     <link rel="stylesheet" href="/styles/blog.css?v=20261119-light-profile-guide-static-header" />
     <link rel="stylesheet" href="/styles/news.css?v=20261218-shared-editorial" />
-    <script type="module" src="/scripts/pages/article-feedback.js?v=20261218-article-feedback"></script>
+    <script type="module" src="/scripts/pages/article-feedback.js?v=20261218-article-layout"></script>
     <link rel="icon" type="image/png" href="/favicon-64.png" />
   </head>
   <body class="blog-article-page" data-article="first-player-review" data-page="articles" data-language="de">
@@ -95,19 +95,21 @@
     <header class="account-dashboard-heading editorial-reading-heading">
       <h1 id="news-title"><svg class="site-icon site-icon--heading" width="24" height="24" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261217-news#news"></use></svg> Unsere erste Spielerbewertung: Robert über GETX</h1>
       <p class="news-lead">Fünf Sterne. Doch wie lange dauerte die Auszahlung?</p>
-      <div class="blog-article-meta">
+      <div class="article-meta-row">
+          <div class="blog-article-meta">
           <span><span class="blog-meta-label">Veröffentlicht</span> <time datetime="2026-12-17">17. Dezember 2026</time></span>
           <span data-article-updated><span class="blog-meta-label">Aktualisiert</span> <time datetime="2026-12-18">18. Dezember 2026</time></span>
           <span><span class="blog-meta-label">Von</span> SpinCresta-Redaktion</span>
           <span><span class="blog-meta-label">Lesezeit</span> <time datetime="PT1M">1 Minute</time></span>
         </div>
-      <a class="brand-rating-teaser article-rating-teaser" href="#article-feedback" data-article-rating-teaser hidden></a>
+          <a class="brand-rating-teaser article-rating-teaser" href="#article-feedback" data-article-rating-teaser hidden></a>
+        </div>
     </header>
     <div class="account-layout">
       <aside class="account-sidebar editorial-contents"><p id="contents">Inhalt</p><nav class="account-menu" aria-labelledby="contents" data-editorial-contents>
       <a href="#section-1" aria-current="location"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#review"></use></svg><span>Was fünf Sterne offenlassen</span></a>
 <a href="#section-2"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg><span>Hier kann das Gespräch weitergehen</span></a>
-      <a href="#article-feedback" data-article-feedback-nav><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg><span>Bewertungen und Kommentare von Lesern</span></a></nav></aside>
+      <a href="#article-feedback" data-article-feedback-nav><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#star"></use></svg><span>Diesen Artikel bewerten</span></a></nav></aside>
       <div class="account-panel editorial-article-prose article-prose">
       <p class="article-introduction">Am 17. Dezember gab Robert GETX fünf Sterne. Er schrieb auf Spanisch und erwähnte ein Detail, das uns neugierig machte: Für Auszahlungen nutzt er eine USDT-Wallet.</p>
       <section><h2 id="section-1">Was fünf Sterne offenlassen</h2>
@@ -119,11 +121,11 @@
       <p><a href="/de/brands/getx/#player-review-ce7d493c-61c1-461f-ab36-eb0b6714a11c">Roberts Bewertung auf der GETX-Seite lesen</a></p>
       <a class="cta-secondary" href="/de/articles/">Alle Artikel</a>
       </div>
-    </div>
-    </article><section class="brand-player-feedback article-feedback container" id="article-feedback" data-article-feedback="first-player-review" aria-labelledby="article-feedback-title">
-      <div class="brand-feedback-heading"><div><h2 id="article-feedback-title"><svg class="site-icon site-icon--heading" width="24" height="24" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg> Bewertungen und Kommentare von Lesern</h2><p>Registrierte Leser können den Artikel bewerten und mitdiskutieren. Kommentare und Antworten werden vor der Veröffentlichung geprüft.</p></div></div>
+      <section class="brand-player-feedback article-feedback" id="article-feedback" data-article-feedback="first-player-review" aria-label="Bewertungen und Kommentare von Lesern">
       <p class="brand-feedback-empty">Diskussion wird geladen…</p>
-    </section><section class="article-related container" aria-labelledby="related"><h2 id="related">Weitere Artikel</h2><div class="news-grid"><article class="news-card" data-article-category="igaming"><div class="news-art news-art--illustration"><img src="/images/articles/game-providers.png" alt="" loading="lazy" /></div>
+    </section>
+    </div>
+    </article><section class="article-related container" aria-labelledby="related"><h2 id="related">Weitere Artikel</h2><div class="news-grid"><article class="news-card" data-article-category="igaming"><div class="news-art news-art--illustration"><img src="/images/articles/game-providers.png" alt="" loading="lazy" /></div>
       <div class="news-copy"><h3><a href="/de/articles/how-casino-game-providers-work/">Spieleanbieter im Online-Casino: So funktionieren sie</a></h3><div class="news-meta"><span>iGaming</span><time datetime="2026-12-18">18. Dezember 2026</time></div></div></article>
 <article class="news-card" data-article-category="guides"><div class="news-art news-art--illustration"><img src="/images/articles/casino-checklist.png" alt="" loading="lazy" /></div>
       <div class="news-copy"><h3><a href="/de/blog/how-to-choose-an-online-casino/">So wählen Sie ein Online-Casino aus: Eine praktische Checkliste</a></h3><div class="news-meta"><span>Ratgeber</span><time datetime="2026-07-22">22. Juli 2026</time></div></div></article></div></section>

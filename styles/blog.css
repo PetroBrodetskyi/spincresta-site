@@ -115,15 +115,57 @@ html:root .editorial-reading-heading .blog-article-meta > span {
   display: none !important;
 }
 
-.article-rating-teaser:not([hidden]) {
-  display: inline-grid;
+.article-meta-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px 24px;
   margin-block-start: 16px;
 }
 
+.editorial-reading-heading .article-meta-row .blog-article-meta {
+  margin-block-start: 0;
+  min-width: 0;
+}
+
+.article-meta-row .article-rating-teaser {
+  max-width: 100%;
+}
+
 .article-feedback {
-  max-width: 1180px;
-  margin-block: var(--section-gap);
+  min-width: 0;
   scroll-margin-block-start: calc(var(--header-height, 68px) + 24px);
+}
+
+@media (min-width: 821px) {
+  .article-meta-row {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .article-meta-row .blog-article-meta {
+    flex: 1 1 0;
+  }
+
+  .article-meta-row .article-rating-teaser {
+    flex-shrink: 0;
+    max-width: 40%;
+  }
+
+  .account-layout:has(> .article-feedback) > .editorial-contents {
+    grid-row: 1 / span 2;
+  }
+
+  .account-layout > .article-feedback {
+    grid-column: 2;
+  }
+}
+
+body[data-article] .article-feedback .brand-feedback-compose {
+  width: 100%;
+  padding: var(--account-panel-pad);
+  border-color: var(--surface-border-strong);
+  border-radius: 16px;
 }
 
 .article-feedback .brand-feedback-compose form + form {
@@ -150,6 +192,10 @@ html:root .editorial-reading-heading .blog-article-meta > span {
   justify-content: center;
   align-items: center;
   gap: 12px;
+}
+
+.article-feedback-more:not(:has(> button:not([hidden]), > [role='status']:not(:empty))) {
+  display: none;
 }
 
 .editorial-article-prose .blog-callout {

@@ -25,6 +25,10 @@ test('all 30 editorial pages have one feedback section, a shared locale-independ
       assert.ok(html.includes('data-article="'+slug+'"'),path);
       assert.ok(html.includes('data-article-feedback-nav'),path);
       assert.ok(html.includes('data-article-rating-teaser hidden'),path);
+      assert.match(html, /<div class="article-meta-row">\s*<div class="blog-article-meta">[\s\S]*?<\/div>\s*<a class="brand-rating-teaser article-rating-teaser"[^>]*><\/a>\s*<\/div>/,path);
+      assert.match(html, /<div class="account-layout">[\s\S]*?<div class="account-panel editorial-article-prose[^>]*>[\s\S]*?<\/div>\s*<section class="brand-player-feedback article-feedback"[\s\S]*?<\/section>\s*<\/div>\s*<\/article>/,path);
+      assert.ok(html.match(/<a href="#article-feedback" data-article-feedback-nav>[\s\S]*?<\/a>/)[0].includes(copy.rateTitle),path);
+      assert.doesNotMatch(html, /id="article-feedback-title"|data-article-score|class="brand-feedback-heading"/,path);
       assert.ok(html.includes('data-article-updated><span class="blog-meta-label">'+copy.updated+'</span>'),path);
       const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
       const schema=graph['@graph'].find(node=>node['@type']==='Article');

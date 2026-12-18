@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/styles.css?v=20261119-light-profile-guide-static-header-stable-nav" />
     <link rel="stylesheet" href="/styles/blog.css?v=20261119-light-profile-guide-static-header" />
     <link rel="stylesheet" href="/styles/news.css?v=20261218-shared-editorial" />
-    <script type="module" src="/scripts/pages/article-feedback.js?v=20261218-article-feedback"></script>
+    <script type="module" src="/scripts/pages/article-feedback.js?v=20261218-article-layout"></script>
     <link rel="icon" type="image/png" href="/favicon-64.png" />
   </head>
   <body class="blog-article-page" data-article="how-casino-game-providers-work" data-page="articles" data-language="fi">
@@ -95,13 +95,15 @@
     <header class="account-dashboard-heading editorial-reading-heading">
       <h1 id="news-title"><svg class="site-icon site-icon--heading" width="24" height="24" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261217-news#news"></use></svg> Nettikasinoiden pelintarjoajat: näin ne toimivat</h1>
       <p class="news-lead">Kuka tekee pelit, kuka vastaa pelitilisi saldosta ja miksi saman kolikkopelin säännöt voivat erota kahdella kasinolla?</p>
-      <div class="blog-article-meta">
+      <div class="article-meta-row">
+          <div class="blog-article-meta">
           <span><span class="blog-meta-label">Julkaistu</span> <time datetime="2026-12-18">18. joulukuuta 2026</time></span>
           <span data-article-updated><span class="blog-meta-label">Päivitetty</span> <time datetime="2026-12-18">18. joulukuuta 2026</time></span>
           <span><span class="blog-meta-label">Kirjoittaja</span> SpinCrestan toimitus</span>
           <span><span class="blog-meta-label">Lukuaika</span> <time datetime="PT6M">6 minuuttia</time></span>
         </div>
-      <a class="brand-rating-teaser article-rating-teaser" href="#article-feedback" data-article-rating-teaser hidden></a>
+          <a class="brand-rating-teaser article-rating-teaser" href="#article-feedback" data-article-rating-teaser hidden></a>
+        </div>
     </header>
     <div class="account-layout">
       <aside class="account-sidebar editorial-contents"><p id="contents">Sisällys</p><nav class="account-menu" aria-labelledby="contents" data-editorial-contents>
@@ -114,7 +116,7 @@
 <a href="#section-7"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#safety"></use></svg><span>Testaus ja toimiluvat</span></a>
 <a href="#section-8"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg><span>Ongelmat pelikierroksella</span></a>
 <a href="#section-9"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261122-moderator-contacts#check"></use></svg><span>Tärkeintä muistaa</span></a>
-      <a href="#article-feedback" data-article-feedback-nav><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg><span>Lukijoiden arviot ja kommentit</span></a></nav></aside>
+      <a href="#article-feedback" data-article-feedback-nav><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#star"></use></svg><span>Arvioi artikkeli</span></a></nav></aside>
       <div class="account-panel editorial-article-prose article-prose">
       <p class="article-introduction">Avaat kolikkopelin nettikasinon pelivalikoimasta. Kasinon logo näkyy edelleen sivulla, mutta latausruudussa vilahtaa toinen nimi. Löydät myöhemmin saman pelin toiselta kasinolta. Kuka pelin teki, kuka käsittelee panoksen ja miksi säännöt saattavat olla erilaiset?</p>
       <p class="article-introduction">Lyhyesti: <strong>pelintarjoaja toimittaa pelin, kasino hoitaa pelitiliäsi.</strong> Aggregaattori voi yhdistää nämä kaksi. Ero on tärkeä, kun tarkistat pelin voittosääntöjä tai selvität, miksi voittoa ei kirjattu tilillesi.</p>
@@ -171,11 +173,11 @@
 <p><strong>Rahapelaamiseen liittyy riski menettää rahaa.</strong> RTP kuvaa pelin pitkän aikavälin matematiikkaa, ei yksittäiselle pelaajalle palautuvaa summaa.</p></section>
       <a class="cta-secondary" href="/fi/articles/">Kaikki artikkelit</a>
       </div>
-    </div>
-    </article><section class="brand-player-feedback article-feedback container" id="article-feedback" data-article-feedback="how-casino-game-providers-work" aria-labelledby="article-feedback-title">
-      <div class="brand-feedback-heading"><div><h2 id="article-feedback-title"><svg class="site-icon site-icon--heading" width="24" height="24" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg> Lukijoiden arviot ja kommentit</h2><p>Rekisteröityneet lukijat voivat arvioida artikkelin ja osallistua keskusteluun. Kommentit ja vastaukset tarkistetaan ennen julkaisua.</p></div></div>
+      <section class="brand-player-feedback article-feedback" id="article-feedback" data-article-feedback="how-casino-game-providers-work" aria-label="Lukijoiden arviot ja kommentit">
       <p class="brand-feedback-empty">Ladataan kommentteja…</p>
-    </section><section class="article-related container" aria-labelledby="related"><h2 id="related">Muita artikkeleita</h2><div class="news-grid"><article class="news-card" data-article-category="spincresta"><div class="news-art news-art--illustration"><img src="/images/email/reply.png" alt="" loading="lazy" /></div>
+    </section>
+    </div>
+    </article><section class="article-related container" aria-labelledby="related"><h2 id="related">Muita artikkeleita</h2><div class="news-grid"><article class="news-card" data-article-category="spincresta"><div class="news-art news-art--illustration"><img src="/images/email/reply.png" alt="" loading="lazy" /></div>
       <div class="news-copy"><h3><a href="/fi/articles/first-player-review/">Ensimmäinen pelaaja-arvostelumme: Robert kertoo GETX:stä</a></h3><div class="news-meta"><span>SpinCresta</span><time datetime="2026-12-17">17. joulukuuta 2026</time></div></div></article>
 <article class="news-card" data-article-category="guides"><div class="news-art news-art--illustration"><img src="/images/articles/casino-checklist.png" alt="" loading="lazy" /></div>
       <div class="news-copy"><h3><a href="/fi/blog/how-to-choose-an-online-casino/">Kuinka valita nettikasino: Käytännön tarkistuslista</a></h3><div class="news-meta"><span>Oppaat</span><time datetime="2026-07-22">22. heinäkuuta 2026</time></div></div></article></div></section>

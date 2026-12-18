@@ -3,11 +3,11 @@ import { siteIconMarkup } from '../scripts/site-icons.js';
 
 const escape = text => String(text).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 export const guideSlug = 'how-to-choose-an-online-casino';
-export const articleFeedbackScript = '<script type="module" src="/scripts/pages/article-feedback.js?v=20261218-article-feedback"></script>';
-export const articleFeedbackNav = lang => `<a href="#article-feedback" data-article-feedback-nav>${siteIconMarkup('chat','site-icon',20)}<span>${escape(articleFeedbackCopy[lang].title)}</span></a>`;
+export const articleFeedbackScript = '<script type="module" src="/scripts/pages/article-feedback.js?v=20261218-article-layout"></script>';
+export const articleFeedbackNav = lang => `<a href="#article-feedback" data-article-feedback-nav>${siteIconMarkup('star','site-icon',20)}<span>${escape(articleFeedbackCopy[lang].rateTitle)}</span></a>`;
 export const articleRatingTeaser = '<a class="brand-rating-teaser article-rating-teaser" href="#article-feedback" data-article-rating-teaser hidden></a>';
-export const articleFeedbackSection = (lang, slug) => `<section class="brand-player-feedback article-feedback container" id="article-feedback" data-article-feedback="${escape(slug)}" aria-labelledby="article-feedback-title">
-      <div class="brand-feedback-heading"><div><h2 id="article-feedback-title">${siteIconMarkup('chat','site-icon site-icon--heading')} ${escape(articleFeedbackCopy[lang].title)}</h2><p>${escape(articleFeedbackCopy[lang].intro)}</p></div></div>
+export const articleMetaRow = meta => `<div class="article-meta-row">\n          ${meta}\n          ${articleRatingTeaser}\n        </div>`;
+export const articleFeedbackSection = (lang, slug) => `<section class="brand-player-feedback article-feedback" id="article-feedback" data-article-feedback="${escape(slug)}" aria-label="${escape(articleFeedbackCopy[lang].title)}">
       <p class="brand-feedback-empty">${escape(articleFeedbackCopy[lang].loading)}</p>
     </section>`;
 export const articleUpdatedDate = (lang, date) => {
@@ -27,10 +27,11 @@ export function syncGuideFeedback(html, lang) {
     .replace(/\s*<\/head>/, '\n    ' + articleFeedbackScript + '\n  </head>')
     .replace(/\s*<span data-article-updated>[\s\S]*?<\/time><\/span>/g, '')
     .replace(/(<div class="blog-article-meta">\s*<span>[\s\S]*?<\/time><\/span>)/, '$1\n              ' + articleUpdatedDate(lang, modified))
+    .replace(/<div class="article-meta-row">\s*(<div class="blog-article-meta">[\s\S]*?<\/div>)\s*<a class="brand-rating-teaser article-rating-teaser"[^>]*><\/a>\s*<\/div>/g, '$1')
     .replace(/\s*<a class="brand-rating-teaser article-rating-teaser"[^>]*><\/a>/g,'')
-    .replace(/(<div class="blog-article-meta">[\s\S]*?<\/div>)/, '$1\n          ' + articleRatingTeaser)
+    .replace(/<div class="blog-article-meta">[\s\S]*?<\/div>/, articleMetaRow)
     .replace(/\s*<a href="#article-feedback" data-article-feedback-nav>[\s\S]*?<\/a>/g,'')
     .replace(/(<nav class="account-menu"[^>]*data-editorial-contents>[\s\S]*?)(\s*<\/nav>)/, '$1\n              ' + articleFeedbackNav(lang) + '$2')
-    .replace(/\s*<section class="brand-player-feedback article-feedback container"[^>]*>[\s\S]*?<\/section>/g, '')
-    .replace(/(<\/article>)(\s*<\/main>)/, '$1\n      ' + articleFeedbackSection(lang, guideSlug) + '$2');
+    .replace(/\s*<section class="brand-player-feedback article-feedback(?: container)?"[^>]*>[\s\S]*?<\/section>/g, '')
+    .replace(/(<\/div>)(\s*<\/div>\s*<\/article>)/, '$1\n          ' + articleFeedbackSection(lang, guideSlug) + '$2');
 }

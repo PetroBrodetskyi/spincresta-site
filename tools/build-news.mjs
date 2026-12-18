@@ -6,7 +6,7 @@ import { siteIconMarkup } from '../scripts/site-icons.js';
 import { renderCountryHubLinks } from './country-hub-links.mjs';
 import { latestReviewSection } from './latest-review-section.mjs';
 import { syncProviderArticleLink } from './provider-article-link.mjs';
-import { articleFeedbackScript, articleFeedbackNav, articleRatingTeaser, articleFeedbackSection, articleUpdatedDate, syncGuideFeedback } from './article-feedback-template.mjs';
+import { articleFeedbackScript, articleFeedbackNav, articleMetaRow, articleFeedbackSection, articleUpdatedDate, syncGuideFeedback } from './article-feedback-template.mjs';
 
 const origin = 'https://spincresta.com';
 const languages = Object.keys(newsCopy);
@@ -159,8 +159,7 @@ function content(lang, post) {
     <header class="account-dashboard-heading editorial-reading-heading">
       <h1 id="news-title">${newsIcon} ${escape(title)}</h1>
       <p class="news-lead">${prose(post,lead || summary,lang)}</p>
-      ${articleMeta(lang,post)}
-      ${articleRatingTeaser}
+      ${articleMetaRow(articleMeta(lang,post))}
     </header>
     <div class="account-layout">
       <aside class="account-sidebar editorial-contents"><p id="contents">${ui.contents}</p><nav class="account-menu" aria-labelledby="contents" data-editorial-contents>
@@ -172,8 +171,9 @@ function content(lang, post) {
       ${renderParagraphs(post,paragraphs,lang)}</section>`).join('\n')}${reviewLink ? `\n      <p><a href="${root(lang)+post.links.GETX}">${escape(reviewLink)}</a></p>` : ''}
       <a class="cta-secondary" href="${archive(lang)}">${ui.all}</a>
       </div>
+      ${articleFeedbackSection(lang,post.slug)}
     </div>
-    </article>${articleFeedbackSection(lang,post.slug)}<section class="article-related container" aria-labelledby="related"><h2 id="related">${ui.more}</h2>${cards(lang,{except:post})}</section>`;
+    </article><section class="article-related container" aria-labelledby="related"><h2 id="related">${ui.more}</h2>${cards(lang,{except:post})}</section>`;
 }
 
 function countryDirectory(lang) {

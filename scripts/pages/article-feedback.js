@@ -1,5 +1,5 @@
 import { articleFeedbackCopy } from '../article-feedback-copy.js?v=20261218-article-feedback';
-import { escapeHtml, renderStars, renderRatingOptions, renderRatingTeaser, accountBridge, waitForAccountBridge } from './brand-feedback.js?v=20261218-shared-feedback';
+import { escapeHtml, renderRatingOptions, renderRatingTeaser, accountBridge, waitForAccountBridge } from './brand-feedback.js?v=20261218-shared-feedback';
 import { siteIconMarkup } from '../site-icons.js?v=20261119-site-icons';
 
 const ENDPOINT = 'https://api.spincresta.com/api/article-feedback';
@@ -68,26 +68,18 @@ export function starRatingLabel(locale, value, copy = copyFor(locale)) {
 
 function feedbackMarkup(locale) {
   const c = copyFor(locale);
-  return `<div class="brand-feedback-heading">
-    <div><h2 id="article-feedback-title">${siteIconMarkup('chat','site-icon site-icon--heading')} ${escapeHtml(c.title)}</h2><p>${escapeHtml(c.intro)}</p></div>
-    <div class="brand-feedback-score" aria-live="polite" data-article-score hidden>
-      <strong data-article-average hidden></strong>
-      <div class="brand-feedback-stars" data-article-stars aria-hidden="true">${renderStars(0)}</div>
-      <span data-article-counts></span>
-    </div>
-  </div>
-  <div class="brand-feedback-compose" data-article-compose hidden>
+  return `<div class="brand-feedback-compose" data-article-compose hidden>
     <button type="button" class="brand-feedback-signin" data-article-signin>${escapeHtml(c.signIn)}</button>
     <form data-article-rating-form hidden>
-      <h3 id="article-rate-title">${siteIconMarkup('star','site-icon site-icon--heading')} ${escapeHtml(c.rateTitle)}</h3>
+      <h2 id="article-rate-title">${siteIconMarkup('star','site-icon site-icon--heading')} ${escapeHtml(c.rateTitle)}</h2>
       <p>${escapeHtml(c.rateHint)}</p>
       <fieldset class="brand-feedback-rating" aria-labelledby="article-rate-title"><div class="brand-feedback-rating-options">${renderRatingOptions(c,{idPrefix:'article-rating',labelFor:value=>starRatingLabel(locale,value,c)})}</div></fieldset>
       <button class="brand-feedback-submit" type="submit">${escapeHtml(c.saveRating)}</button>
       <p class="brand-feedback-status" role="status" aria-live="polite"></p>
     </form>
     <form data-article-comment-form hidden>
-      <h3 id="article-comment-title">${siteIconMarkup('chat','site-icon site-icon--heading')} ${escapeHtml(c.commentTitle)}</h3>
-      <label><span class="article-comment-label">${escapeHtml(c.placeholder)}</span><textarea name="body" rows="4" minlength="3" maxlength="3000" placeholder="${escapeHtml(c.placeholder)}" required></textarea></label>
+      <h2 id="article-comment-title">${siteIconMarkup('chat','site-icon site-icon--heading')} ${escapeHtml(c.commentTitle)}</h2>
+      <label><span class="article-comment-label">${escapeHtml(c.placeholder)}</span><textarea name="body" rows="4" minlength="3" maxlength="3000" required></textarea></label>
       <small>${escapeHtml(c.lengthHint)}</small>
       <button class="brand-feedback-submit" type="submit">${escapeHtml(c.sendComment)}</button>
       <p class="brand-feedback-status" role="status" aria-live="polite"></p>
@@ -113,7 +105,6 @@ export async function initArticleFeedback({ section, teaser, locale = 'en', endp
   const topComment = section.querySelector('[data-article-comment-form]');
   const more = section.querySelector('[data-article-more]');
   const loadStatus = section.querySelector('[data-article-load-status]');
-  const score = section.querySelector('[data-article-score]');
   let ready = false, page = 0, loading = false;
   const state = () => accountBridge()?.getState?.() || {};
   const registered = () => Boolean(state().signedIn && state().registrationComplete);
@@ -159,12 +150,6 @@ export async function initArticleFeedback({ section, teaser, locale = 'en', endp
     return url;
   };
   const renderSummary = summary => {
-    score.hidden = false;
-    const average = section.querySelector('[data-article-average]');
-    average.hidden = !summary.ratingCount;
-    average.textContent = summary.ratingCount ? new Intl.NumberFormat(locale, {minimumFractionDigits:1, maximumFractionDigits:1}).format(summary.averageRating) : '';
-    section.querySelector('[data-article-stars]').innerHTML = renderStars(summary.averageRating);
-    section.querySelector('[data-article-counts]').textContent = feedbackCounts(summary, locale);
     if (teaser) {
       teaser.innerHTML = renderRatingTeaser(summary, locale, feedbackCounts(summary, locale));
       teaser.hidden = false;
