@@ -9107,12 +9107,12 @@ body.home-page .home-recommendations[data-selected-country] + .home-new-reviews:
   margin-block-start: calc(clamp(24px, 2vw, 32px) - var(--home-section-gap));
 }
 
-body.home-page .home-showcase-section {
+:is(body.home-page, .article-latest-reviews) .home-showcase-section {
   min-width: 0;
   scroll-margin-top: 104px;
 }
 
-body.home-page .home-showcase-heading {
+:is(body.home-page, .home-new-reviews) .home-showcase-heading {
   display: grid;
   grid-template-columns: minmax(0, 0.85fr) minmax(320px, 0.7fr);
   gap: clamp(24px, 5vw, 72px);
@@ -9120,7 +9120,7 @@ body.home-page .home-showcase-heading {
   margin-bottom: clamp(24px, 3vw, 38px);
 }
 
-body.home-page .home-showcase-heading h2 {
+:is(body.home-page, .home-new-reviews) .home-showcase-heading h2 {
   max-width: 18ch;
   margin: 10px 0 0;
   color: var(--text-main);
@@ -9131,7 +9131,7 @@ body.home-page .home-showcase-heading h2 {
   text-wrap: balance;
 }
 
-body.home-page .home-showcase-heading > p {
+:is(body.home-page, .home-new-reviews) .home-showcase-heading > p {
   max-width: 64ch;
   margin: 0;
   color: var(--text-muted);
@@ -9154,13 +9154,13 @@ body.home-page .home-recommendation-grid .casino-actions.has-single-action {
   --review-card-compact-gap: 10px;
 }
 
-body:is(.home-page, [data-country]) .home-new-reviews-grid {
+:is(body:is(.home-page, [data-country]), .home-new-reviews) .home-new-reviews-grid {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: 12px;
 }
 
-:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-card {
+:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews, .home-new-reviews) .home-new-review-card {
   display: grid;
   min-width: 0;
   grid-template-rows: 82px auto;
@@ -9175,19 +9175,19 @@ body:is(.home-page, [data-country]) .home-new-reviews-grid {
   transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
 
-:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-card:hover {
+:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews, .home-new-reviews) .home-new-review-card:hover {
   border-color: var(--surface-border);
   box-shadow: var(--shadow-hover);
   transform: translateY(-3px);
 }
 
-:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-card:focus-visible {
+:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews, .home-new-reviews) .home-new-review-card:focus-visible {
   outline: 2px solid var(--control-focus);
   outline-offset: -2px;
 }
 
-:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-logo,
-html:root :is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-logo {
+:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews, .home-new-reviews) .home-new-review-logo,
+html:root :is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews, .home-new-reviews) .home-new-review-logo {
   display: grid;
   min-width: 0;
   place-items: center;
@@ -9203,7 +9203,7 @@ html:root :is(body:is(.home-page, [data-country], .casinos-page), .brand-related
     );
 }
 
-:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-logo img {
+:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews, .home-new-reviews) .home-new-review-logo img {
   display: block;
   width: auto;
   max-width: 88%;
@@ -9212,7 +9212,7 @@ html:root :is(body:is(.home-page, [data-country], .casinos-page), .brand-related
   object-fit: contain;
 }
 
-:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-card > strong {
+:is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews, .home-new-reviews) .home-new-review-card > strong {
   display: flex;
   min-width: 0;
   min-height: 42px;
@@ -9495,7 +9495,7 @@ html:root body.home-page .home-secondary-action {
   background: rgba(15, 23, 42, 0.025);
 }
 
-html:root body:is(.home-page, [data-country]) .home-new-review-card,
+html:root :is(body:is(.home-page, [data-country]), .home-new-reviews) .home-new-review-card,
 html:root body.home-page .home-game-card,
 html:root .home-method-grid article {
   background-color: #fff;
@@ -9506,7 +9506,7 @@ html:root .home-method-grid article {
     --review-card-compact-width: 150px;
   }
 
-  body:is(.home-page, [data-country]) .home-new-reviews-grid {
+  :is(body:is(.home-page, [data-country]), .home-new-reviews) .home-new-reviews-grid {
     grid-template-columns: none;
     grid-template-rows: repeat(2, auto);
     grid-auto-flow: column;
@@ -9553,13 +9553,13 @@ html:root .home-method-grid article {
     --home-section-gap: 56px;
   }
 
-  body.home-page .home-showcase-heading {
+  :is(body.home-page, .home-new-reviews) .home-showcase-heading {
     grid-template-columns: minmax(0, 1fr);
     gap: 14px;
     align-items: start;
   }
 
-  body.home-page .home-showcase-heading h2 {
+  :is(body.home-page, .home-new-reviews) .home-showcase-heading h2 {
     max-width: none;
     font-size: var(--type-title);
   }
@@ -9571,15 +9571,15 @@ html:root .home-method-grid article {
     --review-card-compact-width: 132px;
   }
 
-  :is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-card {
+  :is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews, .home-new-reviews) .home-new-review-card {
     grid-template-rows: 74px auto;
   }
 
-  :is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-logo {
+  :is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews, .home-new-reviews) .home-new-review-logo {
     padding: 11px 10px;
   }
 
-  :is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews) .home-new-review-logo img {
+  :is(body:is(.home-page, [data-country], .casinos-page), .brand-related-reviews, .home-new-reviews) .home-new-review-logo img {
     max-height: 43px;
   }
 

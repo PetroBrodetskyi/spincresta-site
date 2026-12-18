@@ -10,6 +10,7 @@ import { australiaGuide } from './australia-search-copy.mjs';
 import { directoryLabels } from './search-directory-labels.mjs';
 import { collectionGrids, syncCollection } from './collection-search.mjs';
 import { syncRegulatoryGuide } from './country-regulatory-guides.mjs';
+import { syncArticleReviewSection } from './latest-review-section.mjs';
 
 const escape = s => s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const origin = 'https://spincresta.com';
@@ -105,6 +106,25 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     if(next!==html){changed++;if(apply)fs.writeFileSync(file,next);else if(changed<=5)console.error(file);}
   }
   console.log(`Review discovery: ${total} pages, ${changed} ${apply?'updated':'pending'}.`);
+  let articleChanges = 0;
+  for (const lang of Object.keys(HOME_LABELS)) {
+    const root = '.' + prefix(lang);
+    const directory = root + 'articles/';
+    if (!fs.existsSync(directory)) continue;
+    const home = syncDiscovery(fs.readFileSync(root + 'index.html', 'utf8'), lang, null, sitemap);
+    const files = [directory + 'index.html', ...fs.readdirSync(directory, {withFileTypes: true})
+      .filter(entry => entry.isDirectory()).map(entry => directory + entry.name + '/index.html')];
+    for (const file of files) {
+      if (!fs.existsSync(file)) continue;
+      const html = fs.readFileSync(file, 'utf8');
+      const next = syncArticleReviewSection(html, home);
+      if (next === html) continue;
+      articleChanges++;
+      if (apply) fs.writeFileSync(file, next); else console.error(file);
+    }
+  }
+  console.log(`Article review sections: ${articleChanges} ${apply?'updated':'pending'}.`);
+  if (!apply && articleChanges) process.exitCode = 1;
   let collections = 0;
   for (const lang of Object.keys(HOME_LABELS)) for (const route of Object.keys(collectionGrids)) {
     const file = '.' + prefix(lang) + route + '/index.html';

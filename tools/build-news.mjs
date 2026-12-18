@@ -4,6 +4,7 @@ import { articleCategories, newsCopy } from './news-copy.mjs';
 import { syncDefaultTheme } from './sync-default-theme.mjs';
 import { siteIconMarkup } from '../scripts/site-icons.js';
 import { renderCountryHubLinks } from './country-hub-links.mjs';
+import { latestReviewSection } from './latest-review-section.mjs';
 
 const origin = 'https://spincresta.com';
 const languages = Object.keys(newsCopy);
@@ -12,7 +13,7 @@ const archive = lang => root(lang) + 'articles/';
 const route = (lang, post) => archive(lang) + (post ? post.slug + '/' : '');
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
-const stylesheet = '<link rel="stylesheet" href="/styles/news.css?v=20261218-article-layout" />';
+const stylesheet = '<link rel="stylesheet" href="/styles/news.css?v=20261218-shared-editorial" />';
 const newsIcon = siteIconMarkup('news', 'site-icon site-icon--heading');
 const guideCover = '/images/articles/casino-checklist.png';
 
@@ -53,9 +54,26 @@ function category(lang, post) {
   return newsCopy[lang].categories[post.category];
 }
 
+function formattedDate(lang, date) {
+  return new Intl.DateTimeFormat(lang === 'pt' ? 'pt-PT' : lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date));
+}
+
 function meta(lang, post) {
-  const date = new Intl.DateTimeFormat(lang === 'pt' ? 'pt-PT' : lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(post.date));
-  return `<div class="news-meta"><span>${category(lang, post)}</span><time datetime="${post.date}">${date}</time></div>`;
+  return `<div class="news-meta"><span>${category(lang, post)}</span><time datetime="${post.date}">${formattedDate(lang,post.date)}</time></div>`;
+}
+
+function articleMeta(lang, post) {
+  const ui = newsCopy[lang];
+  const copy = post.translations[lang];
+  const prose = [copy.lead, copy.summary, ...copy.sections.flat()].filter(Boolean).join(' ');
+  const count = [...new Intl.Segmenter(lang, {granularity: 'word'}).segment(prose)].filter(word => word.isWordLike).length;
+  const minutes = Math.max(1, Math.ceil(count / 220));
+  const duration = new Intl.NumberFormat(lang, {style: 'unit', unit: 'minute', unitDisplay: 'long'}).format(minutes);
+  return `<div class="blog-article-meta">
+          <span><span class="blog-meta-label">${escape(ui.published)}</span> <time datetime="${post.date}">${formattedDate(lang,post.date)}</time></span>
+          <span><span class="blog-meta-label">${escape(ui.author)}</span> ${escape(ui.editorialTeam)}</span>
+          <span><span class="blog-meta-label">${escape(ui.readTime)}</span> <time datetime="PT${minutes}M">${escape(duration)}</time></span>
+        </div>`;
 }
 
 function guide(lang) {
@@ -96,18 +114,25 @@ function content(lang, post) {
       ${['all', ...articleCategories].map(key => `<button type="button" class="filter-btn${key === 'all' ? ' active' : ''}" data-category="${key}" aria-pressed="${key === 'all'}">${escape(key === 'all' ? ui.all : ui.categories[key])}</button>`).join('\n      ')}
     </div>
     </section><section class="content country-catalog-results" aria-labelledby="news-title" data-article-catalog><div class="container">${cards(lang)}<p class="article-empty" data-article-empty role="status" hidden>${escape(ui.emptyCategory)}</p></div></section>`;
-  const {title, summary, sections, reviewLink} = post.translations[lang];
-  return `<div class="articles-layout container">
-    <aside class="article-toc"><h2 id="contents">${ui.contents}</h2><nav aria-labelledby="contents" data-editorial-contents>
-    ${sections.map(([h],i)=>`<a href="#section-${i+1}"${i===0?' aria-current="location"':''}>${escape(h)}</a>`).join('\n')}</nav></aside>
-    <article class="news-story" aria-labelledby="news-title"><header>
-      ${meta(lang,post)}<h1 id="news-title">${newsIcon} ${escape(title)}</h1>
-      <p class="news-lead">${prose(post,summary,lang)}</p></header>
+  const {title, lead, summary, sections, reviewLink} = post.translations[lang];
+  return `<article class="news-story account-dashboard editorial-dashboard editorial-reading-page container" aria-labelledby="news-title">
+    <header class="account-dashboard-heading editorial-reading-heading">
+      <h1 id="news-title">${newsIcon} ${escape(title)}</h1>
+      <p class="news-lead">${prose(post,lead || summary,lang)}</p>
+      ${articleMeta(lang,post)}
+    </header>
+    <div class="account-layout">
+      <aside class="account-sidebar editorial-contents"><p id="contents">${ui.contents}</p><nav class="account-menu" aria-labelledby="contents" data-editorial-contents>
+      ${sections.map(([h],i)=>`<a href="#section-${i+1}"${i===0?' aria-current="location"':''}>${siteIconMarkup(post.sectionIcons?.[i] || 'book', 'site-icon', 20)}<span>${escape(h)}</span></a>`).join('\n')}</nav></aside>
+      <div class="account-panel editorial-article-prose article-prose">
+      ${lead ? `<p class="article-introduction">${prose(post,summary,lang)}</p>` : ''}
       ${sections.map(([h,...paragraphs],i)=>`<section><h2 id="section-${i+1}">${escape(h)}</h2>
       ${paragraphs.map(p=>'<p>'+prose(post,p,lang)+'</p>').join('\n')}</section>`).join('\n')}
       ${reviewLink ? `<p><a href="${root(lang)+post.links.GETX}">${escape(reviewLink)}</a></p>` : ''}
-      <a class="cta-secondary" href="${archive(lang)}">${ui.all}</a></article>
-    </div><section class="article-related container" aria-labelledby="related"><h2 id="related">${ui.more}</h2>${cards(lang,{except:post})}</section>`;
+      <a class="cta-secondary" href="${archive(lang)}">${ui.all}</a>
+      </div>
+    </div>
+    </article><section class="article-related container" aria-labelledby="related"><h2 id="related">${ui.more}</h2>${cards(lang,{except:post})}</section>`;
 }
 
 function countryDirectory(lang) {
@@ -172,7 +197,7 @@ function head(lang, post) {
     ${stylesheet}${post ? '' : '\n    <script type="module" src="/scripts/pages/article-filters.js?v=20261218"></script>'}
     <link rel="icon" type="image/png" href="/favicon-64.png" />
   </head>
-  <body data-page="articles" data-language="${lang}">`;
+  <body${post ? ' class="blog-article-page"' : ''} data-page="articles" data-language="${lang}">`;
 }
 
 function footer(html, lang) {
@@ -205,13 +230,15 @@ for (const lang of languages) {
   // Keep the guide itself, sharing metadata, and all discovery cards in sync.
   output.set(guideFile, guideHtml.replaceAll(oldCover, origin + guideCover));
   const homeFile = '.' + root(lang) + 'index.html';
-  output.set(homeFile, updateHome(fs.readFileSync(homeFile, 'utf8'), lang));
+  const home = updateHome(fs.readFileSync(homeFile, 'utf8'), lang);
+  output.set(homeFile, home);
   // Reuse the localized shell; syncDefaultTheme derives the language links from this page's alternates.
   const blog = fs.readFileSync('.' + root(lang) + 'blog/index.html', 'utf8');
   for (const post of [null, ...posts]) {
     const shell = blog.replace(/<title>[\s\S]*?<body[^>]*>/, () => head(lang, post))
       .replace(/<main\b[\s\S]*?<\/main>/, () => `<main class="news-page"${post ? ' data-editorial-reading' : ''}>
       ${content(lang, post)}
+      <div class="container article-latest-reviews">${latestReviewSection(home)}</div>
       ${countryDirectory(lang)}
     </main>`);
     if (!shell.includes('news-page"') || !shell.includes('data-page="articles"')) throw Error('Unexpected shell: ' + lang);

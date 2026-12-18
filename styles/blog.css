@@ -25,6 +25,13 @@ body.blog-article-page:has(.editorial-reading-page) {
   overflow-x: clip;
 }
 
+/* All articles use native smooth fragment navigation and honor reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  html:has([data-editorial-reading]) {
+    scroll-behavior: smooth;
+  }
+}
+
 .editorial-reading-heading .blog-article-meta {
   gap: 6px 18px;
   margin-top: 16px;
@@ -67,7 +74,7 @@ html:root .editorial-reading-heading .blog-article-meta > span {
 }
 
 .editorial-article-prose h2 {
-  scroll-margin-block-start: calc(var(--header-height, 68px) + 16px);
+  scroll-margin-block-start: calc(var(--header-height, 68px) + 24px);
   font-size: var(--type-section);
 }
 

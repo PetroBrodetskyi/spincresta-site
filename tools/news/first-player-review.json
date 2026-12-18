@@ -3,9 +3,11 @@
   "category": "spincresta",
   "image": "/images/email/reply.png",
   "artStyle": "illustration",
+  "sectionIcons": ["review", "chat"],
   "translations": {
     "en": {
       "title": "Our first player review is in: Robert on GETX",
+      "lead": "Five stars. But how long did the withdrawal actually take?",
       "summary": "SpinCresta’s first player review arrived on December 17, in Spanish. Robert gave GETX five stars. One detail caught our attention: he withdraws to a USDT wallet.",
       "sections": [
         [
@@ -23,6 +25,7 @@
     },
     "uk": {
       "title": "Наш перший відгук: що Роберт розповів про GETX",
+      "lead": "П’ять зірок. А скільки насправді тривала виплата?",
       "summary": "17 грудня Роберт залишив іспанською перший відгук на SpinCresta й поставив GETX п’ять зірок. Нам запам’яталася одна деталь: гроші він виводить на гаманець USDT.",
       "sections": [
         [
@@ -40,6 +43,7 @@
     },
     "de": {
       "title": "Unsere erste Spielerbewertung: Robert über GETX",
+      "lead": "Fünf Sterne. Doch wie lange dauerte die Auszahlung?",
       "summary": "Am 17. Dezember gab Robert GETX fünf Sterne. Er schrieb auf Spanisch und erwähnte ein Detail, das uns neugierig machte: Für Auszahlungen nutzt er eine USDT-Wallet.",
       "sections": [
         [
@@ -57,6 +61,7 @@
     },
     "es": {
       "title": "Nuestra primera reseña: Robert cuenta su experiencia en GETX",
+      "lead": "Cinco estrellas. ¿Cuánto tardó en recibir el dinero?",
       "summary": "El 17 de diciembre, Robert nos dejó en español la primera reseña de SpinCresta. Le dio cinco estrellas a GETX. Un detalle nos llamó la atención: para retirar dinero usa un monedero de USDT.",
       "sections": [
         [
@@ -74,6 +79,7 @@
     },
     "it": {
       "title": "La nostra prima recensione: Robert racconta GETX",
+      "lead": "Cinque stelle. Ma quanto tempo ha dovuto aspettare per ricevere i soldi?",
       "summary": "Il 17 dicembre Robert ha dato cinque stelle a GETX. Ha scritto in spagnolo e ci ha incuriosito un dettaglio: per i prelievi usa un portafoglio USDT.",
       "sections": [
         [
@@ -91,6 +97,7 @@
     },
     "pl": {
       "title": "Nasza pierwsza opinia gracza: Robert o GETX",
+      "lead": "Pięć gwiazdek. Ale ile naprawdę trwała wypłata?",
       "summary": "17 grudnia Robert przyznał GETX pięć gwiazdek. Napisał po hiszpańsku. Naszą uwagę zwrócił jeden szczegół: pieniądze wypłaca na portfel USDT.",
       "sections": [
         [
@@ -108,6 +115,7 @@
     },
     "pt": {
       "title": "A nossa primeira avaliação: Robert conta como foi jogar no GETX",
+      "lead": "Cinco estrelas. Mas quanto tempo demorou o levantamento?",
       "summary": "A 17 de dezembro, Robert deu cinco estrelas ao GETX. Escreveu em espanhol e houve um pormenor que nos despertou a curiosidade: recebe os levantamentos numa carteira de USDT.",
       "sections": [
         [
@@ -125,6 +133,7 @@
     },
     "fr": {
       "title": "Notre premier avis de joueur : Robert raconte son expérience sur GETX",
+      "lead": "Cinq étoiles. Mais combien de temps le retrait a-t-il pris ?",
       "summary": "Le 17 décembre, Robert a donné cinq étoiles à GETX. Son avis est en espagnol. Un détail a retenu notre attention : il utilise un portefeuille en USDT pour ses retraits.",
       "sections": [
         [
@@ -142,6 +151,7 @@
     },
     "hi": {
       "title": "हमारी पहली खिलाड़ी समीक्षा: GETX पर Robert का अनुभव",
+      "lead": "पाँच सितारे। लेकिन पैसे मिलने में कितना समय लगा?",
       "summary": "17 दिसंबर को Robert ने स्पैनिश में समीक्षा लिखकर GETX को पाँच सितारे दिए। एक बात ने हमारा ध्यान खींचा: पैसे निकालने के लिए वे USDT वॉलेट इस्तेमाल करते हैं।",
       "sections": [
         [
@@ -159,6 +169,7 @@
     },
     "fi": {
       "title": "Ensimmäinen pelaaja-arvostelumme: Robert kertoo GETX:stä",
+      "lead": "Viisi tähteä. Mutta kauanko kotiutus oikeasti kesti?",
       "summary": "Robert antoi GETX:lle viisi tähteä 17. joulukuuta. Hän kirjoitti espanjaksi. Huomiomme kiinnittyi yhteen yksityiskohtaan: Robert kotiuttaa rahansa USDT-lompakkoon.",
       "sections": [
         [

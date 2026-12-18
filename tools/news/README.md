@@ -4,7 +4,9 @@ Copy `first-player-review.json` into a new JSON file in this directory. The file
 
 - Use the actual publication date (YYYY-MM-DD), one category from `spincresta` (project updates), `news` (industry news), `igaming` (industry analysis and products), `events` (conferences and events), or `guides` (practical guides), and an existing image under `/images/`. The category determines the archive filter, card label, and article schema. The localized labels are defined in `tools/news-copy.mjs`.
 - Set `"artStyle": "illustration"` for transparent blue-and-white artwork so cards center the illustration instead of cropping it. The guide cover is generated from `images/articles/casino-checklist.svg` (PNG export at 480 × 352).
+- The latest-review section is shared with the localized homepage; `tools/sync-search-discovery.mjs` updates it on article pages whenever the homepage review list changes.
 - Write each locale's headline, short summary and sections. Each section is an array containing a heading followed by one or more paragraphs. No HTML.
+- Optionally provide a shorter `lead` displayed below the headline. When present, the longer `summary` becomes the article's introductory paragraph and remains the SEO description.
 - For an internal link, use `[GETX]` in prose and map it in `links` to a site path without a leading slash or locale. The generator inserts the locale and keeps cards and metadata plain. Omit unused links.
 - Run `node tools/build-news.mjs`, then the site's shell, presentation and clear-copy checks. Update the sitemap using `node tools/generate-sitemap.mjs` and review the diff for unrelated lastmod changes.
 - Verify with `node tools/build-news.mjs --check`, `node --test tools/test-news.mjs` and `node tools/verify-site-seo.mjs`. The generator does not delete old pages or redirect renamed URLs. Check the home teasers, archive, article and search before release.

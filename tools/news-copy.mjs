@@ -88,10 +88,23 @@ const categoryCopy = {
   hi: ['समाचार', 'iGaming', 'इवेंट', 'गाइड', 'लेख की श्रेणियाँ', 'इस श्रेणी में अभी कोई लेख नहीं है।'],
   fi: ['Uutiset', 'iGaming', 'Tapahtumat', 'Oppaat', 'Artikkelien kategoriat', 'Tässä kategoriassa ei ole vielä artikkeleita.'],
 };
+const editorialMetaCopy = {
+  en: ['Published', 'By', 'SpinCresta editorial team', 'Read time'],
+  de: ['Veröffentlicht', 'Von', 'SpinCresta-Redaktion', 'Lesezeit'],
+  es: ['Publicado', 'Autoría', 'Redacción de SpinCresta', 'Tiempo de lectura'],
+  it: ['Pubblicato', 'Autore', 'Redazione di SpinCresta', 'Tempo di lettura'],
+  pl: ['Opublikowano', 'Autor', 'Redakcja SpinCresta', 'Czas czytania'],
+  uk: ['Опубліковано', 'Автор', 'Редакція SpinCresta', 'Час читання'],
+  pt: ['Publicado', 'Autor', 'Redação da SpinCresta', 'Tempo de leitura'],
+  fr: ['Publié', 'Auteur', 'Rédaction de SpinCresta', 'Temps de lecture'],
+  hi: ['प्रकाशन', 'लेखक', 'SpinCresta संपादकीय टीम', 'पढ़ने का समय'],
+  fi: ['Julkaistu', 'Kirjoittaja', 'SpinCrestan toimitus', 'Lukuaika'],
+};
 
 export const newsCopy = Object.fromEntries(Object.entries(labels).map(([lang, [, , read, industry, description]]) => {
   const [news, all, contents, more] = articles[lang];
   const [updates, igaming, events, guides, categoryLabel, emptyCategory] = categoryCopy[lang];
   const categories = { spincresta: 'SpinCresta', news: updates, igaming, events, guides };
-  return [lang, { news, all, contents, more, read, industry, description, categories, categoryLabel, emptyCategory }];
+  const [published, author, editorialTeam, readTime] = editorialMetaCopy[lang];
+  return [lang, { news, all, contents, more, read, industry, description, categories, categoryLabel, emptyCategory, published, author, editorialTeam, readTime }];
 }));

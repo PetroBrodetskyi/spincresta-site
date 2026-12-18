@@ -427,7 +427,7 @@ html:root body .market-country-picker {
   box-shadow: none;
 }
 
-html:root body.home-page :is(.home-country-directory, .home-new-reviews, .home-new-games) {
+html:root :is(body.home-page :is(.home-country-directory, .home-new-reviews, .home-new-games), .home-showcase-section.home-new-reviews) {
   --home-band-color: var(--editorial-band);
   border: 0;
   border-radius: 0;
@@ -437,7 +437,7 @@ html:root body.home-page :is(.home-country-directory, .home-new-reviews, .home-n
   box-shadow: none;
 }
 
-html:root body.home-page :is(.home-new-reviews, .home-new-games) {
+html:root :is(body.home-page :is(.home-new-reviews, .home-new-games), .home-showcase-section.home-new-reviews) {
   padding-block: var(--editorial-band-block-padding);
   padding-inline: 0;
 }

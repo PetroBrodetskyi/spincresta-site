@@ -6,6 +6,7 @@ import { newsIndex } from '../scripts/news-index.js';
 import { articleCategories, newsCopy } from './news-copy.mjs';
 import { articleCategoryFromHash } from '../scripts/pages/article-filters.js';
 import { renderCountryHubLinks } from './country-hub-links.mjs';
+import { latestReviewSection, syncArticleReviewSection } from './latest-review-section.mjs';
 
 test('category URL fragments select supported filters and fall back to all articles', () => {
   const keys = ['all', ...articleCategories];
@@ -15,6 +16,17 @@ test('category URL fragments select supported filters and fall back to all artic
 
 test('news pages and discovery links match the editorial source', () => {
   execFileSync(process.execPath, ['tools/build-news.mjs', '--check']);
+});
+
+test('updating the homepage latest reviews updates the shared article section only', () => {
+  const home = fs.readFileSync('index.html', 'utf8');
+  const story = fs.readFileSync('articles/first-player-review/index.html', 'utf8');
+  const section = latestReviewSection(home);
+  const revised = section.replace('Latest casino reviews', 'Latest reviews');
+  const updated = syncArticleReviewSection(story, home.replace(section, revised));
+  assert.notEqual(updated, story);
+  assert.equal(latestReviewSection(updated), revised);
+  assert.equal(updated.replace(revised, section), story);
 });
 
 test('each news archive links the same localized articles as search, newest first', () => {
@@ -34,6 +46,11 @@ test('each news archive links the same localized articles as search, newest firs
     const countryHrefs = [...countries.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
     assert.deepEqual(countryHrefs, renderCountryHubLinks(lang).map(link => link.match(/href="([^"]+)"/)[1]));
     assert.ok(main.indexOf('data-static-article-countries') > main.indexOf('data-article-catalog'));
+    const sharedReviews = latestReviewSection(read(root));
+    assert.equal(latestReviewSection(main), sharedReviews);
+    assert.ok(main.indexOf(sharedReviews) > main.indexOf('data-article-catalog'));
+    assert.ok(main.indexOf(sharedReviews) < main.indexOf('data-static-article-countries'));
+    assert.equal(syncArticleReviewSection(main, read(root)), main);
     const guide = root + 'blog/how-to-choose-an-online-casino/';
     const guideCover = '/images/articles/casino-checklist.png';
     const guideHtml = read(guide);
@@ -56,12 +73,22 @@ test('each news archive links the same localized articles as search, newest firs
       assert.equal(story.inLanguage, lang);
       assert.ok(Object.values(newsCopy[lang].categories).includes(story.articleSection));
       assert.ok(html.includes('<time datetime="' + story.datePublished + '">'));
+      assert.match(html, /<header class="account-dashboard-heading editorial-reading-heading">[\s\S]*?<h1 id="news-title">[\s\S]*?class="blog-article-meta"[\s\S]*?<time datetime="PT\d+M">[\s\S]*?<\/header>\s*<div class="account-layout">/);
+      assert.match(html, /<aside class="account-sidebar editorial-contents">/);
+      assert.match(html, /<nav class="account-menu" aria-labelledby="contents" data-editorial-contents>/);
+      assert.match(html, /<div class="account-panel editorial-article-prose article-prose">/);
+      if (href.endsWith('/first-player-review/')) {
+        assert.match(html, /<p class="article-introduction">[^<]+<\/p>/);
+      }
       assert.ok(html.includes('class="cta-secondary" href="' + archive + '"'));
       const menu = html.match(/<nav [^>]*data-editorial-contents>([\s\S]*?)<\/nav>/)[1];
       const related = html.match(/<section class="article-related container"[\s\S]*?<\/section>/)[0];
       assert.ok(html.indexOf(related) > html.indexOf('</article>'));
       assert.ok(related.includes('href="' + guide + '"'));
       assert.ok(html.indexOf('data-static-article-countries') > html.indexOf(related));
+      assert.equal(latestReviewSection(html), sharedReviews);
+      assert.ok(html.indexOf(sharedReviews) > html.indexOf(related));
+      assert.ok(html.indexOf(sharedReviews) < html.indexOf('data-static-article-countries'));
       assert.ok(!related.includes('href="' + href + '"'));
       assert.ok(html.includes('href="' + guide + '"'));
       const anchors = [...menu.matchAll(/href="#([^"]+)"/g)].map(m => m[1]);
