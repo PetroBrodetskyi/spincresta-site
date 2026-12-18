@@ -1,4 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="news" viewBox="0 0 24 24">
+    <path d="M5 20.5A2.5 2.5 0 0 1 2.5 18V8H7m-2 12.5h14A2.5 2.5 0 0 0 21.5 18V4H7v14a2 2 0 0 1-2 2.5Z"/>
+    <path d="M10.5 8h7.5m-7.5 4h3m-3 4h3m3.5-4v4"/>
+  </symbol>
   <symbol id="pause" viewBox="0 0 24 24">
     <path d="M9 5v14m6-14v14"/>
   </symbol>

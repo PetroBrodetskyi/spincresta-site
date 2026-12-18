@@ -207,7 +207,7 @@ html:root body.casinos-page .catalog-directory .home-new-review-card > .casino-n
 
 html:root body.casinos-page .catalog-directory .all-countries {
   margin-top: 40px;
-  background: var(--editorial-band);
+  background: var(--country-directory-bg);
   border-radius: 0;
 }
 

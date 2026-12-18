@@ -9,7 +9,7 @@ export const TOPIC_ICONS = Object.freeze({
 const LINK_ICONS = Object.freeze({
   'top-casinos': 'trophy', 'new-casinos': 'sparkles', 'top-rated': 'star', 'exclusive-offers': 'bonus',
   'responsible-gambling': 'safety', 'privacy-policy': 'lock', 'casinos-and-betting': 'games',
-  'payment-methods': 'payments', 'game-providers': 'layers', partners: 'link', about: 'user', blog: 'book',
+  'payment-methods': 'payments', 'game-providers': 'layers', partners: 'link', about: 'user', blog: 'book', articles: 'news',
 });
 
 export function linkIconFor(href, base) {
@@ -27,6 +27,7 @@ export function siteIconMarkup(icon, classes = 'site-icon', size = 24) {
     ? '/icons/ui/review-method.svg?v=20261122-compact-reviews'
     : ['arrow-left', 'chevron-down', 'copy', 'check', 'download', 'refresh'].includes(icon)
     ? '/icons/ui/review-method.svg?v=20261122-moderator-contacts'
+    : icon === 'news' ? '/icons/ui/review-method.svg?v=20261217-news'
     : icon === 'layers' ? '/icons/ui/review-method.svg?v=20261123-brand-providers' : SITE_ICON_SPRITE;
   return `<svg class="${classes}" width="${size}" height="${size}" aria-hidden="true" focusable="false"><use href="${sprite}#${icon}"></use></svg>`;
 }

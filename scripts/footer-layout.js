@@ -1,7 +1,7 @@
 import { blockingDescription, blockingResource } from './betblocker.js';
 
 const CASINO_LINKS = ['casinos-and-betting', 'payment-methods', 'game-providers', 'responsible-gambling'];
-const SITE_LINKS = ['about', 'blog', 'partners', 'privacy-policy'];
+const SITE_LINKS = ['about', 'articles', 'blog', 'partners', 'privacy-policy'];
 
 const CASINOS_HEADING = {
   en: 'Casinos', de: 'Casinos', es: 'Casinos', it: 'Casinò', pl: 'Kasyna',

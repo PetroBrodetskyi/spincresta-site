@@ -6,11 +6,12 @@ import { COUNTRIES } from './countries.js';
 import { getFeaturedHomeBrands } from './featured-brands.js?v=20261119-shared-search';
 import { initFaqSections } from './faq.js?v=20261119-faq-layout';
 import { initFooterNewsletter } from './footer-newsletter.js?v=20261206-search-snippet';
-import { layoutFooter } from './footer-layout.js?v=20261213-external-links';
+import { layoutFooter } from './footer-layout.js?v=20261217-news';
+import { newsIndex } from './news-index.js';
 import { initAccountAuth, prepareAccountHeader } from './account-auth.js?v=20261217-threads';
 import { headerSearchIcon } from './header-controls.js?v=20261124-static-header';
 import { bindMobileEditorialCards } from './editorial-accordion.js?v=20261125-country-guides';
-import { initSiteIcons, siteIconMarkup } from './site-icons.js?v=20261124-provider-cards';
+import { initSiteIcons, siteIconMarkup } from './site-icons.js?v=20261217-news';
 import { initSectionNavigation } from './section-navigation.js?v=20261119-light-editorial';
 import { bindImagePreview } from './image-preview.js?v=20261119-preview-loader';
 import { labelStaticPaymentIcons, paymentMethodLabel } from './payment-method-labels.js?v=20261215-betflare';
@@ -2034,6 +2035,9 @@ const getSiteSearchItems = () => {
     items.set(item.href, { ...item, haystack, searchTitle: normalizeSearchValue(item.label) });
   };
 
+  const news = newsIndex[SITE_LOCALE];
+  addItem({ label: news.label, href: localizedPagePath('/articles/'), keywords: 'SpinCresta articles' });
+  news.items.forEach(item => addItem({ ...item, type: news.label }));
   STATIC_SEARCH_ITEMS.forEach(item => addItem({
     ...item,
     label: SITE_LOCALE === 'de' ? item.labelDe || item.label : SITE_LOCALE === 'es' ? item.labelEs || item.label : SITE_LOCALE === 'it' ? item.labelIt || item.label : SITE_LOCALE === 'pl' ? item.labelPl || item.label : SITE_LOCALE === 'uk' ? item.labelUk || item.label : SITE_LOCALE === 'pt' ? item.labelPt || item.label : SITE_LOCALE === 'fr' ? item.labelFr || item.label : SITE_LOCALE === 'hi' ? item.labelHi || item.label : SITE_LOCALE === 'fi' ? item.labelFi || item.label : item.label,
@@ -2245,15 +2249,16 @@ const initDesktopSiteSearch = () => {
 };
 
 
-const ensureFooterBlogLink = () => {
-  const blogHref = localizedPagePath('/blog/');
+const ensureFooterEditorialLinks = () => {
   document.querySelectorAll('.footer-nav').forEach((footerNav) => {
-    if (footerNav.querySelector(`a[href="${blogHref}"]`)) return;
-
-    const link = document.createElement('a');
-    link.href = blogHref;
-    link.textContent = uiCopy.blog;
-    footerNav.append(link);
+    for (const [path, title] of [['/blog/', uiCopy.blog], ['/articles/', newsIndex[SITE_LOCALE].label]]) {
+      const href = localizedPagePath(path);
+      if (footerNav.querySelector(`a[href="${href}"]`)) continue;
+      const link = document.createElement('a');
+      link.href = href;
+      link.textContent = title;
+      footerNav.append(link);
+    }
   });
 };
 
@@ -3507,7 +3512,7 @@ export const initCasinoPage = async () => {
   const pageCountry = document.body.dataset.country?.toUpperCase();
   const isBrandPage = Boolean(document.body.dataset.brand);
   if (pageType !== 'moderator') initFooterNewsletter(SITE_LOCALE);
-  ensureFooterBlogLink();
+  ensureFooterEditorialLinks();
   layoutFooter(SITE_LOCALE);
   if (pageType !== 'moderator') initLanguageSwitcher();
   if (!isBrandPage) initPageAccount();
@@ -3919,7 +3924,7 @@ export const initCasinoPage = async () => {
   }
 
   const countriesCloud = document.querySelector('.all-countries .countries-cloud, .about-country-list .countries-cloud');
-  countriesCloud?.replaceChildren(
+  if (!countriesCloud?.hasAttribute('data-static-article-countries')) countriesCloud?.replaceChildren(
     ...COUNTRIES.map(c => {
       const a = document.createElement('a');
       a.href = countryPagePath(c.slug);

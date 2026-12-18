@@ -1,0 +1,238 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { articleCategories, newsCopy } from './news-copy.mjs';
+import { syncDefaultTheme } from './sync-default-theme.mjs';
+import { siteIconMarkup } from '../scripts/site-icons.js';
+import { renderCountryHubLinks } from './country-hub-links.mjs';
+
+const origin = 'https://spincresta.com';
+const languages = Object.keys(newsCopy);
+const root = lang => lang === 'en' ? '/' : '/' + lang + '/';
+const archive = lang => root(lang) + 'articles/';
+const route = (lang, post) => archive(lang) + (post ? post.slug + '/' : '');
+const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
+const stylesheet = '<link rel="stylesheet" href="/styles/news.css?v=20261218-article-layout" />';
+const newsIcon = siteIconMarkup('news', 'site-icon site-icon--heading');
+const guideCover = '/images/articles/casino-checklist.png';
+
+function readPost(file) {
+  const post = JSON.parse(fs.readFileSync('tools/news/' + file, 'utf8'));
+  const slug = path.basename(file, '.json');
+  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || !articleCategories.includes(post.category)
+      || !/^\/images\/[\w/-]+\.(png|jpe?g|webp)$/.test(post.image) || !fs.existsSync('.' + post.image)
+      || new Date(post.date).toISOString().slice(0, 10) !== post.date) throw Error('Invalid news entry: ' + file);
+  const hasText = value => typeof value === 'string' && value.trim();
+  for (const lang of languages) {
+    const copy = post.translations[lang];
+    if (!hasText(copy?.title) || !hasText(copy.summary) || !copy.sections?.length ||
+        !copy.sections.every(row => Array.isArray(row) && row.length >= 2 && row.every(hasText))) {
+      throw Error('Incomplete news translation: ' + lang + '/' + file);
+    }
+  }
+  for (const href of Object.values(post.links || {})) {
+    if (!/^(?:[a-z0-9-]+\/)+(?:#[a-z0-9-]+)?$/.test(href) ||
+        languages.some(lang => !fs.existsSync('.' + root(lang) + href.split('#')[0] + 'index.html'))) {
+      throw Error('Invalid internal news link: ' + href);
+    }
+  }
+  return { ...post, slug };
+}
+
+function prose(post, text, lang) {
+  return escape(text).replace(/\[([^\]]+)\]/g, (_, key) => {
+    if (!Object.hasOwn(post.links || {}, key)) throw Error('Unknown link: ' + key);
+    return lang ? `<a href="${root(lang) + post.links[key]}">${key}</a>` : key;
+  });
+}
+
+const posts = fs.readdirSync('tools/news').filter(file => file.endsWith('.json')).map(readPost)
+  .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
+
+function category(lang, post) {
+  return newsCopy[lang].categories[post.category];
+}
+
+function meta(lang, post) {
+  const date = new Intl.DateTimeFormat(lang === 'pt' ? 'pt-PT' : lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(post.date));
+  return `<div class="news-meta"><span>${category(lang, post)}</span><time datetime="${post.date}">${date}</time></div>`;
+}
+
+function guide(lang) {
+  const href = root(lang) + 'blog/how-to-choose-an-online-casino/';
+  const html = fs.readFileSync('.' + href + 'index.html', 'utf8');
+  const date = html.match(/<time datetime="(\d{4}-\d{2}-\d{2})"/)?.[1];
+  if (!date) throw Error('Missing guide publication date: ' + lang);
+  return { href, title: html.match(/<h1 id="article-title">([^<]+)<\/h1>/)[1],
+    image: guideCover, artStyle: 'illustration',
+    category: 'guides', meta: meta(lang, {category:'guides', date}) };
+}
+
+function cards(lang, { home = false, except } = {}) {
+  const items = posts.filter(p => p !== except).map(p => ({
+    title: escape(p.translations[lang].title), href: route(lang, p), image: p.image, meta: meta(lang,p), category: p.category, artStyle: p.artStyle
+  }));
+  items.push(guide(lang));
+  const tag = home || except ? 'h3' : 'h2';
+  return '<div class="news-grid">' + items.slice(0, home || except ? 3 : undefined).map(item =>
+    `<article class="news-card" data-article-category="${item.category}"><div class="news-art${item.artStyle === 'illustration' ? ' news-art--illustration' : ''}"><img src="${item.image}" alt="" loading="lazy" /></div>
+      <div class="news-copy"><${tag}><a href="${item.href}">${item.title}</a></${tag}>${item.meta || ''}</div></article>`).join('\n') + '</div>';
+}
+
+function homeSection(lang) {
+  return `<!-- news:start -->
+        <section class="home-showcase-section news-home" aria-labelledby="news-title">
+          <div class="news-row"><h2 id="news-title">${newsIcon} ${newsCopy[lang].news}</h2><a class="cta-secondary" href="${archive(lang)}">${newsCopy[lang].all}</a></div>
+          ${cards(lang, {home:true})}
+        </section>
+        <!-- news:end -->`;
+}
+
+function content(lang, post) {
+  const ui = newsCopy[lang];
+  if (!post) return `<section class="home-country-hero country-catalog-heading container">
+    <div class="home-country-hero-heading"><div class="country-catalog-title"><h1 id="news-title">${newsIcon} ${ui.news}</h1></div></div>
+    <div class="article-filters" role="group" aria-label="${escape(ui.categoryLabel)}" data-article-filters hidden>
+      ${['all', ...articleCategories].map(key => `<button type="button" class="filter-btn${key === 'all' ? ' active' : ''}" data-category="${key}" aria-pressed="${key === 'all'}">${escape(key === 'all' ? ui.all : ui.categories[key])}</button>`).join('\n      ')}
+    </div>
+    </section><section class="content country-catalog-results" aria-labelledby="news-title" data-article-catalog><div class="container">${cards(lang)}<p class="article-empty" data-article-empty role="status" hidden>${escape(ui.emptyCategory)}</p></div></section>`;
+  const {title, summary, sections, reviewLink} = post.translations[lang];
+  return `<div class="articles-layout container">
+    <aside class="article-toc"><h2 id="contents">${ui.contents}</h2><nav aria-labelledby="contents" data-editorial-contents>
+    ${sections.map(([h],i)=>`<a href="#section-${i+1}"${i===0?' aria-current="location"':''}>${escape(h)}</a>`).join('\n')}</nav></aside>
+    <article class="news-story" aria-labelledby="news-title"><header>
+      ${meta(lang,post)}<h1 id="news-title">${newsIcon} ${escape(title)}</h1>
+      <p class="news-lead">${prose(post,summary,lang)}</p></header>
+      ${sections.map(([h,...paragraphs],i)=>`<section><h2 id="section-${i+1}">${escape(h)}</h2>
+      ${paragraphs.map(p=>'<p>'+prose(post,p,lang)+'</p>').join('\n')}</section>`).join('\n')}
+      ${reviewLink ? `<p><a href="${root(lang)+post.links.GETX}">${escape(reviewLink)}</a></p>` : ''}
+      <a class="cta-secondary" href="${archive(lang)}">${ui.all}</a></article>
+    </div><section class="article-related container" aria-labelledby="related"><h2 id="related">${ui.more}</h2>${cards(lang,{except:post})}</section>`;
+}
+
+function countryDirectory(lang) {
+  const countryPage = fs.readFileSync('.' + root(lang) + 'online-casinos/canada/index.html', 'utf8');
+  const heading = countryPage.match(/<section class="all-countries">\s*<div class="container">\s*<h2 class="title">([^<]+)<\/h2>/)?.[1];
+  if (!heading) throw Error('Missing localized country directory title: ' + lang);
+  const links = renderCountryHubLinks(lang).map(link =>
+    link.replace('class="country-hub-link"', 'class="country-link"').replace('<img ', '<img class="flag" '));
+  return `<section class="all-countries" aria-labelledby="article-countries-title">
+    <div class="container">
+      <h2 class="title" id="article-countries-title">${heading}</h2>
+      <div class="countries-cloud" data-static-article-countries>
+        ${links.join('\n        ')}
+      </div>
+    </div>
+  </section>`;
+}
+
+function head(lang, post) {
+  const ui = newsCopy[lang];
+  const url = origin + route(lang, post);
+  const title = (post ? post.translations[lang].title : ui.news);
+  const name = title.includes('SpinCresta') ? title : title + ' | SpinCresta';
+  const description = post ? post.translations[lang].summary.replace(/\[([^\]]+)\]/g, '$1') : ui.description;
+  const image = origin + (post?.image || posts[0].image);
+  const org = { '@type': 'Organization', name: 'SpinCresta', url: origin + '/', logo: origin + '/images/email/spincresta.png' };
+  const trail = [['SpinCresta', root(lang)], [ui.news, archive(lang)]];
+  if (post) trail.push([title, route(lang, post)]);
+  const graph = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'BreadcrumbList', itemListElement: trail.map(([name, href], i) =>
+        ({ '@type': 'ListItem', name, position: i + 1, item: origin + href })) },
+      post ? {
+        '@type': 'Article', url, mainEntityOfPage: url, headline: title, description, image,
+        inLanguage: lang, articleSection: category(lang, post), datePublished: post.date, author: org, publisher: org,
+      } : {
+        '@type': 'CollectionPage', url, name, description, inLanguage: lang,
+        mainEntity: { '@type': 'ItemList', itemListElement: [...posts.map(p => ({href: route(lang,p), title: p.translations[lang].title})), guide(lang)].map((item, i) =>
+          ({ '@type': 'ListItem', position: i + 1, url: origin + item.href, name: item.title })) },
+      },
+    ],
+  };
+  return `<title>${escape(name)}</title>
+    <meta name="description" content="${escape(description)}" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="${url}" />
+    ${languages.map(code => `<link rel="alternate" hreflang="${code === 'fi' ? 'fi-FI' : code}" href="${origin + route(code, post)}" />`).join('\n    ')}
+    <link rel="alternate" hreflang="x-default" href="${origin + route('en', post)}" />
+    <meta property="og:type" content="${post ? 'article' : 'website'}" />
+    <meta property="og:url" content="${url}" />
+    <meta property="og:site_name" content="SpinCresta" />
+    <meta property="og:title" content="${escape(name)}" />
+    <meta property="og:description" content="${escape(description)}" />
+    <meta property="og:image" content="${image}" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="${escape(name)}" />
+    <meta name="twitter:description" content="${escape(description)}" />
+    <meta name="twitter:image" content="${image}" />
+    <script type="application/ld+json">${json(graph)}</script>
+    <link rel="stylesheet" href="/styles.css" />${post ? '\n    <link rel="stylesheet" href="/styles/blog.css" />' : ''}
+    ${stylesheet}${post ? '' : '\n    <script type="module" src="/scripts/pages/article-filters.js?v=20261218"></script>'}
+    <link rel="icon" type="image/png" href="/favicon-64.png" />
+  </head>
+  <body data-page="articles" data-language="${lang}">`;
+}
+
+function footer(html, lang) {
+  const link = `<a href="${archive(lang)}">${newsCopy[lang].news}</a>`;
+  return html.replace(/<nav class="footer-nav">[\s\S]*?<\/nav>/, nav => {
+    const clean = nav.replace(/\s*<a href="\/(?:\w\w\/)?(?:news|articles)\/">[^<]+<\/a>/g, '');
+    const blog = /<a href="\/(?:\w\w\/)?blog\/">[^<]+<\/a>/;
+    if (!blog.test(clean)) throw Error('Missing footer blog link: ' + lang);
+    return clean.replace(blog, match => match + '\n          ' + link);
+  });
+}
+
+function updateHome(html, lang) {
+  const section = /<!-- news:start -->[\s\S]*?<!-- news:end -->/;
+  const anchor = '<section class="home-showcase-section home-editorial-method"';
+  if (!html.includes(anchor)) throw Error('Missing homepage insertion point: ' + lang);
+  const home = section.test(html) ? html.replace(section, () => homeSection(lang))
+    : html.replace(anchor, () => homeSection(lang) + '\n\n        ' + anchor);
+  return footer(home.replace(/\s*<link rel="stylesheet" href="\/styles\/news\.css[^"]*" \/>/, '')
+    .replace(/<link rel="stylesheet" href="\/styles\.css[^"]*" \/>/, match => match + '\n    ' + stylesheet), lang);
+}
+
+const output = new Map();
+const search = {};
+for (const lang of languages) {
+  const guideFile = '.' + root(lang) + 'blog/how-to-choose-an-online-casino/index.html';
+  const guideHtml = fs.readFileSync(guideFile, 'utf8');
+  const oldCover = guideHtml.match(/property="og:image" content="([^"]+)"/)?.[1];
+  if (!oldCover || !fs.existsSync('.' + guideCover)) throw Error('Missing guide cover: ' + lang);
+  // Keep the guide itself, sharing metadata, and all discovery cards in sync.
+  output.set(guideFile, guideHtml.replaceAll(oldCover, origin + guideCover));
+  const homeFile = '.' + root(lang) + 'index.html';
+  output.set(homeFile, updateHome(fs.readFileSync(homeFile, 'utf8'), lang));
+  // Reuse the localized shell; syncDefaultTheme derives the language links from this page's alternates.
+  const blog = fs.readFileSync('.' + root(lang) + 'blog/index.html', 'utf8');
+  for (const post of [null, ...posts]) {
+    const shell = blog.replace(/<title>[\s\S]*?<body[^>]*>/, () => head(lang, post))
+      .replace(/<main\b[\s\S]*?<\/main>/, () => `<main class="news-page"${post ? ' data-editorial-reading' : ''}>
+      ${content(lang, post)}
+      ${countryDirectory(lang)}
+    </main>`);
+    if (!shell.includes('news-page"') || !shell.includes('data-page="articles"')) throw Error('Unexpected shell: ' + lang);
+    output.set('.' + route(lang, post) + 'index.html', syncDefaultTheme(footer(shell, lang)));
+  }
+  search[lang] = {
+    label: newsCopy[lang].news,
+    items: posts.map(post => ({ label: post.translations[lang].title, href: route(lang, post) })),
+  };
+}
+output.set('scripts/news-index.js', '// Generated by tools/build-news.mjs\nexport const newsIndex = ' + JSON.stringify(search, null, 2) + ';\n');
+
+const check = process.argv.includes('--check');
+for (const [file, html] of output) {
+  if (fs.existsSync(file) && fs.readFileSync(file, 'utf8') === html) continue;
+  if (check) {
+    console.error('Outdated: ' + file);
+    process.exitCode = 1;
+  } else {
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, html);
+  }
+}
+console.log(`News: ${posts.length} articles in ${languages.length} languages.`);

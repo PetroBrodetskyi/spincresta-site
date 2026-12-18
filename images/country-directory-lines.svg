@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="460" viewBox="0 0 1440 460" fill="none" stroke="#a8b8cd" stroke-width="1.25">
+  <g transform="translate(140 365) rotate(-20)">
+    <circle r="205"/>
+    <ellipse rx="112.75" ry="205"/>
+    <ellipse rx="47.15" ry="205"/>
+    <ellipse rx="205" ry="106.6"/>
+    <path d="M-205 0H205M0 -205V205"/>
+    <circle r="233" stroke-dasharray="3 9"/>
+  </g>
+  <g transform="translate(1310 105) rotate(18)">
+    <circle r="260"/>
+    <ellipse rx="143" ry="260"/>
+    <ellipse rx="59.8" ry="260"/>
+    <ellipse rx="260" ry="135.2"/>
+    <path d="M-260 0H260M0 -260V260"/>
+    <circle r="288" stroke-dasharray="3 9"/>
+  </g>
+</svg>
