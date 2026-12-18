@@ -27,7 +27,9 @@ test('all localized editorial pages use the light shell with unique and addressa
     assert.doesNotMatch(main, /editorial-card-band|home-method-icon|blog-card-grid|payment-methods-grid|<section\b[^>]*\shidden[\s=>]/, file);
     if (page === guidePage) {
       assert.match(main, /<nav class="account-menu" aria-labelledby="article-contents-title" data-editorial-contents>/, file);
-      assert.deepEqual([...main.matchAll(/href="#([^"]+)"/g)].map(match => match[1]), articleSections, file);
+      const contents = main.match(/<nav class="account-menu"[^>]*data-editorial-contents>[\s\S]*?<\/nav>/)[0];
+      assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]), [...articleSections,'article-feedback'], file);
+      assert.match(main, /data-article-rating-teaser hidden/);
       assert.deepEqual([...main.matchAll(/<section aria-labelledby="([^"]+)"><h2 id="\1"/g)].map(match => match[1]), articleSections, file);
       assert.doesNotMatch(main, /data-editorial-panel/, file);
     } else {

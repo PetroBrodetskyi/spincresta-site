@@ -6,6 +6,7 @@ import { siteIconMarkup } from '../scripts/site-icons.js';
 import { renderCountryHubLinks } from './country-hub-links.mjs';
 import { latestReviewSection } from './latest-review-section.mjs';
 import { syncProviderArticleLink } from './provider-article-link.mjs';
+import { articleFeedbackScript, articleFeedbackNav, articleRatingTeaser, articleFeedbackSection, articleUpdatedDate, syncGuideFeedback } from './article-feedback-template.mjs';
 
 const origin = 'https://spincresta.com';
 const languages = Object.keys(newsCopy);
@@ -24,6 +25,7 @@ function readPost(file) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || !articleCategories.includes(post.category)
       || !/^\/images\/[\w/-]+\.(png|jpe?g|webp)$/.test(post.image) || !fs.existsSync('.' + post.image)
       || new Date(post.date).toISOString().slice(0, 10) !== post.date) throw Error('Invalid news entry: ' + file);
+  if (post.updatedAt && (new Date(post.updatedAt).toISOString().slice(0, 10) !== post.updatedAt || post.updatedAt < post.date)) throw Error('Invalid article update date: ' + file);
   const hasText = value => typeof value === 'string' && value.trim();
   for (const lang of languages) {
     const copy = post.translations[lang];
@@ -108,6 +110,7 @@ function articleMeta(lang, post) {
   const duration = new Intl.NumberFormat(lang, {style: 'unit', unit: 'minute', unitDisplay: 'long'}).format(minutes);
   return `<div class="blog-article-meta">
           <span><span class="blog-meta-label">${escape(ui.published)}</span> <time datetime="${post.date}">${formattedDate(lang,post.date)}</time></span>
+          ${articleUpdatedDate(lang,post.updatedAt || post.date)}
           <span><span class="blog-meta-label">${escape(ui.author)}</span> ${escape(ui.editorialTeam)}</span>
           <span><span class="blog-meta-label">${escape(ui.readTime)}</span> <time datetime="PT${minutes}M">${escape(duration)}</time></span>
         </div>`;
@@ -157,10 +160,12 @@ function content(lang, post) {
       <h1 id="news-title">${newsIcon} ${escape(title)}</h1>
       <p class="news-lead">${prose(post,lead || summary,lang)}</p>
       ${articleMeta(lang,post)}
+      ${articleRatingTeaser}
     </header>
     <div class="account-layout">
       <aside class="account-sidebar editorial-contents"><p id="contents">${ui.contents}</p><nav class="account-menu" aria-labelledby="contents" data-editorial-contents>
-      ${sections.map(([h],i)=>`<a href="#section-${i+1}"${i===0?' aria-current="location"':''}>${siteIconMarkup(post.sectionIcons?.[i] || 'book', 'site-icon', 20)}<span>${escape(navLabels?.[i] || h)}</span></a>`).join('\n')}</nav></aside>
+      ${sections.map(([h],i)=>`<a href="#section-${i+1}"${i===0?' aria-current="location"':''}>${siteIconMarkup(post.sectionIcons?.[i] || 'book', 'site-icon', 20)}<span>${escape(navLabels?.[i] || h)}</span></a>`).join('\n')}
+      ${articleFeedbackNav(lang)}</nav></aside>
       <div class="account-panel editorial-article-prose article-prose">
       ${(introduction || (lead ? [summary] : [])).map(p => `<p class="article-introduction">${prose(post,p,lang)}</p>`).join('\n      ')}
       ${sections.map(([h,...paragraphs],i)=>`<section><h2 id="section-${i+1}">${escape(h)}</h2>
@@ -168,7 +173,7 @@ function content(lang, post) {
       <a class="cta-secondary" href="${archive(lang)}">${ui.all}</a>
       </div>
     </div>
-    </article><section class="article-related container" aria-labelledby="related"><h2 id="related">${ui.more}</h2>${cards(lang,{except:post})}</section>`;
+    </article>${articleFeedbackSection(lang,post.slug)}<section class="article-related container" aria-labelledby="related"><h2 id="related">${ui.more}</h2>${cards(lang,{except:post})}</section>`;
 }
 
 function countryDirectory(lang) {
@@ -204,7 +209,7 @@ function head(lang, post) {
         ({ '@type': 'ListItem', name, position: i + 1, item: origin + href })) },
       post ? {
         '@type': 'Article', url, mainEntityOfPage: url, headline: title, description, image,
-        inLanguage: lang, articleSection: category(lang, post), datePublished: post.date, author: org, publisher: org,
+        inLanguage: lang, articleSection: category(lang, post), datePublished: post.date, dateModified: post.updatedAt || post.date, author: org, publisher: org,
         ...(post.sources ? {citation: Object.values(post.sources)} : {}),
       } : {
         '@type': 'CollectionPage', url, name, description, inLanguage: lang,
@@ -231,10 +236,10 @@ function head(lang, post) {
     <meta name="twitter:image" content="${image}" />
     <script type="application/ld+json">${json(graph)}</script>
     <link rel="stylesheet" href="/styles.css" />${post ? '\n    <link rel="stylesheet" href="/styles/blog.css" />' : ''}
-    ${stylesheet}${post ? '' : '\n    <script type="module" src="/scripts/pages/article-filters.js?v=20261218"></script>'}
+    ${stylesheet}${post ? '\n    ' + articleFeedbackScript : '\n    <script type="module" src="/scripts/pages/article-filters.js?v=20261218"></script>'}
     <link rel="icon" type="image/png" href="/favicon-64.png" />
   </head>
-  <body${post ? ' class="blog-article-page"' : ''} data-page="articles" data-language="${lang}">`;
+  <body${post ? ' class="blog-article-page" data-article="' + post.slug + '"' : ''} data-page="articles" data-language="${lang}">`;
 }
 
 function footer(html, lang) {
@@ -265,7 +270,7 @@ for (const lang of languages) {
   const oldCover = guideHtml.match(/property="og:image" content="([^"]+)"/)?.[1];
   if (!oldCover || !fs.existsSync('.' + guideCover)) throw Error('Missing guide cover: ' + lang);
   // Keep the guide itself, sharing metadata, and all discovery cards in sync.
-  output.set(guideFile, guideHtml.replaceAll(oldCover, origin + guideCover));
+  output.set(guideFile, syncGuideFeedback(guideHtml.replaceAll(oldCover, origin + guideCover),lang));
   const homeFile = '.' + root(lang) + 'index.html';
   const home = updateHome(fs.readFileSync(homeFile, 'utf8'), lang);
   output.set(homeFile, home);

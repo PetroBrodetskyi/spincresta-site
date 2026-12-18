@@ -143,8 +143,9 @@
 }
 </script>
   <link rel="icon" type="image/png" href="/favicon-64.png" />
-</head>
-  <body class="blog-page blog-article-page" data-page="blog-article" data-language="pl">
+    <script type="module" src="/scripts/pages/article-feedback.js?v=20261218-article-feedback"></script>
+  </head>
+  <body class="blog-page blog-article-page" data-page="blog-article" data-language="pl" data-article="how-to-choose-an-online-casino">
     <header class="header">
       <div class="header-container header-inner">
         <a href="/pl/" class="logo">
@@ -198,9 +199,11 @@
           <p>Bonus może przyciągnąć Twoją uwagę, ale lepszy wybór zwykle wynika z jego szczegółów: zasad, płatności, wypłat, dopasowania produktu i tego, czy witryna jest odpowiednia dla Twojego kraju.</p>
           <div class="blog-article-meta">
               <span><span class="blog-meta-label">Opublikowany</span> <time datetime="2026-07-22">22 lipca 2026 r</time></span>
+              <span data-article-updated><span class="blog-meta-label">Zaktualizowano</span> <time datetime="2026-07-22">22 lipca 2026</time></span>
               <span><span class="blog-meta-label">Recenzję</span> Zespół redakcyjny SpinCresta</span>
               <span><span class="blog-meta-label">Przeczytaj czas</span> 7 minut</span>
             </div>
+          <a class="brand-rating-teaser article-rating-teaser" href="#article-feedback" data-article-rating-teaser hidden></a>
         </header>
         <div class="account-layout">
           <aside class="account-sidebar editorial-contents">
@@ -213,6 +216,7 @@
               <a href="#game-fit"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#games"></use></svg><span>Dopasowanie do gry</span></a>
               <a href="#support-and-safety"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg><span>Wsparcie i odpowiedzialna gra</span></a>
               <a href="#final-checklist"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#book"></use></svg><span>Lista kontrolna przed wpłatą</span></a>
+              <a href="#article-feedback" data-article-feedback-nav><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg><span>Oceny i komentarze czytelników</span></a>
             </nav>
           </aside>
           <div class="account-panel editorial-article-prose">
@@ -299,6 +303,10 @@
           </div>
         </div>
       </article>
+      <section class="brand-player-feedback article-feedback container" id="article-feedback" data-article-feedback="how-to-choose-an-online-casino" aria-labelledby="article-feedback-title">
+      <div class="brand-feedback-heading"><div><h2 id="article-feedback-title"><svg class="site-icon site-icon--heading" width="24" height="24" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#chat"></use></svg> Oceny i komentarze czytelników</h2><p>Zarejestrowani czytelnicy mogą ocenić artykuł i wziąć udział w dyskusji. Komentarze i odpowiedzi sprawdzamy przed publikacją.</p></div></div>
+      <p class="brand-feedback-empty">Wczytywanie komentarzy…</p>
+    </section>
     </main>
 
     <footer class="footer">

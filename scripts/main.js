@@ -12,6 +12,7 @@ import { initAccountAuth, prepareAccountHeader } from './account-auth.js?v=20261
 import { headerSearchIcon } from './header-controls.js?v=20261124-static-header';
 import { bindMobileEditorialCards } from './editorial-accordion.js?v=20261125-country-guides';
 import { initSiteIcons, siteIconMarkup } from './site-icons.js?v=20261217-news';
+import { bindEditorialContents } from './editorial-contents.js?v=20261218-scrollspy';
 import { initSectionNavigation } from './section-navigation.js?v=20261119-light-editorial';
 import { bindImagePreview } from './image-preview.js?v=20261119-preview-loader';
 import { labelStaticPaymentIcons, paymentMethodLabel } from './payment-method-labels.js?v=20261215-betflare';
@@ -3546,19 +3547,7 @@ export const initCasinoPage = async () => {
     resolve: hash => document.getElementById(hash.slice(1))?.closest('[data-editorial-panel]')?.dataset.editorialPanel ||
       editorialDashboard.querySelector('[data-editorial-nav]').dataset.editorialNav,
   });
-  const articleContents = document.querySelector('[data-editorial-contents]');
-  if (articleContents) {
-    const links = [...articleContents.querySelectorAll('a[href^="#"]')];
-    const syncCurrentAnchor = () => {
-      const active = links.find(link => link.hash === window.location.hash) || links[0];
-      for (const link of links) {
-        if (link === active) link.setAttribute('aria-current', 'location');
-        else link.removeAttribute('aria-current');
-      }
-    };
-    window.addEventListener('hashchange', syncCurrentAnchor);
-    syncCurrentAnchor();
-  }
+  bindEditorialContents(document.querySelector('[data-editorial-contents]'));
   initAffiliateClickTracking();
   window.addEventListener('resize', requestPaymentIconSync, { passive: true });
   document.fonts?.ready.then(requestPaymentIconSync);

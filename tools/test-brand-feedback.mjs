@@ -73,7 +73,7 @@ test('rating options follow left-to-right keyboard order and have localized acce
 
 test('the multiline review field uses the standard panel radius, not the pill radius', () => {
   const css = readFileSync(new URL('../styles/pages.css', import.meta.url), 'utf8');
-  const field = [...css.matchAll(/^body\[data-brand\] \.brand-feedback-compose textarea \{([^}]+)\}/gm)].at(-1)?.[1];
+  const field = [...css.matchAll(/^body:is\(\[data-brand\], \[data-article\]\) \.brand-feedback-compose textarea \{([^}]+)\}/gm)].at(-1)?.[1];
   assert.match(field ?? '', /border-radius: var\(--radius-md\)/);
   assert.match(field ?? '', /resize: vertical/);
 });

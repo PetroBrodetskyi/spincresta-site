@@ -112,6 +112,9 @@ test('each news archive links the same localized articles as search, newest firs
       assert.equal(story.inLanguage, lang);
       assert.ok(Object.values(newsCopy[lang].categories).includes(story.articleSection));
       assert.ok(html.includes('<time datetime="' + story.datePublished + '">'));
+      assert.ok(story.dateModified >= story.datePublished);
+      assert.ok(html.includes('data-article-updated><span class="blog-meta-label">'));
+      assert.ok(html.includes('data-article-feedback="' + href.split('/').filter(Boolean).at(-1) + '"'));
       assert.match(html, /<header class="account-dashboard-heading editorial-reading-heading">[\s\S]*?<h1 id="news-title">[\s\S]*?class="blog-article-meta"[\s\S]*?<time datetime="PT\d+M">[\s\S]*?<\/header>\s*<div class="account-layout">/);
       assert.match(html, /<aside class="account-sidebar editorial-contents">/);
       assert.match(html, /<nav class="account-menu" aria-labelledby="contents" data-editorial-contents>/);
@@ -132,7 +135,7 @@ test('each news archive links the same localized articles as search, newest firs
       assert.ok(html.includes('href="' + guide + '"'));
       const anchors = [...menu.matchAll(/href="#([^"]+)"/g)].map(m => m[1]);
       assert.ok(anchors.length > 0);
-      assert.deepEqual(anchors, [...html.matchAll(/<h2 id="(section-\d+)"/g)].map(m => m[1]));
+      assert.deepEqual(anchors, [...html.matchAll(/<h2 id="(section-\d+)"/g)].map(m => m[1]).concat('article-feedback'));
       assert.doesNotMatch(html, /[←→]/);
       if (href.endsWith('/first-player-review/')) {
         assert.ok(html.includes('href="' + root + 'brands/getx/#player-review-ce7d493c-61c1-461f-ab36-eb0b6714a11c"'));

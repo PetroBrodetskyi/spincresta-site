@@ -109,6 +109,49 @@ html:root .editorial-reading-heading .blog-article-meta > span {
   margin-top: 5px;
 }
 
+/* Editorial feedback uses the existing casino-feedback controls and cards. */
+.article-rating-teaser[hidden],
+.article-feedback [hidden] {
+  display: none !important;
+}
+
+.article-rating-teaser:not([hidden]) {
+  display: inline-grid;
+  margin-block-start: 16px;
+}
+
+.article-feedback {
+  max-width: 1180px;
+  margin-block: var(--section-gap);
+  scroll-margin-block-start: calc(var(--header-height, 68px) + 24px);
+}
+
+.article-feedback .brand-feedback-compose form + form {
+  border-top: 1px solid var(--surface-border);
+  padding-block-start: 20px;
+}
+
+.article-feedback .brand-feedback-review > p {
+  margin-block-start: 12px;
+  overflow-wrap: anywhere;
+}
+
+.article-feedback .brand-feedback-reply {
+  overflow-wrap: anywhere;
+}
+
+.article-feedback-reply-button {
+  margin-block-start: 12px;
+}
+
+.article-feedback-more {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
 .editorial-article-prose .blog-callout {
   margin: 0;
   border: 1px solid var(--surface-border);

@@ -148,7 +148,7 @@ const VOTE_COPY = {
   fi: { like: 'Hyödyllinen', dislike: 'Ei hyödyllinen', own: 'Et voi äänestää omaa sisältöäsi.', failed: 'Ääntäsi ei voitu tallentaa.' },
 };
 
-const escapeHtml = value => String(value ?? '')
+export const escapeHtml = value => String(value ?? '')
   .replaceAll('&', '&amp;')
   .replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;')
@@ -157,7 +157,7 @@ const escapeHtml = value => String(value ?? '')
 
 const starLabel = (copy, value) => `${value} ${value === 1 ? copy.star : copy.stars}`;
 
-const renderStars = rating => {
+export const renderStars = rating => {
   const rounded = Math.round(Number(rating) || 0);
   return Array.from({ length: 5 }, (_, index) =>
     `<span class="${index < rounded ? 'is-filled' : ''}" aria-hidden="true">★</span>`
@@ -381,13 +381,13 @@ export const renderReviewCard = (review, locale, canReply = false) => {
   `;
 };
 
-export function renderRatingTeaser(summary, locale) {
+export function renderRatingTeaser(summary, locale, statusOverride) {
   const copy = COPY[locale] || COPY.en;
   const teaser = TEASER_COPY[locale] || TEASER_COPY.en;
   const average = Number(summary?.ratingCount) > 0 ? validRating(summary.averageRating) : null;
   const format = new Intl.NumberFormat(locale || 'en', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-  const status = !summary ? copy.average : average === null && !summary.reviewCount
-    ? teaser.empty : formatFeedbackCounts(summary.ratingCount || 0, summary.reviewCount || 0, teaser);
+  const status = statusOverride ?? (!summary ? copy.average : average === null && !summary.reviewCount
+    ? teaser.empty : formatFeedbackCounts(summary.ratingCount || 0, summary.reviewCount || 0, teaser));
   const path = '<path d="m12 2.7 2.85 5.78 6.38.93-4.61 4.5 1.09 6.35L12 17.26l-5.71 3 1.09-6.35-4.61-4.5 6.38-.93L12 2.7Z"/>';
   const stars = Array.from({length: 5}, (_, index) => {
     const fill = Math.round(100 * Math.min(1, Math.max(0, (average ?? 0) - index)));
@@ -451,9 +451,9 @@ export const fetchFeedbackVotes = async (url, options = {}) => {
   }
 };
 
-const accountBridge = () => window.SpinCrestaAccount || null;
+export const accountBridge = () => window.SpinCrestaAccount || null;
 
-const waitForAccountBridge = () => new Promise(resolve => {
+export const waitForAccountBridge = () => new Promise(resolve => {
   if (accountBridge()) {
     resolve(accountBridge());
     return;
@@ -463,10 +463,11 @@ const waitForAccountBridge = () => new Promise(resolve => {
   window.setTimeout(() => resolve(accountBridge()), 5000);
 });
 
-export const renderRatingOptions = copy => [1, 2, 3, 4, 5].map(value => {
-  const label = escapeHtml(starLabel(copy, value));
-  return `<input id="brand-rating-${value}" name="rating" type="radio" value="${value}" aria-label="${label}" />
-          <label for="brand-rating-${value}" title="${label}" aria-hidden="true">${siteIconMarkup('star', 'site-icon', 22)}</label>`;
+export const renderRatingOptions = (copy, { idPrefix = 'brand-rating', labelFor = value => starLabel(copy, value) } = {}) => [1, 2, 3, 4, 5].map(value => {
+  const label = escapeHtml(labelFor(value));
+  const id = escapeHtml(idPrefix + '-' + value);
+  return `<input id="${id}" name="rating" type="radio" value="${value}" aria-label="${label}" />
+          <label for="${id}" title="${label}" aria-hidden="true">${siteIconMarkup('star', 'site-icon', 22)}</label>`;
 }).join('');
 
 export const createBrandFeedbackSection = (brand, locale = 'en') => {

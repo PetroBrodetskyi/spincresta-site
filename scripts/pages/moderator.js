@@ -1,6 +1,7 @@
 import { siteIconMarkup } from '../site-icons.js?v=20261122-moderator-contacts';
 
 const DEFAULT_MODERATION_ENDPOINT = 'https://api.spincresta.com/api/moderation-reviews';
+const DEFAULT_ARTICLE_MODERATION_ENDPOINT = 'https://api.spincresta.com/api/moderation-article-comments';
 const DEFAULT_USERS_ENDPOINT = 'https://api.spincresta.com/api/moderation-users';
 const STATUSES = ['pending', 'approved', 'rejected'];
 const USERS_PAGE_SIZE = 100;
@@ -41,17 +42,22 @@ const starLabel = rating => rating
   : 'No rating';
 
 const reviewCard = (review, onModerate) => {
+  const isArticle = Boolean(review.article);
+  const subject = isArticle ? review.article : review.brand;
+  const noun = isArticle ? (review.parentId ? 'reply' : 'comment') : 'review';
   const article = createElement('article', 'moderation-review-card');
   article.dataset.reviewId = review.id;
 
   const meta = createElement('div', 'moderation-review-meta');
-  const brandLink = createElement('a', 'moderation-brand-link', review.brand.name);
-  brandLink.href = `/brands/${review.brand.slug}/`;
+  const brandLink = createElement('a', 'moderation-brand-link', subject.name);
+  brandLink.href = isArticle && /^\/(?:articles|blog)\/[a-z0-9-]+\/$/.test(subject.path || '')
+    ? subject.path + (review.parentId ? '#article-comment-' + encodeURIComponent(review.parentId) : '#article-feedback')
+    : isArticle ? '/articles/' : `/brands/${review.brand.slug}/`;
   brandLink.target = '_blank';
   brandLink.rel = 'noopener';
   meta.append(brandLink);
   meta.append(createElement('span', 'moderation-status-pill', review.status));
-  meta.append(createElement('span', 'moderation-rating', starLabel(review.rating)));
+  meta.append(createElement('span', 'moderation-rating', isArticle ? (review.parentId ? 'Article reply' : 'Article comment') : starLabel(review.rating)));
 
   const author = createElement('div', 'moderation-author');
   if (review.author.avatarUrl) {
@@ -70,7 +76,7 @@ const reviewCard = (review, onModerate) => {
   const editingHint = createElement(
     'p',
     'moderation-editing-hint',
-    'You may remove links or personal details and correct obvious mistakes. Keep the player’s meaning unchanged.'
+    isArticle ? 'You may remove links or personal details and correct mistakes. Keep the reader’s meaning unchanged.' : 'You may remove links or personal details and correct obvious mistakes. Keep the player’s meaning unchanged.'
   );
   content.append(editingHint);
 
@@ -83,14 +89,14 @@ const reviewCard = (review, onModerate) => {
   titleInput.placeholder = 'Optional title';
   titleInput.value = review.title || '';
   titleLabel.append(titleInput);
-  content.append(titleLabel);
+  if (!isArticle) content.append(titleLabel);
 
   const bodyLabel = createElement('label');
-  bodyLabel.append(createElement('span', '', 'Public review text'));
+  bodyLabel.append(createElement('span', '', `Public ${noun} text`));
   const bodyTextarea = document.createElement('textarea');
   bodyTextarea.rows = 6;
-  bodyTextarea.minLength = 20;
-  bodyTextarea.maxLength = 5000;
+  bodyTextarea.minLength = isArticle ? 3 : 20;
+  bodyTextarea.maxLength = isArticle ? 3000 : 5000;
   bodyTextarea.required = true;
   bodyTextarea.value = review.body;
   bodyLabel.append(bodyTextarea);
@@ -112,7 +118,7 @@ const reviewCard = (review, onModerate) => {
   approve.type = 'button';
   const reject = createElement('button', 'moderation-action', 'Reject');
   reject.type = 'button';
-  const deleteReview = createElement('button', 'moderation-action moderation-action-delete', 'Delete review');
+  const deleteReview = createElement('button', 'moderation-action moderation-action-delete', `Delete ${noun}`);
   deleteReview.type = 'button';
   const message = createElement('span', 'moderation-card-message');
   message.setAttribute('role', 'status');
@@ -122,13 +128,13 @@ const reviewCard = (review, onModerate) => {
   const moderate = async action => {
     const editedTitle = titleInput.value.trim();
     const editedBody = bodyTextarea.value.trim();
-    if ((editedTitle && editedTitle.length < 3) || editedTitle.length > 120) {
+    if (!isArticle && ((editedTitle && editedTitle.length < 3) || editedTitle.length > 120)) {
       message.textContent = 'The public title must contain 3–120 characters or be left empty.';
       titleInput.focus();
       return;
     }
-    if (editedBody.length < 20 || editedBody.length > 5000) {
-      message.textContent = 'The public review text must contain 20–5,000 characters.';
+    if (Array.from(editedBody).length < bodyTextarea.minLength || Array.from(editedBody).length > bodyTextarea.maxLength) {
+      message.textContent = `The public ${noun} text must contain ${bodyTextarea.minLength}–${bodyTextarea.maxLength.toLocaleString('en')} characters.`;
       bodyTextarea.focus();
       return;
     }
@@ -140,7 +146,7 @@ const reviewCard = (review, onModerate) => {
       await onModerate(review.id, action, textarea.value, editedTitle, editedBody);
       article.remove();
     } catch (error) {
-      message.textContent = error instanceof Error ? error.message : 'Could not update review.';
+      message.textContent = error instanceof Error ? error.message : `Could not update ${noun}.`;
       approve.disabled = false;
       reject.disabled = false;
       deleteReview.disabled = false;
@@ -151,13 +157,15 @@ const reviewCard = (review, onModerate) => {
 
   deleteReview.addEventListener('click', async () => {
     const confirmed = window.confirm(
-      'Permanently delete this written player review? Its separate star rating will remain. All replies to this review will also be deleted.'
+      isArticle
+        ? `Permanently delete this article ${noun}?${review.parentId ? '' : ' All replies to the comment will also be deleted.'} Separate article ratings will remain.`
+        : 'Permanently delete this written player review? Its separate star rating will remain. All replies to this review will also be deleted.'
     );
     if (!confirmed) return;
     approve.disabled = true;
     reject.disabled = true;
     deleteReview.disabled = true;
-    message.textContent = 'Deleting review…';
+    message.textContent = `Deleting ${noun}…`;
     try {
       await onModerate(review.id, 'delete_review');
       article.remove();
@@ -524,6 +532,10 @@ export const initModeratorPage = async () => {
   const loading = root.querySelector('[data-moderator-loading]');
   const access = root.querySelector('[data-moderator-access]');
   const list = root.querySelector('[data-moderator-list]');
+  const contentType = root.querySelector('[data-moderator-content]');
+  const queueHeading = root.querySelector('[data-moderator-queue-heading]');
+  const queueIntro = root.querySelector('[data-moderator-queue-intro]');
+  const loadMore = root.querySelector('[data-moderator-more]');
   const empty = root.querySelector('[data-moderator-empty]');
   const notice = root.querySelector('[data-moderator-notice]');
   const signIn = root.querySelector('[data-moderator-signin]');
@@ -542,6 +554,8 @@ export const initModeratorPage = async () => {
   const exportStatus = root.querySelector('[data-moderator-export-status]');
   const endpoint = document.documentElement.dataset.moderationEndpoint
     || DEFAULT_MODERATION_ENDPOINT;
+  const articleEndpoint = document.documentElement.dataset.articleModerationEndpoint
+    || DEFAULT_ARTICLE_MODERATION_ENDPOINT;
   const usersEndpoint = document.documentElement.dataset.moderationUsersEndpoint
     || DEFAULT_USERS_ENDPOINT;
   let account = null;
@@ -594,6 +608,7 @@ export const initModeratorPage = async () => {
     usersLoading.hidden = true;
     list.hidden = true;
     empty.hidden = true;
+    if (loadMore) loadMore.hidden = true;
     panels.forEach(panel => {
       panel.hidden = true;
       panel.removeAttribute('aria-busy');
@@ -725,24 +740,32 @@ export const initModeratorPage = async () => {
     else await loadReviews(currentStatus);
   };
 
-  const moderate = async (reviewId, action, note = '', title = '', reviewBody = '', replyId = '') => {
-    const response = await fetch(endpoint, {
+  const moderate = async (reviewId, action, note = '', title = '', reviewBody = '', replyId = '', kind = 'brands') => {
+    const isArticle = kind === 'articles';
+    const response = await fetch(isArticle ? articleEndpoint : endpoint, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         Authorization: `Bearer ${accessToken}`,
       },
-      body: JSON.stringify({ reviewId, replyId, action, note, title, body: reviewBody }),
+      body: JSON.stringify(isArticle
+        ? { commentId: reviewId, action: action === 'delete_review' ? 'delete' : action, note, body: reviewBody }
+        : { reviewId, replyId, action, note, title, body: reviewBody }),
     });
     const responseBody = await response.json().catch(() => ({}));
     if (!response.ok) {
+      if (responseBody.error === 'comment_not_found') throw new Error('This comment no longer exists.');
       if (responseBody.error === 'review_not_found') throw new Error('This review no longer exists.');
       if (responseBody.error === 'reply_not_found') throw new Error('This reply no longer exists.');
       throw new Error(action.startsWith('delete_')
         ? 'Could not delete this content. Please try again.'
-        : 'Could not update this review. Please try again.');
+        : `Could not update this ${isArticle ? 'comment' : 'review'}. Please try again.`);
     }
-    const notices = {
+    const notices = isArticle ? {
+      approve: 'Article comment approved.',
+      reject: 'Article comment rejected.',
+      delete_review: 'Article comment permanently deleted. Separate article ratings were kept.',
+    } : {
       approve: 'Review approved and published.',
       reject: 'Review rejected.',
       delete_review: 'Written player review permanently deleted. Its star rating was kept.',
@@ -752,11 +775,19 @@ export const initModeratorPage = async () => {
     showNotice(notices[action] || 'Moderation action completed.', 'success');
   };
 
-  const loadReviews = async status => {
+  const loadReviews = async (status, {append = false} = {}) => {
     const token = accessToken;
     if (!token) return;
     const request = ++reviewsRequest;
     const generation = accessRequest;
+    const kind = contentType?.value === 'articles' ? 'articles' : 'brands';
+    const isArticle = kind === 'articles';
+    const noun = isArticle ? 'comments' : 'reviews';
+    const queueEndpoint = isArticle ? articleEndpoint : endpoint;
+    if (queueHeading) queueHeading.innerHTML = siteIconMarkup('chat','site-icon',18) + (isArticle ? ' Article comments and replies' : ' Player reviews');
+    if (queueIntro) queueIntro.textContent = isArticle
+      ? 'Moderate each comment and reply separately. Approved replies are public only under an approved comment.'
+      : 'Pending reviews are listed oldest first. Approved reviews appear on the brand page.';
     currentStatus = STATUSES.includes(status) ? status : 'pending';
     filters.forEach(button => {
       const active = button.dataset.moderatorStatus === currentStatus;
@@ -768,13 +799,14 @@ export const initModeratorPage = async () => {
     panel.setAttribute('aria-busy', 'true');
     access.hidden = true;
     empty.hidden = true;
-    list.hidden = true;
-    list.replaceChildren();
+    const offset = append ? list.children.length : 0;
+    if (!append) { list.hidden = true; list.replaceChildren(); }
+    if (loadMore) loadMore.hidden = true;
     showNotice('');
 
     let response, body;
     try {
-      response = await fetch(`${endpoint}?status=${currentStatus}&limit=50`, {
+      response = await fetch(`${queueEndpoint}?status=${currentStatus}&limit=50&offset=${offset}`, {
         headers: { Accept: 'application/json', Authorization: `Bearer ${token}` },
       });
       body = await response.json().catch(() => ({}));
@@ -784,7 +816,7 @@ export const initModeratorPage = async () => {
     panel.removeAttribute('aria-busy');
 
     if (!response) {
-      empty.textContent = 'Could not load reviews. Select a status to try again.';
+      empty.textContent = `Could not load ${noun}. Select a status to try again.`;
       empty.hidden = false;
       return;
     }
@@ -802,19 +834,26 @@ export const initModeratorPage = async () => {
       return;
     }
 
-    const reviews = Array.isArray(body.reviews) ? body.reviews : [];
-    reviews.forEach(review => list.append(reviewCard(review, moderate)));
-    list.hidden = reviews.length === 0;
-    empty.hidden = reviews.length !== 0;
+    const rows = isArticle ? body.comments : body.reviews;
+    const reviews = Array.isArray(rows) ? rows : [];
+    const existing = new Set([...list.children].map(card => card.dataset.reviewId));
+    const moderateRow = (id, action, note = '', title = '', body = '', replyId = '') =>
+      moderate(id, action, note, title, body, replyId, kind);
+    reviews.filter(review=>!existing.has(review.id)).forEach(review => list.append(reviewCard(review, moderateRow)));
+    list.hidden = list.children.length === 0;
+    empty.hidden = list.children.length !== 0;
+    if (loadMore) loadMore.hidden = !body.pagination?.hasMore;
     empty.textContent = currentStatus === 'pending'
-      ? 'No reviews are waiting for moderation.'
-      : `No ${currentStatus} reviews found.`;
+      ? `No ${noun} are waiting for moderation.`
+      : `No ${currentStatus} ${noun} found.`;
   };
 
   signIn.addEventListener('click', () => account?.openSignIn());
   filters.forEach(button => {
     button.addEventListener('click', () => loadReviews(button.dataset.moderatorStatus));
   });
+  contentType?.addEventListener('change', () => loadReviews(currentStatus));
+  loadMore?.addEventListener('click', () => loadReviews(currentStatus,{append:true}));
   const syncMenuOrientation = () => viewMenu.setAttribute('aria-orientation', compactMenu.matches ? 'horizontal' : 'vertical');
   syncMenuOrientation();
   compactMenu.addEventListener('change', syncMenuOrientation);

@@ -6,7 +6,7 @@ import { dashboardLoading } from './dashboard-loading-markup.mjs';
 import { siteIconMarkup } from '../scripts/site-icons.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const assetVersion = '20261217-threads';
+const assetVersion = '20261218-article-feedback';
 const icon = name => siteIconMarkup(name, 'site-icon', 18);
 
 const main = `
@@ -18,7 +18,7 @@ const main = `
       <div class="account-layout">
         <aside class="account-sidebar">
           <nav class="account-menu" role="tablist" aria-labelledby="moderation-title" aria-orientation="vertical">
-            <button id="moderator-reviews-tab" type="button" role="tab" data-moderator-view="reviews" aria-selected="true" aria-controls="moderator-reviews-panel">${siteIconMarkup('chat', 'site-icon', 20)}<span>Review queue</span></button>
+            <button id="moderator-reviews-tab" type="button" role="tab" data-moderator-view="reviews" aria-selected="true" aria-controls="moderator-reviews-panel">${siteIconMarkup('chat', 'site-icon', 20)}<span>Feedback queue</span></button>
             <button id="moderator-users-tab" type="button" role="tab" data-moderator-view="users" aria-selected="false" aria-controls="moderator-users-panel" tabindex="-1">${siteIconMarkup('user', 'site-icon', 20)}<span>Registered users</span></button>
           </nav>
         </aside>
@@ -35,9 +35,12 @@ const main = `
 
           <section id="moderator-reviews-panel" class="account-panel moderation-panel" data-moderator-panel="reviews" role="tabpanel" aria-labelledby="moderator-reviews-tab">
             <header class="moderation-panel-heading">
-              <h2>${icon('chat')} Player reviews</h2>
-              <p>Pending reviews are listed oldest first. Approved reviews appear on the brand page.</p>
+              <h2 data-moderator-queue-heading>${icon('chat')} Player reviews</h2>
+              <p data-moderator-queue-intro>Pending reviews are listed oldest first. Approved reviews appear on the brand page.</p>
             </header>
+            <div class="account-contact-fields">
+              <label><span>Content type</span><select data-moderator-content><option value="brands">Player reviews</option><option value="articles">Article comments and replies</option></select></label>
+            </div>
             <div class="moderation-toolbar" role="group" aria-label="Filter reviews by status">
               <button class="is-active" type="button" data-moderator-status="pending" aria-pressed="true">Pending</button>
               <button type="button" data-moderator-status="approved" aria-pressed="false">Approved</button>
@@ -46,6 +49,7 @@ const main = `
             ${dashboardLoading('data-moderator-loading', 'Loading moderation queue…')}
             <p class="moderation-empty" data-moderator-empty hidden></p>
             <div class="moderation-review-list" data-moderator-list hidden></div>
+            <button class="moderation-button" type="button" data-moderator-more hidden>Load more</button>
           </section>
 
           <section id="moderator-users-panel" class="account-panel moderation-panel" data-moderator-panel="users" role="tabpanel" aria-labelledby="moderator-users-tab" hidden>

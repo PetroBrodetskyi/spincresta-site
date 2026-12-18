@@ -4,6 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { siteIconMarkup } from '../scripts/site-icons.js';
 import { syncCountryHubLinks } from './country-hub-links.mjs';
 import { syncDefaultTheme } from './sync-default-theme.mjs';
+import { syncGuideFeedback } from './article-feedback-template.mjs';
 import { blockingDescription, blockingResource } from '../scripts/betblocker.js';
 
 // Menu labels: privacy (4 + FAQ), safer gambling (5), blog (4), payments (5).
@@ -345,7 +346,10 @@ function withBlockingResource(html, locale) {
 }
 
 export function syncLightEditorialPage(html, page, locale) {
-  if (html.includes('data-editorial-reading')) return syncDefaultTheme(withArticleCopy(html, locale));
+  if (html.includes('data-editorial-reading')) {
+    const updated = withArticleCopy(html, locale);
+    return syncDefaultTheme(page === articlePage ? syncGuideFeedback(updated,locale) : updated);
+  }
   if (html.includes('data-editorial-dashboard')) {
     if (page === 'responsible-gambling') return syncDefaultTheme(withBlockingResource(html, locale));
     if (page === 'payment-methods') return syncDefaultTheme(keepPaymentNames(html));
@@ -357,7 +361,7 @@ export function syncLightEditorialPage(html, page, locale) {
   const title = get(main, /<h1\b[^>]*>([\s\S]*?)<\/h1>/, 'page heading');
   const replaceMain = content => syncDefaultTheme(html.replace(/<main\b[^>]*>[\s\S]*?<\/main>/, () => content));
   if (page === authorPage) return replaceMain(author(main, title, locale));
-  if (page === articlePage) return replaceMain(withArticleCopy(article(main, title, locale), locale));
+  if (page === articlePage) return syncGuideFeedback(replaceMain(withArticleCopy(article(main, title, locale), locale)),locale);
   if (page === countryHubPage) return replaceMain(countryHub(main, title, locale));
   const [privacyLabels, responsibleLabels, blogLabels, paymentLabels] = labels[locale];
   const menu = { 'privacy-policy': privacyLabels, 'responsible-gambling': responsibleLabels, blog: blogLabels, 'payment-methods': paymentLabels };

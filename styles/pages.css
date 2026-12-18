@@ -440,12 +440,12 @@ body[data-brand] .content-review > section {
 }
 
 /* Registered player ratings and moderated reviews */
-body[data-brand] .brand-player-feedback {
+body:is([data-brand], [data-article]) .brand-player-feedback {
   display: grid;
   gap: clamp(28px, 3vw, 40px);
 }
 
-body[data-brand] .brand-feedback-heading {
+body:is([data-brand], [data-article]) .brand-feedback-heading {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 24px;
@@ -453,12 +453,12 @@ body[data-brand] .brand-feedback-heading {
   text-align: center;
 }
 
-body[data-brand] .brand-feedback-heading > div:first-child {
+body:is([data-brand], [data-article]) .brand-feedback-heading > div:first-child {
   width: min(100%, 900px);
   margin: 0 auto;
 }
 
-body[data-brand] .brand-feedback-heading .section-kicker {
+body:is([data-brand], [data-article]) .brand-feedback-heading .section-kicker {
   display: block;
   color: var(--section-accent);
   font-size: var(--type-caption);
@@ -468,7 +468,7 @@ body[data-brand] .brand-feedback-heading .section-kicker {
   text-transform: uppercase;
 }
 
-body[data-brand] .brand-feedback-heading h2 {
+body:is([data-brand], [data-article]) .brand-feedback-heading h2 {
   max-width: 900px;
   margin: 12px auto 18px;
   padding-bottom: 22px;
@@ -481,20 +481,20 @@ body[data-brand] .brand-feedback-heading h2 {
   text-align: center;
 }
 
-body[data-brand] .brand-feedback-heading p,
-body[data-brand] .brand-feedback-compose-intro p {
+body:is([data-brand], [data-article]) .brand-feedback-heading p,
+body:is([data-brand], [data-article]) .brand-feedback-compose-intro p {
   margin: 0;
   color: var(--text-muted);
   line-height: 1.65;
 }
 
-body[data-brand] .brand-feedback-heading p {
+body:is([data-brand], [data-article]) .brand-feedback-heading p {
   max-width: 72ch;
   margin-right: auto;
   margin-left: auto;
 }
 
-body[data-brand] .brand-feedback-score {
+body:is([data-brand], [data-article]) .brand-feedback-score {
   display: grid;
   grid-template-columns: auto auto;
   grid-template-areas:
@@ -511,7 +511,7 @@ body[data-brand] .brand-feedback-score {
   text-align: left;
 }
 
-body[data-brand] .brand-feedback-score > strong:not([hidden]) {
+body:is([data-brand], [data-article]) .brand-feedback-score > strong:not([hidden]) {
   display: block;
   grid-area: average;
   color: var(--text-main);
@@ -520,7 +520,7 @@ body[data-brand] .brand-feedback-score > strong:not([hidden]) {
   line-height: 0.95;
 }
 
-body[data-brand] .brand-feedback-score > span {
+body:is([data-brand], [data-article]) .brand-feedback-score > span {
   display: block;
   grid-area: counts;
   margin-top: 5px;
@@ -528,7 +528,7 @@ body[data-brand] .brand-feedback-score > span {
   font-size: var(--type-ui);
 }
 
-body[data-brand] .brand-feedback-stars {
+body:is([data-brand], [data-article]) .brand-feedback-stars {
   display: flex;
   grid-area: stars;
   gap: 3px;
@@ -538,11 +538,11 @@ body[data-brand] .brand-feedback-stars {
   line-height: 1;
 }
 
-body[data-brand] .brand-feedback-stars .is-filled {
+body:is([data-brand], [data-article]) .brand-feedback-stars .is-filled {
   color: var(--gold);
 }
 
-body[data-brand] .brand-feedback-list {
+body:is([data-brand], [data-article]) .brand-feedback-list {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 28px;
@@ -550,7 +550,7 @@ body[data-brand] .brand-feedback-list {
   border-top: 1px solid var(--border-soft);
 }
 
-body[data-brand] .brand-feedback-empty {
+body:is([data-brand], [data-article]) .brand-feedback-empty {
   grid-column: 1 / -1;
   margin: 0;
   padding: 2px 12px;
@@ -563,11 +563,11 @@ body[data-brand] .brand-feedback-empty {
   text-align: center;
 }
 
-body[data-brand] .brand-feedback-empty > .site-icon {
+body:is([data-brand], [data-article]) .brand-feedback-empty > .site-icon {
   margin-inline-end: .3em;
 }
 
-body[data-brand] .brand-feedback-review {
+body:is([data-brand], [data-article]) .brand-feedback-review {
   padding: 20px 0 0;
   border: 0;
   border-top: 2px solid var(--section-accent);
@@ -575,14 +575,14 @@ body[data-brand] .brand-feedback-review {
   background: transparent;
 }
 
-body[data-brand] .brand-feedback-author {
+body:is([data-brand], [data-article]) .brand-feedback-author {
   display: flex;
   gap: 12px;
   align-items: center;
 }
 
-body[data-brand] .brand-feedback-author > img,
-body[data-brand] .brand-feedback-author > span {
+body:is([data-brand], [data-article]) .brand-feedback-author > img,
+body:is([data-brand], [data-article]) .brand-feedback-author > span {
   display: grid;
   width: 40px;
   height: 40px;
@@ -596,19 +596,19 @@ body[data-brand] .brand-feedback-author > span {
   font-weight: 800;
 }
 
-body[data-brand] .brand-feedback-author div {
+body:is([data-brand], [data-article]) .brand-feedback-author div {
   display: grid;
   gap: 2px;
 }
 
-body[data-brand] .brand-feedback-author strong {
+body:is([data-brand], [data-article]) .brand-feedback-author strong {
   display: flex;
   flex-wrap: wrap;
   gap: 7px;
   align-items: center;
 }
 
-body[data-brand] .brand-feedback-country {
+body:is([data-brand], [data-article]) .brand-feedback-country {
   display: inline-flex;
   align-items: center;
   font-size: var(--type-subheading);
@@ -616,12 +616,12 @@ body[data-brand] .brand-feedback-country {
   line-height: 1;
 }
 
-body[data-brand] .brand-feedback-author time {
+body:is([data-brand], [data-article]) .brand-feedback-author time {
   color: var(--text-muted);
   font-size: var(--type-caption);
 }
 
-body[data-brand] .brand-feedback-review h3 {
+body:is([data-brand], [data-article]) .brand-feedback-review h3 {
   margin: 18px 0 8px;
   color: var(--text-main);
   font-size: var(--type-subheading) !important;
@@ -629,17 +629,17 @@ body[data-brand] .brand-feedback-review h3 {
   line-height: 1.15;
 }
 
-body[data-brand] .brand-feedback-review > p {
+body:is([data-brand], [data-article]) .brand-feedback-review > p {
   margin: 0;
   color: var(--text-muted);
   white-space: pre-line;
 }
 
-body[data-brand] .brand-feedback-review[id] {
+body:is([data-brand], [data-article]) .brand-feedback-review[id] {
   scroll-margin-top: 108px;
 }
 
-body[data-brand] .brand-feedback-review > header {
+body:is([data-brand], [data-article]) .brand-feedback-review > header {
   display: flex;
   flex-wrap: wrap;
   gap: 10px 16px;
@@ -647,7 +647,7 @@ body[data-brand] .brand-feedback-review > header {
   justify-content: space-between;
 }
 
-body[data-brand] .brand-feedback-own-status {
+body:is([data-brand], [data-article]) .brand-feedback-own-status {
   padding: 5px 8px;
   border: 1px solid var(--surface-border-strong);
   border-radius: 999px;
@@ -659,12 +659,12 @@ body[data-brand] .brand-feedback-own-status {
   text-transform: uppercase;
 }
 
-body[data-brand] .brand-feedback-own-status.is-pending {
+body:is([data-brand], [data-article]) .brand-feedback-own-status.is-pending {
   border-color: rgba(255, 223, 0, 0.42);
   color: var(--gold, #ffdf00);
 }
 
-body[data-brand] .brand-feedback-compose {
+body:is([data-brand], [data-article]) .brand-feedback-compose {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: clamp(16px, 2vw, 24px);
@@ -676,14 +676,14 @@ body[data-brand] .brand-feedback-compose {
   background: var(--surface-card);
 }
 
-body[data-brand] .brand-feedback-compose form {
+body:is([data-brand], [data-article]) .brand-feedback-compose form {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 14px;
 }
 
-body[data-brand] .brand-feedback-compose form > label,
-body[data-brand] .brand-feedback-rating {
+body:is([data-brand], [data-article]) .brand-feedback-compose form > label,
+body:is([data-brand], [data-article]) .brand-feedback-rating {
   display: grid;
   gap: 6px;
   min-inline-size: 0;
@@ -692,14 +692,14 @@ body[data-brand] .brand-feedback-rating {
   border: 0;
 }
 
-body[data-brand] .brand-feedback-compose form > label > span {
+body:is([data-brand], [data-article]) .brand-feedback-compose form > label > span {
   color: var(--text-main);
   font-size: var(--type-ui);
   font-weight: 750;
 }
 
-body[data-brand] .brand-feedback-compose input[type='text'],
-body[data-brand] .brand-feedback-compose textarea {
+body:is([data-brand], [data-article]) .brand-feedback-compose input[type='text'],
+body:is([data-brand], [data-article]) .brand-feedback-compose textarea {
   width: 100%;
   border: 1px solid var(--surface-border-strong);
   border-radius: var(--control-radius);
@@ -709,31 +709,31 @@ body[data-brand] .brand-feedback-compose textarea {
   line-height: 1.5;
 }
 
-body[data-brand] .brand-feedback-compose input[type='text'] {
+body:is([data-brand], [data-article]) .brand-feedback-compose input[type='text'] {
   min-height: 44px;
   padding: 8px 12px;
 }
 
-body[data-brand] .brand-feedback-compose textarea {
+body:is([data-brand], [data-article]) .brand-feedback-compose textarea {
   min-height: 104px;
   padding: 10px 12px;
   border-radius: var(--radius-md);
   resize: vertical;
 }
 
-body[data-brand] .brand-feedback-compose :is(input[type='text'], textarea):focus {
+body:is([data-brand], [data-article]) .brand-feedback-compose :is(input[type='text'], textarea):focus {
   border-color: var(--control-primary-bg, #0758c9);
   outline: 2px solid var(--control-primary-bg, #0758c9);
   outline-offset: 1px;
 }
 
-body[data-brand] .brand-feedback-compose small {
+body:is([data-brand], [data-article]) .brand-feedback-compose small {
   margin-block-start: -7px;
   color: var(--text-muted);
   font-size: var(--type-ui);
 }
 
-body[data-brand] .brand-feedback-rating-options {
+body:is([data-brand], [data-article]) .brand-feedback-rating-options {
   position: relative;
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -741,14 +741,14 @@ body[data-brand] .brand-feedback-rating-options {
   gap: 5px;
 }
 
-body[data-brand] .brand-feedback-rating-options input {
+body:is([data-brand], [data-article]) .brand-feedback-rating-options input {
   position: absolute;
   width: 1px;
   height: 1px;
   opacity: 0;
 }
 
-body[data-brand] .brand-feedback-rating-options label {
+body:is([data-brand], [data-article]) .brand-feedback-rating-options label {
   display: grid;
   min-height: 44px;
   place-items: center;
@@ -759,23 +759,23 @@ body[data-brand] .brand-feedback-rating-options label {
   cursor: pointer;
 }
 
-body[data-brand] .brand-feedback-rating-options :is(input:checked + label, label:has(~ input:checked)) .site-icon {
+body:is([data-brand], [data-article]) .brand-feedback-rating-options :is(input:checked + label, label:has(~ input:checked)) .site-icon {
   fill: currentColor;
 }
 
 @media (hover: hover) {
-  body[data-brand] .brand-feedback-rating-options :is(label:hover, label:has(~ label:hover)) {
+  body:is([data-brand], [data-article]) .brand-feedback-rating-options :is(label:hover, label:has(~ label:hover)) {
     border-color: var(--control-primary-bg, #0758c9);
   }
 }
 
-body[data-brand] .brand-feedback-rating-options input:focus-visible + label {
+body:is([data-brand], [data-article]) .brand-feedback-rating-options input:focus-visible + label {
   outline: 2px solid var(--control-primary-bg, #0758c9);
   outline-offset: 2px;
 }
 
-body[data-brand] .brand-feedback-signin,
-body[data-brand] .brand-feedback-submit {
+body:is([data-brand], [data-article]) .brand-feedback-signin,
+body:is([data-brand], [data-article]) .brand-feedback-submit {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -791,50 +791,50 @@ body[data-brand] .brand-feedback-submit {
     transform 160ms ease;
 }
 
-body[data-brand] .brand-feedback-signin {
+body:is([data-brand], [data-article]) .brand-feedback-signin {
   width: fit-content;
   border: 1px solid var(--border-soft);
   background: transparent;
   color: var(--text-main);
 }
 
-body[data-brand] .brand-feedback-signin:hover {
+body:is([data-brand], [data-article]) .brand-feedback-signin:hover {
   border-color: var(--gold);
   color: var(--gold);
   transform: translateY(-1px);
 }
 
-body[data-brand] .brand-feedback-submit {
+body:is([data-brand], [data-article]) .brand-feedback-submit {
   justify-self: start;
   border: 1px solid transparent;
   background: var(--control-primary-bg, #0758c9);
   color: var(--control-primary-ink, #fff);
 }
 
-body[data-brand] .brand-feedback-submit:hover {
+body:is([data-brand], [data-article]) .brand-feedback-submit:hover {
   background: var(--control-primary-hover-bg, #074aa7);
 }
 
-body[data-brand] .brand-feedback-submit:disabled {
+body:is([data-brand], [data-article]) .brand-feedback-submit:disabled {
   cursor: wait;
   opacity: 0.65;
 }
 
-body[data-brand] .brand-feedback-status {
+body:is([data-brand], [data-article]) .brand-feedback-status {
   margin: 0;
   color: var(--text-muted);
   font-size: var(--type-ui);
 }
 
-body[data-brand] .brand-feedback-status:empty {
+body:is([data-brand], [data-article]) .brand-feedback-status:empty {
   position: absolute;
 }
 
-body[data-brand] .brand-feedback-status[data-state='success'] {
+body:is([data-brand], [data-article]) .brand-feedback-status[data-state='success'] {
   color: #1c6547;
 }
 
-body[data-brand] .brand-feedback-status[data-state='error'] {
+body:is([data-brand], [data-article]) .brand-feedback-status[data-state='error'] {
   color: #a3213c;
 }
 
@@ -844,12 +844,12 @@ body[data-brand] [data-feedback-signin][hidden] {
 }
 
 @media (max-width: 720px) {
-  body[data-brand] .brand-feedback-score {
+  body:is([data-brand], [data-article]) .brand-feedback-score {
     min-width: 0;
     padding: 14px 16px;
   }
 
-  body[data-brand] .brand-feedback-submit {
+  body:is([data-brand], [data-article]) .brand-feedback-submit {
     width: 100%;
   }
 }
@@ -7567,7 +7567,7 @@ body[data-page='account'] .account-representative-panel a {
   border: 1px solid var(--surface-border-strong); border-radius: 5px;
   color: var(--text-main); font-size: var(--type-ui); font-weight: 700; text-decoration: none;
 }
-body[data-brand] .brand-feedback-reply {
+body:is([data-brand], [data-article]) .brand-feedback-reply {
   width: calc(100% - clamp(32px, 8vw, 120px));
   margin: 24px 0 0 clamp(32px, 8vw, 120px);
   padding: 20px 22px;
@@ -7575,25 +7575,25 @@ body[data-brand] .brand-feedback-reply {
   border-radius: var(--radius-md);
   background: var(--surface-card-soft);
 }
-body[data-brand] .brand-feedback-reply.is-author { background: var(--surface-card); }
-body[data-brand] .brand-feedback-reply .review-author-label { color: var(--text-muted); font-weight: 700; font-size: var(--type-caption); }
-body[data-brand] .brand-feedback-reply p { margin: 10px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
-body[data-brand] .brand-feedback-reply-author { margin-top: 6px; overflow-wrap: anywhere; display: flex; flex-wrap: wrap; gap: 6px 12px; color: var(--text-muted); font-size: var(--type-caption); }
-body[data-brand] .brand-feedback-reply-form { display: grid; width: calc(100% - clamp(32px, 8vw, 120px)); gap: 10px; margin: 18px 0 0 clamp(32px, 8vw, 120px); padding-top: 16px; border-top: 1px solid var(--surface-border); }
-body[data-brand] .brand-feedback-reply-form label { display: grid; gap: 7px; color: var(--text-main); font-size: var(--type-caption); font-weight: 700; }
-body[data-brand] .brand-feedback-reply-form textarea { width: 100%; resize: vertical; padding: 12px 14px; border: 1px solid var(--surface-border-strong); border-radius: 5px; background: var(--surface-card-soft); color: var(--text-main); font: inherit; }
-body[data-brand] .brand-feedback-reply-form button { width: fit-content; min-height: 44px; padding: 10px 18px; border: 1px solid #000; border-radius: 999px; background: #000; color: #fff; font: inherit; font-size: var(--type-ui); font-weight: 700; cursor: pointer; }
-body[data-brand] .brand-feedback-reply-form button:disabled { opacity: .6; cursor: wait; }
-body[data-brand] .brand-feedback-reply-form small { color: var(--text-muted); }
+body:is([data-brand], [data-article]) .brand-feedback-reply.is-author { background: var(--surface-card); }
+body:is([data-brand], [data-article]) .brand-feedback-reply .review-author-label { color: var(--text-muted); font-weight: 700; font-size: var(--type-caption); }
+body:is([data-brand], [data-article]) .brand-feedback-reply p { margin: 10px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+body:is([data-brand], [data-article]) .brand-feedback-reply-author { margin-top: 6px; overflow-wrap: anywhere; display: flex; flex-wrap: wrap; gap: 6px 12px; color: var(--text-muted); font-size: var(--type-caption); }
+body:is([data-brand], [data-article]) .brand-feedback-reply-form { display: grid; width: calc(100% - clamp(32px, 8vw, 120px)); gap: 10px; margin: 18px 0 0 clamp(32px, 8vw, 120px); padding-top: 16px; border-top: 1px solid var(--surface-border); }
+body:is([data-brand], [data-article]) .brand-feedback-reply-form label { display: grid; gap: 7px; color: var(--text-main); font-size: var(--type-caption); font-weight: 700; }
+body:is([data-brand], [data-article]) .brand-feedback-reply-form textarea { width: 100%; resize: vertical; padding: 12px 14px; border: 1px solid var(--surface-border-strong); border-radius: 5px; background: var(--surface-card-soft); color: var(--text-main); font: inherit; }
+body:is([data-brand], [data-article]) .brand-feedback-reply-form button { width: fit-content; min-height: 44px; padding: 10px 18px; border: 1px solid #000; border-radius: 999px; background: #000; color: #fff; font: inherit; font-size: var(--type-ui); font-weight: 700; cursor: pointer; }
+body:is([data-brand], [data-article]) .brand-feedback-reply-form button:disabled { opacity: .6; cursor: wait; }
+body:is([data-brand], [data-article]) .brand-feedback-reply-form small { color: var(--text-muted); }
 
-body[data-brand] .brand-feedback-votes {
+body:is([data-brand], [data-article]) .brand-feedback-votes {
   display: flex;
   gap: 8px;
   align-items: center;
   margin-top: 16px;
 }
 
-body[data-brand] .brand-feedback-vote {
+body:is([data-brand], [data-article]) .brand-feedback-vote {
   display: inline-flex;
   min-width: 48px;
   min-height: 34px;
@@ -7610,14 +7610,14 @@ body[data-brand] .brand-feedback-vote {
   cursor: pointer;
 }
 
-body[data-brand] .brand-feedback-vote:hover,
-body[data-brand] .brand-feedback-vote.is-active {
+body:is([data-brand], [data-article]) .brand-feedback-vote:hover,
+body:is([data-brand], [data-article]) .brand-feedback-vote.is-active {
   border-color: var(--surface-border-strong);
   background: var(--surface-card-soft);
   color: var(--text-main);
 }
 
-body[data-brand] .brand-feedback-vote:disabled {
+body:is([data-brand], [data-article]) .brand-feedback-vote:disabled {
   cursor: wait;
   opacity: 0.6;
 }
@@ -7699,8 +7699,8 @@ body[data-page='moderator'] .moderation-user-access small { color: var(--text-mu
 @media (max-width: 720px) {
   body[data-page='account'] .account-representative-panel { grid-template-columns: minmax(0, 1fr); }
   body[data-page='account'] .account-representative-panel nav { grid-template-columns: minmax(0, 1fr); }
-  body[data-brand] .brand-feedback-reply,
-  body[data-brand] .brand-feedback-reply-form {
+  body:is([data-brand], [data-article]) .brand-feedback-reply,
+  body:is([data-brand], [data-article]) .brand-feedback-reply-form {
     width: calc(100% - 18px);
     margin-left: 18px;
   }
@@ -8837,7 +8837,7 @@ body[data-brand] .brand-why-heading > .title::before {
   text-transform: uppercase;
 }
 
-body[data-brand] .brand-rating-teaser {
+body:is([data-brand], [data-article]) .brand-rating-teaser {
   display: grid;
   gap: 5px;
   min-width: 0;
@@ -8851,26 +8851,26 @@ body[data-brand] .brand-rating-teaser {
   transition: border-color 180ms ease, background-color 180ms ease;
 }
 
-body[data-brand] .brand-rating-teaser:hover,
-body[data-brand] .brand-rating-teaser:focus-visible {
+body:is([data-brand], [data-article]) .brand-rating-teaser:hover,
+body:is([data-brand], [data-article]) .brand-rating-teaser:focus-visible {
   border-color: var(--section-accent);
   background: var(--surface-card-soft);
   color: var(--text-main);
 }
 
-body[data-brand] .brand-rating-teaser:focus-visible {
+body:is([data-brand], [data-article]) .brand-rating-teaser:focus-visible {
   outline: 2px solid var(--section-accent);
   outline-offset: 3px;
 }
 
-body[data-brand] .brand-rating-teaser-summary {
+body:is([data-brand], [data-article]) .brand-rating-teaser-summary {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 4px 10px;
 }
 
-body[data-brand] .brand-rating-teaser-meta {
+body:is([data-brand], [data-article]) .brand-rating-teaser-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -8881,20 +8881,20 @@ body[data-brand] .brand-rating-teaser-meta {
   overflow-wrap: anywhere;
 }
 
-body[data-brand] .brand-rating-teaser-stars {
+body:is([data-brand], [data-article]) .brand-rating-teaser-stars {
   display: flex;
   gap: 3px;
   color: #818c9b;
 }
 
-body[data-brand] .brand-rating-star {
+body:is([data-brand], [data-article]) .brand-rating-star {
   position: relative;
   display: block;
   width: 23px;
   height: 23px;
 }
 
-body[data-brand] .brand-rating-star svg {
+body:is([data-brand], [data-article]) .brand-rating-star svg {
   display: block;
   width: 100%;
   height: 100%;
@@ -8904,7 +8904,7 @@ body[data-brand] .brand-rating-star svg {
   stroke-linejoin: round;
 }
 
-body[data-brand] .brand-rating-star .brand-rating-star__fill {
+body:is([data-brand], [data-article]) .brand-rating-star .brand-rating-star__fill {
   position: absolute;
   inset: 0;
   fill: #f4b942;
@@ -8912,14 +8912,14 @@ body[data-brand] .brand-rating-star .brand-rating-star__fill {
   clip-path: inset(0 calc(100% - var(--rating-fill)) 0 0);
 }
 
-body[data-brand] .brand-rating-teaser-score {
+body:is([data-brand], [data-article]) .brand-rating-teaser-score {
   color: var(--text-muted);
   font-size: var(--type-caption);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 
-body[data-brand] .brand-rating-teaser-score strong {
+body:is([data-brand], [data-article]) .brand-rating-teaser-score strong {
   color: var(--text-main);
   font-size: var(--type-subheading);
   font-weight: 750;
@@ -11236,7 +11236,7 @@ html:root body[data-brand] .brand-availability-widget::before {
 /* Canonical mobile heading rhythm for the recurring brand-page sections. */
 @media (max-width: 768px) {
   body[data-brand] .final-cta-glass .title,
-  body[data-brand] .brand-feedback-heading h2 {
+  body:is([data-brand], [data-article]) .brand-feedback-heading h2 {
     font-size: var(--type-section) !important;
     line-height: 1.08;
     letter-spacing: -0.025em;
@@ -11244,7 +11244,7 @@ html:root body[data-brand] .brand-availability-widget::before {
   }
 
   body[data-brand] .final-cta-glass .title,
-  body[data-brand] .brand-feedback-heading h2 {
+  body:is([data-brand], [data-article]) .brand-feedback-heading h2 {
     margin-bottom: 18px;
     padding-bottom: 16px;
   }
@@ -11532,7 +11532,7 @@ body[data-brand] .brand-table-toggle[aria-expanded='true'] i {
 }
 
 /* Registered players open the mobile review form only when they intend to use it. */
-body[data-brand] .brand-feedback-compose-toggle {
+body:is([data-brand], [data-article]) .brand-feedback-compose-toggle {
   display: none;
 }
 
@@ -11541,7 +11541,7 @@ body[data-brand] [data-feedback-compose-toggle][hidden] {
 }
 
 @media (max-width: 720px) {
-  body[data-brand] .brand-feedback-compose-toggle:not([hidden]) {
+  body:is([data-brand], [data-article]) .brand-feedback-compose-toggle:not([hidden]) {
     display: inline-flex;
     width: 100%;
     min-height: 42px;
@@ -14591,7 +14591,7 @@ html body :is(
   content: none;
 }
 
-body[data-brand] .brand-feedback-compose h3 {
+body:is([data-brand], [data-article]) .brand-feedback-compose h3 {
   margin: 0;
   font-size: var(--type-subheading);
   font-weight: 750;
