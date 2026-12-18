@@ -5,6 +5,7 @@ import { syncDefaultTheme } from './sync-default-theme.mjs';
 import { siteIconMarkup } from '../scripts/site-icons.js';
 import { renderCountryHubLinks } from './country-hub-links.mjs';
 import { latestReviewSection } from './latest-review-section.mjs';
+import { syncProviderArticleLink } from './provider-article-link.mjs';
 
 const origin = 'https://spincresta.com';
 const languages = Object.keys(newsCopy);
@@ -27,6 +28,8 @@ function readPost(file) {
   for (const lang of languages) {
     const copy = post.translations[lang];
     if (!hasText(copy?.title) || !hasText(copy.summary) || !copy.sections?.length ||
+        (copy.introduction && (!Array.isArray(copy.introduction) || !copy.introduction.every(hasText))) ||
+        (copy.navLabels && (!Array.isArray(copy.navLabels) || copy.navLabels.length !== copy.sections.length || !copy.navLabels.every(hasText))) ||
         !copy.sections.every(row => Array.isArray(row) && row.length >= 2 && row.every(hasText))) {
       throw Error('Incomplete news translation: ' + lang + '/' + file);
     }
@@ -37,14 +40,47 @@ function readPost(file) {
       throw Error('Invalid internal news link: ' + href);
     }
   }
+  for (const href of Object.values(post.sources || {})) {
+    const url = new URL(href);
+    if (url.protocol !== 'https:' || url.username || url.password || url.origin === origin) throw Error('Invalid external article source: ' + href);
+  }
   return { ...post, slug };
 }
 
 function prose(post, text, lang) {
-  return escape(text).replace(/\[([^\]]+)\]/g, (_, key) => {
-    if (!Object.hasOwn(post.links || {}, key)) throw Error('Unknown link: ' + key);
-    return lang ? `<a href="${root(lang) + post.links[key]}">${key}</a>` : key;
-  });
+  // Only these inline constructs are supported. Escape all authored text before emitting markup.
+  let html = '', start = 0;
+  for (const match of text.matchAll(/\*\*([^*]+)\*\*|\[([^\]|]+)(?:\|([^\]]+))?\]/g)) {
+    html += escape(text.slice(start, match.index));
+    if (match[1]) html += lang ? `<strong>${prose(post, match[1], lang)}</strong>` : prose(post, match[1]);
+    else {
+      const label = match[2], key = match[3] || label;
+      const internal = Object.hasOwn(post.links || {}, key);
+      if (!internal && !Object.hasOwn(post.sources || {}, key)) throw Error('Unknown article link: ' + key);
+      if (!lang) html += escape(label);
+      else if (internal) html += `<a href="${root(lang) + post.links[key]}">${escape(label)}</a>`;
+      else html += `<a href="${escape(post.sources[key])}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
+    }
+    start = match.index + match[0].length;
+  }
+  return html + escape(text.slice(start));
+}
+
+function renderParagraphs(post, paragraphs, lang) {
+  const blocks = [];
+  let list = null;
+  for (const paragraph of paragraphs) {
+    const item = paragraph.match(/^(- |\d+\. )(.+)$/);
+    const type = item ? (item[1] === '- ' ? 'ul' : 'ol') : null;
+    if (list && type !== list) { blocks.push(`</${list}>`); list = null; }
+    if (type) {
+      if (!list) { list = type; blocks.push(`<${list}>`); }
+      blocks.push(`<li>${prose(post, item[2], lang)}</li>`);
+    } else if (paragraph.startsWith('### ')) blocks.push(`<h3>${prose(post, paragraph.slice(4), lang)}</h3>`);
+    else blocks.push(`<p>${prose(post, paragraph, lang)}</p>`);
+  }
+  if (list) blocks.push(`</${list}>`);
+  return blocks.join('\n');
 }
 
 const posts = fs.readdirSync('tools/news').filter(file => file.endsWith('.json')).map(readPost)
@@ -65,8 +101,9 @@ function meta(lang, post) {
 function articleMeta(lang, post) {
   const ui = newsCopy[lang];
   const copy = post.translations[lang];
-  const prose = [copy.lead, copy.summary, ...copy.sections.flat()].filter(Boolean).join(' ');
-  const count = [...new Intl.Segmenter(lang, {granularity: 'word'}).segment(prose)].filter(word => word.isWordLike).length;
+  const words = [copy.lead, ...(copy.introduction || [copy.summary]), ...copy.sections.flat()].filter(Boolean)
+    .map(text => text.replace(/\[([^\]|]+)(?:\|[^\]]+)?\]/g, '$1')).join(' ');
+  const count = [...new Intl.Segmenter(lang, {granularity: 'word'}).segment(words)].filter(word => word.isWordLike).length;
   const minutes = Math.max(1, Math.ceil(count / 220));
   const duration = new Intl.NumberFormat(lang, {style: 'unit', unit: 'minute', unitDisplay: 'long'}).format(minutes);
   return `<div class="blog-article-meta">
@@ -114,7 +151,7 @@ function content(lang, post) {
       ${['all', ...articleCategories].map(key => `<button type="button" class="filter-btn${key === 'all' ? ' active' : ''}" data-category="${key}" aria-pressed="${key === 'all'}">${escape(key === 'all' ? ui.all : ui.categories[key])}</button>`).join('\n      ')}
     </div>
     </section><section class="content country-catalog-results" aria-labelledby="news-title" data-article-catalog><div class="container">${cards(lang)}<p class="article-empty" data-article-empty role="status" hidden>${escape(ui.emptyCategory)}</p></div></section>`;
-  const {title, lead, summary, sections, reviewLink} = post.translations[lang];
+  const {title, lead, summary, introduction, navLabels, sections, reviewLink} = post.translations[lang];
   return `<article class="news-story account-dashboard editorial-dashboard editorial-reading-page container" aria-labelledby="news-title">
     <header class="account-dashboard-heading editorial-reading-heading">
       <h1 id="news-title">${newsIcon} ${escape(title)}</h1>
@@ -123,12 +160,11 @@ function content(lang, post) {
     </header>
     <div class="account-layout">
       <aside class="account-sidebar editorial-contents"><p id="contents">${ui.contents}</p><nav class="account-menu" aria-labelledby="contents" data-editorial-contents>
-      ${sections.map(([h],i)=>`<a href="#section-${i+1}"${i===0?' aria-current="location"':''}>${siteIconMarkup(post.sectionIcons?.[i] || 'book', 'site-icon', 20)}<span>${escape(h)}</span></a>`).join('\n')}</nav></aside>
+      ${sections.map(([h],i)=>`<a href="#section-${i+1}"${i===0?' aria-current="location"':''}>${siteIconMarkup(post.sectionIcons?.[i] || 'book', 'site-icon', 20)}<span>${escape(navLabels?.[i] || h)}</span></a>`).join('\n')}</nav></aside>
       <div class="account-panel editorial-article-prose article-prose">
-      ${lead ? `<p class="article-introduction">${prose(post,summary,lang)}</p>` : ''}
+      ${(introduction || (lead ? [summary] : [])).map(p => `<p class="article-introduction">${prose(post,p,lang)}</p>`).join('\n      ')}
       ${sections.map(([h,...paragraphs],i)=>`<section><h2 id="section-${i+1}">${escape(h)}</h2>
-      ${paragraphs.map(p=>'<p>'+prose(post,p,lang)+'</p>').join('\n')}</section>`).join('\n')}
-      ${reviewLink ? `<p><a href="${root(lang)+post.links.GETX}">${escape(reviewLink)}</a></p>` : ''}
+      ${renderParagraphs(post,paragraphs,lang)}</section>`).join('\n')}${reviewLink ? `\n      <p><a href="${root(lang)+post.links.GETX}">${escape(reviewLink)}</a></p>` : ''}
       <a class="cta-secondary" href="${archive(lang)}">${ui.all}</a>
       </div>
     </div>
@@ -169,6 +205,7 @@ function head(lang, post) {
       post ? {
         '@type': 'Article', url, mainEntityOfPage: url, headline: title, description, image,
         inLanguage: lang, articleSection: category(lang, post), datePublished: post.date, author: org, publisher: org,
+        ...(post.sources ? {citation: Object.values(post.sources)} : {}),
       } : {
         '@type': 'CollectionPage', url, name, description, inLanguage: lang,
         mainEntity: { '@type': 'ItemList', itemListElement: [...posts.map(p => ({href: route(lang,p), title: p.translations[lang].title})), guide(lang)].map((item, i) =>
@@ -232,6 +269,8 @@ for (const lang of languages) {
   const homeFile = '.' + root(lang) + 'index.html';
   const home = updateHome(fs.readFileSync(homeFile, 'utf8'), lang);
   output.set(homeFile, home);
+  const providersFile = '.' + root(lang) + 'game-providers/index.html';
+  output.set(providersFile, syncProviderArticleLink(fs.readFileSync(providersFile, 'utf8'), lang));
   // Reuse the localized shell; syncDefaultTheme derives the language links from this page's alternates.
   const blog = fs.readFileSync('.' + root(lang) + 'blog/index.html', 'utf8');
   for (const post of [null, ...posts]) {

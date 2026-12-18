@@ -38,7 +38,8 @@ const forbidden = [
   ['awkward route wording', /\brotas? (?:de|para)\b/gi],
   ['awkward fit heading', /\b(?:bom|melhor) ajuste\b/gi],
   ['awkward caution heading', /\bpense duas vezes se\b/gi],
-  ['awkward route wording', /\brotas?\b/gi],
+  // JavaScript's ASCII word boundary falsely matches rota inside rotação/rotações.
+  ['awkward route wording', /(?<![\p{L}\p{N}_])rotas?(?![\p{L}\p{N}_])/giu],
   ['Brazilian prize spelling', /\bprêmios?\b/gi],
   ['Brazilian percentage wording', /\bporcentagens?\b/gi],
   ['awkward crypto wording', /\bcriptografad(?:a|as|o|os)\b/gi],

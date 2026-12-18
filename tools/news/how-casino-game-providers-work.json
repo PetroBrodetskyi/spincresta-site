@@ -1,0 +1,781 @@
+{
+  "date": "2026-12-18",
+  "category": "igaming",
+  "image": "/images/articles/game-providers.png",
+  "artStyle": "illustration",
+  "sectionIcons": ["layers", "games", "wallet", "games", "balance", "review", "safety", "chat", "check"],
+  "links": {
+    "directory": "game-providers/",
+    "betonwin": "brands/betonwin/",
+    "bitgames": "brands/bitgames/",
+    "britsino": "brands/britsino/",
+    "checklist": "blog/how-to-choose-an-online-casino/"
+  },
+  "sources": {
+    "aggregator": "https://www.softswiss.com/game-aggregator/",
+    "lightning": "https://games.evolution.com/live-casino/live-roulette/lightning-roulette/",
+    "sweet": "https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/",
+    "starburst": "https://games.evolution.com/slots/starburst/",
+    "playtech": "https://www.playtech.com/products/live/",
+    "wallet": "https://qtechgames.com/casino-game-aggregator/",
+    "rng": "https://www.gamblingcommission.gov.uk/strategy/remote-gambling-and-software-technical-standards/rts-7-generation-of-random-outcomes",
+    "tables": "https://www.evolution.com/about/solutions/dedicated-tables",
+    "rtp": "https://www.gamblingcommission.gov.uk/licensees-and-businesses/guide/live-return-to-player-performance-monitoring-of-games-of-chance",
+    "variants": "https://b2b.bgaming.com/articles/rtp-in-slot-games-how-return-to-player-works",
+    "rules": "https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning",
+    "testing": "https://www.gamblingcommission.gov.uk/contact-us/guide/page/how-we-ensure-online-gambling-games-are-fair",
+    "complaints": "https://www.gamblingcommission.gov.uk/contact-us/guide/our-most-common-enquiries-from-gambling-customers"
+  },
+  "translations": {
+    "en": {
+      "title": "Casino Game Providers: How They Work",
+      "navLabels": ["Who does what?", "Four providers", "A slot round", "RNG and game types", "RTP and volatility", "Game versions", "Testing and licensing", "Round disputes", "The takeaway"],
+      "lead": "Who makes the games, who handles your balance, and why can the same slot have different rules at two casinos?",
+      "summary": "Learn how casino game providers, operators, and aggregators work together, what RNG, RTP, and volatility mean, and who handles a disputed round.",
+      "introduction": [
+        "You open a slot from an online casino lobby. The casino’s logo is still on the page, but a different name appears on the loading screen. Then you find the same slot at another casino. Who actually made the game, who settles the bet, and why might the rules look a little different the second time?",
+        "The short answer: **the provider supplies the game; the casino operates your account.** An aggregator may connect the two. That distinction matters when you check a game’s payout rules or try to find out what happened to a missing win."
+      ],
+      "sections": [
+        [
+          "Who does what?",
+          "**The game provider** supplies the game. It may develop the title itself, distribute it on behalf of a studio, or do both. The studio creates the graphics and sound as well as the rules, payouts, bonus features, and logic that determines an outcome. A live casino provider may also operate the studio, employ dealers, and deliver the video feed.",
+          "**The casino operator** is the business you open an account with. It selects the games for each market, runs the cashier and customer support, sets promotion terms, and handles identity checks and withdrawal requests. The casino brand and its legal operator need not have the same name. Look up the legal operator in the relevant official register.",
+          "**The aggregator** connects a casino to multiple game providers through one technical integration. Some operators connect directly to certain studios and use an aggregator for the rest. [SOFTSWISS explains this model|aggregator]. The logo on a game tile identifies its content supplier, not the business holding your balance or a license for your location."
+        ],
+        [
+          "Four game providers and their products",
+          "These are familiar names in casino lobbies, not a ranking. Each illustrates a different aspect of game development or distribution.",
+          "**Evolution: live dealer games.** Evolution supplies roulette, blackjack, baccarat, and game shows from live studios. In [Lightning Roulette|lightning], a dealer spins a physical wheel while software adds multipliers under the game’s rules. A familiar wheel does not guarantee standard roulette payouts.",
+          "**Pragmatic Play: video slots and live casino.** [Sweet Bonanza|sweet] pays for enough matching symbols anywhere on the grid, rather than along fixed paylines. Winning symbols disappear and new ones fall into place. These mechanics belong to this title, not every game from the provider.",
+          "**NetEnt: video slots.** A separate studio brand within Evolution Group, NetEnt makes titles such as [Starburst|starburst], with expanding wilds and respins. The studio name and the parent company name need not match.",
+          "**Playtech: games and casino technology.** Playtech supplies casino content and technology, including live dealer games. Its [Quantum and Age of the Gods games|playtech] illustrate how a supplier can carry a format or theme across different products. A Playtech game in the lobby does not mean Playtech operates the cashier.",
+          "Use the [SpinCresta Game Providers directory|directory] to search by studio or title and find our reviews. A mention is not confirmation of current availability in your country.",
+          "### Examples from SpinCresta reviews",
+          "- **[BetonWin|betonwin]:** Our Argentina review lists Evolution’s Lightning Roulette in Live Casino and Pragmatic Play’s Spaceman in Instant Games. A streamed roulette table and a crash game are different products even when they use the same casino account.",
+          "- **[BitGames|bitgames]:** The live lobby in our review includes Ezugi’s VIP Roulette. The word “roulette” alone does not identify a provider or tell you the exact table rules.",
+          "- **[Britsino|britsino]:** The card games section lists BGaming’s Classic Multihand Blackjack and Betsoft’s Triple Edge Poker. A single category can include games from several providers.",
+          "These reviews document the titles we identified. They do not establish that every reader can access them today."
+        ],
+        [
+          "What happens when you press Spin?",
+          "Consider a simplified €1 slot round using a shared casino wallet. The exact integration varies, but the basic sequence is usually as follows.",
+          "1. **The game opens.** The casino initiates a session with the required details, such as currency. The game may run on another company’s servers without you leaving the casino’s site.",
+          "2. **The stake is recorded.** The systems check that the bet can be accepted and record €1 against your balance.",
+          "3. **The game determines the outcome.** In a standard RNG slot, random values are mapped to a result under the game’s rules. Stopping the reel animation at a particular moment does not change that result.",
+          "4. **The round is settled.** If the game pays €2, that amount is credited and recorded. Your net result is **+€1**, not +€2. A payout lower than your stake still means a net loss.",
+          "Round and transaction records allow the operator to reconcile the outcome with your balance. Stakes, payouts, and refunds may pass through an aggregator, as illustrated in [QTech’s wallet integration overview|wallet]."
+        ],
+        [
+          "RNG, live dealers, and instant games",
+          "An **RNG**, or random number generator, supplies random values. The rules determine how those values translate into results, bonus features, and payouts. In a standard slot, recent losses do not make a win due. Meters and bonus rounds can have their own rules, but do not make an ordinary spin more likely to repay earlier losses. Great Britain’s [technical standards for random outcomes|rng] prohibit changing probabilities adaptively during play.",
+          "In **live casino**, a studio streams a dealer or presenter, while software accepts bets and settles the round. Different casinos may show the same shared table, or an operator may have a [dedicated table|tables]. Bets and balances still belong to separate accounts. Some live game shows combine physical equipment with software-driven features; check the rules to see how each outcome is determined.",
+          "**Instant games**, including many crash and grid games, usually run without a dealer. A short animation does not make the game easier to predict. Where “provably fair” verification is offered, the ability to check a game result does not establish that the casino is licensed or that it will honor withdrawals."
+        ],
+        [
+          "RTP and volatility",
+          "**Return to player (RTP)** is the theoretical proportion of total stakes returned through payouts over a very large number of rounds. A 96% RTP is designed to return about €96 per €100 staked in the long run. It is not a promise to get €96 back after depositing €100, nor a 96% chance to win a spin. Total stakes can exceed the original deposit when previous payouts are wagered again. The [Gambling Commission’s RTP monitoring guidance|rtp] distinguishes the theoretical figure from observed performance.",
+          "**Volatility** describes how widely results can vary. Two slots with 96% RTP can distribute payouts differently: smaller, more frequent amounts in one, rarer and larger amounts in the other. Neither tells you how your own session will end. Higher RTP does not promise a profit, and a less volatile game can still lose money."
+        ],
+        [
+          "Why the same title can differ between casinos",
+          "The name, artwork, and provider may match while the version differs. A studio can supply several RTP configurations: a review might quote 96%, but the help panel for your version shows 94%. [BGaming explains why this happens|variants]. Check the figure in the game you actually open. Different configurations do not give a casino permission to arbitrarily change probabilities during play; applicable rules and disclosures depend on the jurisdiction.",
+          "- **Availability:** Local rules, distribution agreements, and the operator’s catalog may differ between countries.",
+          "- **Stakes and features:** Currency, available bet sizes, and enabled features may vary by version or market.",
+          "- **Bonus eligibility:** A casino may exclude a title from a promotion or count only part of its stakes toward wagering requirements. Check promotion terms separately.",
+          "Open the information, Help, Rules, or Paytable panel. Check the payout table, listed RTP where disclosed, available stakes, and rules for bonus rounds or jackpots. A large jackpot does not describe a typical payout. Great Britain’s [standards on game rules and chances of winning|rules] illustrate the type of information regulated operators must disclose."
+        ],
+        [
+          "Does a familiar provider make a casino safe?",
+          "No. **Game testing and operator licensing answer different questions.** Testing concerns the software and its behavior; licensing concerns the business offering gambling to customers. The British regulator, for example, [requires testing for RNG games and ongoing performance monitoring|testing]. A familiar provider logo does not prove that the casino meets those requirements, is authorized where you live, or will resolve a payment dispute.",
+          "Verify the legal operator and the domain in the relevant official register, and read the cashier and withdrawal terms separately. Our [online casino checklist|checklist] covers these checks in more detail."
+        ],
+        [
+          "Who to contact if a round goes wrong",
+          "**Start with the casino operator.** If the screen freezes after the stake is taken, check your game and account history before assuming the round was lost or refunded. Save the game title, round or transaction ID, time and time zone, stake, currency, and any relevant screenshot. Ask support whether the round was accepted, settled, left open, or voided, and what was posted to your balance.",
+          "The operator may need the provider or aggregator to trace a round, but you should not have to identify the backend company first. Withdrawal delays belong with the operator too. If support cannot resolve the issue, follow the operator’s complaints procedure and check the independent dispute routes in your jurisdiction. The [British regulator’s consumer guidance|complaints] also directs players to the operator first."
+        ],
+        [
+          "The takeaway",
+          "Use the provider name to identify the game, the in-game rules to understand the version in front of you, and the operator’s details to establish who is responsible for your account. If something goes wrong, a round ID will get you further than a provider logo.",
+          "**Gambling involves a risk of losing money.** RTP describes long-run game mathematics, not what any individual will get back."
+        ]
+      ]
+    },
+    "uk": {
+      "title": "Ігрові провайдери онлайн-казино: як вони працюють",
+      "navLabels": ["Хто за що відповідає?", "Чотири провайдери", "Ігровий раунд", "RNG і типи ігор", "RTP і волатильність", "Версії ігор", "Тестування й ліцензії", "Проблеми з раундом", "Головне"],
+      "lead": "Хто створює ігри, хто відповідає за ваш баланс і чому той самий слот у двох казино може мати різні правила?",
+      "summary": "Як працюють ігрові провайдери, оператори й агрегатори казино, що означають RNG, RTP і волатильність та хто відповідає за спірні ігрові раунди.",
+      "introduction": [
+        "Ви відкриваєте слот у лобі онлайн-казино. На сторінці ще видно логотип казино, але під час завантаження гри з’являється інша назва. Згодом ви знаходите той самий слот в іншому казино. Хто його створив, хто розраховує ставку і чому правила можуть відрізнятися?",
+        "Коротка відповідь: **провайдер постачає гру, а казино обслуговує ваш ігровий рахунок.** З’єднувати їх може агрегатор. Цю різницю важливо розуміти, коли ви перевіряєте правила виплат або намагаєтеся з’ясувати, куди зник виграш."
+      ],
+      "sections": [
+        [
+          "Хто за що відповідає?",
+          "**Ігровий провайдер** постачає ігри. Він може сам розробляти їх, поширювати ігри інших студій або поєднувати ці функції. Студія створює графіку й звук, а також правила, таблицю виплат, бонусні механіки та алгоритм визначення результату. Провайдер ігор із живими дилерами може також управляти студією, наймати персонал і транслювати відео.",
+          "**Оператор казино** — компанія, у якій ви відкриваєте рахунок. Вона формує асортимент ігор для кожного ринку, відповідає за касу, підтримку, умови акцій, перевірку особи та виведення коштів. Назва бренду не обов’язково збігається з назвою юридичної особи. В офіційному реєстрі слід шукати саме оператора.",
+          "**Агрегатор** дає казино змогу підключити ігри кількох провайдерів через одну технічну інтеграцію. Деякі оператори працюють напряму з окремими студіями, а інші підключають через агрегатора. Таку модель [пояснює SOFTSWISS|aggregator]. Логотип на картці гри вказує на постачальника контенту, але не на компанію, яка відповідає за ваш баланс чи має місцеву ліцензію."
+        ],
+        [
+          "Чотири провайдери та їхні ігри",
+          "Це знайомі назви з лобі казино, а не рейтинг. На їхніх прикладах видно різні напрями роботи ігрових студій.",
+          "**Evolution: ігри з живими дилерами.** Провайдер постачає рулетку, блекджек, бакару та ігрові шоу зі студій. У [Lightning Roulette|lightning] дилер обертає справжнє колесо, а програма додає множники за правилами гри. Знайоме колесо ще не означає стандартних виплат у рулетці.",
+          "**Pragmatic Play: відеослоти й live-казино.** У [Sweet Bonanza|sweet] виграш залежить від кількості однакових символів на всьому полі, а не від фіксованих ліній. Виграшні символи зникають, і на їхнє місце падають нові. Це механіка конкретної гри, а не всього каталогу провайдера.",
+          "**NetEnt: відеослоти.** Студія входить до Evolution Group, але зберігає власний бренд. Один із її слотів — [Starburst|starburst] із символами Wild, що розширюються, та повторними обертаннями барабанів. Назва студії й назва групи компаній можуть відрізнятися.",
+          "**Playtech: ігри й технології для казино.** Компанія постачає ігровий контент і технологічні рішення, зокрема ігри з дилерами. [Quantum та Age of the Gods|playtech] показують, як один формат чи тему можна розвивати в різних продуктах. Наявність гри Playtech не означає, що ця компанія управляє касою казино.",
+          "У [каталозі ігрових провайдерів SpinCresta|directory] можна знайти студію або конкретну гру та відповідні огляди. Згадка в огляді не підтверджує доступність гри у вашій країні сьогодні.",
+          "### Приклади з оглядів SpinCresta",
+          "- **[BetonWin|betonwin]:** в огляді для Аргентини Lightning Roulette від Evolution є в розділі live-казино, а Spaceman від Pragmatic Play — серед миттєвих ігор. Це різні продукти: трансляція рулетки й краш-гра, хоча рахунок у казино спільний.",
+          "- **[BitGames|bitgames]:** в огляді згадується VIP Roulette від Ezugi. Саме слово «рулетка» не дає змоги визначити провайдера чи точні правила столу.",
+          "- **[Britsino|britsino]:** у розділі карткових ігор наведено Classic Multihand Blackjack від BGaming і Triple Edge Poker від Betsoft. В одній категорії можуть бути ігри різних студій.",
+          "Ці огляди фіксують ігри, які ми ідентифікували, а не гарантують їхньої доступності всім читачам."
+        ],
+        [
+          "Що відбувається після натискання Spin?",
+          "Розгляньмо спрощений приклад раунду в слоті зі ставкою 1 євро та спільним гаманцем казино. Технічні реалізації різняться, але зазвичай послідовність така.",
+          "1. **Гра відкривається.** Казино створює сесію з потрібними даними, зокрема валютою. Гра може працювати на серверах іншої компанії, хоча ви залишаєтеся на сайті казино.",
+          "2. **Ставка реєструється.** Системи перевіряють, чи можна прийняти ставку, і списують із балансу 1 євро.",
+          "3. **Гра визначає результат.** У звичайному слоті з RNG випадкові значення перетворюються на результат за правилами гри. Якщо зупинити анімацію барабанів у певний момент, результат не зміниться.",
+          "4. **Раунд розраховується.** Якщо гра виплачує 2 євро, гроші зараховують і фіксують у транзакціях. Чистий результат становить **+1 євро**, а не +2. Виплата, менша за ставку, означає чистий збиток.",
+          "За записами раундів і транзакцій оператор звіряє результати з балансом. Дані про ставки, виплати й повернення можуть проходити через агрегатора, як показано в [описі інтеграції гаманця QTech|wallet]."
+        ],
+        [
+          "RNG, живі дилери та миттєві ігри",
+          "**RNG**, або генератор випадкових чисел, створює випадкові значення. Правила визначають, як із них утворюється результат, запускаються бонусні механіки та розраховуються виплати. У звичайному слоті попередні програші не наближають виграш. Індикатори накопичення та бонусні раунди можуть мати власні правила, але не підвищують імовірність того, що чергове звичайне обертання компенсує втрати. [Технічні стандарти Великої Британії|rng] забороняють змінювати ймовірності результатів у відповідь на перебіг гри.",
+          "У **live-казино** студія транслює дилера або ведучого, а програма приймає ставки й розраховує раунд. Різні казино можуть показувати спільний стіл, або оператор може мати [власний виділений стіл|tables]. Ставки й баланс залишаються прив’язаними до окремих рахунків. Деякі ігрові шоу поєднують справжнє обладнання з програмними механіками; спосіб визначення результату описано в правилах.",
+          "**Миттєві ігри**, зокрема багато краш-ігор та ігор на сітці, зазвичай обходяться без дилера. Коротка анімація не робить результат передбачуванішим. Якщо доступна система provably fair для перевірки результату, сама її наявність не підтверджує ліцензії казино чи виконання ним зобов’язань щодо виплат."
+        ],
+        [
+          "RTP і волатильність",
+          "**RTP (Return to Player)** — теоретична частка загальної суми ставок, яка повертається у вигляді виплат за дуже велику кількість раундів. RTP 96% означає в середньому близько 96 євро на кожні 100 євро ставок у довгостроковій перспективі. Це не обіцянка повернути 96 євро з депозиту в 100 євро і не 96% імовірності виграти окремий раунд. Загальна сума ставок може перевищувати депозит, якщо знову ставити отримані виплати. [Рекомендації британського регулятора щодо контролю RTP|rtp] розрізняють теоретичний показник і фактичні результати.",
+          "**Волатильність** характеризує розкид результатів. Два слоти з RTP 96% можуть розподіляти виплати по-різному: в одному дрібні виплати трапляються частіше, в іншому більші суми випадають рідше. Жоден показник не передбачає результату конкретної сесії. Вищий RTP не гарантує прибутку, а низька волатильність не виключає втрат."
+        ],
+        [
+          "Чому та сама гра може відрізнятися в різних казино?",
+          "Назва, оформлення й провайдер можуть збігатися, а версія гри — ні. Студія може постачати кілька варіантів RTP: в огляді зазначено 96%, а в довідці вашої версії — 94%. [BGaming пояснює, чому так буває|variants]. Перевіряйте показник конкретної гри. Різні конфігурації не дають оператору дозволу довільно змінювати ймовірності під час сесії; правила й вимоги до розкриття інформації залежать від юрисдикції.",
+          "- **Доступність:** місцеві правила, угоди про поширення ігор та каталог оператора можуть відрізнятися в різних країнах.",
+          "- **Ставки й механіки:** валюта, доступні розміри ставок і активні функції можуть залежати від версії або ринку.",
+          "- **Бонуси:** казино може виключити гру з акції або зараховувати лише частину ставок до відіграшу. Читайте умови бонусу окремо.",
+          "Відкрийте інформаційну панель, довідку, правила або таблицю виплат (Paytable). Перевірте таблицю виплат, указаний RTP, розміри ставок і правила бонусних раундів чи джекпотів. Великий джекпот не показує, скільки зазвичай виплачує гра. [Британські стандарти щодо правил та ймовірностей виграшу|rules] ілюструють, яку інформацію повинні надавати регульовані оператори."
+        ],
+        [
+          "Чи свідчить відомий провайдер про надійність казино?",
+          "Ні. **Тестування ігор і ліцензування оператора — це різні речі.** Тестування стосується програмного забезпечення та його роботи, а ліцензування — компанії, яка пропонує азартні ігри. Наприклад, британський регулятор [вимагає тестувати RNG-ігри й контролювати їхні показники після запуску|testing]. Знайомий логотип не доводить, що казино виконує ці вимоги, має дозвіл у вашій країні чи вирішить спір щодо виплати.",
+          "Перевірте юридичну особу й домен казино у відповідному офіційному реєстрі та окремо прочитайте умови поповнення і виведення коштів. Докладніше про це — у нашому [посібнику з вибору онлайн-казино|checklist]."
+        ],
+        [
+          "До кого звертатися, якщо виникла проблема з раундом?",
+          "**Почніть з оператора казино.** Якщо після списання ставки екран завис, перевірте історію ігор і транзакцій, перш ніж вважати раунд програним чи скасованим. Збережіть назву гри, ідентифікатор раунду або транзакції, час і часовий пояс, ставку, валюту та скриншот проблеми. Запитайте підтримку, чи прийнято ставку, чи розраховано раунд, чи він залишається відкритим або анульований та що відбулося з балансом.",
+          "Для перевірки оператору можуть знадобитися дані провайдера чи агрегатора, але шукати технічного постачальника самостійно не потрібно. Затримки виплат теж належать до компетенції оператора. Якщо підтримка не допомогла, скористайтеся процедурою подання скарги та перевірте можливості незалежного розгляду спору у вашій юрисдикції. [Рекомендації британського регулятора|complaints] також радять спочатку звертатися до оператора."
+        ],
+        [
+          "Головне",
+          "Назва провайдера допоможе ідентифікувати гру, внутрішні правила — зрозуміти її конкретну версію, а реквізити оператора — з’ясувати, хто відповідає за ваш рахунок. Якщо виникне проблема, ідентифікатор раунду буде кориснішим за логотип провайдера.",
+          "**Азартні ігри пов’язані з ризиком втратити гроші.** RTP описує математичну модель гри в довгостроковій перспективі, а не суму, яку отримає конкретний гравець."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Spieleanbieter im Online-Casino: So funktionieren sie",
+      "navLabels": ["Wer macht was?", "Vier Spieleanbieter", "Ablauf einer Runde", "RNG und Spieltypen", "RTP und Volatilität", "Spielversionen", "Tests und Lizenzen", "Probleme mit Spielrunden", "Fazit"],
+      "lead": "Wer entwickelt die Spiele, wer verwaltet dein Guthaben und warum kann sich derselbe Slot je nach Casino unterscheiden?",
+      "summary": "Wie Spieleanbieter, Casino-Betreiber und Aggregatoren zusammenarbeiten, was RNG, RTP und Volatilität bedeuten und wer bei Spielproblemen zuständig ist.",
+      "introduction": [
+        "Du öffnest einen Slot in der Lobby eines Online-Casinos. Beim Laden erscheint neben dem Logo des Casinos plötzlich ein weiterer Name. Später findest du denselben Slot bei einem anderen Casino. Wer entwickelt das Spiel, wer rechnet den Einsatz ab und warum können die Regeln unterschiedlich sein?",
+        "Kurz gesagt: **Der Spieleanbieter liefert das Spiel, das Casino verwaltet dein Spielkonto.** Ein Aggregator kann beide miteinander verbinden. Diese Unterscheidung ist wichtig, wenn du Auszahlungsregeln nachlesen oder einen fehlenden Spielgewinn klären möchtest."
+      ],
+      "sections": [
+        [
+          "Wer macht was?",
+          "**Der Spieleanbieter** stellt Spiele bereit. Er kann sie selbst entwickeln, die Spiele anderer Studios vertreiben oder beides tun. Ein Entwicklerstudio ist für Grafik, Ton, Regeln, Auszahlungen, Bonusfunktionen und die Spiellogik verantwortlich. Live-Casino-Anbieter können auch Studios betreiben, Dealer beschäftigen und den Videostream bereitstellen.",
+          "**Der Casino-Betreiber** ist das Unternehmen, bei dem du ein Konto eröffnest. Es wählt das Spieleangebot je Markt aus, betreibt den Kassenbereich und den Support, legt Aktionsbedingungen fest und kümmert sich um Identitätsprüfungen und Auszahlungsanträge. Markenname und Name des rechtlichen Betreibers können sich unterscheiden. Suche im zuständigen offiziellen Register nach dem Betreiber.",
+          "**Der Aggregator** bündelt Spiele verschiedener Anbieter über eine technische Schnittstelle. Manche Casinos binden einige Studios direkt an und nutzen für weitere Spiele einen Aggregator. [SOFTSWISS erläutert das Modell|aggregator]. Das Logo einer Spielkachel verrät dir den Inhaltsanbieter, nicht aber, wer dein Guthaben verwaltet oder in deinem Land eine Lizenz besitzt."
+        ],
+        [
+          "Vier Spieleanbieter und ihre Produkte",
+          "Die folgenden bekannten Namen sind keine Rangliste. Sie stehen für unterschiedliche Bereiche der Spieleentwicklung und des Vertriebs.",
+          "**Evolution: Live-Spiele.** Das Unternehmen liefert Roulette, Blackjack, Baccarat und Spielshows aus Live-Studios. Bei [Lightning Roulette|lightning] dreht ein Dealer einen echten Roulettekessel; die Software ergänzt Multiplikatoren gemäß den Spielregeln. Die Auszahlungen müssen daher nicht dem klassischen Roulette entsprechen.",
+          "**Pragmatic Play: Video-Slots und Live-Casino.** Bei [Sweet Bonanza|sweet] zählen genügend gleiche Symbole auf dem gesamten Spielfeld statt fester Gewinnlinien. Gewinnsymbole verschwinden und neue fallen nach. Das ist eine Funktion dieses Titels, nicht aller Spiele des Anbieters.",
+          "**NetEnt: Video-Slots.** NetEnt gehört zur Evolution Group, tritt aber weiterhin mit eigener Marke auf. [Starburst|starburst] ist ein Beispiel mit expandierenden Wild-Symbolen und erneuten Drehungen (Respins). Studio- und Konzernname können unterschiedlich sein.",
+          "**Playtech: Spiele und Casino-Technik.** Playtech liefert Spiele und technische Lösungen, darunter Live-Spiele. [Quantum und Age of the Gods|playtech] zeigen, wie Formate und Themen über verschiedene Produkte hinweg genutzt werden. Ein Playtech-Spiel bedeutet nicht, dass Playtech den Kassenbereich betreibt.",
+          "Im [Spieleanbieter-Verzeichnis von SpinCresta|directory] kannst du nach Studios oder Titeln suchen und passende Testberichte finden. Eine Erwähnung belegt nicht, dass das Spiel in deinem Land aktuell verfügbar ist.",
+          "### Beispiele aus unseren Casino-Tests",
+          "- **[BetonWin|betonwin]:** Im Test für Argentinien stehen Evolution Lightning Roulette im Live-Casino und Pragmatic Play Spaceman bei den Sofortspielen. Zwei verschiedene Produkte, die über dasselbe Konto laufen.",
+          "- **[BitGames|bitgames]:** Der Test nennt VIP Roulette von Ezugi. Die Bezeichnung Roulette allein sagt nichts über den Anbieter oder die konkreten Tischregeln aus.",
+          "- **[Britsino|britsino]:** Bei den Kartenspielen nennt der Test Classic Multihand Blackjack von BGaming und Triple Edge Poker von Betsoft. Eine Kategorie kann Spiele mehrerer Studios enthalten.",
+          "Die Testberichte dokumentieren die identifizierten Spiele. Sie bestätigen nicht deren aktuelle Verfügbarkeit für jeden Leser."
+        ],
+        [
+          "Was passiert beim Drücken von Spin?",
+          "Ein vereinfachtes Beispiel: eine Slot-Runde mit 1 € Einsatz und einem zentralen Casino-Spielguthaben. Die technische Umsetzung variiert, grundsätzlich läuft es so ab.",
+          "1. **Spielstart.** Das Casino legt eine Sitzung mit den benötigten Daten an, etwa der Währung. Das Spiel kann auf fremden Servern laufen, ohne dass du die Casino-Seite verlässt.",
+          "2. **Einsatzbuchung.** Die Systeme prüfen, ob der Einsatz angenommen werden kann, und buchen 1 € vom Guthaben ab.",
+          "3. **Ermittlung des Ergebnisses.** Bei einem üblichen RNG-Slot wird aus Zufallswerten gemäß den Regeln ein Ergebnis bestimmt. Das Stoppen der Walzenanimation zu einem bestimmten Zeitpunkt ändert es nicht.",
+          "4. **Abrechnung.** Bei einer Auszahlung von 2 € werden diese gutgeschrieben und verbucht. Netto ergibt die Runde **+1 €**, nicht +2 €. Liegt die Auszahlung unter dem Einsatz, entsteht trotz Auszahlung ein Verlust.",
+          "Anhand von Runden- und Transaktionsdaten gleicht der Betreiber das Ergebnis mit dem Kontostand ab. Einsätze, Auszahlungen und Erstattungen können über einen Aggregator laufen. So beschreibt es [QTech in seiner Übersicht zur Wallet-Anbindung|wallet]."
+        ],
+        [
+          "RNG, Live-Dealer und Sofortspiele",
+          "Ein **RNG** (Random Number Generator) ist ein Zufallszahlengenerator. Die Spielregeln legen fest, welche Ergebnisse, Bonusfunktionen und Auszahlungen aus den Zufallswerten folgen. Bei einem normalen Slot machen vorherige Verluste einen Gewinn nicht fällig. Anzeigen und Bonusrunden können eigene Regeln haben, doch daraus folgt keine höhere Chance, Verluste mit einer gewöhnlichen Drehung zurückzugewinnen. Die [britischen technischen Standards für Zufallsergebnisse|rng] verbieten adaptive Änderungen der Wahrscheinlichkeiten während des Spiels.",
+          "Im **Live-Casino** streamt ein Studio einen Dealer oder Moderator. Die Software nimmt Einsätze an und rechnet Runden ab. Mehrere Casinos können denselben Tisch zeigen; ein Betreiber kann auch einen [eigenen, exklusiv bereitgestellten Tisch|tables] haben. Einsätze und Guthaben bleiben dem jeweiligen Konto zugeordnet. Bei manchen Live-Spielshows wirken physische Geräte und Software zusammen. Welche Regeln gelten, steht in der Spielbeschreibung.",
+          "**Sofortspiele**, etwa viele Crash- und Rasterspiele, kommen ohne Dealer aus. Eine kurze Animation macht das Ergebnis nicht vorhersehbarer. Ein Verfahren zur Überprüfung von Ergebnissen („provably fair“) belegt weder die Lizenz eines Casinos noch die Auszahlung von Guthaben."
+        ],
+        [
+          "RTP und Volatilität",
+          "Die **Auszahlungsquote (RTP, Return to Player)** gibt den theoretischen Anteil der gesamten Einsätze an, der über sehr viele Runden ausgezahlt wird. Bei 96 % RTP sind das langfristig rechnerisch etwa 96 € je 100 € Einsatzsumme. Nach einer Einzahlung von 100 € erhältst du nicht garantiert 96 € zurück; auch die Gewinnchance pro Drehung beträgt deshalb nicht 96 %. Werden Auszahlungen erneut eingesetzt, kann die Einsatzsumme über der Einzahlung liegen. Die [Gambling Commission unterscheidet theoretische und gemessene RTP-Werte|rtp].",
+          "**Volatilität** beschreibt die Schwankungen der Ergebnisse. Zwei Slots mit 96 % RTP können unterschiedlich auszahlen: einer häufiger kleine, der andere seltener größere Beträge. Daraus lässt sich keine einzelne Spielsitzung vorhersagen. Eine höhere RTP garantiert keinen Gewinn, und auch bei geringer Volatilität sind Verluste möglich."
+        ],
+        [
+          "Warum dasselbe Spiel je nach Casino anders sein kann",
+          "Titel, Grafik und Anbieter können gleich sein, die Spielversion aber nicht. Ein Studio kann mehrere RTP-Konfigurationen liefern. Im Test stehen etwa 96 %, in der Spielhilfe der geöffneten Version 94 %. [BGaming erklärt diese Unterschiede|variants]. Maßgeblich ist die Angabe in der konkreten Spielversion. Verschiedene Konfigurationen erlauben keine willkürliche Änderung der Wahrscheinlichkeiten während des Spiels; rechtliche Vorgaben und Informationspflichten sind je nach Rechtsgebiet unterschiedlich.",
+          "- **Verfügbarkeit:** Lokale Vorschriften, Vertriebsvereinbarungen und das Angebot des Betreibers können je Land variieren.",
+          "- **Einsätze und Funktionen:** Währung, Einsatzhöhe und aktivierte Funktionen hängen unter Umständen von Version oder Markt ab.",
+          "- **Bonusbedingungen:** Spiele können ausgeschlossen sein oder nur teilweise zur Erfüllung der Umsatzbedingungen beitragen. Prüfe die Aktionsbedingungen separat.",
+          "Öffne die Spielinformationen, Hilfe, Regeln oder Gewinntabelle (Paytable). Prüfe die Auszahlungstabelle, den angegebenen RTP-Wert, die Einsatzgrenzen und die Bonus- oder Jackpotregeln. Ein großer Jackpot ist keine typische Auszahlung. Die [britischen Standards zu Spielregeln und Gewinnwahrscheinlichkeiten|rules] zeigen, welche Informationen regulierte Betreiber offenlegen müssen."
+        ],
+        [
+          "Macht ein bekannter Anbieter das Casino zuverlässig?",
+          "Nein. **Spielprüfung und Betreiberlizenz betreffen unterschiedliche Dinge.** Bei der Spielprüfung geht es um Software und deren Verhalten, bei der Lizenz um das Unternehmen, das Glücksspiele anbietet. Die britische Aufsicht [verlangt Tests von RNG-Spielen und eine laufende Überwachung|testing]. Ein bekanntes Logo beweist nicht, dass das Casino diese Vorgaben erfüllt, an deinem Wohnort zugelassen ist oder eine Auszahlung korrekt bearbeitet.",
+          "Überprüfe Betreiber und Domain im zuständigen offiziellen Register. Lies die Ein- und Auszahlungsbedingungen separat. Unsere [Checkliste zur Auswahl eines Online-Casinos|checklist] erläutert diese Schritte."
+        ],
+        [
+          "An wen wendest du dich bei einem fehlerhaften Spiel?",
+          "**Zuerst an den Casino-Betreiber.** Hängt der Bildschirm nach Abbuchung des Einsatzes, prüfe Spiel- und Kontoverlauf, bevor du von einem Verlust oder einer Erstattung ausgehst. Notiere Spielname, Runden- oder Transaktions-ID, Zeitpunkt und Zeitzone, Einsatz und Währung; sichere einen Screenshot. Frage den Support, ob die Runde angenommen, abgerechnet, offen oder storniert wurde und wie sie verbucht wurde.",
+          "Der Betreiber benötigt womöglich den Spieleanbieter oder Aggregator zur Klärung. Du musst nicht zuerst den technischen Dienstleister ermitteln. Auch verzögerte Auszahlungen sind Sache des Betreibers. Falls der Support nicht helfen kann, nutze das Beschwerdeverfahren und prüfe unabhängige Streitbeilegungsstellen für dein Rechtsgebiet. Die [britische Aufsicht empfiehlt ebenfalls den Betreiber als erste Anlaufstelle|complaints]."
+        ],
+        [
+          "Fazit",
+          "Mit dem Anbieternamen identifizierst du das Spiel, mit den Spielregeln die konkrete Version und mit den Betreiberdaten das Unternehmen, das für dein Konto verantwortlich ist. Bei einem Problem hilft die Runden-ID mehr als das Anbieterlogo.",
+          "**Glücksspiel birgt das Risiko, Geld zu verlieren.** RTP beschreibt langfristige Spielmathematik, nicht den persönlichen Rückfluss eines Spielers."
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Dostawcy gier kasynowych: jak działają?",
+      "navLabels": ["Kto za co odpowiada?", "Czterej dostawcy", "Przebieg rundy", "RNG i rodzaje gier", "RTP i zmienność", "Wersje gier", "Testy i licencje", "Problemy z rundą", "Wnioski"],
+      "lead": "Kto tworzy gry, kto odpowiada za saldo gracza i dlaczego ten sam automat może mieć inne zasady w dwóch kasynach?",
+      "summary": "Wyjaśniamy role dostawcy gier, operatora i agregatora, znaczenie RNG, RTP i zmienności oraz zasady zgłaszania problemów z rundą.",
+      "introduction": [
+        "Otwierasz automat z lobby kasyna online. Na stronie nadal widać logo kasyna, ale podczas ładowania pojawia się inna nazwa. Później znajdujesz tę samą grę w innym kasynie. Kto ją stworzył, kto rozlicza zakład i dlaczego zasady mogą się różnić?",
+        "W skrócie: **dostawca udostępnia grę, a kasyno obsługuje konto gracza.** Łączyć ich może agregator. Warto znać tę różnicę, gdy sprawdzasz tabelę wypłat lub próbujesz ustalić, dlaczego wygrana nie trafiła na saldo."
+      ],
+      "sections": [
+        [
+          "Kto za co odpowiada?",
+          "**Dostawca gier** udostępnia gry. Może je sam tworzyć, dystrybuować produkcje innych studiów albo łączyć obie role. Studio odpowiada za grafikę, dźwięk, zasady, wypłaty, funkcje bonusowe i mechanizm ustalania wyniku. Dostawca gier na żywo może również prowadzić studio, zatrudniać krupierów i zapewniać transmisję.",
+          "**Operator kasyna** to firma, w której zakładasz konto. Dobiera gry na poszczególne rynki, prowadzi kasę i obsługę klienta, określa warunki promocji oraz zajmuje się weryfikacją tożsamości i wypłatami. Marka kasyna nie musi mieć tej samej nazwy co operator. W odpowiednim oficjalnym rejestrze szukaj nazwy podmiotu prowadzącego kasyno.",
+          "**Agregator** pozwala podłączyć gry wielu dostawców za pomocą jednej integracji technicznej. Niektórzy operatorzy współpracują bezpośrednio z wybranymi studiami, a pozostałe gry udostępniają przez agregatora. Ten model [opisuje SOFTSWISS|aggregator]. Logo na kafelku wskazuje dostawcę gry, a nie firmę zarządzającą Twoim saldem ani jej uprawnienia na danym rynku."
+        ],
+        [
+          "Czterej dostawcy i ich gry",
+          "To rozpoznawalne nazwy z kasynowego lobby, nie ranking. Pokazują różne obszary działalności dostawców.",
+          "**Evolution: gry z krupierem na żywo.** Evolution dostarcza ruletkę, blackjacka, bakarata i teleturnieje ze studiów. W [Lightning Roulette|lightning] krupier obraca fizycznym kołem, a oprogramowanie dodaje mnożniki zgodnie z zasadami gry. Znane koło ruletki nie oznacza identycznych wypłat jak w klasycznej wersji.",
+          "**Pragmatic Play: automaty wideo i kasyno na żywo.** W [Sweet Bonanza|sweet] do wygranej potrzeba odpowiedniej liczby takich samych symboli w dowolnym miejscu planszy, a nie na stałych liniach. Symbole tworzące wygraną znikają i zastępują je kolejne. Ta mechanika dotyczy tej gry, nie całego katalogu.",
+          "**NetEnt: automaty wideo.** Studio należy do Evolution Group, ale zachowuje własną markę. [Starburst|starburst] wykorzystuje rozszerzające się symbole Wild i ponowne obroty (respiny). Nazwa studia i grupy kapitałowej mogą być różne.",
+          "**Playtech: gry i technologia kasynowa.** Firma dostarcza gry i rozwiązania techniczne, w tym gry na żywo. [Quantum i Age of the Gods|playtech] pokazują, jak format lub motyw można wykorzystać w różnych produktach. Obecność gry Playtech nie oznacza, że firma obsługuje kasę kasyna.",
+          "W [katalogu dostawców gier SpinCresta|directory] możesz wyszukać studio lub grę i znaleźć powiązane recenzje. Wzmianka nie potwierdza aktualnej dostępności tytułu w Twoim kraju.",
+          "### Przykłady z recenzji SpinCresta",
+          "- **[BetonWin|betonwin]:** w recenzji dla Argentyny Lightning Roulette Evolution znajduje się w kasynie na żywo, a Spaceman Pragmatic Play w grach natychmiastowych. Ruletka z transmisją i gra typu crash to różne produkty dostępne na tym samym koncie.",
+          "- **[BitGames|bitgames]:** recenzja wymienia VIP Roulette od Ezugi. Sama nazwa ruletka nie określa dostawcy ani zasad danego stołu.",
+          "- **[Britsino|britsino]:** wśród gier karcianych wymieniono Classic Multihand Blackjack od BGaming i Triple Edge Poker od Betsoft. W jednej kategorii mogą znaleźć się gry różnych studiów.",
+          "Recenzje dokumentują rozpoznane przez nas tytuły, ale nie gwarantują ich dzisiejszej dostępności dla wszystkich czytelników."
+        ],
+        [
+          "Co się dzieje po naciśnięciu Spin?",
+          "Weźmy uproszczony przykład rundy automatu ze stawką 1 euro i wspólnym saldem kasyna. Rozwiązania techniczne bywają różne, lecz zwykle przebiega to w ten sposób.",
+          "1. **Otwarcie gry.** Kasyno inicjuje sesję z potrzebnymi danymi, takimi jak waluta. Gra może działać na serwerach innej firmy, mimo że nie opuszczasz strony kasyna.",
+          "2. **Zapis stawki.** Systemy sprawdzają, czy zakład można przyjąć, i odnotowują obciążenie salda o 1 euro.",
+          "3. **Ustalenie wyniku.** W standardowym automacie RNG wartości losowe są przeliczane na wynik zgodnie z zasadami gry. Zatrzymanie animacji bębnów w wybranym momencie nie zmienia tego wyniku.",
+          "4. **Rozliczenie rundy.** Jeśli gra wypłaca 2 euro, kwota trafia na saldo i jest zapisywana. Zysk netto wynosi **1 euro**, a nie 2 euro. Wypłata niższa od stawki oznacza stratę netto.",
+          "Operator uzgadnia wynik z saldem na podstawie zapisów rund i transakcji. Dane o stawkach, wypłatach i zwrotach mogą przechodzić przez agregatora, co pokazuje [opis integracji portfela QTech|wallet]."
+        ],
+        [
+          "RNG, krupierzy na żywo i gry natychmiastowe",
+          "**RNG**, czyli generator liczb losowych, dostarcza wartości losowych. Zasady gry określają wynik, uruchomienie funkcji bonusowych i wypłaty. W standardowym automacie wcześniejsze przegrane nie sprawiają, że wygrana staje się bardziej prawdopodobna. Liczniki i rundy bonusowe mogą mieć własne zasady, ale zwykły obrót nie ma przez to większej szansy na wyrównanie strat. [Brytyjskie standardy techniczne dotyczące losowości|rng] zabraniają adaptacyjnej zmiany prawdopodobieństw w trakcie gry.",
+          "W **kasynie na żywo** studio transmituje krupiera lub prowadzącego, a oprogramowanie przyjmuje zakłady i rozlicza rundę. Kilka kasyn może pokazywać ten sam stół; operator może też mieć [stół na wyłączność|tables]. Zakłady i saldo nadal są przypisane do osobnych kont. Niektóre teleturnieje łączą urządzenia fizyczne z mechanizmami programowymi. Sposób ustalenia wyniku opisują zasady.",
+          "**Gry natychmiastowe**, w tym wiele gier typu crash i gier z siatką pól, zwykle nie mają krupiera. Krótka animacja nie ułatwia przewidzenia wyniku. Możliwość weryfikowania wyników (provably fair), jeśli jest dostępna, nie świadczy o licencji kasyna ani o realizacji wypłat."
+        ],
+        [
+          "RTP i zmienność",
+          "**RTP (Return to Player)** to teoretyczny odsetek łącznej sumy stawek zwracany w wypłatach na przestrzeni bardzo wielu rund. RTP 96% oznacza w długim okresie około 96 euro wypłat na każde 100 euro postawionych. Nie gwarantuje zwrotu 96 euro po wpłacie 100 euro ani szansy na wygraną w jednym obrocie wynoszącej 96%. Suma stawek może przekroczyć depozyt, jeśli ponownie obstawiasz wypłacone kwoty. [Brytyjska Gambling Commission rozróżnia teoretyczny i rzeczywisty RTP|rtp].",
+          "**Zmienność (volatility)** opisuje rozrzut wyników. Dwa automaty z RTP 96% mogą wypłacać inaczej: pierwszy częściej mniejsze sumy, drugi rzadziej większe. Żaden z tych parametrów nie przewiduje wyniku Twojej sesji. Wyższe RTP nie gwarantuje zysku, a niska zmienność nie wyklucza straty."
+        ],
+        [
+          "Dlaczego ta sama gra różni się między kasynami?",
+          "Nazwa, grafika i dostawca mogą być identyczni, a wersja gry inna. Studio może oferować kilka konfiguracji RTP. Recenzja podaje 96%, a panel informacji w Twojej wersji 94%. [BGaming wyjaśnia te różnice|variants]. Sprawdzaj wskaźnik wersji, którą otwierasz. Różne konfiguracje nie uprawniają operatora do dowolnej zmiany prawdopodobieństw podczas gry; wymogi zależą od jurysdykcji.",
+          "- **Dostępność:** lokalne przepisy, umowy dystrybucyjne i katalog kasyna mogą różnić się między krajami.",
+          "- **Stawki i funkcje:** waluta, wysokość dostępnych stawek i aktywne funkcje zależą czasem od wersji lub rynku.",
+          "- **Bonusy:** kasyno może wykluczyć grę z promocji lub zaliczać tylko część stawek do wymogu obrotu. Sprawdź odrębne warunki promocji.",
+          "Otwórz informacje, pomoc, zasady lub tabelę wypłat (Paytable). Sprawdź tabelę, podawany RTP, dostępne stawki i zasady rund bonusowych oraz jackpotów. Wysoki jackpot nie opisuje typowej wypłaty. [Brytyjskie standardy zasad gier i prawdopodobieństw wygranych|rules] pokazują, jakie informacje regulowani operatorzy muszą udostępniać."
+        ],
+        [
+          "Czy znany dostawca oznacza wiarygodne kasyno?",
+          "Nie. **Testowanie gier i licencjonowanie operatora dotyczą różnych kwestii.** Testy obejmują oprogramowanie i jego działanie, a licencja dotyczy firmy oferującej hazard. Brytyjski regulator [wymaga testów gier RNG i monitorowania ich działania po uruchomieniu|testing]. Znane logo nie dowodzi spełnienia tych wymogów, legalności kasyna tam, gdzie mieszkasz, ani rozwiązania sporu o wypłatę.",
+          "Sprawdź dane operatora i domenę we właściwym oficjalnym rejestrze oraz osobno przeczytaj warunki wpłat i wypłat. Więcej szczegółów znajdziesz w naszej [liście kontrolnej wyboru kasyna online|checklist]."
+        ],
+        [
+          "Z kim się kontaktować, gdy runda przebiegnie nieprawidłowo?",
+          "**Zacznij od operatora kasyna.** Jeśli po pobraniu stawki ekran się zawiesi, sprawdź historię gier i konta, zanim uznasz rundę za przegraną lub zwróconą. Zapisz nazwę gry, identyfikator rundy lub transakcji, godzinę i strefę czasową, stawkę i walutę oraz zrzut ekranu. Zapytaj obsługę, czy runda została przyjęta, rozliczona, pozostaje otwarta czy anulowana i jak wpłynęła na saldo.",
+          "Operator może potrzebować pomocy dostawcy lub agregatora w prześledzeniu rundy, ale nie musisz samodzielnie ustalać dostawcy technicznego. Opóźnione wypłaty również należą do obowiązków operatora. Jeśli obsługa nie rozwiąże problemu, skorzystaj z procedury reklamacyjnej i sprawdź niezależne sposoby rozstrzygania sporów w Twojej jurysdykcji. [Brytyjski regulator także zaleca pierwszy kontakt z operatorem|complaints]."
+        ],
+        [
+          "Najważniejsze wnioski",
+          "Nazwa dostawcy pozwala zidentyfikować grę, jej zasady określają konkretną wersję, a dane operatora wskazują firmę odpowiedzialną za konto. W razie problemu identyfikator rundy pomoże bardziej niż logo dostawcy.",
+          "**Hazard wiąże się z ryzykiem utraty pieniędzy.** RTP opisuje matematykę gry w długim okresie, nie kwotę, którą odzyska konkretny gracz."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Proveedores de juegos de casino: cómo funcionan",
+      "navLabels": ["¿Quién hace qué?", "Cuatro proveedores", "Una ronda de juego", "RNG y tipos de juegos", "RTP y volatilidad", "Versiones de juegos", "Pruebas y licencias", "Problemas con una ronda", "En resumen"],
+      "lead": "¿Quién crea los juegos, quién gestiona tu saldo y por qué una misma tragamonedas puede tener reglas distintas en dos casinos?",
+      "summary": "Descubre cómo colaboran proveedores, operadores y agregadores de juegos de casino, qué significan RNG, RTP y volatilidad y quién resuelve una incidencia.",
+      "introduction": [
+        "Abres una tragamonedas desde el catálogo de un casino online. El logotipo del casino sigue en pantalla, pero al cargar el juego aparece otro nombre. Más tarde encuentras la misma tragamonedas en otro casino. ¿Quién la creó, quién liquida la apuesta y por qué pueden variar las reglas?",
+        "En pocas palabras: **el proveedor suministra el juego y el casino gestiona tu cuenta.** Un agregador puede conectar a ambos. Esta diferencia importa cuando consultas las reglas de pago o intentas averiguar qué pasó con un premio que no llegó a tu saldo."
+      ],
+      "sections": [
+        [
+          "¿Quién hace qué?",
+          "**El proveedor de juegos** suministra el contenido. Puede desarrollar sus propios títulos, distribuir los de otros estudios o hacer ambas cosas. El estudio crea los gráficos y el sonido, pero también las reglas, premios, funciones de bonificación y la lógica que determina el resultado. Un proveedor de casino en vivo puede operar el estudio, contratar crupieres y ofrecer la transmisión de vídeo.",
+          "**El operador del casino** es la empresa con la que abres una cuenta. Elige el catálogo por mercado, gestiona la caja y la atención al cliente, establece las condiciones de las promociones y tramita las verificaciones de identidad y los retiros. El nombre comercial no tiene por qué coincidir con la razón social del operador. Busca esta última en el registro oficial correspondiente.",
+          "**El agregador** conecta al casino con varios proveedores mediante una única integración técnica. Algunos operadores se conectan directamente con ciertos estudios y utilizan un agregador para el resto. [SOFTSWISS explica este modelo|aggregator]. El logotipo en la ficha de un juego identifica al proveedor de contenido, no a quien gestiona tu saldo ni a quien tiene una licencia para tu ubicación."
+        ],
+        [
+          "Cuatro proveedores y sus juegos",
+          "Son nombres conocidos en los casinos online, no una clasificación. Sirven para entender distintas facetas del desarrollo y la distribución de juegos.",
+          "**Evolution: juegos con crupier en vivo.** Ofrece ruleta, blackjack, bacará y concursos de casino desde estudios. En [Lightning Roulette|lightning], el crupier gira una rueda física y el software incorpora multiplicadores según las reglas. Las ganancias no tienen por qué ser las de una ruleta convencional.",
+          "**Pragmatic Play: tragamonedas y casino en vivo.** [Sweet Bonanza|sweet] paga cuando aparece un número suficiente de símbolos iguales en cualquier parte de la cuadrícula, sin líneas de pago fijas. Los símbolos ganadores desaparecen y caen otros nuevos. Esta mecánica es propia de ese título, no de todo el catálogo.",
+          "**NetEnt: tragamonedas de vídeo.** Pertenece a Evolution Group, pero conserva su propia marca. [Starburst|starburst] incorpora comodines expansivos y giros adicionales (respins). El nombre del estudio puede ser distinto del de su grupo empresarial.",
+          "**Playtech: juegos y tecnología de casino.** Suministra contenido y soluciones técnicas, incluidos juegos con crupier. Las [series Quantum y Age of the Gods|playtech] muestran cómo se utiliza un formato o tema en varios productos. Un juego de Playtech no implica que la empresa gestione la caja del casino.",
+          "En el [directorio de proveedores de SpinCresta|directory] puedes buscar por estudio o juego y encontrar reseñas relacionadas. Una mención no confirma su disponibilidad actual en tu país.",
+          "### Ejemplos de nuestras reseñas",
+          "- **[BetonWin|betonwin]:** la reseña para Argentina recoge Lightning Roulette de Evolution en Casino en vivo y Spaceman de Pragmatic Play en Juegos instantáneos. Una ruleta con transmisión en directo y un juego de tipo crash son productos distintos, aunque utilicen la misma cuenta.",
+          "- **[BitGames|bitgames]:** nuestra reseña incluye VIP Roulette de Ezugi. La palabra ruleta no basta para identificar al proveedor ni las reglas concretas de una mesa.",
+          "- **[Britsino|britsino]:** entre los juegos de cartas figuran Classic Multihand Blackjack de BGaming y Triple Edge Poker de Betsoft. Una categoría puede reunir juegos de varios estudios.",
+          "Las reseñas documentan los títulos identificados; no garantizan que estén disponibles hoy para todos los lectores."
+        ],
+        [
+          "¿Qué ocurre al pulsar Spin?",
+          "Veamos un ejemplo simplificado: una ronda con una apuesta de 1 euro y un saldo compartido del casino. La integración concreta puede variar, pero normalmente los pasos son los siguientes.",
+          "1. **Se abre el juego.** El casino inicia una sesión con información como la moneda. El juego puede ejecutarse en servidores de otra empresa sin abandonar la web del casino.",
+          "2. **Se registra la apuesta.** Los sistemas comprueban si es válida y anotan el cargo de 1 euro en el saldo.",
+          "3. **Se determina el resultado.** En una tragamonedas RNG convencional, los valores aleatorios se convierten en un resultado siguiendo sus reglas. Detener la animación de los rodillos en un momento determinado no modifica el resultado.",
+          "4. **Se liquida la ronda.** Si el juego paga 2 euros, esa cantidad se abona y queda registrada. El resultado neto es **+1 euro**, no +2. Un premio menor que la apuesta supone una pérdida neta.",
+          "El operador utiliza los registros de rondas y transacciones para conciliar el resultado con el saldo. Apuestas, premios y devoluciones pueden pasar por el agregador, como muestra la [descripción de la integración del monedero de QTech|wallet]."
+        ],
+        [
+          "RNG, crupieres en vivo y juegos instantáneos",
+          "Un **RNG** o generador de números aleatorios produce valores al azar. Las reglas determinan cómo se traducen en resultados, funciones de bonificación y premios. En una tragamonedas convencional, las pérdidas anteriores no hacen que esté a punto de llegar un premio. Los indicadores y rondas de bonificación pueden tener reglas propias, pero no hacen que un giro normal vaya a recuperar lo perdido. Los [estándares británicos sobre resultados aleatorios|rng] prohíben modificar las probabilidades de forma adaptativa durante el juego.",
+          "En el **casino en vivo**, el estudio transmite al crupier o presentador y el software admite las apuestas y liquida la ronda. Varios casinos pueden mostrar la misma mesa o un operador puede disponer de una [mesa exclusiva|tables]. Las apuestas y los saldos siguen vinculados a cuentas individuales. Algunos concursos combinan dispositivos físicos y funciones de software; las reglas indican cómo se determina cada resultado.",
+          "Los **juegos instantáneos**, incluidos muchos de tipo crash y de cuadrícula, suelen funcionar sin crupier. Una animación breve no permite predecir mejor el resultado. Cuando existe un sistema de verificación «provably fair», poder comprobar el resultado no confirma que el casino tenga licencia ni que cumpla con los retiros."
+        ],
+        [
+          "RTP y volatilidad",
+          "El **retorno al jugador (RTP)** es el porcentaje teórico del total apostado que se devuelve en premios a lo largo de un número muy elevado de rondas. Un RTP del 96 % supone unos 96 euros por cada 100 euros apostados a largo plazo. No promete recuperar 96 euros al depositar 100 ni indica una probabilidad del 96 % de ganar un giro. El total apostado puede superar el depósito si vuelves a apostar premios anteriores. La [guía de seguimiento del RTP de la Gambling Commission|rtp] distingue el valor teórico del observado.",
+          "La **volatilidad** describe cuánto pueden variar los resultados. Dos tragamonedas con un RTP del 96 % pueden distribuir los premios de forma muy distinta: cantidades menores y más frecuentes en una, mayores y menos frecuentes en otra. Ningún dato predice el resultado de una sesión. Un RTP mayor no garantiza beneficios, y una volatilidad baja tampoco elimina las pérdidas."
+        ],
+        [
+          "¿Por qué puede variar un mismo juego entre casinos?",
+          "El nombre, las imágenes y el proveedor pueden ser iguales, pero no la versión. Un estudio puede ofrecer varias configuraciones de RTP: una reseña puede citar el 96 % y la ayuda del juego mostrar el 94 %. [BGaming explica por qué|variants]. Consulta la cifra de la versión que has abierto. Las distintas configuraciones no permiten cambiar las probabilidades arbitrariamente durante la partida; las obligaciones de información dependen de la jurisdicción.",
+          "- **Disponibilidad:** las normas locales, los acuerdos de distribución y el catálogo del operador pueden variar según el país.",
+          "- **Apuestas y funciones:** la moneda, los importes de apuesta y las funciones activas pueden depender de la versión o del mercado.",
+          "- **Bonos:** el casino puede excluir un juego de una promoción o contabilizar solo parte de las apuestas para cumplir los requisitos de apuesta. Lee las condiciones por separado.",
+          "Abre el panel de información, ayuda, reglas o tabla de pagos (Paytable). Consulta la tabla, el RTP publicado, los importes de apuesta y las reglas de rondas de bonificación o botes. Un bote elevado no indica un premio habitual. Los [estándares británicos sobre reglas y probabilidades de ganar|rules] ilustran la información que debe facilitar un operador regulado."
+        ],
+        [
+          "¿Un proveedor conocido hace que el casino sea fiable?",
+          "No. **Las pruebas de los juegos y la licencia del operador son cuestiones distintas.** Las pruebas evalúan el software y su comportamiento; la licencia se refiere a la empresa que ofrece juegos de azar. El regulador británico [exige probar los juegos RNG y supervisar su funcionamiento tras el lanzamiento|testing]. Un logotipo conocido no demuestra que el casino cumpla esas exigencias, esté autorizado donde vives o resuelva un problema de pagos.",
+          "Comprueba la razón social y el dominio del casino en el registro oficial correspondiente. Lee por separado las condiciones de depósitos y retiros. Nuestra [guía para elegir un casino online|checklist] amplía estas comprobaciones."
+        ],
+        [
+          "¿A quién acudir si hay un problema con una ronda?",
+          "**Empieza por el operador del casino.** Si la pantalla se bloquea después de cobrar la apuesta, revisa el historial de juegos y de la cuenta antes de darla por perdida o devuelta. Guarda el título, el ID de ronda o transacción, la hora y zona horaria, la apuesta y moneda y una captura relevante. Pregunta si la ronda se aceptó, liquidó, quedó pendiente o se anuló y qué se registró en el saldo.",
+          "El operador puede necesitar al proveedor o al agregador para rastrear la ronda, pero no debes averiguar primero qué empresa técnica intervino. Los retrasos en los retiros también corresponden al operador. Si no resuelve el problema, sigue su procedimiento de reclamaciones y comprueba qué vías independientes de resolución existen en tu jurisdicción. La [orientación del regulador británico para consumidores|complaints] también recomienda acudir primero al operador."
+        ],
+        [
+          "En resumen",
+          "El nombre del proveedor identifica el juego, sus reglas permiten conocer la versión concreta y los datos del operador indican quién responde de tu cuenta. Ante una incidencia, el ID de ronda resulta más útil que el logotipo.",
+          "**Los juegos de azar conllevan el riesgo de perder dinero.** El RTP describe la matemática del juego a largo plazo, no lo que recuperará una persona."
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Fornecedores de jogos de casino: como funcionam",
+      "navLabels": ["Quem faz o quê?", "Quatro fornecedores", "Uma ronda de jogo", "RNG e tipos de jogos", "RTP e volatilidade", "Versões dos jogos", "Testes e licenças", "Problemas numa ronda", "Em resumo"],
+      "lead": "Quem cria os jogos, quem gere o teu saldo e por que razão a mesma slot pode ter regras diferentes em dois casinos?",
+      "summary": "Como colaboram fornecedores de jogos, operadores e agregadores de casino, o que significam RNG, RTP e volatilidade e quem resolve problemas numa ronda.",
+      "introduction": [
+        "Abres uma slot no catálogo de um casino online. O logótipo do casino continua na página, mas aparece outro nome durante o carregamento. Mais tarde, encontras a mesma slot noutro casino. Quem a criou, quem liquida a aposta e por que razão podem variar as regras?",
+        "Em poucas palavras: **o fornecedor disponibiliza o jogo e o casino gere a tua conta.** Um agregador pode fazer a ligação entre ambos. Esta distinção é importante quando consultas as regras de pagamento ou tentas esclarecer um prémio que não chegou ao saldo."
+      ],
+      "sections": [
+        [
+          "Quem faz o quê?",
+          "**O fornecedor de jogos** disponibiliza o conteúdo. Pode desenvolver os próprios títulos, distribuir jogos de outros estúdios ou acumular ambas as funções. O estúdio cria os gráficos, o som, as regras, os pagamentos, as funcionalidades de bónus e a lógica que determina o resultado. Um fornecedor de casino ao vivo pode também gerir o estúdio, contratar crupiês e assegurar a transmissão de vídeo.",
+          "**O operador do casino** é a empresa junto da qual abres a conta. Seleciona o catálogo por mercado, gere a caixa e o apoio ao cliente, define as condições das promoções e trata da verificação de identidade e dos pedidos de levantamento. A marca comercial e a entidade jurídica podem ter nomes diferentes. É o operador que deves procurar no registo oficial aplicável.",
+          "**O agregador** liga o casino a vários fornecedores através de uma única integração técnica. Alguns operadores estabelecem ligações diretas com determinados estúdios e recorrem a um agregador para os restantes. [A SOFTSWISS explica este modelo|aggregator]. O logótipo no jogo identifica o fornecedor de conteúdo, não a empresa que gere o saldo ou possui uma licença para o teu local de residência."
+        ],
+        [
+          "Quatro fornecedores e os seus produtos",
+          "São nomes conhecidos nos catálogos de casinos, não uma classificação. Ilustram diferentes áreas do desenvolvimento e da distribuição de jogos.",
+          "**Evolution: jogos com crupiê ao vivo.** Fornece roleta, blackjack, bacará e programas de jogo a partir de estúdios. Em [Lightning Roulette|lightning], um crupiê gira uma roda física e o software acrescenta multiplicadores conforme as regras. Uma roda familiar não significa pagamentos iguais aos da roleta clássica.",
+          "**Pragmatic Play: slots de vídeo e casino ao vivo.** [Sweet Bonanza|sweet] paga quando aparecem símbolos iguais em quantidade suficiente em qualquer parte da grelha, sem linhas de pagamento fixas. Os símbolos vencedores desaparecem e caem outros novos. Esta mecânica pertence ao título, não ao catálogo inteiro.",
+          "**NetEnt: slots de vídeo.** Integra o Evolution Group, mas mantém uma marca própria. [Starburst|starburst] inclui símbolos Wild expansivos e novas rotações (respins). O nome do estúdio e o do grupo podem ser diferentes.",
+          "**Playtech: jogos e tecnologia de casino.** Fornece jogos e soluções tecnológicas, incluindo jogos ao vivo. As [séries Quantum e Age of the Gods|playtech] mostram como um formato ou tema pode surgir em produtos diferentes. Um jogo da Playtech não significa que esta gira a caixa do casino.",
+          "No [diretório de fornecedores da SpinCresta|directory], podes pesquisar por estúdio ou título e encontrar avaliações relacionadas. Uma referência não confirma a disponibilidade atual no teu país.",
+          "### Exemplos das avaliações da SpinCresta",
+          "- **[BetonWin|betonwin]:** na avaliação para a Argentina, Lightning Roulette da Evolution aparece no casino ao vivo e Spaceman da Pragmatic Play nos jogos instantâneos. Uma roleta transmitida e um jogo crash são produtos diferentes, embora usem a mesma conta.",
+          "- **[BitGames|bitgames]:** a avaliação identifica VIP Roulette da Ezugi. A palavra roleta, por si só, não identifica o fornecedor nem as regras exatas da mesa.",
+          "- **[Britsino|britsino]:** nos jogos de cartas aparecem Classic Multihand Blackjack da BGaming e Triple Edge Poker da Betsoft. Uma categoria pode conter jogos de vários estúdios.",
+          "As avaliações registam os títulos identificados, mas não garantem que estejam disponíveis hoje para todos os leitores."
+        ],
+        [
+          "O que acontece ao carregar em Spin?",
+          "Consideremos um exemplo simplificado: uma ronda de slot com uma aposta de 1 euro e saldo partilhado no casino. A integração pode variar, mas normalmente segue estes passos.",
+          "1. **O jogo abre.** O casino inicia uma sessão com os dados necessários, como a moeda. O jogo pode funcionar nos servidores de outra empresa sem saíres do site do casino.",
+          "2. **A aposta é registada.** Os sistemas verificam se pode ser aceite e registam o débito de 1 euro no saldo.",
+          "3. **O resultado é determinado.** Numa slot RNG convencional, valores aleatórios dão origem a um resultado conforme as regras do jogo. Parar a animação dos rolos num dado momento não altera esse resultado.",
+          "4. **A ronda é liquidada.** Se o jogo pagar 2 euros, o valor é creditado e registado. O resultado líquido é **+1 euro**, não +2. Um pagamento inferior à aposta corresponde a uma perda líquida.",
+          "Os registos de rondas e transações permitem ao operador conciliar o resultado com o saldo. Apostas, pagamentos e reembolsos podem passar por um agregador, como mostra a [descrição da integração da carteira da QTech|wallet]."
+        ],
+        [
+          "RNG, crupiês ao vivo e jogos instantâneos",
+          "Um **RNG** (gerador de números aleatórios) produz valores aleatórios. As regras determinam como estes se traduzem em resultados, funcionalidades de bónus e pagamentos. Numa slot convencional, as perdas anteriores não tornam um prémio iminente. Indicadores e rondas de bónus podem seguir regras próprias, mas não tornam uma rotação normal mais propensa a compensar perdas. As [normas técnicas britânicas para resultados aleatórios|rng] proíbem alterações adaptativas das probabilidades durante o jogo.",
+          "No **casino ao vivo**, o estúdio transmite um crupiê ou apresentador, enquanto o software recebe apostas e liquida a ronda. Vários casinos podem utilizar a mesma mesa ou o operador pode ter uma [mesa dedicada|tables]. Cada aposta e saldo continuam ligados à respetiva conta. Alguns programas de jogo combinam equipamentos físicos e funcionalidades de software; as regras explicam a determinação do resultado.",
+          "Os **jogos instantâneos**, incluindo muitos jogos crash e de grelha, funcionam geralmente sem crupiê. Uma animação curta não torna o resultado mais previsível. Quando existe verificação «provably fair», a possibilidade de verificar um resultado não prova que o casino tenha licença nem que cumpra os levantamentos."
+        ],
+        [
+          "RTP e volatilidade",
+          "O **retorno ao jogador (RTP)** é a percentagem teórica do total apostado devolvida em prémios ao longo de um número muito elevado de rondas. Um RTP de 96% corresponde, a longo prazo, a cerca de 96 euros por cada 100 euros apostados. Não significa recuperar 96 euros após depositar 100, nem uma probabilidade de ganhar uma rotação de 96%. O montante total apostado pode ultrapassar o depósito se voltares a apostar prémios anteriores. A [orientação da Gambling Commission sobre a monitorização do RTP|rtp] distingue o valor teórico dos resultados observados.",
+          "A **volatilidade** descreve a amplitude das oscilações dos resultados. Duas slots com RTP de 96% podem distribuir os prémios de forma diferente: uma paga montantes menores mais frequentemente e a outra montantes maiores com menor frequência. Nenhum indicador prevê o resultado da sessão. Um RTP superior não garante lucro e uma volatilidade baixa não elimina o risco de perda."
+        ],
+        [
+          "Por que varia o mesmo jogo entre casinos?",
+          "O nome, a imagem e o fornecedor podem coincidir, mas a versão ser diferente. Um estúdio pode disponibilizar várias configurações de RTP: uma avaliação indica 96%, enquanto a ajuda da versão que abres indica 94%. [A BGaming explica essas diferenças|variants]. Consulta o valor da versão concreta. Diferentes configurações não autorizam alterações arbitrárias de probabilidades durante o jogo; os requisitos e as obrigações de informação dependem da jurisdição.",
+          "- **Disponibilidade:** as regras locais, os acordos de distribuição e o catálogo do operador podem variar entre países.",
+          "- **Apostas e funcionalidades:** a moeda, os valores de aposta e as funcionalidades ativas podem depender da versão ou mercado.",
+          "- **Bónus:** o casino pode excluir um jogo de uma promoção ou contabilizar apenas parte das apostas para cumprir os requisitos de aposta. Consulta as condições da promoção separadamente.",
+          "Abre as informações, a ajuda, as regras ou a tabela de pagamentos (Paytable). Verifica a tabela, o RTP indicado, os valores de aposta e as regras das rondas de bónus ou jackpots. Um jackpot elevado não representa um pagamento habitual. As [normas britânicas sobre regras e probabilidade de ganhar|rules] ilustram as informações exigidas aos operadores regulados."
+        ],
+        [
+          "Um fornecedor conhecido torna o casino fiável?",
+          "Não. **Os testes dos jogos e a licença do operador são questões distintas.** Os testes avaliam o software e o seu funcionamento; a licença diz respeito à empresa que disponibiliza jogos de azar. O regulador britânico [exige testes a jogos RNG e a monitorização do seu desempenho após o lançamento|testing]. Um logótipo conhecido não comprova que o casino cumpre estes requisitos, está autorizado no teu país ou resolverá um litígio sobre pagamentos.",
+          "Confirma a entidade jurídica e o domínio no registo oficial aplicável. Lê separadamente as condições de depósitos e levantamentos. O nosso [guia para escolher um casino online|checklist] explica estas verificações."
+        ],
+        [
+          "Quem contactar quando há um problema numa ronda?",
+          "**Começa por contactar o operador do casino.** Se o ecrã bloquear após o débito da aposta, verifica o histórico de jogo e da conta antes de presumir que a ronda foi perdida ou reembolsada. Guarda o título, o ID da ronda ou transação, a hora e fuso horário, o valor e a moeda da aposta e uma captura relevante. Pergunta ao apoio se a ronda foi aceite, liquidada, se continua aberta ou foi anulada e o que foi registado no saldo.",
+          "O operador pode precisar do fornecedor ou agregador para localizar a ronda, mas não precisas de identificar primeiro a empresa técnica. Os atrasos nos levantamentos também são da responsabilidade do operador. Se o apoio não resolver o problema, segue o procedimento de reclamação e verifica as vias independentes de resolução de litígios na tua jurisdição. As [orientações do regulador britânico para consumidores|complaints] também apontam o operador como primeiro contacto."
+        ],
+        [
+          "Em resumo",
+          "O nome do fornecedor identifica o jogo, as regras do jogo permitem conhecer a versão concreta e os dados do operador indicam quem responde pela tua conta. Se houver um problema, o ID da ronda será mais útil do que o logótipo.",
+          "**Os jogos de azar envolvem o risco de perder dinheiro.** O RTP descreve a matemática do jogo a longo prazo, não aquilo que cada jogador vai recuperar."
+        ]
+      ]
+    },
+    "it": {
+      "title": "Provider di giochi da casinò: come funzionano",
+      "navLabels": ["Chi fa cosa?", "Quattro provider", "Una giocata", "RNG e tipi di giochi", "RTP e volatilità", "Versioni dei giochi", "Test e licenze", "Problemi con una giocata", "In sintesi"],
+      "lead": "Chi sviluppa i giochi, chi gestisce il saldo e perché la stessa slot può avere regole diverse in due casinò?",
+      "summary": "Come collaborano provider, gestori e aggregatori di giochi da casinò, cosa significano RNG, RTP e volatilità e a chi segnalare problemi con una giocata.",
+      "introduction": [
+        "Apri una slot dalla lobby di un casinò online. Il logo del casinò rimane sulla pagina, ma durante il caricamento compare un altro nome. Poi trovi la stessa slot in un casinò diverso. Chi ha creato il gioco, chi regola la puntata e perché le regole possono cambiare?",
+        "In breve: **il provider fornisce il gioco, il casinò gestisce il tuo conto.** Un aggregatore può mettere in comunicazione i due. La distinzione è importante quando controlli le regole di pagamento o cerchi di capire dove sia finita una vincita non accreditata."
+      ],
+      "sections": [
+        [
+          "Chi fa cosa?",
+          "**Il provider di giochi** fornisce i contenuti. Può sviluppare i propri titoli, distribuire quelli di altri studi o svolgere entrambe le attività. Lo studio realizza grafica e audio, ma anche regole, pagamenti, funzioni bonus e logica che determina l’esito. Un provider di casinò live può inoltre gestire lo studio, assumere i croupier e fornire la diretta video.",
+          "**Il gestore del casinò** è l’azienda presso cui apri il conto. Seleziona i giochi per ciascun mercato, gestisce la cassa e l’assistenza, stabilisce le condizioni promozionali ed elabora verifiche dell’identità e richieste di prelievo. Il nome commerciale può essere diverso dalla ragione sociale del gestore. Cerca quest’ultima nel registro ufficiale competente.",
+          "**L’aggregatore** collega il casinò a diversi provider attraverso un’unica integrazione tecnica. Alcuni operatori si collegano direttamente a determinati studi e usano un aggregatore per gli altri. [SOFTSWISS illustra questo modello|aggregator]. Il logo nella scheda di un gioco identifica chi lo fornisce, non chi gestisce il saldo o possiede un’autorizzazione per il tuo Paese."
+        ],
+        [
+          "Quattro provider e i loro prodotti",
+          "Sono nomi conosciuti nelle lobby dei casinò, non una classifica. Mostrano diversi aspetti dello sviluppo e della distribuzione dei giochi.",
+          "**Evolution: giochi con croupier dal vivo.** Fornisce roulette, blackjack, baccarat e game show dagli studi. In [Lightning Roulette|lightning] un croupier fa girare una ruota fisica e il software aggiunge moltiplicatori secondo le regole. Una ruota familiare non implica gli stessi pagamenti della roulette tradizionale.",
+          "**Pragmatic Play: video slot e casinò live.** In [Sweet Bonanza|sweet] occorre un numero sufficiente di simboli uguali in qualsiasi punto della griglia, senza linee di pagamento fisse. I simboli vincenti scompaiono e ne cadono di nuovi. La meccanica appartiene a questo titolo, non a tutti i giochi del provider.",
+          "**NetEnt: video slot.** Fa parte di Evolution Group ma conserva il proprio marchio. [Starburst|starburst] utilizza simboli Wild che si espandono e nuovi giri (respin). Il nome dello studio può differire da quello del gruppo.",
+          "**Playtech: giochi e tecnologia per casinò.** Fornisce contenuti e soluzioni tecnologiche, compresi i giochi live. Le [serie Quantum e Age of the Gods|playtech] mostrano come un formato o tema possa essere sviluppato in più prodotti. La presenza di un gioco Playtech non significa che l’azienda gestisca la cassa del casinò.",
+          "Nel [catalogo dei provider di SpinCresta|directory] puoi cercare per studio o gioco e trovare le recensioni collegate. Una citazione non conferma la disponibilità attuale nel tuo Paese.",
+          "### Esempi dalle recensioni SpinCresta",
+          "- **[BetonWin|betonwin]:** nella recensione per l’Argentina Lightning Roulette di Evolution compare nel casinò live e Spaceman di Pragmatic Play tra i giochi istantanei. Una roulette in diretta e un crash game sono prodotti diversi, anche se utilizzano lo stesso conto.",
+          "- **[BitGames|bitgames]:** la recensione cita VIP Roulette di Ezugi. La parola roulette da sola non identifica il provider né le regole del tavolo.",
+          "- **[Britsino|britsino]:** tra i giochi di carte compaiono Classic Multihand Blackjack di BGaming e Triple Edge Poker di Betsoft. Una categoria può contenere titoli di studi diversi.",
+          "Le recensioni documentano i titoli identificati, ma non ne garantiscono la disponibilità odierna per tutti i lettori."
+        ],
+        [
+          "Cosa accade quando premi Spin?",
+          "Consideriamo un esempio semplificato: un giro di slot con puntata di 1 euro e saldo di gioco condiviso. L’integrazione concreta varia, ma la sequenza di base è questa.",
+          "1. **Si apre il gioco.** Il casinò avvia una sessione con i dati necessari, come la valuta. Il gioco può essere eseguito sui server di un’altra azienda senza uscire dal sito.",
+          "2. **La puntata viene registrata.** I sistemi verificano se può essere accettata e registrano l’addebito di 1 euro sul saldo.",
+          "3. **Si determina l’esito.** In una normale slot RNG, i valori casuali producono un risultato secondo le regole. Fermare l’animazione dei rulli in un momento preciso non modifica il risultato.",
+          "4. **La giocata viene regolata.** Se il gioco paga 2 euro, l’importo viene accreditato e registrato. Il risultato netto è **+1 euro**, non +2. Un pagamento inferiore alla puntata comporta una perdita netta.",
+          "I registri delle giocate e delle transazioni consentono al gestore di riconciliare il risultato con il saldo. Puntate, pagamenti e rimborsi possono transitare dall’aggregatore, come mostra la [descrizione dell’integrazione del portafoglio di QTech|wallet]."
+        ],
+        [
+          "RNG, croupier dal vivo e giochi istantanei",
+          "Un **RNG** (generatore di numeri casuali) produce valori casuali. Le regole stabiliscono come questi determinino esiti, bonus e pagamenti. In una normale slot, perdere più volte non rende una vincita imminente. Indicatori e round bonus possono avere regole proprie, ma non aumentano la probabilità che un giro ordinario recuperi le perdite precedenti. Gli [standard tecnici britannici sugli esiti casuali|rng] vietano modifiche adattive delle probabilità durante il gioco.",
+          "Nel **casinò live** uno studio trasmette il croupier o il presentatore, mentre il software accetta le puntate e regola il round. Più casinò possono mostrare lo stesso tavolo, oppure un operatore può avere un [tavolo dedicato|tables]. Puntate e saldo rimangono associati ai singoli conti. Alcuni game show uniscono apparecchiature fisiche e funzioni software; le regole indicano come si determina ciascun esito.",
+          "I **giochi istantanei**, tra cui molti crash game e giochi a griglia, di solito non prevedono un croupier. Un’animazione breve non rende il risultato più prevedibile. La possibilità di verificare un risultato tramite un sistema «provably fair», se presente, non dimostra che il casinò abbia una licenza né che esegua i prelievi."
+        ],
+        [
+          "RTP e volatilità",
+          "Il **ritorno al giocatore (RTP)** è la percentuale teorica delle somme complessivamente puntate che torna ai giocatori sotto forma di premi su un numero molto elevato di round. Un RTP del 96% corrisponde a lungo termine a circa 96 euro ogni 100 euro puntati. Non significa recuperare 96 euro dopo un deposito di 100, né avere il 96% di probabilità di vincere un giro. Le puntate complessive possono superare il deposito se si rigiocano le vincite. La [guida al monitoraggio dell’RTP della Gambling Commission|rtp] distingue il valore teorico dai risultati misurati.",
+          "La **volatilità** descrive la variabilità degli esiti. Due slot con RTP del 96% possono distribuire i premi in modi diversi: importi piccoli e più frequenti in una, importi più grandi e meno frequenti nell’altra. Nessuno dei due parametri predice una singola sessione. Un RTP più alto non garantisce un profitto; anche con volatilità bassa si può perdere denaro."
+        ],
+        [
+          "Perché lo stesso gioco può cambiare da un casinò all’altro?",
+          "Nome, grafica e provider possono essere identici, ma la versione diversa. Uno studio può fornire più configurazioni RTP: la recensione cita il 96%, mentre la guida della versione aperta mostra il 94%. [BGaming spiega perché|variants]. Controlla il valore della versione concreta. Le configurazioni diverse non autorizzano modifiche arbitrarie delle probabilità durante la partita; regole e obblighi informativi dipendono dalla giurisdizione.",
+          "- **Disponibilità:** regole locali, accordi di distribuzione e catalogo del gestore possono variare tra Paesi.",
+          "- **Puntate e funzioni:** valuta, importi disponibili e funzioni attive possono dipendere dalla versione o dal mercato.",
+          "- **Bonus:** il casinò può escludere un titolo da una promozione o conteggiare solo parte delle puntate ai fini dei requisiti di giocata. Leggi le condizioni promozionali separatamente.",
+          "Apri il pannello delle informazioni, la guida, le regole o la tabella dei pagamenti (Paytable). Controlla tabella, RTP dichiarato, importi di puntata e regole delle funzioni bonus e dei jackpot. Un jackpot elevato non rappresenta un pagamento tipico. Gli [standard britannici su regole e probabilità di vincita|rules] mostrano quali informazioni devono fornire gli operatori regolamentati."
+        ],
+        [
+          "Un provider noto rende il casinò affidabile?",
+          "No. **Il collaudo dei giochi e la licenza del gestore sono questioni diverse.** Il collaudo riguarda il software e il suo comportamento; la licenza riguarda l’azienda che offre il gioco d’azzardo. Il regolatore britannico [richiede test per i giochi RNG e il monitoraggio dopo il lancio|testing]. Un logo noto non dimostra che il casinò soddisfi questi requisiti, sia autorizzato nel luogo in cui vivi o risolva una controversia sui pagamenti.",
+          "Verifica ragione sociale e dominio nel registro ufficiale pertinente e leggi separatamente le condizioni di deposito e prelievo. La nostra [guida alla scelta di un casinò online|checklist] approfondisce questi controlli."
+        ],
+        [
+          "Chi contattare se una giocata non va a buon fine?",
+          "**Rivolgiti prima al gestore del casinò.** Se lo schermo si blocca dopo l’addebito, consulta lo storico delle giocate e del conto prima di presumere che la puntata sia persa o rimborsata. Conserva titolo, ID del round o della transazione, ora e fuso orario, puntata, valuta e uno screenshot pertinente. Chiedi se la giocata è stata accettata, regolata, è ancora aperta o è stata annullata e come è stata registrata sul saldo.",
+          "Il gestore potrebbe aver bisogno del provider o dell’aggregatore per ricostruire il round, ma non spetta a te individuare prima l’azienda tecnica. I ritardi dei prelievi competono anch’essi al gestore. Se l’assistenza non risolve il problema, segui la procedura di reclamo e verifica le vie indipendenti di risoluzione delle controversie nella tua giurisdizione. Anche le [indicazioni del regolatore britannico per i consumatori|complaints] indicano il gestore come primo interlocutore."
+        ],
+        [
+          "In sintesi",
+          "Il nome del provider identifica il gioco, le regole permettono di conoscere la versione concreta, i dati del gestore indicano chi risponde del tuo conto. In caso di problemi l’ID del round è più utile del logo del provider.",
+          "**Il gioco d’azzardo comporta il rischio di perdere denaro.** L’RTP descrive la matematica del gioco nel lungo periodo, non quanto recupererà un singolo giocatore."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Fournisseurs de jeux de casino : comment fonctionnent-ils ?",
+      "navLabels": ["Qui fait quoi ?", "Quatre fournisseurs", "Un tour de jeu", "RNG et types de jeux", "RTP et volatilité", "Versions des jeux", "Tests et licences", "Problèmes lors d’un tour", "À retenir"],
+      "lead": "Qui crée les jeux, qui gère votre solde et pourquoi une même machine à sous peut-elle avoir des règles différentes d’un casino à l’autre ?",
+      "summary": "Le rôle des fournisseurs, des opérateurs et des agrégateurs de jeux de casino, les notions de RNG, RTP et volatilité, et les recours en cas de problème.",
+      "introduction": [
+        "Vous ouvrez une machine à sous depuis le catalogue d’un casino en ligne. Le logo du casino reste à l’écran, mais un autre nom apparaît au chargement du jeu. Vous retrouvez ensuite le même titre dans un autre casino. Qui a créé le jeu, qui règle la mise et pourquoi les règles peuvent-elles différer ?",
+        "En bref : **le fournisseur met le jeu à disposition, le casino gère votre compte.** Un agrégateur peut relier les deux. Cette distinction compte lorsque vous consultez les règles de paiement ou cherchez à comprendre pourquoi un gain n’a pas été crédité."
+      ],
+      "sections": [
+        [
+          "Qui fait quoi ?",
+          "**Le fournisseur de jeux** met les jeux à disposition. Il peut développer ses propres titres, distribuer ceux d’autres studios, ou remplir les deux fonctions. Le studio crée les graphismes et le son, mais aussi les règles, les gains, les fonctionnalités bonus et la logique qui détermine le résultat. Un fournisseur de casino en direct peut également gérer le studio, employer les croupiers et assurer la diffusion vidéo.",
+          "**L’opérateur du casino** est l’entreprise auprès de laquelle vous ouvrez un compte. Il sélectionne les jeux selon le marché, gère la caisse et l’assistance, fixe les conditions promotionnelles et traite les vérifications d’identité et demandes de retrait. La marque commerciale peut différer de la raison sociale de l’opérateur. C’est cette dernière qu’il faut rechercher dans le registre officiel compétent.",
+          "**L’agrégateur** relie le casino à plusieurs fournisseurs grâce à une seule intégration technique. Certains opérateurs se connectent directement à quelques studios et recourent à un agrégateur pour les autres. [SOFTSWISS explique ce modèle|aggregator]. Le logo sur la vignette identifie le fournisseur de contenu, pas l’entreprise qui gère votre solde ni celle qui détient une licence pour votre lieu de résidence."
+        ],
+        [
+          "Quatre fournisseurs et leurs jeux",
+          "Ces noms connus des catalogues de casinos ne constituent pas un classement. Ils illustrent différents aspects de la création et de la distribution des jeux.",
+          "**Evolution : jeux avec croupier en direct.** Evolution fournit roulette, blackjack, baccarat et jeux de type game show depuis ses studios. Dans [Lightning Roulette|lightning], un croupier fait tourner une roue physique tandis que le logiciel ajoute des multiplicateurs selon les règles. Une roue familière n’implique pas les mêmes paiements qu’à la roulette classique.",
+          "**Pragmatic Play : machines à sous vidéo et casino en direct.** Dans [Sweet Bonanza|sweet], il faut suffisamment de symboles identiques à n’importe quel endroit de la grille, sans lignes de paiement fixes. Les symboles gagnants disparaissent et de nouveaux tombent. Cette mécanique est propre à ce titre, pas à l’ensemble du catalogue.",
+          "**NetEnt : machines à sous vidéo.** Ce studio appartient à Evolution Group mais conserve sa marque. [Starburst|starburst] propose des symboles Wild extensibles et des tours supplémentaires (respins). Le nom du studio et celui du groupe peuvent différer.",
+          "**Playtech : jeux et technologie de casino.** Playtech fournit des jeux et des solutions techniques, dont des jeux en direct. Les [gammes Quantum et Age of the Gods|playtech] illustrent la déclinaison d’un format ou d’un thème dans plusieurs produits. Un jeu Playtech ne signifie pas que l’entreprise gère la caisse du casino.",
+          "Le [répertoire des fournisseurs de SpinCresta|directory] permet de rechercher un studio ou un titre et de trouver les avis associés. Une mention ne confirme pas sa disponibilité actuelle dans votre pays.",
+          "### Exemples tirés de nos avis",
+          "- **[BetonWin|betonwin] :** dans notre avis pour l’Argentine, Lightning Roulette d’Evolution figure au casino en direct et Spaceman de Pragmatic Play parmi les jeux instantanés. Une roulette filmée et un jeu crash sont des produits différents, même s’ils utilisent le même compte.",
+          "- **[BitGames|bitgames] :** notre avis mentionne VIP Roulette d’Ezugi. Le mot roulette ne suffit pas à identifier le fournisseur ni les règles exactes de la table.",
+          "- **[Britsino|britsino] :** Classic Multihand Blackjack de BGaming et Triple Edge Poker de Betsoft figurent parmi les jeux de cartes. Une même catégorie peut réunir plusieurs studios.",
+          "Ces avis recensent les titres identifiés, sans garantir leur disponibilité actuelle à tous nos lecteurs."
+        ],
+        [
+          "Que se passe-t-il lorsque vous appuyez sur Spin ?",
+          "Prenons un exemple simplifié : un tour de machine à sous avec une mise de 1 euro et un solde partagé au sein du casino. L’intégration peut varier, mais voici le déroulement habituel.",
+          "1. **Ouverture du jeu.** Le casino lance une session avec les données nécessaires, dont la devise. Le jeu peut fonctionner sur les serveurs d’une autre entreprise sans que vous quittiez le site.",
+          "2. **Enregistrement de la mise.** Les systèmes vérifient que la mise peut être acceptée et enregistrent le débit de 1 euro.",
+          "3. **Détermination du résultat.** Dans une machine RNG classique, les valeurs aléatoires sont converties en résultat selon les règles. Arrêter l’animation des rouleaux à un instant précis ne modifie pas ce résultat.",
+          "4. **Règlement du tour.** Si le jeu paie 2 euros, cette somme est créditée et enregistrée. Le résultat net est de **+1 euro**, et non +2. Un paiement inférieur à la mise reste une perte nette.",
+          "Les historiques des tours et transactions permettent à l’opérateur de rapprocher le résultat et le solde. Mises, gains et remboursements peuvent transiter par l’agrégateur, comme l’illustre [la présentation de l’intégration du portefeuille de QTech|wallet]."
+        ],
+        [
+          "RNG, croupiers en direct et jeux instantanés",
+          "Un **RNG** (générateur de nombres aléatoires) produit des valeurs aléatoires. Les règles déterminent comment elles se traduisent en résultats, fonctionnalités bonus et gains. Sur une machine classique, des pertes précédentes ne rendent pas un gain imminent. Jauges et tours bonus peuvent obéir à leurs propres règles, mais ne rendent pas un tour ordinaire plus susceptible de compenser les pertes. Les [normes techniques britanniques sur les résultats aléatoires|rng] interdisent les modifications adaptatives des probabilités en cours de jeu.",
+          "Au **casino en direct**, le studio diffuse un croupier ou présentateur, et le logiciel accepte les mises et règle le tour. Plusieurs casinos peuvent partager la même table ou l’opérateur disposer d’une [table dédiée|tables]. Les mises et soldes restent liés aux comptes individuels. Certains jeux associent équipements physiques et fonctionnalités logicielles ; les règles expliquent comment chaque résultat est déterminé.",
+          "Les **jeux instantanés**, dont de nombreux jeux crash et jeux sur grille, fonctionnent généralement sans croupier. Une animation courte ne rend pas le résultat plus prévisible. Un système de vérification « provably fair », lorsqu’il existe, ne prouve ni que le casino est agréé ni qu’il honorera les retraits."
+        ],
+        [
+          "RTP et volatilité",
+          "Le **taux de retour au joueur (RTP)** est la proportion théorique du total des mises reversée en gains sur un très grand nombre de tours. Un RTP de 96 % correspond à environ 96 euros versés pour 100 euros misés sur le long terme. Cela ne garantit pas de récupérer 96 euros après un dépôt de 100 euros, ni une probabilité de 96 % de gagner un tour. Le total misé peut dépasser le dépôt lorsque les gains précédents sont rejoués. Le [guide de suivi du RTP de la Gambling Commission|rtp] distingue le taux théorique des résultats constatés.",
+          "La **volatilité** décrit l’amplitude des variations des résultats. Deux machines affichant un RTP de 96 % peuvent distribuer les gains différemment : des sommes plus petites et fréquentes pour l’une, plus importantes et rares pour l’autre. Aucun de ces chiffres ne prédit une session individuelle. Un RTP supérieur ne garantit pas un bénéfice, et une volatilité faible n’empêche pas les pertes."
+        ],
+        [
+          "Pourquoi un même jeu peut-il différer selon le casino ?",
+          "Le nom, les graphismes et le fournisseur peuvent être identiques, alors que la version diffère. Un studio peut proposer plusieurs configurations de RTP : un avis indique 96 %, mais l’aide de la version ouverte affiche 94 %. [BGaming explique ces différences|variants]. Vérifiez le taux de la version affichée. Les configurations différentes ne permettent pas de modifier arbitrairement les probabilités en cours de jeu ; les obligations dépendent de la juridiction.",
+          "- **Disponibilité :** les règles locales, les accords de distribution et le catalogue peuvent varier selon le pays.",
+          "- **Mises et fonctionnalités :** la devise, les montants de mise et les fonctions actives peuvent dépendre de la version ou du marché.",
+          "- **Bonus :** un casino peut exclure un titre d’une promotion ou ne comptabiliser qu’une partie des mises dans les conditions de mise. Consultez séparément les conditions promotionnelles.",
+          "Ouvrez les informations, l’aide, les règles ou la table des gains (Paytable). Vérifiez la table, le RTP indiqué, les montants de mise et les règles des tours bonus et jackpots. Un jackpot élevé ne représente pas un gain typique. Les [normes britanniques relatives aux règles et probabilités de gain|rules] illustrent les informations que les opérateurs réglementés doivent communiquer."
+        ],
+        [
+          "Un fournisseur connu rend-il le casino fiable ?",
+          "Non. **Les tests des jeux et l’agrément de l’opérateur répondent à deux questions différentes.** Les tests concernent le logiciel et son comportement ; l’agrément concerne l’entreprise qui propose les jeux d’argent. Le régulateur britannique [exige des tests des jeux RNG et un suivi de leur fonctionnement après lancement|testing]. Un logo connu ne prouve pas que le casino respecte ces exigences, est autorisé chez vous ou réglera un litige de paiement.",
+          "Vérifiez la raison sociale et le domaine dans le registre officiel compétent. Lisez séparément les conditions de dépôt et de retrait. Notre [guide pour choisir un casino en ligne|checklist] détaille ces vérifications."
+        ],
+        [
+          "Qui contacter en cas de problème avec un tour ?",
+          "**Adressez-vous d’abord à l’opérateur du casino.** Si l’écran se fige après le débit de la mise, vérifiez l’historique des jeux et du compte avant de présumer une perte ou un remboursement. Conservez le titre, l’identifiant du tour ou de la transaction, l’heure et le fuseau horaire, la mise, la devise et une capture pertinente. Demandez si le tour a été accepté, réglé, laissé en attente ou annulé et comment le solde a été modifié.",
+          "L’opérateur peut avoir besoin du fournisseur ou de l’agrégateur pour retracer le tour, mais vous n’avez pas à identifier d’abord l’entreprise technique. Les retards de retrait relèvent aussi de l’opérateur. Si l’assistance ne résout pas le problème, suivez la procédure de réclamation et renseignez-vous sur les voies indépendantes de règlement des litiges dans votre juridiction. Les [conseils du régulateur britannique aux consommateurs|complaints] recommandent également de contacter d’abord l’opérateur."
+        ],
+        [
+          "À retenir",
+          "Le nom du fournisseur identifie le jeu, ses règles permettent de connaître la version exacte, les coordonnées de l’opérateur indiquent qui répond de votre compte. En cas de problème, un identifiant de tour sera plus utile que le logo du fournisseur.",
+          "**Les jeux d’argent comportent un risque de perte financière.** Le RTP décrit la mathématique du jeu sur le long terme, pas la somme qu’un joueur récupérera."
+        ]
+      ]
+    },
+    "fi": {
+      "title": "Nettikasinoiden pelintarjoajat: näin ne toimivat",
+      "navLabels": ["Kuka vastaa mistäkin?", "Neljä pelintarjoajaa", "Pelikierroksen kulku", "RNG ja pelityypit", "RTP ja volatiliteetti", "Peliversiot", "Testaus ja toimiluvat", "Ongelmat pelikierroksella", "Tärkeintä muistaa"],
+      "lead": "Kuka tekee pelit, kuka vastaa pelitilisi saldosta ja miksi saman kolikkopelin säännöt voivat erota kahdella kasinolla?",
+      "summary": "Näin pelintarjoajat, kasino-operaattorit ja aggregaattorit toimivat. Mitä RNG, RTP ja volatiliteetti tarkoittavat ja kuka selvittää ongelmat?",
+      "introduction": [
+        "Avaat kolikkopelin nettikasinon pelivalikoimasta. Kasinon logo näkyy edelleen sivulla, mutta latausruudussa vilahtaa toinen nimi. Löydät myöhemmin saman pelin toiselta kasinolta. Kuka pelin teki, kuka käsittelee panoksen ja miksi säännöt saattavat olla erilaiset?",
+        "Lyhyesti: **pelintarjoaja toimittaa pelin, kasino hoitaa pelitiliäsi.** Aggregaattori voi yhdistää nämä kaksi. Ero on tärkeä, kun tarkistat pelin voittosääntöjä tai selvität, miksi voittoa ei kirjattu tilillesi."
+      ],
+      "sections": [
+        [
+          "Kuka vastaa mistäkin?",
+          "**Pelintarjoaja** toimittaa pelit. Se voi kehittää ne itse, välittää muiden studioiden pelejä tai tehdä molempia. Pelistudio luo grafiikan ja äänet sekä määrittelee säännöt, voitot, bonusominaisuudet ja tuloksen määräytymisen. Livepelien tarjoaja voi myös ylläpitää studiota, palkata jakajat ja tuottaa videolähetyksen.",
+          "**Kasino-operaattori** on yritys, jonka palveluun avaat pelitilin. Se valitsee pelit kullekin markkina-alueelle, ylläpitää kassaa ja asiakaspalvelua, määrittelee kampanjaehdot sekä käsittelee henkilöllisyyden tarkistukset ja kotiutuspyynnöt. Kasinon brändi ja sen taustalla olevan yrityksen nimi eivät välttämättä ole samat. Tarkista operaattori toimivaltaisen viranomaisen rekisteristä.",
+          "**Aggregaattori** yhdistää kasinon monien pelintarjoajien valikoimiin yhden teknisen integraation kautta. Toiset operaattorit liittyvät suoraan tiettyihin studioihin ja käyttävät aggregaattoria muihin peleihin. [SOFTSWISS esittelee toimintamallin|aggregator]. Pelikuvakkeen logo kertoo sisällöntoimittajan, ei sitä, kuka hallinnoi saldoasi tai on saanut alueellesi toimiluvan."
+        ],
+        [
+          "Neljä pelintarjoajaa ja niiden pelit",
+          "Seuraavat nimet ovat tuttuja kasinoiden pelivalikoimista. Kyse ei ole paremmuusjärjestyksestä, vaan esimerkeistä pelistudioiden erilaisesta toiminnasta.",
+          "**Evolution: livepelit.** Evolution tarjoaa studioista lähetettävää rulettia, blackjackia, baccaratia ja pelishow’ta. [Lightning Roulette|lightning] -pelissä jakaja pyörittää oikeaa rulettipyörää, ja ohjelmisto lisää kertoimia pelin sääntöjen mukaan. Tuttu rulettipyörä ei merkitse samoja voittoja kuin tavallisessa ruletissa.",
+          "**Pragmatic Play: videokolikkopelit ja livekasino.** [Sweet Bonanza|sweet] -pelissä voittoon riittää tarpeeksi samanlaisia symboleja missä tahansa peliruudukossa, eikä kiinteitä voittolinjoja tarvita. Voittavat symbolit katoavat ja tilalle putoaa uusia. Ominaisuudet kuuluvat tähän peliin, eivät koko pelivalikoimaan.",
+          "**NetEnt: videokolikkopelit.** NetEnt kuuluu Evolution Groupiin mutta toimii omalla tuotemerkillään. [Starburst|starburst] -pelissä on laajenevia wild-symboleita ja uusintapyöräytyksiä. Pelistudion ja konsernin nimet voivat siis erota toisistaan.",
+          "**Playtech: pelit ja kasinoteknologia.** Playtech tarjoaa pelisisältöä ja teknisiä ratkaisuja, myös livepelejä. [Quantum- ja Age of the Gods -pelisarjat|playtech] näyttävät, miten samaa formaattia tai teemaa voi hyödyntää eri tuotteissa. Playtechin peli ei tarkoita, että yritys hoitaisi kasinon kassaa.",
+          "[SpinCrestan pelintarjoajahakemistosta|directory] voi etsiä studioita tai pelien nimiä ja löytää niitä koskevia arvosteluja. Maininta ei vahvista pelin tämänhetkistä saatavuutta omassa maassasi.",
+          "### Esimerkkejä SpinCrestan arvosteluista",
+          "- **[BetonWin|betonwin]:** Argentiinaa koskevassa arvostelussa Evolutionin Lightning Roulette kuuluu livekasinoon ja Pragmatic Playn Spaceman pikapeleihin. Live-ruletti ja crash-peli ovat erilaisia tuotteita, vaikka ne toimivat samalla pelitilillä.",
+          "- **[BitGames|bitgames]:** arvostelussa mainitaan Ezugi-studion VIP Roulette. Pelkkä ruletti-nimitys ei kerro tarkkaa pelintarjoajaa tai pöydän sääntöjä.",
+          "- **[Britsino|britsino]:** korttipeleihin on listattu BGamingin Classic Multihand Blackjack ja Betsoftin Triple Edge Poker. Samaan peliryhmään voi kuulua useiden studioiden pelejä.",
+          "Arvostelut dokumentoivat tunnistamamme pelit, eivät takaa niiden tämänhetkistä saatavuutta kaikille lukijoille."
+        ],
+        [
+          "Mitä tapahtuu, kun painat Spin-painiketta?",
+          "Otetaan yksinkertaistettu esimerkki yhden euron kolikkopelikierroksesta, jossa käytetään kasinon yhteistä pelitilin saldoa. Tekninen toteutus vaihtelee, mutta perusvaiheet ovat yleensä seuraavat.",
+          "1. **Peli avautuu.** Kasino käynnistää peli-istunnon tarvittavilla tiedoilla, kuten valuutalla. Peli voi toimia toisen yrityksen palvelimella, vaikka pysyt kasinon sivustolla.",
+          "2. **Panos kirjataan.** Järjestelmät tarkistavat, voidaanko panos hyväksyä, ja kirjaavat yhden euron veloituksen saldosta.",
+          "3. **Peli määrää tuloksen.** Tavallisessa RNG-kolikkopelissä satunnaiset arvot muunnetaan tulokseksi pelin sääntöjen mukaan. Kelojen animaation pysäyttäminen tiettynä hetkenä ei muuta tulosta.",
+          "4. **Kierros selvitetään.** Jos peli maksaa kaksi euroa, summa hyvitetään ja kirjataan. Kierroksen nettotulos on **+1 euro**, ei +2. Panosta pienempi voitto tarkoittaa nettotappiota.",
+          "Kierros- ja tapahtumatietojen avulla operaattori täsmäyttää tuloksen saldoon. Panokset, voitot ja palautukset voivat kulkea aggregaattorin kautta, kuten [QTechin kuvaus pelilompakon integraatiosta|wallet] havainnollistaa."
+        ],
+        [
+          "RNG, livejakajat ja pikapelit",
+          "**RNG**, eli satunnaislukugeneraattori, tuottaa satunnaisia lukuja. Pelin säännöt määräävät, miten niistä muodostetaan tulos, bonusominaisuus tai voitto. Tavallisessa kolikkopelissä aiemmat tappiot eivät tee voitosta todennäköisempää. Mittareilla ja bonuskierroksilla voi olla omat sääntönsä, mutta se ei paranna tavallisen pyöräytyksen mahdollisuutta korvata aiempia tappioita. Ison-Britannian [satunnaisia tuloksia koskevat tekniset standardit|rng] kieltävät todennäköisyyksien mukauttamisen pelin aikana.",
+          "**Livekasinolla** studio lähettää kuvaa jakajasta tai juontajasta. Ohjelmisto vastaanottaa panokset ja selvittää kierroksen. Useat kasinot saattavat näyttää samaa pöytää, tai operaattorilla voi olla [oma erillinen pöytä|tables]. Panokset ja saldo kuuluvat silti erillisille pelitileille. Jotkin pelishow’t yhdistävät fyysisiä laitteita ohjelmiston toimintoihin; säännöistä selviää, miten kukin tulos määräytyy.",
+          "**Pikapeleissä**, kuten monissa crash- ja ruudukkopeleissä, ei yleensä ole jakajaa. Lyhyt animaatio ei tee tuloksesta helpommin ennustettavaa. Jos pelissä on provably fair -menetelmä tulosten tarkistamiseen, se ei osoita kasinon toimilupaa eikä takaa kotiutusten suorittamista."
+        ],
+        [
+          "RTP ja volatiliteetti",
+          "**RTP (Return to Player)** eli palautusprosentti kertoo, mikä osuus kaikista panoksista palautuu teoreettisesti voittoina erittäin suurella kierrosmäärällä. RTP 96 % tarkoittaa pitkällä aikavälillä noin 96 euroa takaisin jokaista panostettua sataa euroa kohden. Se ei tarkoita 96 euron palautusta sadan euron talletuksesta eikä 96 prosentin mahdollisuutta voittaa pyöräytyksellä. Panosten yhteismäärä voi ylittää talletuksen, jos aiempia voittoja panostetaan uudelleen. [Gambling Commissionin RTP-seurantaohjeessa|rtp] erotetaan teoreettinen ja toteutunut palautusprosentti.",
+          "**Volatiliteetti** kuvaa tulosten vaihtelua. Kaksi 96 prosentin RTP:n peliä voivat jakaa voitot eri tavoin: toisessa pienempiä voittoja useammin, toisessa suurempia harvemmin. Kumpikaan tunnusluku ei ennusta yksittäisen peli-istunnon lopputulosta. Korkeampi RTP ei takaa voittoa, ja matalan volatiliteetin pelissäkin voi hävitä rahaa."
+        ],
+        [
+          "Miksi sama peli voi erota eri kasinoilla?",
+          "Nimi, grafiikka ja tarjoaja voivat olla samat, vaikka peliversio vaihtuu. Studio voi tarjota useita RTP-asetuksia: arvostelussa lukee 96 %, mutta avatun pelin ohjeessa 94 %. [BGaming selittää erojen syyt|variants]. Tarkista nimenomaan käyttämäsi version tiedot. Eri asetukset eivät anna kasinolle lupaa muuttaa todennäköisyyksiä mielivaltaisesti kesken pelaamisen; vaatimukset ja tiedonantovelvollisuudet riippuvat lainkäyttöalueesta.",
+          "- **Saatavuus:** paikalliset säännöt, jakelusopimukset ja operaattorin pelivalikoima voivat erota maittain.",
+          "- **Panokset ja ominaisuudet:** valuutta, panosmäärät ja käytössä olevat ominaisuudet voivat vaihdella version tai markkinan mukaan.",
+          "- **Bonusehdot:** kasino voi rajata pelin kampanjan ulkopuolelle tai laskea vain osan panoksista kierrätysvaatimukseen. Tarkista kampanjaehdot erikseen.",
+          "Avaa pelin tieto-, ohje- tai sääntöpaneeli tai voittotaulukko (Paytable). Tarkista voittotaulukko, ilmoitettu RTP, panosrajat ja bonuskierrosten sekä jättipottien säännöt. Suuri jättipotti ei kuvaa tavanomaista voittoa. Ison-Britannian [pelisääntöjä ja voittotodennäköisyyksiä koskevat standardit|rules] havainnollistavat, mitä tietoja säänneltyjen toimijoiden on annettava."
+        ],
+        [
+          "Tekeekö tunnettu pelintarjoaja kasinosta luotettavan?",
+          "Ei. **Pelien testaus ja operaattorin toimilupa ovat eri asioita.** Testaus koskee ohjelmistoa ja sen toimintaa, toimilupa puolestaan rahapelejä tarjoavaa yritystä. Britannian valvontaviranomainen [edellyttää RNG-pelien testausta ja niiden toiminnan jatkuvaa seurantaa|testing]. Tuttu logo ei osoita, täyttääkö kasino vaatimukset, onko se sallittu asuinpaikassasi tai ratkaiseeko se maksuja koskevan kiistan.",
+          "Tarkista operaattorin yritystiedot ja verkkotunnus asianmukaisesta viranomaisrekisteristä. Lue talletus- ja kotiutusehdot erikseen. [Nettikasinon valintaoppaamme|checklist] käsittelee näitä tarkistuksia laajemmin."
+        ],
+        [
+          "Kehen otat yhteyttä, jos pelikierroksessa on ongelma?",
+          "**Aloita kasino-operaattorista.** Jos näyttö jumiutuu panoksen veloittamisen jälkeen, tarkista peli- ja tapahtumahistoria ennen kuin oletat kierroksen hävityksi tai palautetuksi. Tallenna pelin nimi, kierros- tai tapahtumatunnus, ajankohta ja aikavyöhyke, panos ja valuutta sekä asiaankuuluva kuvakaappaus. Kysy asiakaspalvelulta, hyväksyttiinkö, selvitettiinkö vai mitätöitiinkö kierros tai onko se vielä avoin ja mitä saldoon kirjattiin.",
+          "Operaattori voi tarvita pelintarjoajan tai aggregaattorin apua kierroksen jäljittämisessä. Sinun ei tarvitse ensin selvittää teknistä toimittajaa. Kotiutusviiveetkin kuuluvat operaattorille. Ellei asiakaspalvelu ratkaise asiaa, noudata operaattorin valitusmenettelyä ja selvitä lainkäyttöalueesi riippumattomat riidanratkaisukanavat. [Britannian valvontaviranomaisen kuluttajaohje|complaints] neuvoo samoin ottamaan ensin yhteyttä operaattoriin."
+        ],
+        [
+          "Tärkeintä muistaa",
+          "Pelintarjoajan nimi kertoo, mistä pelistä on kyse, pelin säännöt auttavat ymmärtämään tarjolla olevan version ja operaattorin tiedot osoittavat, kuka vastaa pelitilistäsi. Ongelmatilanteessa kierrostunnus auttaa enemmän kuin pelintarjoajan logo.",
+          "**Rahapelaamiseen liittyy riski menettää rahaa.** RTP kuvaa pelin pitkän aikavälin matematiikkaa, ei yksittäiselle pelaajalle palautuvaa summaa."
+        ]
+      ]
+    },
+    "hi": {
+      "title": "कैसीनो गेम प्रदाता: ये कैसे काम करते हैं?",
+      "navLabels": ["किसकी क्या भूमिका है?", "चार गेम प्रदाता", "स्लॉट राउंड", "RNG और गेम के प्रकार", "RTP और वोलैटिलिटी", "गेम के वर्ज़न", "टेस्टिंग और लाइसेंस", "राउंड में समस्या", "याद रखने की बात"],
+      "lead": "गेम कौन बनाता है, आपके खाते का बैलेंस कौन संभालता है और एक ही स्लॉट के नियम दो कैसीनो में अलग क्यों हो सकते हैं?",
+      "summary": "कैसीनो गेम प्रदाता, ऑपरेटर और एग्रीगेटर की भूमिकाएँ, RNG, RTP और वोलैटिलिटी का मतलब तथा गेम राउंड में समस्या होने पर किससे संपर्क करें।",
+      "introduction": [
+        "आप ऑनलाइन कैसीनो की लॉबी से एक स्लॉट खोलते हैं। पेज पर कैसीनो का लोगो दिखाई देता रहता है, लेकिन गेम लोड होते समय कोई दूसरा नाम आता है। बाद में वही स्लॉट किसी और कैसीनो में मिलता है। आखिर गेम किसने बनाया, दाँव का हिसाब कौन करता है और उसके नियम अलग क्यों हो सकते हैं?",
+        "सीधी बात: **गेम प्रदाता गेम उपलब्ध कराता है और कैसीनो आपका खाता संभालता है।** एग्रीगेटर दोनों के बीच कड़ी हो सकता है। जब आप गेम की भुगतान तालिका देखते हैं या खाते में न पहुँची जीत का पता लगाते हैं, तब इस अंतर को समझना ज़रूरी है।"
+      ],
+      "sections": [
+        [
+          "किसकी क्या भूमिका है?",
+          "**गेम प्रदाता** गेम उपलब्ध कराता है। वह खुद गेम बना सकता है, दूसरे स्टूडियो के गेम वितरित कर सकता है या दोनों काम कर सकता है। स्टूडियो ग्राफ़िक्स और आवाज़ के अलावा नियम, भुगतान, बोनस फ़ीचर और नतीजा तय करने वाली गेम प्रणाली बनाता है। लाइव कैसीनो का प्रदाता स्टूडियो भी चला सकता है, डीलर नियुक्त कर सकता है और वीडियो प्रसारण उपलब्ध करा सकता है।",
+          "**कैसीनो ऑपरेटर** वह कंपनी है जिसके साथ आप खाता खोलते हैं। वह हर बाज़ार के लिए गेम चुनती है, कैशियर और ग्राहक सहायता संभालती है, प्रमोशन की शर्तें तय करती है और पहचान सत्यापन व पैसे निकालने के अनुरोधों पर काम करती है। कैसीनो के ब्रांड और उसे चलाने वाली कानूनी इकाई के नाम अलग हो सकते हैं। संबंधित आधिकारिक रजिस्टर में ऑपरेटर का नाम देखें।",
+          "**एग्रीगेटर** एक ही तकनीकी कनेक्शन से कैसीनो को कई गेम प्रदाताओं से जोड़ता है। कुछ ऑपरेटर चुनिंदा स्टूडियो से सीधे जुड़ते हैं और बाकी गेम एग्रीगेटर के ज़रिए लेते हैं। [SOFTSWISS इस मॉडल को समझाता है|aggregator]। गेम के टाइल पर लगा लोगो सामग्री उपलब्ध कराने वाली कंपनी का परिचय देता है, न कि उस कंपनी का जो आपका बैलेंस संभालती है या आपके क्षेत्र में लाइसेंस रखती है।"
+        ],
+        [
+          "चार गेम प्रदाता और उनके उत्पाद",
+          "ये कैसीनो लॉबी में परिचित नाम हैं, कोई रैंकिंग नहीं। इनके उदाहरण गेम बनाने और वितरित करने के अलग-अलग तरीके दिखाते हैं।",
+          "**Evolution: लाइव डीलर गेम।** Evolution स्टूडियो से रूलेट, ब्लैकजैक, बैकरैट और गेम शो उपलब्ध कराता है। [Lightning Roulette|lightning] में डीलर असली पहिया घुमाता है और सॉफ़्टवेयर गेम के नियमों के अनुसार मल्टीप्लायर जोड़ता है। पहिया परिचित होने का मतलब यह नहीं कि भुगतान सामान्य रूलेट जैसे हों।",
+          "**Pragmatic Play: वीडियो स्लॉट और लाइव कैसीनो।** [Sweet Bonanza|sweet] में तय पेलाइन के बजाय ग्रिड में कहीं भी पर्याप्त समान चिह्न आने पर भुगतान मिलता है। जीत वाले चिह्न हट जाते हैं और नए चिह्न गिरकर उनकी जगह लेते हैं। यह इसी गेम की विशेषता है, प्रदाता के सभी गेम की नहीं।",
+          "**NetEnt: वीडियो स्लॉट।** NetEnt, Evolution Group का हिस्सा है लेकिन उसका अपना ब्रांड बना हुआ है। [Starburst|starburst] में फैलने वाले Wild चिह्न और दोबारा स्पिन (respins) शामिल हैं। स्टूडियो और उसकी मूल कंपनी के नाम अलग हो सकते हैं।",
+          "**Playtech: गेम और कैसीनो टेक्नोलॉजी।** Playtech गेम और तकनीकी समाधान उपलब्ध कराता है, जिनमें लाइव डीलर गेम भी हैं। [Quantum और Age of the Gods सीरीज़|playtech] दिखाती हैं कि किसी फ़ॉर्मेट या थीम को अलग-अलग उत्पादों में कैसे इस्तेमाल किया जा सकता है। लॉबी में Playtech का गेम होने से यह साबित नहीं होता कि वही कंपनी कैसीनो का कैशियर चलाती है।",
+          "[SpinCresta की गेम प्रदाता निर्देशिका|directory] में आप स्टूडियो या गेम के नाम से खोजकर संबंधित रिव्यू पा सकते हैं। रिव्यू में उल्लेख होने का मतलब यह नहीं कि गेम आज आपके देश में उपलब्ध है।",
+          "### SpinCresta के रिव्यू से उदाहरण",
+          "- **[BetonWin|betonwin]:** अर्जेंटीना वाले रिव्यू में Evolution का Lightning Roulette लाइव कैसीनो में और Pragmatic Play का Spaceman इंस्टेंट गेम्स में दर्ज है। लाइव प्रसारण वाला रूलेट और क्रैश गेम अलग उत्पाद हैं, भले ही वे एक ही खाते से जुड़े हों।",
+          "- **[BitGames|bitgames]:** रिव्यू में Ezugi का VIP Roulette है। सिर्फ़ रूलेट नाम से प्रदाता या टेबल के सटीक नियम नहीं पता चलते।",
+          "- **[Britsino|britsino]:** कार्ड गेम्स की श्रेणी में BGaming का Classic Multihand Blackjack और Betsoft का Triple Edge Poker दर्ज है। एक ही श्रेणी में कई स्टूडियो के गेम हो सकते हैं।",
+          "इन रिव्यू में उन गेम का उल्लेख है जिन्हें हमने पहचाना है। इससे सभी पाठकों के लिए उनकी मौजूदा उपलब्धता साबित नहीं होती।"
+        ],
+        [
+          "Spin दबाने पर क्या होता है?",
+          "एक आसान उदाहरण लें: कैसीनो के साझा वॉलेट से 1 यूरो का स्लॉट राउंड। तकनीकी व्यवस्था अलग-अलग हो सकती है, लेकिन आम तौर पर प्रक्रिया इस तरह होती है।",
+          "1. **गेम खुलता है।** कैसीनो ज़रूरी जानकारी, जैसे मुद्रा, के साथ गेम सेशन शुरू करता है। आप कैसीनो की वेबसाइट पर ही रहते हैं, जबकि गेम किसी दूसरी कंपनी के सर्वर पर चल सकता है।",
+          "2. **दाँव दर्ज होता है।** सिस्टम जाँचते हैं कि दाँव स्वीकार किया जा सकता है या नहीं और बैलेंस से 1 यूरो की कटौती दर्ज करते हैं।",
+          "3. **गेम नतीजा तय करता है।** सामान्य RNG स्लॉट में यादृच्छिक संख्याओं से नियमों के अनुसार नतीजा तय होता है। किसी ख़ास वक़्त पर रील की ऐनिमेशन रोकने से वह नतीजा नहीं बदलता।",
+          "4. **राउंड का हिसाब पूरा होता है।** अगर गेम 2 यूरो देता है, तो उतनी रकम खाते में जमा और रिकॉर्ड होती है। राउंड का शुद्ध नतीजा **+1 यूरो** है, +2 नहीं। दाँव से कम भुगतान मिलने पर कुल मिलाकर नुकसान ही होता है।",
+          "राउंड और लेन-देन के रिकॉर्ड से ऑपरेटर नतीजे का बैलेंस से मिलान करता है। दाँव, भुगतान और रिफ़ंड एग्रीगेटर के ज़रिए भी जा सकते हैं, जैसा [QTech के वॉलेट इंटीग्रेशन के विवरण|wallet] में बताया गया है।"
+        ],
+        [
+          "RNG, लाइव डीलर और इंस्टेंट गेम",
+          "**RNG** यानी रैंडम नंबर जनरेटर, यादृच्छिक संख्याएँ उपलब्ध कराता है। गेम के नियम तय करते हैं कि उनसे कौन-सा नतीजा, बोनस फ़ीचर या भुगतान निकलेगा। सामान्य स्लॉट में पिछली हार के कारण अगली जीत की संभावना नहीं बढ़ती। मीटर और बोनस राउंड के अपने नियम हो सकते हैं, लेकिन उनसे यह उम्मीद नहीं करनी चाहिए कि अगला सामान्य स्पिन पिछला नुकसान पूरा करेगा। ग्रेट ब्रिटेन के [यादृच्छिक नतीजों से जुड़े तकनीकी मानक|rng] खेल के दौरान उसके पिछले नतीजों के आधार पर संभावनाएँ बदलने पर रोक लगाते हैं।",
+          "**लाइव कैसीनो** में स्टूडियो डीलर या होस्ट का प्रसारण करता है। सॉफ़्टवेयर दाँव स्वीकार करता है और राउंड का हिसाब पूरा करता है। अलग-अलग कैसीनो एक ही साझा टेबल दिखा सकते हैं या किसी ऑपरेटर की [अलग समर्पित टेबल|tables] हो सकती है। दाँव और बैलेंस अपने-अपने खातों से ही जुड़े रहते हैं। कुछ लाइव गेम शो में असली उपकरण और सॉफ़्टवेयर दोनों मिलकर काम करते हैं; नतीजा कैसे तय होता है, यह नियमों में देखें।",
+          "**इंस्टेंट गेम**, जैसे कई क्रैश और ग्रिड गेम, आम तौर पर बिना डीलर के चलते हैं। छोटी ऐनिमेशन से नतीजे का अंदाज़ा लगाना आसान नहीं हो जाता। अगर नतीजे की पुष्टि करने का «provably fair» तरीका दिया गया है, तो उससे कैसीनो का लाइसेंस या पैसे निकालने के अनुरोध पूरे करने की क्षमता साबित नहीं होती।"
+        ],
+        [
+          "RTP और वोलैटिलिटी",
+          "**RTP (Return to Player)** कुल दाँव का वह सैद्धांतिक प्रतिशत है जो बहुत बड़ी संख्या में राउंड खेलने पर भुगतान के रूप में लौटता है। 96% RTP का मतलब लंबे समय में हर 100 यूरो के कुल दाँव पर करीब 96 यूरो लौटने की गणितीय अपेक्षा है। यह 100 यूरो जमा करने पर 96 यूरो लौटने की गारंटी या एक स्पिन में जीतने की 96% संभावना नहीं है। पिछली जीत फिर से दाँव पर लगाने से कुल दाँव जमा रकम से अधिक हो सकते हैं। [Gambling Commission के RTP निगरानी संबंधी दिशा-निर्देश|rtp] सैद्धांतिक RTP और वास्तव में दर्ज परिणामों में अंतर बताते हैं।",
+          "**वोलैटिलिटी (volatility)** बताती है कि नतीजों में कितना उतार-चढ़ाव हो सकता है। 96% RTP वाले दो स्लॉट अलग तरह से भुगतान कर सकते हैं: एक में छोटी रकम अधिक बार, दूसरे में बड़ी रकम कम बार मिल सकती है। दोनों में से कोई भी संख्या आपके गेम सेशन का नतीजा नहीं बता सकती। अधिक RTP मुनाफ़े की गारंटी नहीं देता और कम वोलैटिलिटी में भी पैसे गंवाए जा सकते हैं।"
+        ],
+        [
+          "एक ही गेम अलग कैसीनो में अलग क्यों हो सकता है?",
+          "नाम, ग्राफ़िक्स और प्रदाता एक जैसे हो सकते हैं, लेकिन गेम का वर्ज़न अलग हो सकता है। स्टूडियो कई RTP कॉन्फ़िगरेशन दे सकता है: रिव्यू में 96% लिखा हो जबकि खुले हुए गेम की हेल्प में 94% हो। [BGaming इस अंतर को समझाता है|variants]। अपने सामने वाले वर्ज़न का RTP देखें। अलग कॉन्फ़िगरेशन होने से कैसीनो को खेल के बीच मनमाने ढंग से संभावनाएँ बदलने की अनुमति नहीं मिलती। लागू नियम और जानकारी देने की ज़िम्मेदारियाँ क्षेत्राधिकार पर निर्भर करती हैं।",
+          "- **उपलब्धता:** स्थानीय नियम, वितरण समझौते और ऑपरेटर का गेम कैटलॉग देश के अनुसार बदल सकते हैं।",
+          "- **दाँव और फ़ीचर:** मुद्रा, दाँव की उपलब्ध रकम और चालू फ़ीचर गेम वर्ज़न या बाज़ार पर निर्भर हो सकते हैं।",
+          "- **बोनस:** कैसीनो किसी गेम को प्रमोशन से बाहर रख सकता है या उसकी केवल कुछ दाँव की रकम को वेजरिंग शर्त में गिन सकता है। प्रमोशन की शर्तें अलग से पढ़ें।",
+          "गेम का जानकारी पैनल, Help, Rules या Paytable खोलें। भुगतान तालिका, घोषित RTP, दाँव की सीमा और बोनस राउंड या जैकपॉट के नियम देखें। बड़ा जैकपॉट आम तौर पर मिलने वाली रकम नहीं बताता। [ग्रेट ब्रिटेन के गेम नियमों और जीत की संभावना संबंधी मानक|rules] बताते हैं कि विनियमित ऑपरेटरों को किस तरह की जानकारी देनी होती है।"
+        ],
+        [
+          "क्या जाना-माना प्रदाता कैसीनो को भरोसेमंद बनाता है?",
+          "नहीं। **गेम की जाँच और ऑपरेटर का लाइसेंस दो अलग बातें हैं।** टेस्टिंग सॉफ़्टवेयर और उसके व्यवहार से जुड़ी है, जबकि लाइसेंस जुए की सेवा देने वाली कंपनी से। ब्रिटिश नियामक [RNG गेम की टेस्टिंग और लॉन्च के बाद उनकी निगरानी अनिवार्य करता है|testing]। परिचित लोगो यह साबित नहीं करता कि कैसीनो इन शर्तों को पूरा करता है, आपके क्षेत्र में अधिकृत है या भुगतान का विवाद सुलझाएगा।",
+          "संबंधित आधिकारिक रजिस्टर में कानूनी ऑपरेटर और वेबसाइट का डोमेन जाँचें तथा जमा और निकासी की शर्तें अलग से पढ़ें। हमारी [ऑनलाइन कैसीनो चुनने की गाइड|checklist] में इन बातों का विस्तार से वर्णन है।"
+        ],
+        [
+          "राउंड में समस्या होने पर किससे संपर्क करें?",
+          "**पहले कैसीनो ऑपरेटर से संपर्क करें।** यदि दाँव कटने के बाद स्क्रीन रुक जाए, तो राउंड को हारा हुआ या रिफ़ंड मानने से पहले गेम और खाते की हिस्ट्री देखें। गेम का नाम, राउंड या ट्रांज़ैक्शन ID, समय और टाइम ज़ोन, दाँव और मुद्रा, और संबंधित स्क्रीनशॉट सुरक्षित रखें। सहायता टीम से पूछें कि राउंड स्वीकार हुआ, उसका हिसाब पूरा हुआ, वह खुला है या रद्द हुआ, और बैलेंस में क्या दर्ज किया गया।",
+          "राउंड का पता लगाने के लिए ऑपरेटर को प्रदाता या एग्रीगेटर की मदद चाहिए हो सकती है, लेकिन आपको पहले तकनीकी कंपनी खोजने की ज़रूरत नहीं। पैसे निकालने में देरी भी ऑपरेटर की ज़िम्मेदारी है। सहायता टीम समस्या हल न करे तो शिकायत प्रक्रिया अपनाएँ और अपने क्षेत्र में स्वतंत्र विवाद समाधान के रास्ते देखें। [ब्रिटिश नियामक के उपभोक्ता दिशा-निर्देश|complaints] भी पहले ऑपरेटर से संपर्क करने को कहते हैं।"
+        ],
+        [
+          "याद रखने की बात",
+          "प्रदाता का नाम गेम की पहचान बताता है, गेम के नियम उसका सटीक वर्ज़न समझने में मदद करते हैं और ऑपरेटर की जानकारी बताती है कि खाते की ज़िम्मेदारी किस पर है। समस्या होने पर प्रदाता के लोगो से राउंड ID ज़्यादा काम आएगी।",
+          "**जुआ खेलने में पैसे गंवाने का जोखिम है।** RTP लंबे समय में गेम के गणितीय मॉडल को बताता है, न कि किसी एक खिलाड़ी को मिलने वाली रकम।"
+        ]
+      ]
+    }
+  }
+}

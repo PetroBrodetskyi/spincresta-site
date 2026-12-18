@@ -38,7 +38,7 @@ test('all provider directories keep the Payment Methods shell and reciprocal SEO
     for (const id of new Set(Object.values(providerDirectoryIndex))) assert.ok(entries.includes(id), file + ': ' + id);
     for (const [, href] of catalog.matchAll(/<a\b[^>]*\shref="([^"]+)"/g)) {
       if (href.startsWith('#')) continue;
-      assert.ok(href.startsWith('/' + prefix(lang) + 'brands/'), file + ': unexpected destination ' + href);
+      assert.ok(href.startsWith('/' + prefix(lang) + 'brands/') || href === '/' + prefix(lang) + 'articles/how-casino-game-providers-work/', file + ': unexpected destination ' + href);
       assert.ok(existsSync(path(href.slice(1) + 'index.html')), href);
     }
   }

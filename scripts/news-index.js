@@ -4,6 +4,10 @@ export const newsIndex = {
     "label": "Articles",
     "items": [
       {
+        "label": "Casino Game Providers: How They Work",
+        "href": "/articles/how-casino-game-providers-work/"
+      },
+      {
         "label": "Our first player review is in: Robert on GETX",
         "href": "/articles/first-player-review/"
       }
@@ -12,6 +16,10 @@ export const newsIndex = {
   "de": {
     "label": "Artikel",
     "items": [
+      {
+        "label": "Spieleanbieter im Online-Casino: So funktionieren sie",
+        "href": "/de/articles/how-casino-game-providers-work/"
+      },
       {
         "label": "Unsere erste Spielerbewertung: Robert über GETX",
         "href": "/de/articles/first-player-review/"
@@ -22,6 +30,10 @@ export const newsIndex = {
     "label": "Artículos",
     "items": [
       {
+        "label": "Proveedores de juegos de casino: cómo funcionan",
+        "href": "/es/articles/how-casino-game-providers-work/"
+      },
+      {
         "label": "Nuestra primera reseña: Robert cuenta su experiencia en GETX",
         "href": "/es/articles/first-player-review/"
       }
@@ -30,6 +42,10 @@ export const newsIndex = {
   "it": {
     "label": "Articoli",
     "items": [
+      {
+        "label": "Provider di giochi da casinò: come funzionano",
+        "href": "/it/articles/how-casino-game-providers-work/"
+      },
       {
         "label": "La nostra prima recensione: Robert racconta GETX",
         "href": "/it/articles/first-player-review/"
@@ -40,6 +56,10 @@ export const newsIndex = {
     "label": "Artykuły",
     "items": [
       {
+        "label": "Dostawcy gier kasynowych: jak działają?",
+        "href": "/pl/articles/how-casino-game-providers-work/"
+      },
+      {
         "label": "Nasza pierwsza opinia gracza: Robert o GETX",
         "href": "/pl/articles/first-player-review/"
       }
@@ -48,6 +68,10 @@ export const newsIndex = {
   "uk": {
     "label": "Статті",
     "items": [
+      {
+        "label": "Ігрові провайдери онлайн-казино: як вони працюють",
+        "href": "/uk/articles/how-casino-game-providers-work/"
+      },
       {
         "label": "Наш перший відгук: що Роберт розповів про GETX",
         "href": "/uk/articles/first-player-review/"
@@ -58,6 +82,10 @@ export const newsIndex = {
     "label": "Artigos",
     "items": [
       {
+        "label": "Fornecedores de jogos de casino: como funcionam",
+        "href": "/pt/articles/how-casino-game-providers-work/"
+      },
+      {
         "label": "A nossa primeira avaliação: Robert conta como foi jogar no GETX",
         "href": "/pt/articles/first-player-review/"
       }
@@ -66,6 +94,10 @@ export const newsIndex = {
   "fr": {
     "label": "Articles",
     "items": [
+      {
+        "label": "Fournisseurs de jeux de casino : comment fonctionnent-ils ?",
+        "href": "/fr/articles/how-casino-game-providers-work/"
+      },
       {
         "label": "Notre premier avis de joueur : Robert raconte son expérience sur GETX",
         "href": "/fr/articles/first-player-review/"
@@ -76,6 +108,10 @@ export const newsIndex = {
     "label": "लेख",
     "items": [
       {
+        "label": "कैसीनो गेम प्रदाता: ये कैसे काम करते हैं?",
+        "href": "/hi/articles/how-casino-game-providers-work/"
+      },
+      {
         "label": "हमारी पहली खिलाड़ी समीक्षा: GETX पर Robert का अनुभव",
         "href": "/hi/articles/first-player-review/"
       }
@@ -84,6 +120,10 @@ export const newsIndex = {
   "fi": {
     "label": "Artikkelit",
     "items": [
+      {
+        "label": "Nettikasinoiden pelintarjoajat: näin ne toimivat",
+        "href": "/fi/articles/how-casino-game-providers-work/"
+      },
       {
         "label": "Ensimmäinen pelaaja-arvostelumme: Robert kertoo GETX:stä",
         "href": "/fi/articles/first-player-review/"

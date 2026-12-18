@@ -10,6 +10,7 @@ import { escapeReview as esc } from './brand-review-template.mjs';
 import { directoryCopy } from './game-provider-directory-copy.mjs';
 import { gameExamples, providerSearchAliases } from './game-provider-directory-data.mjs';
 import { syncDefaultTheme } from './sync-default-theme.mjs';
+import { providerArticleLink } from './provider-article-link.mjs';
 
 const origin = 'https://spincresta.com';
 const locales = Object.keys(directoryCopy);
@@ -155,6 +156,7 @@ for (const lang of locales) {
       <header class="account-dashboard-heading">
         <h1 id="game-providers-heading">${esc(c.title)}</h1>
         <p>${esc(c.intro)}</p>
+        ${providerArticleLink(lang)}
       </header>
       <div class="account-layout">
         <aside class="account-sidebar"><nav class="account-menu" aria-labelledby="game-providers-heading">

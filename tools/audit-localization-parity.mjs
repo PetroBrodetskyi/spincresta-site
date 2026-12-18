@@ -35,7 +35,11 @@ const classTokens = html =>
   attributes(html, 'class').flatMap(value => value.split(/\s+/).filter(Boolean));
 const stripData = html => html
   .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '')
-  .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, '');
+  .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, '')
+  // Latest-review cards are deliberately market-specific on each localized homepage
+  // and article. The exact ordered links are verified by the discovery/news tests.
+  // Compare the shared grid and heading, not its localized brand data.
+  .replace(/(<div class="home-new-reviews-grid"[^>]*>)[\s\S]*?(<\/div>)/g, '$1$2');
 const validateInlineScripts = (html, label) => {
   for (const [index, match] of [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)].entries()) {
     const attributes = match[1];

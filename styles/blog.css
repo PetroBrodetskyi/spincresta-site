@@ -59,6 +59,14 @@ html:root .editorial-reading-heading .blog-article-meta > span {
   font-weight: 750;
 }
 
+@media (min-width: 821px) {
+  .editorial-contents {
+    max-block-size: calc(100dvh - var(--header-height, 68px) - 36px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+}
+
 .editorial-article-prose.account-panel {
   gap: clamp(20px, 3vw, 32px);
 }
@@ -91,6 +99,10 @@ html:root .editorial-reading-heading .blog-article-meta > span {
 
 .editorial-article-prose ol {
   list-style: decimal;
+}
+
+.editorial-article-prose :is(ul, ol) > li {
+  list-style: inherit;
 }
 
 .editorial-article-prose li + li {

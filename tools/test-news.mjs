@@ -29,6 +29,45 @@ test('updating the homepage latest reviews updates the shared article section on
   assert.equal(updated.replace(revised, section), story);
 });
 
+test('provider explainer preserves the facts, semantic lists, sources, and localized discovery', () => {
+  const post = JSON.parse(fs.readFileSync('tools/news/how-casino-game-providers-work.json', 'utf8'));
+  const keys = Object.keys(newsCopy);
+  const refs = copy => [...[...copy.introduction, ...copy.sections.flat()].join(' ').matchAll(/\[[^\]|]+\|([^\]]+)\]/g)].map(m => m[1]);
+  const expectedRefs = refs(post.translations.en);
+  assert.equal(keys.length, 10);
+  const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+  for (const lang of keys) {
+    const root = lang === 'en' ? '/' : '/' + lang + '/';
+    const href = root + 'articles/how-casino-game-providers-work/';
+    const copy = post.translations[lang];
+    assert.deepEqual(copy.sections.map(row => row.length), post.translations.en.sections.map(row => row.length), lang);
+    assert.deepEqual(refs(copy), expectedRefs, lang);
+    assert.ok(copy.summary.length <= 160, lang);
+    const html = fs.readFileSync('.' + href + 'index.html', 'utf8');
+    const prose = html.match(/<div class="account-panel editorial-article-prose article-prose">([\s\S]*?)<a class="cta-secondary"/)?.[1];
+    assert.ok(prose, lang);
+    assert.equal([...prose.matchAll(/<section><h2 id="section-\d+"/g)].length, 9);
+    assert.equal([...prose.matchAll(/<ol>[\s\S]*?<\/ol>/g)].length, 1);
+    assert.equal([...prose.matchAll(/<ol>[\s\S]*?<\/ol>/g)][0][0].split('<li>').length - 1, 4);
+    assert.equal([...prose.matchAll(/<ul>[\s\S]*?<\/ul>/g)].length, 2);
+    assert.equal([...prose.matchAll(/<li>/g)].length, 10);
+    assert.doesNotMatch(prose, /\*\*|\[[^\]]+\||### /);
+    for (const url of Object.values(post.sources)) {
+      assert.ok(prose.includes(`href="${url}" target="_blank" rel="noopener noreferrer"`), lang + ' ' + url);
+    }
+    for (const url of Object.values(post.links)) {
+      assert.ok(prose.includes('href="' + root + url + '"'), lang + ' ' + url);
+    }
+    for (const title of ['Lightning Roulette','Sweet Bonanza','Starburst','Spaceman','VIP Roulette','Classic Multihand Blackjack','Triple Edge Poker']) {
+      assert.ok(prose.includes(title), lang + ' ' + title);
+    }
+    assert.ok(html.includes('https://spincresta.com/images/articles/game-providers.png'), lang);
+    assert.ok(sitemap.includes('<loc>https://spincresta.com' + href + '</loc>'), lang);
+    assert.ok(fs.readFileSync('.' + root + 'game-providers/index.html', 'utf8').includes('data-provider-article><a href="' + href + '"'), lang);
+    assert.equal(newsIndex[lang].items[0].href, href, lang);
+  }
+});
+
 test('each news archive links the same localized articles as search, newest first', () => {
   assert.equal(Object.keys(newsIndex).length, 10);
   const read = route => fs.readFileSync('.' + route + 'index.html', 'utf8');
