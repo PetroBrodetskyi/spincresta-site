@@ -65,9 +65,12 @@ for (const file of files) {
   if (!/<html\b[^>]*\blang=["']pt(?:-[a-z]{2})?["']/i.test(html)) errors.push(`${relative}: wrong or missing html lang`);
   if (!/<link\b[^>]*rel=["']canonical["'][^>]*href=["']https:\/\/spincresta\.com\/pt\//i.test(html)) errors.push(`${relative}: wrong or missing canonical`);
 
+  // Official citations may use Brazilian Portuguese URL paths (e.g. /arquivos/).
+  // Audit the localized copy without changing or flagging source URLs.
+  const copy = html.replace(/https?:\/\/[^\s"'<>]+/g, '');
   for (const [label, pattern] of forbidden) {
     const flags = pattern.flags.includes('g') ? pattern.flags : `${pattern.flags}g`;
-    const matches = [...html.matchAll(new RegExp(pattern.source, flags))];
+    const matches = [...copy.matchAll(new RegExp(pattern.source, flags))];
     if (matches.length) errors.push(`${relative}: ${label} (${matches.length})`);
   }
 }

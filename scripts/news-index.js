@@ -4,6 +4,10 @@ export const newsIndex = {
     "label": "Articles",
     "items": [
       {
+        "label": "Slots vs. Crash Games: Who’s Winning?",
+        "href": "/articles/slots-vs-crash/"
+      },
+      {
         "label": "Casino Game Providers: How They Work",
         "href": "/articles/how-casino-game-providers-work/"
       },
@@ -16,6 +20,10 @@ export const newsIndex = {
   "de": {
     "label": "Artikel",
     "items": [
+      {
+        "label": "Slots oder Crash-Spiele: Wer liegt vorn?",
+        "href": "/de/articles/slots-vs-crash/"
+      },
       {
         "label": "Spieleanbieter im Online-Casino: So funktionieren sie",
         "href": "/de/articles/how-casino-game-providers-work/"
@@ -30,6 +38,10 @@ export const newsIndex = {
     "label": "Artículos",
     "items": [
       {
+        "label": "Tragamonedas y juegos crash: ¿quién va ganando?",
+        "href": "/es/articles/slots-vs-crash/"
+      },
+      {
         "label": "Proveedores de juegos de casino: cómo funcionan",
         "href": "/es/articles/how-casino-game-providers-work/"
       },
@@ -42,6 +54,10 @@ export const newsIndex = {
   "it": {
     "label": "Articoli",
     "items": [
+      {
+        "label": "Slot e giochi crash: chi sta vincendo?",
+        "href": "/it/articles/slots-vs-crash/"
+      },
       {
         "label": "Provider di giochi da casinò: come funzionano",
         "href": "/it/articles/how-casino-game-providers-work/"
@@ -56,6 +72,10 @@ export const newsIndex = {
     "label": "Artykuły",
     "items": [
       {
+        "label": "Sloty i gry crash: kto wygrywa?",
+        "href": "/pl/articles/slots-vs-crash/"
+      },
+      {
         "label": "Dostawcy gier kasynowych: jak działają?",
         "href": "/pl/articles/how-casino-game-providers-work/"
       },
@@ -68,6 +88,10 @@ export const newsIndex = {
   "uk": {
     "label": "Статті",
     "items": [
+      {
+        "label": "Слоти і краші: хто перемагає?",
+        "href": "/uk/articles/slots-vs-crash/"
+      },
       {
         "label": "Ігрові провайдери онлайн-казино: як вони працюють",
         "href": "/uk/articles/how-casino-game-providers-work/"
@@ -82,6 +106,10 @@ export const newsIndex = {
     "label": "Artigos",
     "items": [
       {
+        "label": "Slots e jogos crash: quem está a ganhar?",
+        "href": "/pt/articles/slots-vs-crash/"
+      },
+      {
         "label": "Fornecedores de jogos de casino: como funcionam",
         "href": "/pt/articles/how-casino-game-providers-work/"
       },
@@ -94,6 +122,10 @@ export const newsIndex = {
   "fr": {
     "label": "Articles",
     "items": [
+      {
+        "label": "Machines à sous ou jeux crash : qui l’emporte ?",
+        "href": "/fr/articles/slots-vs-crash/"
+      },
       {
         "label": "Fournisseurs de jeux de casino : comment fonctionnent-ils ?",
         "href": "/fr/articles/how-casino-game-providers-work/"
@@ -108,6 +140,10 @@ export const newsIndex = {
     "label": "लेख",
     "items": [
       {
+        "label": "स्लॉट और क्रैश गेम: कौन आगे है?",
+        "href": "/hi/articles/slots-vs-crash/"
+      },
+      {
         "label": "कैसीनो गेम प्रदाता: ये कैसे काम करते हैं?",
         "href": "/hi/articles/how-casino-game-providers-work/"
       },
@@ -120,6 +156,10 @@ export const newsIndex = {
   "fi": {
     "label": "Artikkelit",
     "items": [
+      {
+        "label": "Kolikkopelit ja crash-pelit: kumpi voittaa?",
+        "href": "/fi/articles/slots-vs-crash/"
+      },
       {
         "label": "Nettikasinoiden pelintarjoajat: näin ne toimivat",
         "href": "/fi/articles/how-casino-game-providers-work/"

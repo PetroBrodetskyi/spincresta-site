@@ -10,8 +10,8 @@ afterEach(()=>{ globalThis.fetch=originalFetch; });
 const empty = {ok:true,summary:{averageRating:0,ratingCount:0,commentCount:0},comments:[],pagination:{hasMore:false}};
 const uuid = '6ba7b810-9dad-11d1-80b4-00c04fd430c8';
 
-test('all 30 editorial pages have one feedback section, a shared locale-independent slug and truthful dates',()=>{
-  const slugs = ['first-player-review','how-casino-game-providers-work','how-to-choose-an-online-casino'];
+test('all editorial pages have one feedback section, a shared locale-independent slug and truthful dates',()=>{
+  const slugs = [...fs.readdirSync('tools/news').filter(file=>file.endsWith('.json')).map(file=>file.slice(0,-5)), 'how-to-choose-an-online-casino'];
   assert.equal(Object.keys(articleFeedbackCopy).length,10);
   for(const [lang,copy] of Object.entries(articleFeedbackCopy)){
     assert.ok(Object.values(copy).every(value=>typeof value==='string'&&value.length>0),lang);

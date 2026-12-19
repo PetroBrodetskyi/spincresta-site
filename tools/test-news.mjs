@@ -64,7 +64,40 @@ test('provider explainer preserves the facts, semantic lists, sources, and local
     assert.ok(html.includes('https://spincresta.com/images/articles/game-providers.png'), lang);
     assert.ok(sitemap.includes('<loc>https://spincresta.com' + href + '</loc>'), lang);
     assert.ok(fs.readFileSync('.' + root + 'game-providers/index.html', 'utf8').includes('data-provider-article><a href="' + href + '"'), lang);
-    assert.equal(newsIndex[lang].items[0].href, href, lang);
+    assert.ok(newsIndex[lang].items.some(item=>item.href===href), lang);
+  }
+});
+
+test('slots and crash comparison preserves shared facts, reference parity, artwork and article discovery', () => {
+  const post=JSON.parse(fs.readFileSync('tools/news/slots-vs-crash.json','utf8'));
+  const refs=copy=>[...copy.sections.flat().join(' ').matchAll(/\[[^\]|]+\|([^\]]+)\]/g)].map(m=>m[1]);
+  const expectedRefs=refs(post.translations.en);
+  assert.equal(new Set(expectedRefs).size,Object.keys(post.links).length+Object.keys(post.sources).length);
+  const sitemap=fs.readFileSync('sitemap.xml','utf8');
+  for(const lang of Object.keys(newsCopy)) {
+    const root=lang==='en'?'/':'/'+lang+'/';
+    const href=root+'articles/slots-vs-crash/';
+    const copy=post.translations[lang];
+    assert.ok(copy.summary.length<=160,lang);
+    assert.deepEqual(copy.sections.map(row=>row.length),post.translations.en.sections.map(row=>row.length),lang);
+    assert.deepEqual(refs(copy),expectedRefs,lang);
+    const html=fs.readFileSync('.'+href+'index.html','utf8');
+    const prose=html.match(/<div class="account-panel editorial-article-prose article-prose">([\s\S]*?)<a class="cta-secondary"/)?.[1];
+    assert.ok(prose,lang);
+    assert.equal((prose.match(/<section><h2 id="section-\d+"/g)||[]).length,7,lang);
+    assert.equal((prose.match(/<li>/g)||[]).length,7,lang);
+    assert.doesNotMatch(prose,/\*\*|\[[^\]]+\||### /);
+    for(const url of Object.values(post.sources)) assert.ok(prose.includes(`href="${url}" target="_blank" rel="noopener noreferrer"`),lang+' '+url);
+    for(const url of Object.values(post.links)) assert.ok(prose.includes(`href="${root+url}"`),lang+' '+url);
+    for(const fact of ['2018','2019','2022','2023','2025','2026','84','48','32','19','96','3 Blazing Buffalos Hold And Win','Gates of Olympus 2500','Cash Eruption','Aviator','JetX','Spaceman']) assert.ok(prose.includes(fact),lang+' '+fact);
+    assert.ok(html.includes('https://spincresta.com'+post.image),lang);
+    assert.ok(sitemap.includes('<loc>https://spincresta.com'+href+'</loc>'),lang);
+    assert.equal(newsIndex[lang].items[0].href,href,lang);
+    for(const page of [root,root+'articles/']) {
+      const listing=fs.readFileSync('.'+page+'index.html','utf8');
+      assert.ok(listing.includes(`src="${post.image}"`),lang);
+      assert.ok(listing.includes(`href="${href}"`),lang);
+    }
   }
 });
 

@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "category": "igaming",
+  "image": "/images/articles/slots-vs-crash.png",
+  "artStyle": "illustration",
+  "sectionIcons": ["games", "games", "book", "balance", "review", "safety", "check"],
+  "links": {
+    "betonwin": "brands/betonwin/",
+    "bitgames": "brands/bitgames/",
+    "betfm": "brands/betfm-ke/",
+    "directory": "game-providers/",
+    "providers": "articles/how-casino-game-providers-work/"
+  },
+  "sources": {
+    "rng": "https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-7-generation-of-random-outcomes",
+    "starburst": "https://games.netent.com/games/starburst",
+    "sweet": "https://www.pragmaticplay.com/en/games/sweet-bonanza-slot/",
+    "jetx": "https://www.smartsoftgaming.com/games/jetx",
+    "aviator": "https://spribe.co/news/aviator-2.0-has-been-released",
+    "spaceman": "https://www.pragmaticplay.com/en/news/pragmatic-play-blasts-off-with-spaceman/",
+    "liberty": "https://www.sfomuseum.org/exhibitions/games-chance-gambling-devices-mechanical-age/gallery",
+    "britain": "https://www.gamblingcommission.gov.uk/statistics-and-research/publication/industry-statistics-annual-report-financial-year-april-2025-to-march-2026-official-statistics",
+    "ontario": "https://www.igamingontario.ca/en/annual-report-2022-2023",
+    "canada": "https://ekgamingllc.com/downloads/eilers-fantini-canada-online-game-performance-report---november-26",
+    "us": "https://ekgamingllc.com/downloads/eilers-fantini-u-s-online-game-performance-report---november-26",
+    "betsul": "https://www.pragmaticplay.com/en/news/pragmatic-play-goes-live-with-betsul-in-brazil-2/",
+    "brazil": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2024/dezembro/mercado-de-apostas-de-quota-fixa-comeca-a-funcionar-plenamente-regulado-no-brasil-a-partir-desta-quarta-1-1",
+    "brazil-report": "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/auditorias/arquivos/rgi_mf_2025_vf.pdf#page=125",
+    "rtp": "https://www.gamblingcommission.gov.uk/public-and-players/guide/return-to-player-how-much-gaming-machines-payout"
+  },
+  "translations": {
+    "en": {
+      "title": "Slots vs. Crash Games: Who’s Winning?",
+      "summary": "How slots and crash games work, what market reports actually measure, and why an earlier cash-out or a near miss cannot guarantee a profit.",
+      "lead": "Slots reveal a result. Crash games ask you to decide when to stop. How do the formats differ, and which one leads the market?",
+      "navLabels": ["How slots work", "How crash games work", "Reels to multipliers", "Market evidence", "Examples on SpinCresta", "RTP and risk", "Who’s winning?"],
+      "introduction": [
+        "A row of cherries stops just short of lining up. On another screen, a plane passes 2× and disappears before the player presses Cash Out. Both players lose their stakes, but may come away with different thoughts: what might the next spin bring, or what if I had stopped a second earlier?",
+        "**Slots account for most of the licensed British online casino yield.** Crash games have a distinct format built around a decision during the round, but the available market data does not establish that they have caught up with slots globally. Neither format offers a reliable way to earn money."
+      ],
+      "sections": [
+        ["What happens in a slot?",
+          "An online slot uses a random number generator (RNG) and the game rules to determine results. The animation displays the outcome. A near miss does not make the next independent spin more likely to pay. The British regulator’s [standard for random outcomes|rng] explains the requirements.",
+          "- **Paylines and reels.** Winning combinations follow the game’s defined rules. In [Starburst by NetEnt|starburst], an expanding wild can cover a reel and trigger a respin.",
+          "- **Clusters and scatter pays.** Cluster wins usually require adjacent matching symbols. Scatter-pay games can count symbols across the grid. In [Sweet Bonanza by Pragmatic Play|sweet], matching symbols pay anywhere; winning symbols disappear and new ones fall in. Several cascades can belong to one paid spin.",
+          "- **Variable ways to win.** In Megaways games, the number of visible symbols can change on each spin, changing the possible winning combinations. More combinations alone do not imply a higher return.",
+          "- **Hold-and-respin and jackpots.** The former holds selected symbols while other positions spin again; the latter describes a prize structure. A progressive jackpot grows under its rules until it is won. Its size says nothing about the likelihood of winning it.",
+          "Two similar-looking slots can distribute payouts differently: one may award smaller amounts more frequently, another concentrate its theoretical return in rarer results. This is part of what **volatility** describes."
+        ],
+        ["How does a crash game work?",
+          "A multiplier in a typical crash round rises from around 1×. If a wager is cashed out before the randomly determined cutoff, the game settles it at the applicable multiplier. If the round ends first, the stake is lost. For example, €2 settled at 1.50× returns €3 in total, including the original stake: a net gain of €1, not €3.",
+          "The theme might be a plane, a spacecraft, or a chart. The decision to cash out determines the payout accepted; it does not change or predict the cutoff. Where players share a round, others’ cash-outs reveal their decisions, not the next result. Cash-out here means settling a round into the casino balance, not withdrawing to a bank or wallet.",
+          "### Aviator, JetX, and Spaceman",
+          "SmartSoft dates [JetX|jetx] to 2018. SPRIBE says [Aviator|aviator] first launched in February 2019 on Georgia’s Adjarabet. Pragmatic Play introduced [Spaceman|spaceman] in March 2022 with an option to settle half of a wager and leave the rest in play. These dates document specific releases, not who invented the format.",
+          "Not every instant game is a crash game. Plinko settles where a ball lands; Dice uses a generated number; Limbo generally compares a chosen target with a generated multiplier; Mines lets players reveal tiles and may let them stop. None requires beating a rising multiplier to a single cutoff. A lobby’s Instant Games category is not a rulebook."
+        ],
+        ["From three reels to one rising number",
+          "Charles Fey’s [three-reel Liberty Bell machine|liberty] was developed in San Francisco in the 1890s. The mechanical device made the result visible through symbols on reels. Today’s slots can display cascading grids, wilds, and bonuses, but the central question remains: what did this spin produce?",
+          "A crash game puts the emphasis on the timing of the decision. A single rising number makes the round easy to follow, even as a spectator. That does not establish that more people play crash games than slots."
+        ],
+        ["Where players actually put their money",
+          "**Great Britain — operator revenue.** The [Gambling Commission’s April 2025–March 2026 report|britain] gives licensed online casino gross gambling yield (GGY) of £5.7 billion, of which £4.8 billion came from slots: about 84% using rounded figures. GGY is broadly stakes less prizes, not a measure of player preference. Crash games are not separated in those figures; the rest cannot be assigned to them.",
+          "**Canada — wagers and rankings.** In [Ontario’s 2022–23 report|ontario], slots made up 48% of casino wagers, live table games 32%, and computer-based table games 19%. This is historical wagering data, not current preferences. The [November 2026 Canadian Eilers–Fantini report|canada] samples 18 casinos across five provinces and places 3 Blazing Buffalos Hold And Win second and Gates of Olympus 2500 fifth among new slots. That is a ranking within the sample, not all of Canada.",
+          "**United States — sampled games.** In the [November 2026 U.S. Eilers–Fantini report|us], IGT’s Cash Eruption regained first place overall; Aristocrat had three of the top five slots. The sample covers 40 sites representing an estimated half of U.S. online casino revenue, not a national poll or worldwide ranking.",
+          "**Brazil — distribution versus demand.** Pragmatic Play [announced the launch of Spaceman with Betsul|betsul] in August 2023, before the [regulated federal market began operating in January 2025|brazil]. That demonstrates distribution at that time, not current availability or preference. The Finance Ministry’s [2025 management report|brazil-report] describes the regulated market but does not give a comparable slots-versus-crash ranking in that section.",
+          "Wagers count money staked, including winnings staked again. Revenue measures operator yield. Unique players measure reach. A lobby’s Popular section may reflect editorial placement or promotion. These metrics answer different questions; none alone proves which format players prefer worldwide."
+        ],
+        ["Where these formats appear on SpinCresta",
+          "- [BetonWin|betonwin]: the review lists Aviator and Spaceman as instant games; Joker’s Jewels and 4 Pots Riches: Hold and Win are among the slots.",
+          "- [BitGames|bitgames]: slots include Coin Volcano, Snow Party, and Coin Win: Hold The Spin; BitGames Crash and BitGames Dice appear under quick games.",
+          "- [BetFM Kenya|betfm]: Aviator and JetX appear alongside Plinko and Mines in the review, although the games settle wagers differently.",
+          "These are links to editorial reviews, not to the games. Catalogs may change or differ by country or account; a mention is neither a recommendation nor proof of local authorization. See also the [game provider directory|directory] and [how casino game providers work|providers]."
+        ],
+        ["Is either format better for the player?",
+          "A theoretical 96% **return to player (RTP)** means an expected €96 returned per €100 wagered over a very large number of plays under the stated rules. It is not a promise of €96 back in one session or a 96% chance of winning. The British regulator’s [RTP guide|rtp] explains why short sessions can differ from the long-run average.",
+          "A slot’s return may depend heavily on rare features, and a payout smaller than the stake is still a net loss. In a crash game, an earlier cash-out can change payout frequency and size, but does not make the next cutoff predictable or establish a profitable strategy. A run of low multipliers does not make a high one due; a near miss or a wait for free spins does not make a slot due to pay.",
+          "Fast rounds can increase total spending even with small individual stakes. If you choose to gamble, set spending and time limits beforehand. Do not raise them to recover losses. If keeping to them becomes difficult, step away and use available limit or self-exclusion tools."
+        ],
+        ["So, who’s winning?",
+          "The market evidence favors slots in the comparisons cited: they lead licensed British online casino yield, led casino wagering categories in Ontario’s first-year report, and familiar slot franchises still rank well in sampled operators. There is no comparable global head-to-head ranking here.",
+          "Crash games offer a different design: an easy-to-read round and a decision that matters to how a wager settles. That is not an advantage over the house. The reels and the rocket tell different stories, but the next round does not owe you anything."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Slots oder Crash-Spiele: Wer liegt vorn?",
+      "summary": "Wie Slots und Crash-Spiele funktionieren, was Marktberichte messen und warum weder ein Beinahegewinn noch ein früher Cash-out Gewinn garantiert.",
+      "lead": "Slots zeigen ein Ergebnis, bei Crash-Spielen entscheidet man während der Runde, wann man aussteigt. Was unterscheidet die Formate und welches führt am Markt?",
+      "navLabels": ["So funktionieren Slots", "So funktionieren Crash-Spiele", "Von Walzen zu Multiplikatoren", "Marktdaten", "Beispiele auf SpinCresta", "RTP und Risiko", "Wer liegt vorn?"],
+      "introduction": [
+        "Fast hätten die Kirschen eine Gewinnkombination gebildet. Auf einem anderen Bildschirm steigt ein Flugzeug über 2×, verschwindet aber, bevor der Spieler Cash Out drückt. Beide Einsätze sind verloren. Einer fragt sich, was der nächste Dreh bringt, der andere, was eine Sekunde früher passiert wäre.",
+        "**Slots erzielen den größten Teil des Bruttospielertrags lizenzierter britischer Online-Casinos.** Bei Crash-Spielen steht eine Entscheidung mitten in der Runde im Vordergrund. Die verfügbaren Marktdaten belegen nicht, dass sie weltweit mit Slots gleichgezogen haben. Keines der Formate ist eine verlässliche Einnahmequelle."
+      ],
+      "sections": [
+        ["Was passiert in einem Slot?",
+          "Bei Online-Slots bestimmen ein Zufallszahlengenerator (RNG) und die Spielregeln das Ergebnis. Die Animation zeigt es an. Ein knapp verfehlter Gewinn erhöht die Gewinnwahrscheinlichkeit beim nächsten unabhängigen Dreh nicht. Der britische Regulierer beschreibt die Anforderungen in seinem [Standard für Zufallsergebnisse|rng].",
+          "- **Walzen und Gewinnlinien.** Welche Kombination gewinnt, legen die Regeln fest. In [Starburst von NetEnt|starburst] kann ein expandierendes Wild-Symbol eine ganze Walze einnehmen und einen erneuten Dreh auslösen.",
+          "- **Cluster- und Scatter-Auszahlungen.** Bei Cluster-Gewinnen müssen gleiche Symbole meist aneinandergrenzen. Andere Spiele zählen sie auf dem gesamten Feld. In [Sweet Bonanza von Pragmatic Play|sweet] verschwinden Gewinnsymbole und neue fallen nach. Mehrere Kaskaden können zu einem einzigen bezahlten Dreh gehören.",
+          "- **Variable Gewinnwege.** Bei Megaways-Spielen kann die Zahl sichtbarer Symbole und damit möglicher Kombinationen bei jedem Dreh variieren. Mehr Kombinationen allein bedeuten keine höhere Auszahlungsquote.",
+          "- **Hold-and-Respin und Jackpots.** Bestimmte Symbole bleiben stehen, während sich andere Positionen erneut drehen. Ein Jackpot ist dagegen eine Preisstruktur. Ein progressiver Jackpot wächst nach den Regeln bis zum Gewinn. Seine Höhe sagt nichts über die Gewinnwahrscheinlichkeit aus.",
+          "Zwei ähnlich aussehende Slots können Auszahlungen sehr unterschiedlich verteilen. Einer zahlt häufiger kleine Beträge aus, beim anderen entfällt ein großer Teil der theoretischen Rückzahlung auf seltene Gewinne. Das ist ein Aspekt der **Volatilität**."
+        ],
+        ["Wie funktioniert ein Crash-Spiel?",
+          "In einer typischen Crash-Runde steigt ein Multiplikator ab ungefähr 1×. Wer den Einsatz vor dem zufällig bestimmten Abbruchzeitpunkt abrechnet, erhält die Auszahlung zum geltenden Multiplikator. Endet die Runde zuerst, ist der Einsatz verloren. Bei 2 € und 1,50× beträgt die Gesamtauszahlung 3 € einschließlich der ursprünglichen 2 €. Der Nettogewinn ist also 1 €, nicht 3 €.",
+          "Das Motiv kann ein Flugzeug, eine Rakete oder ein Diagramm sein. Cash Out legt fest, welche Auszahlung man akzeptiert; der Knopf verändert den Abbruchzeitpunkt nicht und verrät ihn auch nicht. Bei einer gemeinsamen Runde zeigen die Ausstiege anderer nur deren Entscheidungen. Cash Out bedeutet hier die Abrechnung auf das Casino-Guthaben, keine Auszahlung auf ein Konto oder Wallet.",
+          "### Aviator, JetX und Spaceman",
+          "SmartSoft datiert [JetX|jetx] auf 2018. SPRIBE zufolge startete [Aviator|aviator] im Februar 2019 beim georgischen Anbieter Adjarabet. Im März 2022 stellte Pragmatic Play [Spaceman|spaceman] mit der Möglichkeit vor, die Hälfte eines Einsatzes abzurechnen und die andere weiterlaufen zu lassen. Die Daten belegen konkrete Veröffentlichungen, nicht die Erfindung des Formats.",
+          "Nicht jedes Sofortspiel ist ein Crash-Spiel. Bei Plinko entscheidet der Landeplatz einer Kugel, bei Dice eine Zufallszahl. Limbo vergleicht meist einen Zielwert mit einem erzeugten Multiplikator; bei Mines deckt man Felder auf und kann gegebenenfalls aufhören. Es geht nicht wie beim Crash-Spiel darum, einem steigenden Multiplikator vor dessen Abbruch zuvorzukommen. Die Kategorie in der Lobby ersetzt keine Spielregeln."
+        ],
+        ["Von drei Walzen zu einer steigenden Zahl",
+          "In den 1890er-Jahren entwickelte Charles Fey in San Francisco den [dreiwalzigen Automaten Liberty Bell|liberty]. Das mechanische Gerät zeigte das Ergebnis anhand der Symbole an. Moderne Slots bieten Kaskaden, Wilds und Bonusrunden; die zentrale Frage bleibt, was ein Dreh ergeben hat.",
+          "Bei Crash-Spielen geht es dagegen vor allem um den Zeitpunkt der Entscheidung. Eine einzige steigende Zahl macht den Ablauf auch für Zuschauer leicht verständlich. Daraus folgt nicht, dass mehr Menschen Crash-Spiele als Slots spielen."
+        ],
+        ["Wofür Spieler tatsächlich Geld einsetzen",
+          "**Großbritannien – Bruttospielertrag.** Laut [Bericht der Gambling Commission für April 2025 bis März 2026|britain] erzielten lizenzierte Online-Casinos 5,7 Mrd. £ Bruttospielertrag (GGY), davon 4,8 Mrd. £ mit Slots, also rund 84 % anhand gerundeter Werte. GGY ist vereinfacht der Einsatz abzüglich der Gewinne, kein Maß für Vorlieben der Spieler. Crash-Spiele werden nicht separat ausgewiesen; der Rest lässt sich ihnen nicht zuordnen.",
+          "**Kanada – Einsätze und Ranglisten.** Im [Bericht Ontarios für 2022/23|ontario] entfielen 48 % der Casino-Einsätze auf Slots, 32 % auf Live-Tischspiele und 19 % auf computergesteuerte Tischspiele. Das sind historische Einsatzdaten. Der [kanadische Eilers–Fantini-Bericht vom November 2026|canada] umfasst 18 Casinos in fünf Provinzen und führt 3 Blazing Buffalos Hold And Win auf Platz zwei sowie Gates of Olympus 2500 auf Platz fünf der neuen Slots. Es handelt sich nicht um eine Rangliste für ganz Kanada.",
+          "**USA – untersuchte Spiele.** Im [US-Bericht von Eilers–Fantini vom November 2026|us] erreichte Cash Eruption von IGT wieder Platz eins insgesamt; Aristocrat stellte drei der fünf bestplatzierten Slots. Die Stichprobe umfasst 40 Websites mit geschätzt rund der Hälfte des Online-Casino-Ertrags der USA. Das ist weder eine nationale Umfrage noch eine weltweite Rangliste.",
+          "**Brasilien – Verbreitung ist nicht Nachfrage.** Pragmatic Play [kündigte den Start von Spaceman bei Betsul an|betsul], im August 2023 und damit vor dem [Beginn des regulierten Bundesmarkts im Januar 2025|brazil]. Die Meldung belegt die damalige Verbreitung, nicht die heutige Verfügbarkeit oder Vorlieben. Der [Tätigkeitsbericht des Finanzministeriums für 2025|brazil-report] beschreibt den regulierten Markt; in diesem Abschnitt fehlt eine vergleichbare Rangliste der beiden Formate.",
+          "Einsätze zählen das gesamte gesetzte Geld, auch erneut gesetzte Gewinne. Der Ertrag misst, was Betreiber einbehalten; die Zahl individueller Spieler misst die Reichweite. Ein Bereich „Beliebt“ in einer Lobby kann auch redaktionelle Platzierung oder Werbung widerspiegeln. Keine dieser Kennzahlen allein belegt eine weltweite Präferenz."
+        ],
+        ["Wo diese Formate auf SpinCresta vorkommen",
+          "- [BetonWin|betonwin]: Der Test nennt Aviator und Spaceman als Sofortspiele sowie Joker’s Jewels und 4 Pots Riches: Hold and Win als Slots.",
+          "- [BitGames|bitgames]: Coin Volcano, Snow Party und Coin Win: Hold The Spin stehen unter Slots, BitGames Crash und BitGames Dice unter schnellen Spielen.",
+          "- [BetFM Kenya|betfm]: Der Test führt Aviator und JetX neben Plinko und Mines auf, obwohl die Einsätze unterschiedlich abgerechnet werden.",
+          "Die Links führen zu redaktionellen Tests, nicht zu Spielen. Das Angebot kann sich je nach Land oder Konto ändern. Eine Erwähnung ist weder eine Empfehlung noch ein Nachweis lokaler Zulassung. Weitere Beispiele stehen im [Verzeichnis der Spielanbieter|directory] und im Artikel [So funktionieren Casino-Spielanbieter|providers]."
+        ],
+        ["Ist eines der Formate besser für Spieler?",
+          "Eine theoretische **Auszahlungsquote (RTP) von 96 %** bedeutet eine erwartete Rückzahlung von 96 € je 100 € Einsatz über sehr viele Spielrunden nach den geltenden Regeln. Sie verspricht weder 96 € in einer Sitzung noch eine Gewinnchance von 96 %. Der [RTP-Ratgeber des britischen Regulierers|rtp] erklärt die Abweichungen in kurzen Sitzungen.",
+          "Bei Slots kann ein erheblicher Teil der Rückzahlung von seltenen Features abhängen. Eine Auszahlung unter dem Einsatz ist weiterhin ein Nettoverlust. Ein früherer Ausstieg beim Crash-Spiel kann Häufigkeit und Höhe der Auszahlungen verändern, verrät aber den nächsten Abbruch nicht und liefert keine profitable Strategie. Nach niedrigen Multiplikatoren ist kein hoher fällig; auch ein Beinahegewinn oder langes Warten auf Freispiele macht den nächsten Slot-Gewinn nicht wahrscheinlicher.",
+          "Schnelle Runden können selbst bei kleinen Einsätzen die Gesamtausgaben erhöhen. Wer spielt, sollte vorher Geld- und Zeitlimits setzen und sie nicht erhöhen, um Verluste auszugleichen. Fällt das Einhalten schwer, sollte man aufhören und verfügbare Limits oder eine Selbstsperre nutzen."
+        ],
+        ["Wer liegt also vorn?",
+          "In den genannten Vergleichen sprechen die Daten für Slots: beim Bruttospielertrag lizenzierter britischer Online-Casinos, bei den Casino-Einsätzen im ersten Bericht Ontarios und in Ranglisten ausgewählter Betreiber, in denen bekannte Slot-Reihen weiterhin gut abschneiden. Ein vergleichbarer weltweiter Direktvergleich fehlt.",
+          "Crash-Spiele bieten ein anderes Spieldesign: eine überschaubare Runde und eine Entscheidung, die die Abrechnung beeinflusst. Das ist kein Vorteil gegenüber dem Casino. Walzen und Rakete erzählen unterschiedliche Geschichten, aber die nächste Runde schuldet einem nichts."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Tragamonedas y juegos crash: ¿quién va ganando?",
+      "summary": "Cómo funcionan las tragamonedas y los juegos crash, qué miden los informes de mercado y por qué ninguna mecánica garantiza beneficios.",
+      "lead": "Las tragamonedas muestran un resultado; los juegos crash te piden decidir cuándo salir. ¿En qué se diferencian y qué formato lidera el mercado?",
+      "navLabels": ["Cómo funcionan las tragamonedas", "Cómo funcionan los crash", "Del rodillo al multiplicador", "Datos del mercado", "Ejemplos en SpinCresta", "RTP y riesgo", "¿Quién va ganando?"],
+      "introduction": [
+        "A una fila de cerezas le falta un símbolo para formar una combinación ganadora. En otra pantalla, un avión supera el 2× y desaparece antes de que el jugador pulse Cash Out. Ambos pierden su apuesta, pero se quedan con distintas preguntas: ¿qué dará la próxima tirada? ¿Y si hubiera salido un segundo antes?",
+        "**Las tragamonedas generan la mayor parte del rendimiento bruto de los casinos online autorizados en Gran Bretaña.** Los juegos crash se distinguen por una decisión durante la ronda, pero los datos disponibles no demuestran que hayan alcanzado a las tragamonedas a escala mundial. Ninguno de los dos formatos es una forma fiable de ganar dinero."
+      ],
+      "sections": [
+        ["¿Qué ocurre en una tragamonedas?",
+          "En una tragamonedas online, un generador de números aleatorios (RNG) y las reglas del juego determinan el resultado. La animación lo muestra. Quedarse a un símbolo del premio no aumenta la probabilidad de ganar en la siguiente tirada independiente. El [estándar del regulador británico sobre resultados aleatorios|rng] detalla las exigencias.",
+          "- **Rodillos y líneas de pago.** Las combinaciones ganadoras se definen en las reglas. En [Starburst de NetEnt|starburst], un comodín expansivo puede ocupar un rodillo entero y activar un nuevo giro.",
+          "- **Grupos y pagos dispersos.** En los juegos por grupos, los símbolos iguales suelen tener que estar juntos; otros cuentan coincidencias en toda la cuadrícula. En [Sweet Bonanza de Pragmatic Play|sweet], los símbolos ganadores desaparecen y caen otros nuevos. Varias cascadas pueden formar parte de una sola tirada de pago.",
+          "- **Número variable de formas de ganar.** En los juegos Megaways cambia la cantidad de símbolos visibles y, por tanto, el número de combinaciones posibles. Más combinaciones no implican por sí solas un mayor retorno.",
+          "- **Hold-and-respin y botes.** La primera mecánica mantiene ciertos símbolos mientras giran de nuevo las demás posiciones; un bote es una estructura de premios. El bote progresivo crece según las reglas hasta que alguien lo gana. Su importe no indica la probabilidad de conseguirlo.",
+          "Dos juegos de aspecto similar pueden repartir sus premios de forma muy distinta: uno puede pagar cantidades pequeñas con más frecuencia, mientras que otro concentra su retorno teórico en resultados menos frecuentes. Es parte de lo que se conoce como **volatilidad**."
+        ],
+        ["¿Cómo funciona un juego crash?",
+          "En una ronda típica, el multiplicador comienza aproximadamente en 1× y sube. Si se cobra la apuesta antes del punto de corte determinado al azar, se liquida al multiplicador aplicable. Si termina antes la ronda, se pierde la apuesta. Por ejemplo, 2 € a 1,50× devuelven 3 € en total, incluidos los 2 € iniciales: el beneficio neto es de 1 €, no de 3 €.",
+          "Puede aparecer un avión, una nave o un gráfico. Pulsar Cash Out determina el cobro que se acepta; no cambia ni revela el punto de corte. En una ronda compartida, las salidas de otros jugadores muestran sus decisiones, no el resultado futuro. Aquí cobrar significa liquidar la apuesta en el saldo del casino, no retirar dinero al banco o a un monedero.",
+          "### Aviator, JetX y Spaceman",
+          "SmartSoft sitúa [JetX|jetx] en 2018. SPRIBE indica que [Aviator|aviator] debutó en febrero de 2019 en la plataforma georgiana Adjarabet. En marzo de 2022, Pragmatic Play presentó [Spaceman|spaceman], con opción de cobrar la mitad de una apuesta y mantener el resto en juego. Las fechas documentan el lanzamiento de títulos concretos, no quién inventó el formato.",
+          "No todos los juegos instantáneos son crash. Plinko se resuelve según dónde caiga la bola; Dice usa un número generado al azar; Limbo suele comparar un objetivo elegido con un multiplicador generado, y Mines permite descubrir casillas y, en ocasiones, parar. No hay que adelantarse a un multiplicador creciente antes de un único corte. La categoría del lobby no sustituye las reglas."
+        ],
+        ["De tres rodillos a un número que sube",
+          "Charles Fey desarrolló en San Francisco durante la década de 1890 la [máquina Liberty Bell de tres rodillos|liberty]. El dispositivo mecánico mostraba el resultado con los símbolos. Los juegos actuales pueden incluir cascadas, comodines y rondas de bono, pero la pregunta sigue siendo la misma: ¿qué produjo esta tirada?",
+          "En un juego crash importa el momento de la decisión. Un solo número ascendente hace que la ronda sea fácil de seguir incluso para un espectador. Eso no demuestra que más personas jueguen a los crash que a las tragamonedas."
+        ],
+        ["¿Dónde ponen su dinero los jugadores?",
+          "**Gran Bretaña — rendimiento bruto.** El [informe de la Gambling Commission de abril de 2025 a marzo de 2026|britain] sitúa el rendimiento bruto del juego (GGY) de los casinos online autorizados en 5.700 millones de libras, de los que 4.800 millones corresponden a tragamonedas: aproximadamente un 84 % con cifras redondeadas. El GGY equivale, a grandes rasgos, a apuestas menos premios, no a preferencias de jugadores. Los crash no se desglosan, por lo que no se les puede atribuir el resto.",
+          "**Canadá — apuestas y clasificaciones.** En el [informe de Ontario de 2022-2023|ontario], las tragamonedas representaron el 48 % de las apuestas de casino, las mesas en vivo el 32 % y las mesas informatizadas el 19 %. Son datos históricos. El [informe canadiense Eilers–Fantini de noviembre de 2026|canada] analiza 18 casinos en cinco provincias y sitúa 3 Blazing Buffalos Hold And Win segundo y Gates of Olympus 2500 quinto entre las nuevas tragamonedas. La clasificación solo corresponde a la muestra.",
+          "**Estados Unidos — muestra de juegos.** En el [informe de Eilers–Fantini de noviembre de 2026 para EE. UU.|us], Cash Eruption de IGT recuperó el primer puesto general y Aristocrat colocó tres juegos entre los cinco primeros slots. La muestra reúne 40 sitios que representarían cerca de la mitad de los ingresos de los casinos online estadounidenses. No es una encuesta nacional ni un ranking mundial.",
+          "**Brasil — distribución no equivale a demanda.** Pragmatic Play [anunció el lanzamiento de Spaceman con Betsul|betsul] en agosto de 2023, antes del [inicio del mercado federal regulado en enero de 2025|brazil]. El anuncio acredita distribución en aquella fecha, no disponibilidad actual ni preferencias. El [informe de gestión de 2025 del Ministerio de Hacienda|brazil-report] describe el mercado regulado, pero en ese apartado no compara la clasificación de ambos formatos.",
+          "El volumen de apuestas cuenta el dinero apostado, incluso premios que se vuelven a apostar. El rendimiento mide lo que retienen los operadores; los jugadores únicos, el alcance. Una sección de juegos populares puede reflejar la promoción o la ubicación en el lobby. Ninguna de estas medidas por sí sola demuestra la preferencia mundial."
+        ],
+        ["Dónde aparecen estos formatos en SpinCresta",
+          "- [BetonWin|betonwin]: la reseña recoge Aviator y Spaceman como juegos instantáneos, y Joker’s Jewels y 4 Pots Riches: Hold and Win como tragamonedas.",
+          "- [BitGames|bitgames]: Coin Volcano, Snow Party y Coin Win: Hold The Spin figuran entre las tragamonedas; BitGames Crash y BitGames Dice, entre los juegos rápidos.",
+          "- [BetFM Kenya|betfm]: la reseña enumera Aviator y JetX junto con Plinko y Mines, aunque las apuestas se resuelven de modo diferente.",
+          "Los enlaces llevan a reseñas editoriales, no a los juegos. Los catálogos pueden variar según el país o la cuenta. Una mención no es recomendación ni prueba de autorización local. Consulta también el [directorio de proveedores|directory] y [cómo funcionan los proveedores de juegos|providers]."
+        ],
+        ["¿Es mejor alguno de los formatos para el jugador?",
+          "Un **retorno al jugador (RTP) teórico del 96 %** supone una devolución esperada de 96 € por cada 100 € apostados a lo largo de muchísimas partidas, conforme a las reglas. No promete 96 € en una sesión ni una probabilidad de ganar del 96 %. La [guía del regulador británico sobre el RTP|rtp] explica por qué las sesiones cortas pueden alejarse de ese promedio.",
+          "En una tragamonedas, gran parte del retorno puede depender de funciones poco frecuentes; un premio inferior a la apuesta sigue siendo una pérdida neta. En un crash, cobrar antes puede cambiar la frecuencia y el importe de los pagos, pero no permite predecir el siguiente corte ni asegura una estrategia rentable. Una serie de multiplicadores bajos no hace que toque uno alto, ni un premio por poco o la espera de tiradas gratis hacen más probable el siguiente premio del slot.",
+          "Las rondas rápidas pueden aumentar el gasto total incluso con apuestas pequeñas. Si decides jugar, establece límites de tiempo y dinero de antemano y no los aumentes para recuperar pérdidas. Si te cuesta respetarlos, deja de jugar y utiliza las herramientas disponibles de límites o autoexclusión."
+        ],
+        ["Entonces, ¿quién va ganando?",
+          "Los datos citados favorecen a las tragamonedas: lideran el rendimiento de los casinos online autorizados británicos, encabezaron las categorías por volumen de apuestas en el primer informe de Ontario y las series conocidas siguen bien posicionadas en las muestras de operadores. No tenemos una comparación mundial directa entre los formatos.",
+          "Los crash aportan un diseño diferente: rondas fáciles de seguir y una decisión que influye en la liquidación de la apuesta. No es una ventaja sobre la casa. Los rodillos y el cohete cuentan historias distintas, pero la siguiente ronda no te debe nada."
+        ]
+      ]
+    },
+    "it": {
+      "title": "Slot e giochi crash: chi sta vincendo?",
+      "summary": "Come funzionano slot e giochi crash, quali dati misurano i rapporti di mercato e perché nessuno dei due formati garantisce un guadagno.",
+      "lead": "Le slot mostrano un risultato; nei giochi crash si decide quando fermarsi. Quali sono le differenze e quale formato è in testa sul mercato?",
+      "navLabels": ["Come funzionano le slot", "Come funzionano i crash", "Dai rulli al moltiplicatore", "Dati di mercato", "Esempi su SpinCresta", "RTP e rischio", "Chi sta vincendo?"],
+      "introduction": [
+        "Una fila di ciliegie manca per poco la combinazione vincente. Su un altro schermo un aereo supera 2× e scompare prima che il giocatore prema Cash Out. Entrambi perdono la puntata, ma le domande sono diverse: cosa uscirà al prossimo giro? E se mi fossi fermato un secondo prima?",
+        "**Le slot generano la maggior parte dei ricavi lordi dei casinò online autorizzati in Gran Bretagna.** I giochi crash si distinguono per una decisione durante il turno, ma i dati disponibili non dimostrano che abbiano raggiunto le slot a livello mondiale. Nessuno dei due formati è un modo affidabile di guadagnare."
+      ],
+      "sections": [
+        ["Che cosa succede in una slot?",
+          "Nelle slot online, un generatore di numeri casuali (RNG) e le regole del gioco determinano il risultato. L'animazione lo mostra. Una combinazione mancata per poco non aumenta le probabilità di vincita al giro indipendente successivo. Lo [standard del regolatore britannico sui risultati casuali|rng] ne illustra i requisiti.",
+          "- **Rulli e linee di pagamento.** Le combinazioni vincenti sono definite dalle regole. In [Starburst di NetEnt|starburst] un simbolo jolly espansivo può coprire un rullo e innescare un nuovo giro.",
+          "- **Gruppi e pagamenti sull'intera griglia.** Nei giochi a gruppi i simboli uguali devono di solito essere adiacenti; altri giochi li contano in qualsiasi posizione. In [Sweet Bonanza di Pragmatic Play|sweet] quelli vincenti scompaiono e ne cadono di nuovi. Più cascate possono far parte di un solo giro a pagamento.",
+          "- **Numero variabile di combinazioni.** Nei giochi Megaways può cambiare il numero di simboli visibili, quindi anche quello delle possibili combinazioni vincenti. Più combinazioni non significano di per sé un rendimento maggiore.",
+          "- **Hold-and-respin e jackpot.** Nel primo caso alcuni simboli restano fermi mentre le altre posizioni girano di nuovo. Il jackpot è invece una struttura di premio: quello progressivo cresce secondo le regole finché non viene vinto. L'importo non indica la probabilità di ottenerlo.",
+          "Due slot simili possono distribuire i premi in modo diverso: una paga più spesso somme piccole, un'altra concentra una parte del ritorno teorico in risultati rari. È un aspetto della **volatilità**."
+        ],
+        ["Come funziona un gioco crash?",
+          "In un turno tipico il moltiplicatore cresce da circa 1×. Se si incassa prima del punto di arresto determinato casualmente, la puntata viene liquidata al moltiplicatore applicabile. Se il turno finisce prima, la puntata è persa. Ad esempio, 2 € liquidati a 1,50× restituiscono 3 € complessivi, inclusi i 2 € iniziali. Il guadagno netto è 1 €, non 3 €.",
+          "Il tema può essere un aereo, un'astronave o un grafico. Cash Out stabilisce quale pagamento si accetta, senza modificare o prevedere il momento di arresto. In un turno condiviso, le uscite altrui mostrano le decisioni degli altri, non il prossimo esito. Qui incassare significa accreditare la somma sul saldo del casinò, non prelevarla su un conto o portafoglio.",
+          "### Aviator, JetX e Spaceman",
+          "SmartSoft fa risalire [JetX|jetx] al 2018. SPRIBE indica che [Aviator|aviator] debuttò a febbraio 2019 sulla piattaforma georgiana Adjarabet. A marzo 2022 Pragmatic Play presentò [Spaceman|spaceman] con la possibilità di liquidare metà puntata lasciando in gioco il resto. Le date documentano singoli lanci, non chi abbia inventato il formato.",
+          "Non tutti i giochi istantanei sono crash. Plinko si risolve nel punto in cui cade la pallina; Dice usa un numero casuale; Limbo di solito confronta un obiettivo scelto con un moltiplicatore generato; in Mines si scoprono caselle e ci si può fermare. Nessuno di questi richiede di uscire prima dell'arresto di un unico moltiplicatore crescente. La categoria della lobby non sostituisce le regole."
+        ],
+        ["Da tre rulli a un numero crescente",
+          "Negli anni Novanta dell'Ottocento Charles Fey sviluppò a San Francisco la [macchina Liberty Bell a tre rulli|liberty]. Il dispositivo meccanico mostrava il risultato attraverso i simboli. Oggi le slot mostrano cascate, jolly e bonus, ma la domanda rimane: che cosa ha prodotto il giro?",
+          "Nel crash conta il momento della decisione. Un numero crescente rende il turno facile da seguire anche per chi osserva. Non dimostra che più persone giochino ai crash che alle slot."
+        ],
+        ["Dove i giocatori puntano davvero i soldi",
+          "**Gran Bretagna – ricavi lordi.** Il [rapporto della Gambling Commission da aprile 2025 a marzo 2026|britain] indica 5,7 miliardi di sterline di rendimento lordo di gioco (GGY) per i casinò online autorizzati, di cui 4,8 miliardi dalle slot: circa l'84% su cifre arrotondate. Il GGY è, in sostanza, puntate meno premi, non una misura delle preferenze. I crash non sono separati: non si può attribuire loro il resto.",
+          "**Canada – puntate e classifiche.** Nel [rapporto dell'Ontario 2022-2023|ontario] le slot rappresentavano il 48% delle puntate di casinò, i tavoli dal vivo il 32% e quelli computerizzati il 19%. Sono dati storici. Il [rapporto canadese Eilers–Fantini di novembre 2026|canada] esamina 18 casinò in cinque province e colloca 3 Blazing Buffalos Hold And Win secondo e Gates of Olympus 2500 quinto tra le nuove slot. La classifica riguarda il campione, non tutto il Canada.",
+          "**Stati Uniti – campione di giochi.** Nel [rapporto statunitense Eilers–Fantini di novembre 2026|us], Cash Eruption di IGT è tornato primo in assoluto e Aristocrat aveva tre delle prime cinque slot. Il campione comprende 40 siti che, secondo la stima del rapporto, rappresentano circa metà dei ricavi dei casinò online statunitensi. Non è un sondaggio nazionale né una classifica mondiale.",
+          "**Brasile – distribuzione e domanda sono diverse.** Pragmatic Play [annunciò il lancio di Spaceman con Betsul|betsul] ad agosto 2023, prima dell'[avvio del mercato federale regolamentato a gennaio 2025|brazil]. L'annuncio documenta la disponibilità di allora, non quella attuale né le preferenze. Il [rapporto di gestione 2025 del Ministero delle Finanze|brazil-report] descrive il mercato regolamentato, ma in quella sezione non confronta le classifiche dei due formati.",
+          "Il volume delle puntate comprende anche le vincite rigiocate. I ricavi misurano ciò che gli operatori trattengono; i giocatori unici misurano la diffusione. La sezione dei giochi popolari può riflettere scelte editoriali o promozioni. Nessuna di queste misure prova da sola una preferenza globale."
+        ],
+        ["Dove compaiono questi formati su SpinCresta",
+          "- [BetonWin|betonwin]: la recensione elenca Aviator e Spaceman tra i giochi istantanei e Joker’s Jewels e 4 Pots Riches: Hold and Win tra le slot.",
+          "- [BitGames|bitgames]: tra le slot figurano Coin Volcano, Snow Party e Coin Win: Hold The Spin; BitGames Crash e BitGames Dice appaiono tra i giochi rapidi.",
+          "- [BetFM Kenya|betfm]: la recensione menziona Aviator e JetX insieme a Plinko e Mines, anche se le puntate vengono liquidate in modi diversi.",
+          "I link conducono alle recensioni editoriali, non ai giochi. I cataloghi possono cambiare in base al Paese o all'account; una citazione non è una raccomandazione né una prova di autorizzazione locale. Consulta anche l'[elenco dei fornitori di giochi|directory] e [come funzionano i fornitori di giochi da casinò|providers]."
+        ],
+        ["Un formato è migliore per chi gioca?",
+          "Un **ritorno teorico al giocatore (RTP) del 96%** indica una restituzione attesa di 96 € ogni 100 € puntati su un numero molto elevato di giocate, secondo le regole. Non promette 96 € in una sessione né una probabilità di vincita del 96%. La [guida all'RTP del regolatore britannico|rtp] spiega perché le sessioni brevi possono discostarsi dalla media.",
+          "Nelle slot il ritorno può dipendere in gran parte da eventi rari; un premio inferiore alla puntata è comunque una perdita netta. Nei crash incassare prima può modificare frequenza e importo dei pagamenti, ma non rende prevedibile il successivo arresto né offre una strategia redditizia. Dopo una serie di moltiplicatori bassi non è dovuto uno alto; una quasi vincita o l'attesa di giri gratis non rende più probabile il prossimo premio.",
+          "Turni rapidi possono aumentare la spesa complessiva anche con piccole puntate. Se scegli di giocare, stabilisci prima limiti di tempo e di spesa; non aumentarli per recuperare perdite. Se fatichi a rispettarli, fermati e usa gli strumenti di limitazione o autoesclusione disponibili."
+        ],
+        ["Allora, chi sta vincendo?",
+          "I dati citati favoriscono le slot: prime per ricavi lordi nei casinò online britannici autorizzati, prime per puntate nel rapporto sul primo anno dell'Ontario, con serie note ancora ai vertici dei campioni di operatori. Non disponiamo di un confronto mondiale diretto e omogeneo.",
+          "I crash propongono un altro tipo di design: un turno facile da seguire e una scelta che cambia il modo in cui si liquida la puntata. Non è un vantaggio sul banco. I rulli e il razzo raccontano storie diverse, ma il prossimo turno non ti deve nulla."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Machines à sous ou jeux crash : qui l’emporte ?",
+      "summary": "Comment fonctionnent les machines à sous et les jeux crash, ce que mesurent les études de marché et pourquoi aucun format ne garantit un bénéfice.",
+      "lead": "Les machines à sous affichent un résultat ; les jeux crash demandent de choisir quand s’arrêter. Quelles différences et quel format domine le marché ?",
+      "navLabels": ["Fonctionnement des machines à sous", "Fonctionnement des jeux crash", "Des rouleaux au multiplicateur", "Données de marché", "Exemples sur SpinCresta", "RTP et risque", "Qui l’emporte ?"],
+      "introduction": [
+        "Il manque une cerise à la combinaison gagnante. Sur un autre écran, un avion dépasse 2× puis disparaît avant que le joueur appuie sur Cash Out. Les deux mises sont perdues, mais les questions diffèrent : que donnera le prochain tour, ou que se serait-il passé si j’avais arrêté une seconde plus tôt ?",
+        "**Les machines à sous génèrent l’essentiel du produit brut des casinos en ligne autorisés en Grande-Bretagne.** Les jeux crash se distinguent par une décision pendant la manche, mais les données disponibles ne démontrent pas qu’ils ont rattrapé les machines à sous dans le monde. Aucun des deux formats ne constitue une source fiable de revenus."
+      ],
+      "sections": [
+        ["Que se passe-t-il dans une machine à sous ?",
+          "Dans une machine à sous en ligne, un générateur de nombres aléatoires (RNG) et les règles déterminent le résultat. L’animation l’affiche. Un gain manqué de peu n’augmente pas la probabilité de gagner au prochain tour indépendant. Le [standard du régulateur britannique sur les résultats aléatoires|rng] détaille ces exigences.",
+          "- **Rouleaux et lignes de paiement.** Les règles définissent les combinaisons gagnantes. Dans [Starburst de NetEnt|starburst], un joker extensible peut couvrir un rouleau et déclencher un nouveau tour.",
+          "- **Groupes et gains dispersés.** Un groupe gagnant exige généralement des symboles identiques adjacents ; d’autres jeux comptent les symboles sur toute la grille. Dans [Sweet Bonanza de Pragmatic Play|sweet], les symboles gagnants disparaissent et d’autres tombent. Plusieurs cascades peuvent faire partie d’un seul tour payant.",
+          "- **Nombre de combinaisons variable.** Dans les jeux Megaways, le nombre de symboles visibles et donc celui des combinaisons possibles peut changer à chaque tour. Davantage de combinaisons ne signifie pas automatiquement un meilleur taux de retour.",
+          "- **Hold-and-respin et jackpots.** Certains symboles restent en place pendant que les autres positions tournent de nouveau. Un jackpot correspond à une structure de prix ; s’il est progressif, il augmente selon les règles jusqu’à être remporté. Son montant ne renseigne pas sur la probabilité de le gagner.",
+          "Deux machines d’apparence similaire peuvent distribuer les gains différemment : l’une verse plus souvent de petits montants, l’autre concentre une partie importante de son retour théorique sur des résultats plus rares. C’est un aspect de la **volatilité**."
+        ],
+        ["Comment fonctionne un jeu crash ?",
+          "Lors d’une manche typique, le multiplicateur augmente à partir d’environ 1×. Si la mise est encaissée avant le point d’arrêt déterminé aléatoirement, elle est réglée au multiplicateur applicable. Si la manche se termine avant, la mise est perdue. Par exemple, 2 € encaissés à 1,50× donnent 3 € au total, mise de départ comprise. Le bénéfice net est de 1 €, pas de 3 €.",
+          "Le thème peut être un avion, une fusée ou une courbe. Cash Out détermine le montant accepté, mais ne modifie ni ne révèle le point d’arrêt. Dans une manche partagée, les encaissements des autres indiquent leurs décisions, pas le prochain résultat. Encaisser signifie ici créditer le solde du casino, et non retirer l’argent vers un compte bancaire ou un portefeuille.",
+          "### Aviator, JetX et Spaceman",
+          "SmartSoft date [JetX|jetx] de 2018. Selon SPRIBE, [Aviator|aviator] a été lancé en février 2019 sur la plateforme géorgienne Adjarabet. Pragmatic Play a présenté [Spaceman|spaceman] en mars 2022 avec la possibilité d’encaisser la moitié d’une mise et de laisser l’autre en jeu. Ces dates concernent des titres précis, pas l’invention du format.",
+          "Tous les jeux instantanés ne sont pas des crash. Plinko se règle selon le point de chute d’une bille ; Dice utilise un nombre généré ; Limbo compare généralement une cible choisie à un multiplicateur aléatoire ; Mines permet de découvrir des cases et parfois de s’arrêter. Aucun n’exige d’encaisser avant un point d’arrêt unique d’un multiplicateur croissant. Le classement du lobby ne remplace pas les règles."
+        ],
+        ["De trois rouleaux à un nombre croissant",
+          "Dans les années 1890, Charles Fey a développé à San Francisco la [machine mécanique Liberty Bell à trois rouleaux|liberty]. Les symboles révélaient le résultat. Les machines modernes présentent cascades, jokers et tours de bonus, mais la question centrale reste : quel résultat ce tour a-t-il produit ?",
+          "Avec les jeux crash, c’est le moment de la décision qui importe. Un nombre croissant suffit pour suivre la manche, même en tant que spectateur. Cela ne démontre pas qu’ils attirent davantage de joueurs que les machines à sous."
+        ],
+        ["Où les joueurs misent réellement leur argent",
+          "**Grande-Bretagne – produit brut.** Selon le [rapport de la Gambling Commission d’avril 2025 à mars 2026|britain], le produit brut des jeux (GGY) des casinos en ligne autorisés atteint 5,7 milliards de livres, dont 4,8 milliards pour les machines à sous, soit environ 84 % à partir des chiffres arrondis. Le GGY correspond globalement aux mises moins les gains, pas aux préférences. Les crash ne sont pas distingués : le reste ne peut leur être attribué.",
+          "**Canada – mises et classements.** Le [rapport de l’Ontario 2022-2023|ontario] attribue 48 % des mises de casino aux machines à sous, 32 % aux tables en direct et 19 % aux tables informatisées. Ce sont des données historiques. Le [rapport canadien Eilers–Fantini de novembre 2026|canada] couvre 18 casinos dans cinq provinces : 3 Blazing Buffalos Hold And Win arrive deuxième et Gates of Olympus 2500 cinquième parmi les nouvelles machines à sous. Ce classement ne vaut que pour l’échantillon.",
+          "**États-Unis – jeux de l’échantillon.** Dans le [rapport américain Eilers–Fantini de novembre 2026|us], Cash Eruption d’IGT reprend la tête du classement général et Aristocrat compte trois machines parmi les cinq premières. Les 40 sites étudiés représenteraient environ la moitié du produit des casinos en ligne américains d’après les auteurs. Ce n’est ni un sondage national ni un classement mondial.",
+          "**Brésil – distribution et demande.** Pragmatic Play a [annoncé le lancement de Spaceman avec Betsul|betsul] en août 2023, avant [l’ouverture du marché fédéral réglementé en janvier 2025|brazil]. L’annonce atteste de la diffusion à cette date, pas de la disponibilité actuelle ni des préférences. Le [rapport de gestion 2025 du ministère des Finances|brazil-report] décrit le marché réglementé, mais cette section ne fournit pas de classement comparable des deux formats.",
+          "Le volume des mises comprend l’argent engagé, y compris les gains rejoués. Le produit mesure ce que les opérateurs conservent ; les joueurs uniques mesurent la portée. Une rubrique « Populaire » du lobby peut refléter une mise en avant ou une promotion. Aucune de ces mesures ne prouve à elle seule une préférence mondiale."
+        ],
+        ["Où trouver ces formats dans les avis SpinCresta",
+          "- [BetonWin|betonwin] : l’avis cite Aviator et Spaceman parmi les jeux instantanés, Joker’s Jewels et 4 Pots Riches: Hold and Win parmi les machines à sous.",
+          "- [BitGames|bitgames] : Coin Volcano, Snow Party et Coin Win: Hold The Spin figurent parmi les machines à sous, BitGames Crash et BitGames Dice parmi les jeux rapides.",
+          "- [BetFM Kenya|betfm] : l’avis répertorie Aviator et JetX avec Plinko et Mines, bien que leurs mises soient réglées différemment.",
+          "Ces liens mènent aux avis de la rédaction, pas aux jeux. Les catalogues peuvent évoluer ou varier selon le pays et le compte. Une mention n’est ni une recommandation ni une preuve d’autorisation locale. Voir aussi le [répertoire des fournisseurs de jeux|directory] et [comment fonctionnent les fournisseurs de jeux de casino|providers]."
+        ],
+        ["Un format est-il meilleur pour le joueur ?",
+          "Un **taux de retour au joueur (RTP) théorique de 96 %** correspond à un retour attendu de 96 € pour 100 € misés sur un très grand nombre de parties, conformément aux règles. Il ne garantit pas 96 € lors d’une session ni 96 % de chances de gagner. Le [guide du régulateur britannique sur le RTP|rtp] explique pourquoi une courte session peut s’écarter de la moyenne.",
+          "Dans une machine à sous, une grande partie du retour peut dépendre de fonctionnalités rares ; un paiement inférieur à la mise reste une perte nette. Dans un crash, encaisser plus tôt peut modifier la fréquence et le montant des paiements sans permettre de prévoir l’arrêt suivant ni de garantir une stratégie rentable. Une série de faibles multiplicateurs ne rend pas un multiplicateur élevé imminent ; un quasi-gain ou l’attente de tours gratuits ne rapproche pas le prochain gain d’une machine à sous.",
+          "Les manches rapides peuvent augmenter la dépense totale, même avec de petites mises. Si vous choisissez de jouer, fixez à l’avance des limites de temps et de dépenses. Ne les augmentez pas pour récupérer vos pertes. Si vous ne parvenez plus à les respecter, arrêtez et utilisez les outils de limitation ou d’auto-exclusion disponibles."
+        ],
+        ["Alors, qui l’emporte ?",
+          "Les données de marché citées favorisent les machines à sous : elles dominent le produit des casinos autorisés britanniques, étaient premières en volume de mises dans le rapport inaugural de l’Ontario, et les franchises connues restent bien classées dans les échantillons d’opérateurs. Il manque un comparatif mondial direct et homogène des deux formats.",
+          "Les jeux crash offrent un autre design : une manche simple à suivre et une décision qui influe sur le règlement de la mise. Ce n’est pas un avantage contre la maison. Les rouleaux et la fusée racontent des histoires différentes, mais le prochain tour ne vous doit rien."
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Slots e jogos crash: quem está a ganhar?",
+      "summary": "Como funcionam as slots e os jogos crash, o que medem os relatórios de mercado e por que nenhum dos formatos garante lucro.",
+      "lead": "As slots mostram um resultado; nos jogos crash é preciso decidir quando parar. O que distingue os formatos e qual lidera o mercado?",
+      "navLabels": ["Como funcionam as slots", "Como funcionam os crash", "Dos rolos ao multiplicador", "Dados de mercado", "Exemplos na SpinCresta", "RTP e risco", "Quem está a ganhar?"],
+      "introduction": [
+        "Falta uma cereja para completar a combinação vencedora. Noutro ecrã, um avião ultrapassa 2× e desaparece antes de o jogador carregar em Cash Out. Ambos perdem a aposta, mas ficam com perguntas diferentes: qual será o resultado da próxima rotação? E se tivesse parado um segundo antes?",
+        "**As slots geram a maior parte da receita bruta de jogo dos casinos online licenciados na Grã-Bretanha.** Os jogos crash distinguem-se pela decisão durante a ronda, mas os dados disponíveis não demonstram que tenham alcançado as slots a nível mundial. Nenhum destes formatos é uma forma fiável de ganhar dinheiro."
+      ],
+      "sections": [
+        ["O que acontece numa slot?",
+          "Numa slot online, um gerador de números aleatórios (RNG) e as regras do jogo determinam o resultado. A animação limita-se a mostrá-lo. Uma combinação que falha por pouco não aumenta a probabilidade de ganhar na rotação independente seguinte. A [norma do regulador britânico sobre resultados aleatórios|rng] explica os requisitos.",
+          "- **Rolos e linhas de pagamento.** As regras definem as combinações vencedoras. Em [Starburst da NetEnt|starburst], um símbolo wild expansível pode ocupar um rolo inteiro e desencadear uma nova rotação.",
+          "- **Grupos e pagamentos em qualquer posição.** Nos jogos por grupos, os símbolos iguais têm normalmente de estar juntos; outros contam correspondências em toda a grelha. Em [Sweet Bonanza da Pragmatic Play|sweet], os símbolos vencedores desaparecem e caem outros. Várias cascatas podem fazer parte de uma única rotação paga.",
+          "- **Número variável de combinações.** Nos jogos Megaways, a quantidade de símbolos visíveis e de combinações possíveis pode mudar de rotação para rotação. Mais combinações não implicam, por si só, um retorno superior.",
+          "- **Hold-and-respin e jackpots.** No primeiro caso, certos símbolos ficam fixos enquanto as restantes posições rodam de novo. Um jackpot é uma estrutura de prémio. O progressivo aumenta de acordo com as regras até ser ganho. O valor não indica a probabilidade de o ganhar.",
+          "Duas slots parecidas podem distribuir os prémios de maneira diferente: uma paga montantes pequenos mais frequentemente, outra concentra uma parte significativa do retorno teórico em resultados raros. É um dos aspetos da **volatilidade**."
+        ],
+        ["Como funciona um jogo crash?",
+          "Numa ronda típica, o multiplicador sobe a partir de cerca de 1×. Se o jogador encerrar a aposta antes do ponto de interrupção determinado aleatoriamente, recebe o valor calculado pelo multiplicador aplicável. Se a ronda terminar primeiro, perde a aposta. Por exemplo, 2 € liquidados a 1,50× devolvem 3 € no total, incluindo os 2 € iniciais. O lucro líquido é 1 €, não 3 €.",
+          "O cenário pode ser um avião, uma nave ou um gráfico. Cash Out determina o pagamento que se aceita, não altera nem revela o ponto de interrupção. Nas rondas partilhadas, as saídas dos outros jogadores mostram decisões, não o próximo resultado. Aqui, Cash Out significa liquidar a aposta no saldo do casino, não levantar dinheiro para uma conta ou carteira.",
+          "### Aviator, JetX e Spaceman",
+          "A SmartSoft data [JetX|jetx] de 2018. Segundo a SPRIBE, [Aviator|aviator] estreou em fevereiro de 2019 na plataforma georgiana Adjarabet. Em março de 2022, a Pragmatic Play apresentou [Spaceman|spaceman] com a opção de liquidar metade da aposta, mantendo o resto em jogo. Estas datas documentam lançamentos específicos, não a invenção do formato.",
+          "Nem todos os jogos instantâneos são crash. No Plinko, o resultado depende de onde a bola cai; Dice usa um número gerado; Limbo costuma comparar um objetivo escolhido com um multiplicador gerado; Mines permite abrir casas e eventualmente parar. Nenhum exige sair antes de um único ponto de interrupção de um multiplicador crescente. A categoria do lobby não substitui as regras."
+        ],
+        ["Dos três rolos a um número crescente",
+          "Na década de 1890, Charles Fey desenvolveu em São Francisco a [máquina Liberty Bell de três rolos|liberty]. O dispositivo mecânico mostrava o resultado através dos símbolos. As slots atuais podem apresentar cascatas, wilds e rondas de bónus, mas a pergunta central mantém-se: qual foi o resultado desta rotação?",
+          "Num jogo crash, a atenção recai sobre o momento da decisão. Um número crescente torna a ronda fácil de acompanhar mesmo para quem assiste. Isso não prova que mais pessoas joguem crash do que slots."
+        ],
+        ["Onde os jogadores apostam realmente o dinheiro",
+          "**Grã-Bretanha — receita bruta.** O [relatório da Gambling Commission de abril de 2025 a março de 2026|britain] indica uma receita bruta de jogo (GGY) de 5,7 mil milhões de libras nos casinos online licenciados, dos quais 4,8 mil milhões vieram das slots: cerca de 84%, com valores arredondados. GGY corresponde, de forma simplificada, a apostas menos prémios, não às preferências dos jogadores. Os jogos crash não aparecem isoladamente, pelo que a restante receita não lhes pode ser atribuída.",
+          "**Canadá — apostas e classificações.** No [relatório do Ontário de 2022–2023|ontario], as slots representavam 48% das apostas de casino, as mesas ao vivo 32% e as mesas informatizadas 19%. São dados históricos. O [relatório canadiano Eilers–Fantini de novembro de 2026|canada] analisa 18 casinos em cinco províncias e coloca 3 Blazing Buffalos Hold And Win em segundo e Gates of Olympus 2500 em quinto entre as novas slots. A classificação aplica-se à amostra, não ao país inteiro.",
+          "**Estados Unidos — amostra de jogos.** No [relatório americano Eilers–Fantini de novembro de 2026|us], Cash Eruption da IGT recuperou o primeiro lugar geral e a Aristocrat tinha três das cinco slots mais bem classificadas. A amostra inclui 40 sites, que representam aproximadamente metade da receita dos casinos online dos EUA segundo a estimativa do relatório. Não é um inquérito nacional nem uma classificação global.",
+          "**Brasil — distribuição não é procura.** A Pragmatic Play [anunciou o lançamento de Spaceman com a Betsul|betsul] em agosto de 2023, antes do [início do mercado federal regulado em janeiro de 2025|brazil]. A notícia documenta a distribuição naquela data, não a disponibilidade atual nem as preferências. O [relatório de gestão de 2025 do Ministério da Fazenda|brazil-report] descreve o mercado regulado, mas nessa secção não apresenta uma classificação comparável entre os dois formatos.",
+          "O volume de apostas inclui todo o dinheiro apostado, até prémios que se voltam a apostar. A receita mede o que os operadores retêm; o número de jogadores únicos mede o alcance. Uma secção de jogos populares pode refletir a colocação no lobby ou uma promoção. Nenhuma destas medidas demonstra, por si só, uma preferência global."
+        ],
+        ["Onde surgem estes formatos na SpinCresta",
+          "- [BetonWin|betonwin]: a análise refere Aviator e Spaceman nos jogos instantâneos e Joker’s Jewels e 4 Pots Riches: Hold and Win nas slots.",
+          "- [BitGames|bitgames]: Coin Volcano, Snow Party e Coin Win: Hold The Spin surgem nas slots, e BitGames Crash e BitGames Dice nos jogos rápidos.",
+          "- [BetFM Kenya|betfm]: a análise menciona Aviator e JetX juntamente com Plinko e Mines, apesar de as apostas serem liquidadas de formas diferentes.",
+          "As ligações conduzem às análises editoriais, não aos jogos. Os catálogos podem variar consoante o país ou a conta. Uma referência não é recomendação nem prova de autorização local. Consulta também o [diretório de fornecedores de jogos|directory] e [como funcionam os fornecedores de jogos de casino|providers]."
+        ],
+        ["Há um formato melhor para o jogador?",
+          "Um **retorno teórico ao jogador (RTP) de 96%** representa uma devolução esperada de 96 € por cada 100 € apostados num número muito elevado de partidas, de acordo com as regras. Não promete a devolução de 96 € numa sessão nem uma probabilidade de ganhar de 96%. O [guia do regulador britânico sobre RTP|rtp] explica as diferenças face à média numa sessão curta.",
+          "Numa slot, grande parte do retorno pode depender de eventos raros; um prémio inferior à aposta continua a ser uma perda líquida. Num crash, sair mais cedo pode alterar a frequência e o valor dos pagamentos, mas não permite prever o ponto de interrupção seguinte nem estabelece uma estratégia lucrativa. Uma série de multiplicadores baixos não torna um alto mais provável; uma combinação que falha por pouco ou a espera por rotações grátis não significa que a slot esteja prestes a pagar.",
+          "As rondas rápidas podem aumentar a despesa total mesmo com apostas pequenas. Se optares por jogar, define limites de tempo e de despesa antes de começares. Não os aumentes para recuperar perdas. Se te for difícil respeitá-los, para de jogar e utiliza os limites ou ferramentas de autoexclusão disponíveis."
+        ],
+        ["Então, quem está a ganhar?",
+          "Os dados citados favorecem as slots: lideram a receita bruta dos casinos online licenciados britânicos, lideraram as categorias de apostas de casino no relatório inaugural do Ontário e as séries conhecidas continuam bem classificadas nas amostras de operadores. Não existe aqui uma comparação mundial direta entre slots e crash.",
+          "Os jogos crash propõem um design diferente: uma ronda simples de acompanhar e uma decisão que afeta a liquidação da aposta. Isso não é uma vantagem sobre a casa. Os rolos e o foguetão contam histórias diferentes, mas a próxima ronda não te deve nada."
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Sloty i gry crash: kto wygrywa?",
+      "summary": "Jak działają sloty i gry crash, co mówią dane rynkowe oraz dlaczego żaden z tych formatów nie gwarantuje zysku.",
+      "lead": "Slot pokazuje wynik obrotu, a w grze crash decydujesz, kiedy zakończyć rundę. Czym różnią się te formaty i który przoduje na rynku?",
+      "navLabels": ["Jak działają sloty", "Jak działają gry crash", "Od bębnów do mnożnika", "Dane rynkowe", "Przykłady na SpinCresta", "RTP i ryzyko", "Kto wygrywa?"],
+      "introduction": [
+        "Do wygrywającego układu wiśni zabrakło jednego symbolu. Na innym ekranie samolot przekracza 2× i znika, zanim gracz naciśnie Cash Out. Oba zakłady są przegrane, ale pozostają inne pytania: co przyniesie kolejny obrót, a co by było, gdybym zatrzymał się sekundę wcześniej?",
+        "**Sloty generują większość przychodu brutto licencjonowanych kasyn internetowych w Wielkiej Brytanii.** Gry crash wyróżnia decyzja podejmowana w trakcie rundy, ale dostępne dane rynkowe nie dowodzą, że dorównały slotom na świecie. Żaden z tych formatów nie jest niezawodnym sposobem na zarabianie."
+      ],
+      "sections": [
+        ["Co dzieje się w slocie?",
+          "W slocie online wynik określają generator liczb losowych (RNG) i zasady gry. Animacja go pokazuje. Układ bliski wygranej nie zwiększa szans na wypłatę w następnym niezależnym obrocie. Wymogi opisuje [norma brytyjskiego regulatora dotycząca wyników losowych|rng].",
+          "- **Bębny i linie wypłat.** Wygrywające układy określają zasady. W [Starburst od NetEnt|starburst] rozszerzający się symbol wild może pokryć cały bęben i uruchomić ponowny obrót.",
+          "- **Grupy i wypłaty na całym polu.** W grach grupowych identyczne symbole muszą zwykle sąsiadować; inne gry liczą pasujące symbole na całej planszy. W [Sweet Bonanza od Pragmatic Play|sweet] wygrywające symbole znikają, a w ich miejsce spadają nowe. Kilka kaskad może należeć do jednego płatnego obrotu.",
+          "- **Zmienna liczba sposobów wygranej.** W grach Megaways liczba widocznych symboli, a więc możliwych kombinacji, może zmieniać się w każdym obrocie. Więcej kombinacji nie oznacza samo w sobie wyższej stopy zwrotu.",
+          "- **Hold-and-respin i jackpoty.** W pierwszym przypadku wybrane symbole pozostają na planszy, a inne pozycje obracają się ponownie. Jackpot jest strukturą nagrody; progresywny rośnie zgodnie z zasadami aż do wygranej. Jego wysokość nie mówi o prawdopodobieństwie zdobycia.",
+          "Podobnie wyglądające sloty mogą różnie rozkładać wypłaty: jeden częściej daje małe kwoty, w innym większa część teoretycznego zwrotu przypada na rzadkie wyniki. To jeden z aspektów **zmienności** (volatility)."
+        ],
+        ["Jak działa gra crash?",
+          "W typowej rundzie mnożnik rośnie od około 1×. Gdy zakład zostanie rozliczony przed losowo określonym momentem zakończenia, wypłata następuje według odpowiedniego mnożnika. Jeśli runda skończy się wcześniej, stawka przepada. Na przykład 2 € rozliczone przy 1,50× dają łącznie 3 €, w tym początkowe 2 €. Zysk netto to 1 €, nie 3 €.",
+          "Motywem może być samolot, rakieta lub wykres. Cash Out decyduje, jaką wypłatę przyjmuje gracz; nie przesuwa ani nie ujawnia momentu zakończenia. We wspólnej rundzie wycofania innych pokazują ich decyzje, nie przyszły wynik. Cash Out oznacza tu rozliczenie zakładu na saldo kasyna, nie przelew na rachunek bankowy czy portfel.",
+          "### Aviator, JetX i Spaceman",
+          "SmartSoft datuje [JetX|jetx] na 2018 rok. Według SPRIBE [Aviator|aviator] zadebiutował w lutym 2019 roku na gruzińskiej platformie Adjarabet. W marcu 2022 roku Pragmatic Play przedstawił [Spaceman|spaceman] z opcją rozliczenia połowy stawki i pozostawienia reszty w grze. Daty dokumentują premiery konkretnych gier, nie autorstwo formatu.",
+          "Nie każda szybka gra jest crashem. W Plinko o wyniku decyduje miejsce lądowania kulki, w Dice — wygenerowana liczba. Limbo zwykle porównuje wybrany próg z wygenerowanym mnożnikiem; w Mines odkrywa się pola i można czasem skończyć grę. Żadna z nich nie wymaga zakończenia zakładu przed zatrzymaniem jednego rosnącego mnożnika. Kategoria w lobby nie zastępuje instrukcji gry."
+        ],
+        ["Od trzech bębnów do rosnącego mnożnika",
+          "W latach 90. XIX wieku Charles Fey opracował w San Francisco [automat Liberty Bell z trzema bębnami|liberty]. Mechaniczne urządzenie pokazywało wynik za pomocą symboli. Dzisiejsze sloty oferują kaskady, symbole wild i rundy bonusowe, ale pytanie pozostaje takie samo: co przyniósł obrót?",
+          "W grze crash liczy się moment decyzji. Jedna rosnąca liczba pozwala łatwo śledzić rundę nawet widzowi. Nie jest to dowód, że w crashe gra więcej osób niż w sloty."
+        ],
+        ["Na co gracze przeznaczają pieniądze?",
+          "**Wielka Brytania — przychód brutto.** [Raport Gambling Commission za okres kwiecień 2025 – marzec 2026|britain] wskazuje, że przychód brutto z gier (GGY) licencjonowanych kasyn online wyniósł 5,7 mld funtów, z czego 4,8 mld przypadało na sloty: około 84% według zaokrąglonych danych. GGY to w uproszczeniu stawki minus wypłacone wygrane, a nie preferencje graczy. Gier crash nie wyodrębniono, więc nie można im przypisać pozostałej części.",
+          "**Kanada — stawki i rankingi.** Według [raportu Ontario za lata 2022–2023|ontario] sloty stanowiły 48% stawek w kasynach, gry stołowe na żywo 32%, a komputerowe gry stołowe 19%. To dane historyczne. [Kanadyjski raport Eilers–Fantini z listopada 2026 roku|canada] obejmuje 18 kasyn w pięciu prowincjach i plasuje 3 Blazing Buffalos Hold And Win na drugim, a Gates of Olympus 2500 na piątym miejscu wśród nowych slotów. Ranking dotyczy próby, nie całej Kanady.",
+          "**Stany Zjednoczone — próba gier.** W [amerykańskim raporcie Eilers–Fantini z listopada 2026 roku|us] Cash Eruption firmy IGT wrócił na pierwsze miejsce w ogólnym rankingu, a Aristocrat miał trzy z pięciu najwyżej notowanych slotów. Próba obejmuje 40 serwisów odpowiadających według szacunków za około połowę przychodów kasyn online w USA. To nie sondaż krajowy ani światowy ranking.",
+          "**Brazylia — dystrybucja to nie popyt.** Pragmatic Play [ogłosił uruchomienie Spaceman z Betsul|betsul] w sierpniu 2023 roku, przed [rozpoczęciem działania regulowanego rynku federalnego w styczniu 2025 roku|brazil]. Komunikat dokumentuje ówczesną dystrybucję, nie bieżącą dostępność ani preferencje. [Raport brazylijskiego Ministerstwa Finansów za 2025 rok|brazil-report] opisuje regulowany rynek, ale w tej części nie przedstawia porównywalnego rankingu dwóch formatów.",
+          "Łączna wartość stawek obejmuje wszystkie postawione pieniądze, w tym ponownie postawione wygrane. Przychód wskazuje, ile zatrzymują operatorzy, a liczba unikalnych graczy — zasięg. Sekcja popularnych gier może wynikać z rozmieszczenia lub promocji. Żaden z tych wskaźników sam nie dowodzi globalnej preferencji."
+        ],
+        ["Gdzie te formaty pojawiają się na SpinCresta",
+          "- [BetonWin|betonwin]: w recenzji Aviator i Spaceman są grami błyskawicznymi, a Joker’s Jewels i 4 Pots Riches: Hold and Win przykładami slotów.",
+          "- [BitGames|bitgames]: wśród slotów wymieniono Coin Volcano, Snow Party i Coin Win: Hold The Spin, a w szybkich grach BitGames Crash i BitGames Dice.",
+          "- [BetFM Kenya|betfm]: recenzja wymienia Aviator i JetX obok Plinko i Mines, choć gry różnie rozliczają stawki.",
+          "Linki prowadzą do recenzji redakcji, nie do gier. Oferta może różnić się zależnie od kraju lub konta, a wzmianka nie jest rekomendacją ani dowodem lokalnego zezwolenia. Zobacz też [katalog dostawców gier|directory] oraz [jak działają dostawcy gier kasynowych|providers]."
+        ],
+        ["Czy któryś format jest lepszy dla gracza?",
+          "Teoretyczny **zwrot dla gracza (RTP) wynoszący 96%** oznacza oczekiwane 96 € zwrotu na każde postawione 100 € w bardzo dużej liczbie gier według określonych zasad. Nie obiecuje 96 € w jednej sesji ani 96% szans na wygraną. [Poradnik brytyjskiego regulatora o RTP|rtp] tłumaczy, dlaczego wyniki krótkiej sesji odbiegają od średniej.",
+          "Zwrot w slocie może zależeć od rzadkich funkcji, a wypłata mniejsza od stawki nadal jest stratą netto. W crashu wcześniejsze zakończenie może zmienić częstość i wielkość wypłat, ale nie pozwala przewidzieć kolejnego zatrzymania ani nie zapewnia zyskownej strategii. Po serii niskich mnożników wysoki nie staje się bardziej prawdopodobny. Tak samo prawie wygrana czy długie czekanie na darmowe obroty nie oznaczają, że slot zaraz wypłaci nagrodę.",
+          "Szybkie rundy zwiększają potencjalne wydatki nawet przy małych stawkach. Jeśli decydujesz się grać, wcześniej wyznacz limit wydatków i czasu. Nie zwiększaj go, żeby odrobić straty. Gdy trudno trzymać się limitów, przerwij grę i skorzystaj z dostępnych narzędzi ograniczeń lub samowykluczenia."
+        ],
+        ["Kto zatem wygrywa?",
+          "Przytoczone dane przemawiają za slotami: dominują w przychodach licencjonowanych brytyjskich kasyn online, przodowały w kategoriach stawek w pierwszym raporcie Ontario, a znane serie nadal zajmują wysokie pozycje w próbach operatorów. Nie ma tu jednak porównywalnego globalnego rankingu obu formatów.",
+          "Gry crash oferują inną mechanikę — prostą do śledzenia rundę i decyzję wpływającą na rozliczenie zakładu. Nie daje to przewagi nad kasynem. Bębny i rakieta opowiadają różne historie, ale następna runda nic ci nie jest winna."
+        ]
+      ]
+    },
+    "fi": {
+      "title": "Kolikkopelit ja crash-pelit: kumpi voittaa?",
+      "summary": "Miten kolikko- ja crash-pelit toimivat, mitä markkinaraportit mittaavat ja miksi kumpikaan pelimuoto ei takaa voittoa.",
+      "lead": "Kolikkopeli näyttää kierroksen tuloksen. Crash-pelissä pelaaja päättää, milloin lopettaa. Miten pelimuodot eroavat ja kumpi johtaa markkinoilla?",
+      "navLabels": ["Kolikkopelien toiminta", "Crash-pelien toiminta", "Rullista kertoimiin", "Markkinatilastot", "Esimerkkejä SpinCrestassa", "RTP ja riski", "Kumpi voittaa?"],
+      "introduction": [
+        "Kirsikkarivistä puuttuu yksi symboli voittoyhdistelmään. Toisella ruudulla lentokone ylittää kertoimen 2× ja katoaa ennen kuin pelaaja painaa Cash Out -painiketta. Molemmat panokset menetetään, mutta mieleen jää eri kysymys: mitä seuraava pyöräytys tuo, tai mitä jos olisin lopettanut sekuntia aiemmin?",
+        "**Kolikkopelit tuottavat valtaosan Ison-Britannian lisensoitujen nettikasinoiden pelikatteesta.** Crash-pelit erottuvat kierroksen aikana tehtävästä päätöksestä. Käytettävissä olevat markkinatiedot eivät kuitenkaan osoita, että ne olisivat maailmanlaajuisesti saavuttaneet kolikkopelit. Kumpikaan pelimuoto ei tarjoa luotettavaa tapaa ansaita rahaa."
+      ],
+      "sections": [
+        ["Mitä kolikkopelissä tapahtuu?",
+          "Nettikolikkopelin tuloksen määräävät satunnaislukugeneraattori (RNG) ja pelin säännöt. Animaatio näyttää tuloksen. Läheltä piti -tilanne ei paranna seuraavan riippumattoman pyöräytyksen voittomahdollisuutta. [Ison-Britannian rahapeliviranomaisen satunnaisia tuloksia koskeva standardi|rng] kuvaa vaatimuksia.",
+          "- **Rullat ja voittolinjat.** Säännöt määräävät, mitkä yhdistelmät voittavat. [NetEntin Starburstissa|starburst] rullan täyttävä wild-symboli voi käynnistää uuden pyöräytyksen.",
+          "- **Ryhmävoitot ja koko ruudukon voitot.** Ryhmävoitossa samanlaisten symbolien on yleensä oltava vierekkäin. Muissa peleissä ne voidaan laskea koko ruudukosta. [Pragmatic Playn Sweet Bonanzassa|sweet] voittavat symbolit katoavat ja uusia putoaa tilalle. Yhteen maksulliseen pyöräytykseen voi kuulua useita pudotuksia.",
+          "- **Vaihtelevat voittotavat.** Megaways-peleissä näkyvien symbolien määrä ja mahdollisten voittoyhdistelmien määrä voivat vaihtua eri pyöräytyksillä. Useampi yhdistelmä ei itsessään tarkoita korkeampaa palautusta.",
+          "- **Hold-and-respin ja jackpotit.** Ensimmäisessä tietyt symbolit pysyvät paikallaan, kun muut paikat pyörähtävät uudelleen. Jackpot tarkoittaa palkintorakennetta; progressiivinen jättipotti kasvaa sääntöjen mukaan, kunnes se voitetaan. Summa ei kerro voittamisen todennäköisyyttä.",
+          "Samannäköiset kolikkopelit voivat jakaa voitot eri tavoin. Yksi maksaa pienempiä summia useammin, toisessa suuri osa teoreettisesta palautuksesta muodostuu harvinaisista tuloksista. Tämä on osa **volatiliteettia** eli voittojen vaihtelua."
+        ],
+        ["Miten crash-peli toimii?",
+          "Tyypillisellä kierroksella kerroin kasvaa noin 1×:stä ylöspäin. Jos pelaaja lunastaa panoksen ennen satunnaisesti määräytyvää pysähtymishetkeä, maksu lasketaan kyseisellä kertoimella. Jos kierros päättyy ensin, panos menetetään. Esimerkiksi 2 € kertoimella 1,50× palauttaa yhteensä 3 € alkuperäinen panos mukaan lukien. Nettovoitto on 1 €, ei 3 €.",
+          "Teemana voi olla lentokone, avaruusalus tai kuvaaja. Cash Out -painike määrää hyväksytyn maksun, mutta se ei muuta pysähtymishetkeä eikä paljasta sitä. Yhteisellä kierroksella muiden pelaajien lunastukset kertovat heidän päätöksistään, eivät tulevasta tuloksesta. Tässä lunastus tarkoittaa kierroksen summan hyvittämistä kasinon pelitilille, ei kotiutusta pankkiin tai lompakkoon.",
+          "### Aviator, JetX ja Spaceman",
+          "SmartSoft ajoittaa [JetX:n|jetx] vuoteen 2018. SPRIBEn mukaan [Aviator|aviator] julkaistiin helmikuussa 2019 georgialaisella Adjarabet-alustalla. Maaliskuussa 2022 Pragmatic Play esitteli [Spacemanin|spaceman], jossa puolet panoksesta voi lunastaa ja jättää loput peliin. Nämä ajankohdat koskevat yksittäisiä julkaisuja, eivät osoita pelimuodon keksijää.",
+          "Kaikki pikapelit eivät ole crash-pelejä. Plinkossa ratkaisee pallon laskeutumispaikka, Dicessa arvottu luku. Limbossa valittua tavoitekerrointa verrataan yleensä arvottuun kertoimeen, Minesissa avataan ruutuja ja voidaan lopettaa. Niissä ei pyritä lunastamaan ennen yhden kasvavan kertoimen pysähtymistä. Peliaulan luokka ei korvaa pelin sääntöjä."
+        ],
+        ["Kolmesta rullasta kasvavaan lukuun",
+          "Charles Fey kehitti 1890-luvulla San Franciscossa [kolmirullaisen Liberty Bell -automaatin|liberty]. Mekaanisen laitteen tulos näkyi rullien symboleina. Nykyisissä kolikkopeleissä voi olla putoavia symboleita, wildeja ja bonuskierroksia, mutta peruskysymys on sama: mikä oli pyöräytyksen tulos?",
+          "Crash-pelissä huomio siirtyy päätöksen ajoitukseen. Yhtä kasvavaa lukua on helppo seurata myös katsojana. Se ei kuitenkaan osoita, että crash-pelejä pelattaisiin kolikkopelejä enemmän."
+        ],
+        ["Mihin pelaajat todella käyttävät rahaa?",
+          "**Iso-Britannia – pelikate.** [Gambling Commissionin raportti huhtikuulta 2025 maaliskuuhun 2026|britain] kertoo lisensoitujen nettikasinoiden pelikatteeksi (GGY) 5,7 miljardia puntaa, josta kolikkopelien osuus oli 4,8 miljardia eli pyöristetyillä luvuilla noin 84 %. Pelikate on karkeasti panokset vähennettynä voitoilla, ei pelaajien mieltymysten mittari. Crash-pelejä ei eritellä, joten loput eivät automaattisesti kuulu niille.",
+          "**Kanada – panokset ja sijoitukset.** [Ontarion vuosiraportissa 2022–2023|ontario] kolikkopelien osuus kasinopanoksista oli 48 %, livepöytäpelien 32 % ja tietokonepöytäpelien 19 %. Kyse on historiallisista panostiedoista. [Eilers–Fantinin Kanadan raportti marraskuulta 2026|canada] kattaa 18 kasinoa viidessä provinssissa. 3 Blazing Buffalos Hold And Win sijoittui uusien kolikkopelien listalla toiseksi ja Gates of Olympus 2500 viidenneksi. Tulokset koskevat otosta, eivät koko Kanadaa.",
+          "**Yhdysvallat – peliotos.** [Eilers–Fantinin Yhdysvaltain raportissa marraskuulta 2026|us] IGT:n Cash Eruption palasi kokonaislistan kärkeen ja Aristocratilla oli kolme peliä viiden parhaan kolikkopelin joukossa. Otoksessa on 40 sivustoa, jotka edustavat arvion mukaan noin puolta maan nettikasinoiden pelikatteesta. Tämä ei ole valtakunnallinen kysely eikä maailmanlista.",
+          "**Brasilia – jakelu ei ole kysyntää.** Pragmatic Play [ilmoitti Spacemanin julkaisusta Betsulin kanssa|betsul] elokuussa 2023, ennen kuin [säännellyt liittovaltion markkinat käynnistyivät tammikuussa 2025|brazil]. Ilmoitus kertoo silloisesta jakelusta, ei nykyisestä saatavuudesta tai mieltymyksistä. [Valtiovarainministeriön vuoden 2025 toimintakertomus|brazil-report] kuvaa säänneltyjä markkinoita, mutta kyseisessä osiossa ei vertailla kolikko- ja crash-pelejä keskenään.",
+          "Panostettu rahamäärä sisältää myös uudelleen panostetut voitot. Pelikate mittaa operaattorien pitämää osuutta, yksittäisten pelaajien määrä tavoittavuutta. Peliaulan suosittujen pelien osio voi heijastaa myös sijoittelua tai markkinointia. Mikään näistä mittareista ei yksin osoita maailmanlaajuista mieltymystä."
+        ],
+        ["Esimerkkejä SpinCrestan arvosteluista",
+          "- [BetonWin|betonwin]: arvostelu mainitsee Aviatorin ja Spacemanin pikapeleissä sekä Joker’s Jewelsin ja 4 Pots Riches: Hold and Winin kolikkopeleissä.",
+          "- [BitGames|bitgames]: Coin Volcano, Snow Party ja Coin Win: Hold The Spin mainitaan kolikkopeleissä, BitGames Crash ja BitGames Dice nopeissa peleissä.",
+          "- [BetFM Kenya|betfm]: arvostelussa Aviator ja JetX esiintyvät Plinkon ja Minesin rinnalla, vaikka panokset ratkaistaan eri tavoin.",
+          "Linkit vievät toimituksen arvosteluihin, eivät itse peleihin. Pelivalikoima voi muuttua tai vaihdella maan ja tilin mukaan; maininta ei ole suositus eikä osoitus paikallisesta toimiluvasta. Katso myös [pelintarjoajien luettelo|directory] ja [miten kasinopelien tarjoajat toimivat|providers]."
+        ],
+        ["Onko jompikumpi pelimuoto parempi pelaajalle?",
+          "Teoreettinen **96 prosentin palautusprosentti (RTP)** tarkoittaa, että erittäin suurella pelimäärällä palautuu odotusarvoisesti 96 € jokaista panostettua 100 € kohti pelin sääntöjen mukaan. Se ei lupaa 96 euroa takaisin yhdellä pelikerralla eikä 96 prosentin voittomahdollisuutta. [Ison-Britannian rahapeliviranomaisen RTP-opas|rtp] selittää, miksi lyhyt peli-istunto voi poiketa keskiarvosta.",
+          "Kolikkopelin palautus voi riippua harvinaisista ominaisuuksista, ja panosta pienempi maksu on silti nettotappio. Crash-pelissä aikaisempi lunastus voi muuttaa maksujen yleisyyttä ja suuruutta, mutta seuraavaa pysähdystä ei voi ennustaa eikä siten taata tuottoa. Pienten kertoimien putki ei tarkoita, että suuri kerroin olisi vuorossa; myöskään läheltä piti -tilanne tai ilmaiskierrosten odottelu ei tarkoita, että kolikkopeli olisi maksamassa voittoa.",
+          "Nopeat kierrokset voivat kasvattaa kokonaiskuluja pienilläkin panoksilla. Jos päätät pelata, aseta etukäteen raha- ja aikarajat. Älä korota niitä tappioiden takaisin voittamiseksi. Jos rajoissa pysyminen on vaikeaa, lopeta pelaaminen ja käytä tarjolla olevia rajoitus- tai peliestotyökaluja."
+        ],
+        ["Kumpi siis voittaa?",
+          "Mainituissa markkinavertailuissa kolikkopelit ovat edellä: ne johtavat Ison-Britannian lisensoitujen nettikasinoiden pelikatteessa, olivat kärjessä Ontarion ensimmäisen raportin kasinopanoksissa ja tunnetut pelisarjat sijoittuvat yhä hyvin operaattoriotoksissa. Tässä ei ole suoraan vertailukelpoista maailmanlaajuista listaa.",
+          "Crash-pelit tarjoavat erilaista pelisuunnittelua: helposti seurattavan kierroksen ja päätöksen, joka vaikuttaa panoksen maksuun. Se ei anna etua kasinoon nähden. Rullat ja raketti kertovat eri tarinoita, mutta seuraava kierros ei ole sinulle mitään velkaa."
+        ]
+      ]
+    },
+    "hi": {
+      "title": "स्लॉट और क्रैश गेम: कौन आगे है?",
+      "summary": "जानिए स्लॉट और क्रैश गेम कैसे काम करते हैं, बाज़ार के आँकड़े क्या बताते हैं और दोनों में से कोई भी मुनाफ़े की गारंटी क्यों नहीं देता।",
+      "lead": "स्लॉट में परिणाम सामने आता है, जबकि क्रैश गेम में राउंड के दौरान रुकने का फ़ैसला करना पड़ता है। दोनों में क्या फ़र्क है और बाज़ार में कौन आगे है?",
+      "navLabels": ["स्लॉट कैसे काम करते हैं", "क्रैश गेम कैसे काम करते हैं", "रील से गुणक तक", "बाज़ार के आँकड़े", "SpinCresta पर उदाहरण", "RTP और जोखिम", "कौन आगे है?"],
+      "introduction": [
+        "चेरी की कतार जीतने वाले संयोजन से बस एक चिह्न दूर रुकती है। दूसरी स्क्रीन पर विमान 2× के पार जाता है, लेकिन खिलाड़ी के कैश आउट दबाने से पहले गायब हो जाता है। दोनों दाँव हार गए, मगर मन में अलग सवाल हैं: अगले स्पिन में क्या निकलेगा, या अगर मैं एक सेकंड पहले रुक जाता तो क्या होता?",
+        "**ग्रेट ब्रिटेन के लाइसेंस प्राप्त ऑनलाइन कैसीनो की अधिकांश सकल गेमिंग आय स्लॉट से आती है।** क्रैश गेम की पहचान राउंड के बीच में लिए जाने वाले फ़ैसले से है, लेकिन उपलब्ध बाज़ार के आँकड़े यह साबित नहीं करते कि दुनिया भर में वे स्लॉट के बराबर पहुँच गए हैं। न ही दोनों में से कोई पैसा कमाने का भरोसेमंद तरीका है।"
+      ],
+      "sections": [
+        ["स्लॉट में क्या होता है?",
+          "ऑनलाइन स्लॉट में रैंडम नंबर जनरेटर (RNG) और गेम के नियम परिणाम तय करते हैं। एनीमेशन उसे दिखाता है। बस एक चिह्न से जीत चूक जाना अगले स्वतंत्र स्पिन में जीतने की संभावना नहीं बढ़ाता। ब्रिटिश नियामक के [यादृच्छिक परिणामों के मानक|rng] में आवश्यकताएँ बताई गई हैं।",
+          "- **रील और पे-लाइन।** जीतने वाले संयोजन खेल के नियमों से तय होते हैं। [NetEnt के Starburst|starburst] में फैलने वाला वाइल्ड चिह्न पूरी रील ढक सकता है और दोबारा स्पिन शुरू कर सकता है।",
+          "- **चिह्नों के समूह और पूरे ग्रिड में भुगतान।** समूह वाली स्लॉट में समान चिह्नों का आमतौर पर पास-पास होना ज़रूरी होता है। दूसरी गेम पूरी ग्रिड में समान चिह्न गिनती हैं। [Pragmatic Play के Sweet Bonanza|sweet] में जीतने वाले चिह्न हट जाते हैं और नए ऊपर से आते हैं। एक ही भुगतान वाले स्पिन में ऐसी कई कैस्केड हो सकती हैं।",
+          "- **जीतने के बदलते तरीके।** Megaways गेम में हर स्पिन पर दिखने वाले चिह्नों और संभावित जीतने वाले संयोजनों की संख्या बदल सकती है। केवल अधिक संयोजन होने का मतलब अधिक वापसी नहीं है।",
+          "- **होल्ड-एंड-रिस्पिन और जैकपॉट।** पहली तकनीक में कुछ चिह्न अपनी जगह रहते हैं और बाकी खानों में दोबारा स्पिन होता है। जैकपॉट पुरस्कार की एक व्यवस्था है। प्रोग्रेसिव जैकपॉट नियमों के अनुसार तब तक बढ़ता है, जब तक कोई उसे जीत न ले। उसका आकार जीत की संभावना नहीं बताता।",
+          "दो एक जैसे दिखने वाले स्लॉट में भुगतान का वितरण अलग हो सकता है। एक में कम रकम अधिक बार मिल सकती है, दूसरे की सैद्धांतिक वापसी का बड़ा भाग कम बार मिलने वाले परिणामों पर निर्भर होता है। यह **वोलैटिलिटी**, यानी जीत की रकम में उतार-चढ़ाव, का एक पहलू है।"
+        ],
+        ["क्रैश गेम कैसे काम करता है?",
+          "आम क्रैश राउंड में गुणक लगभग 1× से बढ़ना शुरू होता है। अगर खिलाड़ी यादृच्छिक रूप से तय रुकने के बिंदु से पहले कैश आउट करता है, तो दाँव का निपटान उस समय लागू गुणक पर होता है। राउंड पहले खत्म हुआ तो दाँव हार जाता है। उदाहरण के लिए, €2 का दाँव 1.50× पर भुनाने से कुल €3 लौटते हैं, जिनमें शुरुआती €2 भी शामिल हैं। शुद्ध लाभ €1 है, €3 नहीं।",
+          "स्क्रीन पर विमान, अंतरिक्ष यान या ग्राफ़ हो सकता है। कैश आउट का फ़ैसला तय करता है कि कौन-सी भुगतान राशि स्वीकार की जाए; उससे रुकने का बिंदु बदलता या पता नहीं चलता। साझा राउंड में दूसरे खिलाड़ियों के कैश आउट से उनके फ़ैसले पता चलते हैं, अगला परिणाम नहीं। यहाँ कैश आउट का मतलब कैसीनो बैलेंस में राउंड की राशि जमा होना है, बैंक खाते या वॉलेट में निकासी नहीं।",
+          "### Aviator, JetX और Spaceman",
+          "SmartSoft के अनुसार [JetX|jetx] 2018 में बना। SPRIBE के मुताबिक [Aviator|aviator] पहली बार फरवरी 2019 में जॉर्जिया के Adjarabet प्लेटफ़ॉर्म पर लॉन्च हुआ। मार्च 2022 में Pragmatic Play ने [Spaceman|spaceman] पेश किया, जिसमें आधा दाँव भुनाकर बाकी खेल में रखने का विकल्प था। इन तारीखों से खास गेम के लॉन्च का पता चलता है, इस प्रारूप का आविष्कार किसने किया, इसका नहीं।",
+          "हर इंस्टेंट गेम क्रैश गेम नहीं है। Plinko में नतीजा गेंद के गिरने की जगह से तय होता है; Dice में जनरेट की गई संख्या से। Limbo में आमतौर पर चुने गए लक्ष्य की तुलना उत्पन्न गुणक से होती है; Mines में खिलाड़ी खाने खोलते हैं और रुक भी सकते हैं। इन गेम में बढ़ते हुए एक गुणक के रुकने से पहले बाहर निकलना ज़रूरी नहीं। लॉबी की श्रेणी खेल के नियमों की जगह नहीं लेती।"
+        ],
+        ["तीन रील से एक बढ़ती संख्या तक",
+          "1890 के दशक में चार्ल्स फ़े ने सैन फ़्रांसिस्को में [तीन रील वाली Liberty Bell मशीन|liberty] विकसित की। वह यांत्रिक मशीन रील के चिह्नों से परिणाम दिखाती थी। आज के स्लॉट में गिरते हुए चिह्न, वाइल्ड और बोनस राउंड हो सकते हैं, लेकिन सवाल वही है: इस स्पिन में क्या निकला?",
+          "क्रैश गेम में ध्यान फ़ैसले के समय पर रहता है। एक बढ़ती संख्या के कारण दर्शक भी राउंड आसानी से समझ सकता है। इससे यह साबित नहीं होता कि स्लॉट की तुलना में अधिक लोग क्रैश गेम खेलते हैं।"
+        ],
+        ["खिलाड़ी वास्तव में कहाँ पैसा लगाते हैं?",
+          "**ग्रेट ब्रिटेन — सकल गेमिंग आय।** [Gambling Commission की अप्रैल 2025 से मार्च 2026 की रिपोर्ट|britain] के अनुसार लाइसेंस प्राप्त ऑनलाइन कैसीनो की सकल गेमिंग आय (GGY) £5.7 अरब थी, जिसमें £4.8 अरब स्लॉट से आए: राउंड किए गए आँकड़ों के आधार पर करीब 84%। मोटे तौर पर GGY का मतलब दाँव की राशि में से दिए गए पुरस्कार घटाना है, खिलाड़ियों की पसंद नहीं। क्रैश गेम अलग से नहीं गिने गए हैं, इसलिए बाकी आय उनके खाते में नहीं डाल सकते।",
+          "**कनाडा — दाँव और रैंकिंग।** [ओंटारियो की 2022–23 की रिपोर्ट|ontario] में कैसीनो दाँव का 48% स्लॉट पर, 32% लाइव टेबल गेम पर और 19% कंप्यूटर वाले टेबल गेम पर था। ये पुराने दाँव के आँकड़े हैं। [Eilers–Fantini की नवंबर 2026 की कनाडाई रिपोर्ट|canada] में पाँच प्रांतों के 18 कैसीनो शामिल हैं। नए स्लॉट में 3 Blazing Buffalos Hold And Win दूसरे और Gates of Olympus 2500 पाँचवें स्थान पर रहे। यह उस नमूने की रैंकिंग है, पूरे कनाडा की नहीं।",
+          "**अमेरिका — चुने हुए गेम का नमूना।** [Eilers–Fantini की नवंबर 2026 की अमेरिकी रिपोर्ट|us] में IGT का Cash Eruption कुल रैंकिंग में फिर पहले स्थान पर था और शीर्ष पाँच स्लॉट में तीन Aristocrat के थे। रिपोर्ट के अनुमान के अनुसार 40 साइटों का नमूना अमेरिकी ऑनलाइन कैसीनो की करीब आधी आय का प्रतिनिधित्व करता है। यह राष्ट्रीय सर्वे या वैश्विक रैंकिंग नहीं है।",
+          "**ब्राज़ील — वितरण और माँग अलग हैं।** Pragmatic Play ने अगस्त 2023 में [Betsul के साथ Spaceman के लॉन्च की घोषणा|betsul] की थी, यानी [जनवरी 2025 में विनियमित संघीय बाज़ार शुरू होने|brazil] से पहले। यह उस समय के वितरण का प्रमाण है, आज की उपलब्धता या पसंद का नहीं। वित्त मंत्रालय की [2025 की प्रबंधन रिपोर्ट|brazil-report] विनियमित बाज़ार का वर्णन करती है, लेकिन उस भाग में स्लॉट और क्रैश की तुलनीय रैंकिंग नहीं देती।",
+          "दाँव की कुल राशि में जीतकर दोबारा लगाए गए पैसे भी शामिल होते हैं। आय बताती है कि ऑपरेटर ने कितना रखा, अलग-अलग खिलाड़ियों की संख्या पहुँच बताती है। लॉबी में लोकप्रिय गेम का भाग प्रचार या गेम की जगह से भी प्रभावित हो सकता है। इनमें से कोई एक माप दुनिया भर के खिलाड़ियों की पसंद साबित नहीं करता।"
+        ],
+        ["SpinCresta पर इन प्रारूपों के उदाहरण",
+          "- [BetonWin|betonwin]: समीक्षा में Aviator और Spaceman इंस्टेंट गेम में और Joker’s Jewels तथा 4 Pots Riches: Hold and Win स्लॉट में दर्ज हैं।",
+          "- [BitGames|bitgames]: Coin Volcano, Snow Party और Coin Win: Hold The Spin स्लॉट में हैं; BitGames Crash और BitGames Dice तेज़ गेम में हैं।",
+          "- [BetFM Kenya|betfm]: समीक्षा में Aviator और JetX के साथ Plinko और Mines भी हैं, हालाँकि इनके दाँव अलग तरीकों से तय होते हैं।",
+          "ये लिंक संपादकीय समीक्षाओं के हैं, खेल शुरू करने के नहीं। देश और खाते के अनुसार गेम सूची बदल सकती है। किसी गेम का ज़िक्र सिफ़ारिश या स्थानीय अनुमति का प्रमाण नहीं है। [गेम प्रदाताओं की सूची|directory] और [कैसीनो गेम प्रदाता कैसे काम करते हैं|providers] भी देखें।"
+        ],
+        ["क्या खिलाड़ी के लिए कोई प्रारूप बेहतर है?",
+          "सैद्धांतिक **रिटर्न टू प्लेयर (RTP) 96%** का अर्थ है कि खेल के बताए नियमों के अनुसार बहुत बड़ी संख्या में राउंड में हर €100 के दाँव पर औसतन €96 की अपेक्षित वापसी है। एक सत्र में €96 लौटने की गारंटी या जीत की 96% संभावना नहीं है। ब्रिटिश नियामक की [RTP संबंधी मार्गदर्शिका|rtp] बताती है कि छोटे सत्र के परिणाम लंबे समय के औसत से क्यों अलग हो सकते हैं।",
+          "स्लॉट की बहुत-सी वापसी कम बार मिलने वाले फ़ीचर पर निर्भर हो सकती है। दाँव से कम भुगतान भी शुद्ध घाटा है। क्रैश में जल्दी कैश आउट करने से भुगतान की संख्या और आकार बदल सकते हैं, लेकिन अगला रुकने का बिंदु पता नहीं चलता और मुनाफ़े की रणनीति साबित नहीं होती। लगातार कम गुणक आने से ऊँचा गुणक आने की संभावना नहीं बढ़ती। स्लॉट में जीत के करीब पहुँचना या फ़्री स्पिन का इंतज़ार भी अगले पुरस्कार को करीब नहीं लाता।",
+          "तेज़ राउंड से छोटे दाँव के बावजूद कुल खर्च बढ़ सकता है। यदि खेलने का फ़ैसला करते हैं, तो समय और खर्च की सीमा पहले तय करें। घाटा वापस पाने के लिए सीमा न बढ़ाएँ। पालन करना मुश्किल हो तो खेलना रोकें और उपलब्ध सीमा या स्वयं को खेल से बाहर रखने के विकल्प का उपयोग करें।"
+        ],
+        ["तो कौन आगे है?",
+          "उद्धृत बाज़ार आँकड़ों में स्लॉट आगे हैं: ब्रिटिश लाइसेंस प्राप्त ऑनलाइन कैसीनो की सकल आय में, ओंटारियो की पहले वर्ष की रिपोर्ट में कुल कैसीनो दाँव के हिसाब से और नमूने के ऑपरेटरों की रैंकिंग में जानी-पहचानी स्लॉट शृंखलाओं की स्थिति में। लेकिन इन आँकड़ों में दोनों प्रारूपों की तुलना करने वाली एक समान वैश्विक रैंकिंग नहीं है।",
+          "क्रैश गेम अलग तरह का डिज़ाइन देते हैं: समझने में आसान राउंड और ऐसा फ़ैसला जो दाँव के निपटान पर असर डालता है। यह कैसीनो के मुकाबले खिलाड़ी का लाभ नहीं है। रील और रॉकेट अलग कहानियाँ दिखाते हैं, लेकिन अगला राउंड आपको कुछ भी देने के लिए बाध्य नहीं है।"
+        ]
+      ]
+    },
+    "uk": {
+      "title": "Слоти і краші: хто перемагає?",
+      "summary": "Як працюють слоти й краш-ігри, що показують ринкові звіти та чому раннє забирання виграшу чи майже влучна комбінація не гарантують прибутку.",
+      "lead": "Слоти показують результат обертання, а в краш-іграх треба вирішити, коли зупинитися. Чим відрізняються ці формати та який лідирує на ринку?",
+      "navLabels": ["Як працюють слоти", "Як працюють краші", "Від барабанів до множника", "Дані ринку", "Приклади на SpinCresta", "RTP і ризик", "Хто перемагає?"],
+      "introduction": [
+        "Вишеньки на барабанах ледь не склалися у виграшну комбінацію. На іншому екрані літак пролетів позначку 2× і зник раніше, ніж гравець натиснув Cash Out. Обидві ставки програно, але думки різні: що дасть наступне обертання або що було б, якби я зупинився на секунду раніше?",
+        "**На слоти припадає більша частина доходу ліцензованих онлайн-казино Великої Британії.** Краш-ігри вирізняються можливістю ухвалювати рішення під час раунду, але наявні ринкові дані не доводять, що вони наздогнали слоти у світі. Жоден із цих форматів не є надійним способом заробітку."
+      ],
+      "sections": [
+        ["Що відбувається у слоті?",
+          "Результат в онлайн-слоті визначають генератор випадкових чисел (RNG) і правила гри. Анімація лише відображає його. Якщо комбінації забракло одного символу, це не підвищує ймовірність виплати в наступному незалежному обертанні. Вимоги до випадковості описано у [стандарті британського регулятора|rng].",
+          "- **Барабани й лінії виплат.** Виграшні комбінації визначаються правилами гри. У [Starburst від NetEnt|starburst] символ Wild може зайняти цілий барабан і запустити повторне обертання.",
+          "- **Кластери та виплати по всьому полю.** У кластерній грі однакові символи зазвичай мають торкатися один одного. В інших слотах вони можуть випадати будь-де на полі. У [Sweet Bonanza від Pragmatic Play|sweet] виграшні символи зникають, а на їхнє місце падають нові. Кілька каскадів можуть входити в одне оплачене обертання.",
+          "- **Змінна кількість способів виграти.** У слотах Megaways кількість символів на барабанах може змінюватися від обертання до обертання разом із кількістю можливих комбінацій. Більше комбінацій саме по собі не означає вищої віддачі.",
+          "- **Hold-and-respin і джекпоти.** У першому випадку частина символів залишається на полі, а інші позиції обертаються знову. Джекпот — це структура призу. Прогресивний джекпот зростає за правилами гри, доки його не виграють. Розмір призу не визначає ймовірності його отримання.",
+          "Схожі слоти можуть мати різний розподіл виплат: один частіше дає невеликі суми, в іншому значна частина теоретичної віддачі припадає на рідкісні результати. Це одна зі складових **волатильності**."
+        ],
+        ["Як працює краш-гра?",
+          "У типовому раунді множник зростає приблизно від 1×. Якщо забрати виграш до випадково визначеного моменту завершення раунду, ставка розраховується за відповідним множником. Якщо раунд закінчиться раніше, ставка згорає. Наприклад, зі ставки €2 за множника 1,50× повертається €3 разом із початковими €2. Чистий виграш становить €1, а не €3.",
+          "На екрані може бути літак, ракета або графік. Натискання Cash Out визначає суму виплати, але не впливає на момент завершення раунду й не дає змоги його передбачити. У спільному раунді можна бачити рішення інших гравців, а не майбутній результат. Cash Out тут означає зарахування грошей на баланс казино, а не їх виведення на рахунок чи гаманець.",
+          "### Aviator, JetX і Spaceman",
+          "SmartSoft датує створення [JetX|jetx] 2018 роком. За даними SPRIBE, [Aviator|aviator] вперше запустили в лютому 2019 року на грузинській платформі Adjarabet. Pragmatic Play представила [Spaceman|spaceman] у березні 2022 року з можливістю розрахувати половину ставки, залишивши решту в грі. Ці дати стосуються конкретних ігор і не доводять, хто винайшов формат.",
+          "Не всі миттєві ігри є крашами. У Plinko результат залежить від того, куди впаде кулька; у Dice — від згенерованого числа; у Limbo зазвичай порівнюють обраний цільовий множник зі згенерованим; у Mines відкривають клітинки й можуть зупинитися. Тут немає потреби випереджати зростання множника до єдиного моменту завершення. Назва категорії в лобі не замінює правил гри."
+        ],
+        ["Від трьох барабанів до одного числа",
+          "У 1890-х роках Чарльз Фей розробив у Сан-Франциско [трибарабанний автомат Liberty Bell|liberty]. Механічний пристрій показував результат символами на барабанах. У сучасних слотах є каскади, Wild і бонусні раунди, але питання залишається тим самим: що принесло обертання?",
+          "У краш-грі головне — момент, коли гравець вирішує зупинитися. За раундом легко стежити навіть як глядачеві: достатньо бачити число, що зростає. Проте це не доводить, що в краші грають частіше, ніж у слоти."
+        ],
+        ["На що гравці витрачають гроші?",
+          "**Велика Британія — дохід операторів.** За [звітом Gambling Commission за квітень 2025 — березень 2026 року|britain], валовий ігровий дохід (GGY) ліцензованих онлайн-казино становив £5,7 млрд, із яких £4,8 млрд припало на слоти: близько 84% за округленими цифрами. GGY — це, спрощено, ставки за вирахуванням виплат, а не показник уподобань гравців. Краш-ігри не виділено окремо, тому решту не можна зарахувати до них.",
+          "**Канада — ставки й рейтинги.** У [звіті Онтаріо за 2022–2023 роки|ontario] на слоти припадало 48% ставок у казино, на ігри з живими дилерами — 32%, на комп’ютерні настільні ігри — 19%. Це історичні дані, а не нинішні уподобання. У [канадському звіті Eilers–Fantini за листопад 2026 року|canada], який охоплює 18 казино у п’яти провінціях, 3 Blazing Buffalos Hold And Win посів друге місце серед нових слотів, а Gates of Olympus 2500 — п’яте. Це рейтинг вибірки, а не всієї Канади.",
+          "**США — вибірка ігор.** У [звіті Eilers–Fantini за листопад 2026 року|us] для США слот Cash Eruption від IGT повернувся на перше місце загального рейтингу, а три з п’яти найвищих позицій у рейтингу слотів посіли ігри Aristocrat. Вибірка охоплює 40 сайтів, на які, за оцінкою авторів, припадає близько половини доходу онлайн-казино США. Це не національне опитування й не світовий рейтинг.",
+          "**Бразилія — поширення гри не дорівнює попиту.** Pragmatic Play [оголосила про запуск Spaceman з Betsul|betsul] у серпні 2023 року, ще до [початку роботи регульованого федерального ринку в січні 2025 року|brazil]. Це свідчить про поширення гри на той час, а не про її нинішню доступність чи уподобання гравців. У [звіті Міністерства фінансів за 2025 рік|brazil-report] описано регульований ринок, але в цьому розділі немає зіставного рейтингу слотів і крашів.",
+          "Обсяг ставок враховує всі поставлені гроші, зокрема повторно поставлені виграші. Дохід показує, скільки утримали оператори, а кількість унікальних гравців — охоплення. Розділ «Популярне» в лобі може залежати від розміщення ігор чи реклами. Жоден із цих показників сам по собі не доводить, який формат гравці світу обирають частіше."
+        ],
+        ["Де ці формати представлені на SpinCresta?",
+          "- [BetonWin|betonwin]: в огляді Aviator і Spaceman згадано серед миттєвих ігор, а Joker’s Jewels та 4 Pots Riches: Hold and Win — серед слотів.",
+          "- [BitGames|bitgames]: серед слотів є Coin Volcano, Snow Party та Coin Win: Hold The Spin, а серед швидких ігор — BitGames Crash і BitGames Dice.",
+          "- [BetFM Kenya|betfm]: в огляді Aviator і JetX зазначені поряд із Plinko та Mines, хоча ставки в цих іграх розраховують по-різному.",
+          "Посилання ведуть на редакційні огляди, а не на ігри. Каталоги можуть змінюватися залежно від країни й акаунта; згадка не є рекомендацією або підтвердженням місцевого дозволу. Більше прикладів є в [каталозі ігрових провайдерів|directory] та статті [як працюють ігрові провайдери|providers]."
+        ],
+        ["Чи є вигідніший формат для гравця?",
+          "Теоретичний **RTP 96%** означає очікувану віддачу €96 на кожні €100 ставок за дуже великої кількості раундів відповідно до правил. Це не обіцянка повернення €96 за одну сесію й не 96% імовірності виграшу. Чому результат короткої сесії може відрізнятися від довгострокового середнього, пояснює [довідник британського регулятора про RTP|rtp].",
+          "У слоті значна частина віддачі може залежати від рідкісних функцій; виплата, менша за ставку, все одно означає чистий збиток. У краші раннє завершення ставки може змінити частоту й розмір виплат, але не дає змоги передбачити наступний момент завершення або гарантувати прибуток. Після серії низьких множників високий не стає більш імовірним. Так само майже виграшна комбінація чи довге очікування фріспінів не означають, що слот ось-ось виплатить виграш.",
+          "За швидких раундів витрати можуть зростати навіть із невеликими ставками. Якщо вирішили грати, заздалегідь встановіть межі витрат і часу. Не збільшуйте їх, щоб відіграти програне. Якщо дотримуватися меж стає складно, припиніть гру й скористайтеся доступними лімітами або самообмеженням."
+        ],
+        ["То хто перемагає?",
+          "За наведеними ринковими даними лідирують слоти: за доходом ліцензованих онлайн-казино Великої Британії та за часткою ставок у першому річному звіті Онтаріо. Відомі серії слотів також посідають високі місця у вибіркових рейтингах операторів. Прямого зіставного світового рейтингу слотів і крашів ці дані не дають.",
+          "Краш-ігри пропонують інший дизайн: зрозумілий раунд і рішення, від якого залежить розрахунок ставки. Це не перевага гравця над казино. Барабани й ракета розповідають різні історії, але наступний раунд вам нічого не винен."
+        ]
+      ]
+    }
+  }
+}
