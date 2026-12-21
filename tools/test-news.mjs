@@ -92,12 +92,37 @@ test('slots and crash comparison preserves shared facts, reference parity, artwo
     for(const fact of ['2018','2019','2022','2023','2025','2026','84','48','32','19','96','3 Blazing Buffalos Hold And Win','Gates of Olympus 2500','Cash Eruption','Aviator','JetX','Spaceman']) assert.ok(prose.includes(fact),lang+' '+fact);
     assert.ok(html.includes('https://spincresta.com'+post.image),lang);
     assert.ok(sitemap.includes('<loc>https://spincresta.com'+href+'</loc>'),lang);
-    assert.equal(newsIndex[lang].items[0].href,href,lang);
+    assert.ok(newsIndex[lang].items.some(item => item.href === href), lang);
     for(const page of [root,root+'articles/']) {
       const listing=fs.readFileSync('.'+page+'index.html','utf8');
       assert.ok(listing.includes(`src="${post.image}"`),lang);
       assert.ok(listing.includes(`href="${href}"`),lang);
     }
+  }
+});
+
+test('sports betting keeps the same evidence, localized reviews and cover in every language', () => {
+  const post = JSON.parse(fs.readFileSync('tools/news/sports-betting.json', 'utf8'));
+  const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+  for (const lang of Object.keys(newsCopy)) {
+    const root = lang === 'en' ? '/' : '/' + lang + '/';
+    const href = root + 'articles/sports-betting/';
+    const copy = post.translations[lang];
+    assert.ok(copy.summary.length <= 160, lang);
+    assert.equal(copy.sections.length, 8, lang);
+    const html = fs.readFileSync('.' + href + 'index.html', 'utf8');
+    const prose = html.match(/<div class="account-panel editorial-article-prose article-prose">([\s\S]*?)<a class="cta-secondary"/)?.[1];
+    assert.ok(prose, lang);
+    assert.doesNotMatch(prose, /\*\*|\[[^\]]+\||### /);
+    const links = [...prose.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
+    assert.deepEqual(links.sort(), [...Object.values({...post.sources, ...copy.sources}), ...Object.values(post.links).map(p => root + p)].sort(), lang);
+    for (const fact of ['1X2', '1867', '1913', '2008', '2023', '2024', '2025', '2026', '777', '258', 'BetonWin', 'BetFM Kenya', 'Twin']) {
+      assert.ok(prose.includes(fact), lang + ' ' + fact);
+    }
+    assert.match(prose, /5[.,]4.*7[.,]5/u, lang);
+    assert.ok(html.includes('https://spincresta.com' + post.image), lang);
+    assert.ok(sitemap.includes('<loc>https://spincresta.com' + href + '</loc>'), lang);
+    assert.ok(newsIndex[lang].items.some(item => item.href === href), lang);
   }
 });
 
@@ -159,13 +184,13 @@ test('each news archive links the same localized articles as search, newest firs
       const menu = html.match(/<nav [^>]*data-editorial-contents>([\s\S]*?)<\/nav>/)[1];
       const related = html.match(/<section class="article-related container"[\s\S]*?<\/section>/)[0];
       assert.ok(html.indexOf(related) > html.indexOf('</article>'));
-      assert.ok(related.includes('href="' + guide + '"'));
+      const expectedRelated = [...items.map(item => item.href), guide].filter(path => path !== href).slice(0, 3);
+      assert.deepEqual([...related.matchAll(/<h3><a href="([^"]+)"/g)].map(m => m[1]), expectedRelated);
       assert.ok(html.indexOf('data-static-article-countries') > html.indexOf(related));
       assert.equal(latestReviewSection(html), sharedReviews);
       assert.ok(html.indexOf(sharedReviews) > html.indexOf(related));
       assert.ok(html.indexOf(sharedReviews) < html.indexOf('data-static-article-countries'));
       assert.ok(!related.includes('href="' + href + '"'));
-      assert.ok(html.includes('href="' + guide + '"'));
       const anchors = [...menu.matchAll(/href="#([^"]+)"/g)].map(m => m[1]);
       assert.ok(anchors.length > 0);
       assert.deepEqual(anchors, [...html.matchAll(/<h2 id="(section-\d+)"/g)].map(m => m[1]).concat('article-feedback'));

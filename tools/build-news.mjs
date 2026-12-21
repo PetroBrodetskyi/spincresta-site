@@ -19,6 +19,8 @@ const stylesheet = '<link rel="stylesheet" href="/styles/news.css?v=20261218-sha
 const newsIcon = siteIconMarkup('news', 'site-icon site-icon--heading');
 const guideCover = '/images/articles/casino-checklist.png';
 
+const sourcesFor = (post, lang) => ({...post.sources, ...post.translations[lang]?.sources});
+
 function readPost(file) {
   const post = JSON.parse(fs.readFileSync('tools/news/' + file, 'utf8'));
   const slug = path.basename(file, '.json');
@@ -42,7 +44,7 @@ function readPost(file) {
       throw Error('Invalid internal news link: ' + href);
     }
   }
-  for (const href of Object.values(post.sources || {})) {
+  for (const href of new Set(languages.flatMap(lang => Object.values(sourcesFor(post, lang))))) {
     const url = new URL(href);
     if (url.protocol !== 'https:' || url.username || url.password || url.origin === origin) throw Error('Invalid external article source: ' + href);
   }
@@ -50,6 +52,7 @@ function readPost(file) {
 }
 
 function prose(post, text, lang) {
+  const sources = sourcesFor(post, lang);
   // Only these inline constructs are supported. Escape all authored text before emitting markup.
   let html = '', start = 0;
   for (const match of text.matchAll(/\*\*([^*]+)\*\*|\[([^\]|]+)(?:\|([^\]]+))?\]/g)) {
@@ -58,10 +61,10 @@ function prose(post, text, lang) {
     else {
       const label = match[2], key = match[3] || label;
       const internal = Object.hasOwn(post.links || {}, key);
-      if (!internal && !Object.hasOwn(post.sources || {}, key)) throw Error('Unknown article link: ' + key);
+      if (!internal && !Object.hasOwn(sources, key)) throw Error('Unknown article link: ' + key);
       if (!lang) html += escape(label);
       else if (internal) html += `<a href="${root(lang) + post.links[key]}">${escape(label)}</a>`;
-      else html += `<a href="${escape(post.sources[key])}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
+      else html += `<a href="${escape(sources[key])}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
     }
     start = match.index + match[0].length;
   }
@@ -210,7 +213,7 @@ function head(lang, post) {
       post ? {
         '@type': 'Article', url, mainEntityOfPage: url, headline: title, description, image,
         inLanguage: lang, articleSection: category(lang, post), datePublished: post.date, dateModified: post.updatedAt || post.date, author: org, publisher: org,
-        ...(post.sources ? {citation: Object.values(post.sources)} : {}),
+        ...(Object.keys(sourcesFor(post, lang)).length ? {citation: Object.values(sourcesFor(post, lang))} : {}),
       } : {
         '@type': 'CollectionPage', url, name, description, inLanguage: lang,
         mainEntity: { '@type': 'ItemList', itemListElement: [...posts.map(p => ({href: route(lang,p), title: p.translations[lang].title})), guide(lang)].map((item, i) =>

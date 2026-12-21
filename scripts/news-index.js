@@ -4,6 +4,10 @@ export const newsIndex = {
     "label": "Articles",
     "items": [
       {
+        "label": "Sports Betting: Is Picking the Winner Enough?",
+        "href": "/articles/sports-betting/"
+      },
+      {
         "label": "Slots vs. Crash Games: Who’s Winning?",
         "href": "/articles/slots-vs-crash/"
       },
@@ -20,6 +24,10 @@ export const newsIndex = {
   "de": {
     "label": "Artikel",
     "items": [
+      {
+        "label": "Sportwetten: Richtig getippt und trotzdem verloren?",
+        "href": "/de/articles/sports-betting/"
+      },
       {
         "label": "Slots oder Crash-Spiele: Wer liegt vorn?",
         "href": "/de/articles/slots-vs-crash/"
@@ -38,6 +46,10 @@ export const newsIndex = {
     "label": "Artículos",
     "items": [
       {
+        "label": "Apuestas deportivas: ¿basta con acertar el ganador?",
+        "href": "/es/articles/sports-betting/"
+      },
+      {
         "label": "Tragamonedas y juegos crash: ¿quién va ganando?",
         "href": "/es/articles/slots-vs-crash/"
       },
@@ -54,6 +66,10 @@ export const newsIndex = {
   "it": {
     "label": "Articoli",
     "items": [
+      {
+        "label": "Scommesse sportive: basta indovinare chi vince?",
+        "href": "/it/articles/sports-betting/"
+      },
       {
         "label": "Slot e giochi crash: chi sta vincendo?",
         "href": "/it/articles/slots-vs-crash/"
@@ -72,6 +88,10 @@ export const newsIndex = {
     "label": "Artykuły",
     "items": [
       {
+        "label": "Zakłady sportowe: czy wystarczy wytypować zwycięzcę?",
+        "href": "/pl/articles/sports-betting/"
+      },
+      {
         "label": "Sloty i gry crash: kto wygrywa?",
         "href": "/pl/articles/slots-vs-crash/"
       },
@@ -88,6 +108,10 @@ export const newsIndex = {
   "uk": {
     "label": "Статті",
     "items": [
+      {
+        "label": "Бетінг — вгадаєш і виграєш?",
+        "href": "/uk/articles/sports-betting/"
+      },
       {
         "label": "Слоти і краші: хто перемагає?",
         "href": "/uk/articles/slots-vs-crash/"
@@ -106,6 +130,10 @@ export const newsIndex = {
     "label": "Artigos",
     "items": [
       {
+        "label": "Apostas desportivas: basta acertar no vencedor?",
+        "href": "/pt/articles/sports-betting/"
+      },
+      {
         "label": "Slots e jogos crash: quem está a ganhar?",
         "href": "/pt/articles/slots-vs-crash/"
       },
@@ -122,6 +150,10 @@ export const newsIndex = {
   "fr": {
     "label": "Articles",
     "items": [
+      {
+        "label": "Paris sportifs : suffit-il de trouver le vainqueur ?",
+        "href": "/fr/articles/sports-betting/"
+      },
       {
         "label": "Machines à sous ou jeux crash : qui l’emporte ?",
         "href": "/fr/articles/slots-vs-crash/"
@@ -140,6 +172,10 @@ export const newsIndex = {
     "label": "लेख",
     "items": [
       {
+        "label": "खेलों पर सट्टा: क्या विजेता का सही अंदाज़ा लगाना काफ़ी है?",
+        "href": "/hi/articles/sports-betting/"
+      },
+      {
         "label": "स्लॉट और क्रैश गेम: कौन आगे है?",
         "href": "/hi/articles/slots-vs-crash/"
       },
@@ -156,6 +192,10 @@ export const newsIndex = {
   "fi": {
     "label": "Artikkelit",
     "items": [
+      {
+        "label": "Vedonlyönti: riittääkö, että tietää voittajan?",
+        "href": "/fi/articles/sports-betting/"
+      },
       {
         "label": "Kolikkopelit ja crash-pelit: kumpi voittaa?",
         "href": "/fi/articles/slots-vs-crash/"
