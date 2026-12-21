@@ -205,6 +205,6 @@ test('each news archive links the same localized articles as search, newest firs
     assert.ok(home.includes('href="' + archive + '"'));
     assert.match(home, /<h2 id="news-title"><svg [^>]+>[\s\S]*?#news"/);
     assert.doesNotMatch(home, /[←→]/);
-    assert.deepEqual([...home.matchAll(/<h3><a href="([^"]+)"/g)].map(m => m[1]), [...items.map(item => item.href), guide].slice(0, 4));
+    assert.deepEqual([...home.matchAll(/<h3><a href="([^"]+)"/g)].map(m => m[1]), [...items.map(item => item.href), guide].slice(0, 5));
   }
 });
