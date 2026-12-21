@@ -5597,6 +5597,7 @@ body[data-brand].has-brand-sticky-layout
     text-align: left;
   }
 
+  body[data-brand].has-brand-sticky-layout .brand-sticky-aside .brand-section-nav a[data-review-topic="highlights"],
   body[data-brand].has-brand-sticky-layout .brand-sticky-main #brand-why-section,
   body[data-brand].has-brand-sticky-layout .brand-sticky-main .brand-hero-why {
     display: none;

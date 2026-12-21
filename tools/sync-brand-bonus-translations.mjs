@@ -28,6 +28,7 @@ import { aladdinsGoldHeadline } from './aladdinsgold-review-copy.mjs';
 import { clubWorldHeadline } from './clubworld-review-copy.mjs';
 import { hadesbetCopy } from './hadesbet-review-copy.mjs';
 import { mafiaCopy } from './mafia-review-copy.mjs';
+import { goldenminaCopy } from './goldenmina-review-copy.mjs';
 import { rioaceCopy } from './rioace-review-copy.mjs';
 import { casinosoCopy } from './casinoso-review-copy.mjs';
 import { tigrebetCopy } from './tigrebet-review-copy.mjs';
@@ -108,6 +109,7 @@ for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][cryptoReelsHea
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][clubWorldHeadline('en')] = clubWorldHeadline(locale);
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][hadesbetCopy.en.bonus] = hadesbetCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][mafiaCopy.en.bonus] = mafiaCopy[locale].bonus;
+for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][goldenminaCopy.en.bonus] = goldenminaCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][rioaceCopy.en.bonus] = rioaceCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][casinosoCopy.en.bonus] = casinosoCopy[locale].bonus;
 for (const locale of LOCALES) BONUS_TRANSLATION_OVERRIDES[locale][tigrebetCopy.en.bonus] = tigrebetCopy[locale].bonus;

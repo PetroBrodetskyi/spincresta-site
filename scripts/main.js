@@ -3547,7 +3547,8 @@ export const initCasinoPage = async () => {
     resolve: hash => document.getElementById(hash.slice(1))?.closest('[data-editorial-panel]')?.dataset.editorialPanel ||
       editorialDashboard.querySelector('[data-editorial-nav]').dataset.editorialNav,
   });
-  bindEditorialContents(document.querySelector('[data-editorial-contents]'));
+  const articleContents = document.querySelector('[data-editorial-contents]');
+  bindEditorialContents(articleContents);
   initAffiliateClickTracking();
   window.addEventListener('resize', requestPaymentIconSync, { passive: true });
   document.fonts?.ready.then(requestPaymentIconSync);
@@ -4104,8 +4105,20 @@ export const initCasinoPage = async () => {
       });
     };
 
-    tabs.forEach(tab => {
+    tabs.forEach((tab, index) => {
       tab.addEventListener('click', () => activateTab(tab));
+      tab.addEventListener('keydown', event => {
+        const next = {
+          ArrowLeft: (index + tabs.length - 1) % tabs.length,
+          ArrowRight: (index + 1) % tabs.length,
+          Home: 0,
+          End: tabs.length - 1,
+        }[event.key];
+        if (next === undefined) return;
+        event.preventDefault();
+        activateTab(tabs[next]);
+        tabs[next].focus();
+      });
     });
   });
 

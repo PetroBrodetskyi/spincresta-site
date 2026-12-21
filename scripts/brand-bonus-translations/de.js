@@ -176,5 +176,6 @@ export default {
   "Up to €2,200 and 350 free spins over five deposits": "Bis zu 2.200 € und 350 Freispiele für fünf Einzahlungen",
   "Up to €1,000 over three deposits in eligible markets": "Bis zu 1.000 € für drei Einzahlungen in teilnahmeberechtigten Ländern",
   "No welcome bonus for residents of France": "Kein Willkommensbonus bei Wohnsitz in Frankreich",
-  "350% and 250 free spins across five deposits": "350 % und 250 Freispiele für fünf Einzahlungen"
+  "350% and 250 free spins across five deposits": "350 % und 250 Freispiele für fünf Einzahlungen",
+  "Up to €3,000 and 360 free spins across three deposits": "Bis zu 3.000 € und 360 Freispiele für drei Einzahlungen"
 };

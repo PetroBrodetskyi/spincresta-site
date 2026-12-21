@@ -176,5 +176,6 @@ export default {
   "Up to €2,200 and 350 free spins over five deposits": "До 2 200 € і 350 фріспінів за п’ять депозитів",
   "Up to €1,000 over three deposits in eligible markets": "До 1 000 € за три депозити в країнах, де діє акція",
   "No welcome bonus for residents of France": "Вітальний бонус недоступний для резидентів Франції",
-  "350% and 250 free spins across five deposits": "350% і 250 фріспінів за п’ять депозитів"
+  "350% and 250 free spins across five deposits": "350% і 250 фріспінів за п’ять депозитів",
+  "Up to €3,000 and 360 free spins across three deposits": "До 3 000 € і 360 безкоштовних обертань за три депозити"
 };

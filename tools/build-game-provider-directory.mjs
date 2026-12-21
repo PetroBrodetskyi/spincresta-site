@@ -14,7 +14,7 @@ import { providerArticleLink } from './provider-article-link.mjs';
 
 const origin = 'https://spincresta.com';
 const locales = Object.keys(directoryCopy);
-const date = '2026-11-24';
+const date = '2026-12-21';
 const check = process.argv.includes('--check');
 const categories = ['slots', 'live', 'crash', 'table'];
 const prefix = lang => lang === 'en' ? '/' : `/${lang}/`;

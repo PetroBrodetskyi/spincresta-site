@@ -827,6 +827,25 @@ export const BRAND_SNAPSHOT_CONFIGS = {
   highnooncasino: casinoSnapshot([...sharedRtgGames, 'Scratch cards']),
   manhattanslots: casinoSnapshot(sharedRtgGames),
   ripper: casinoSnapshot(['Slots', 'Roulette', 'Scratch cards', 'Crash games']),
+  goldenmina: {
+    ...createGamesLiveConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Live games', 'Poker', 'Craps and dice', 'Keno', 'Crash games'],
+      ['Live shows', 'Live baccarat', 'Live blackjack', 'Live dice games', 'Other live games', 'Live poker', 'Live roulette'],
+    ),
+    gamesOnly: true,
+    showTabNotes: false,
+    labels: {
+      de: { 'Not surfaced:': 'Nicht gefunden:' },
+      es: { 'Not surfaced:': 'No vistos en el catálogo:' },
+      it: { 'Not surfaced:': 'Non trovati nel catalogo:' },
+      pl: { 'Not surfaced:': 'Nie znaleziono w katalogu:' },
+      uk: { 'Not surfaced:': 'Не знайдено в каталозі:' },
+      pt: { 'Not surfaced:': 'Não encontrados no catálogo:' },
+      fr: { 'Not surfaced:': 'Non repérés dans le catalogue :' },
+      hi: { 'Not surfaced:': 'सूची में नहीं मिले:' },
+      fi: { 'Not surfaced:': 'Ei löytynyt valikoimasta:' },
+    },
+  },
   rioace: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Crash games'],

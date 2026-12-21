@@ -59,6 +59,13 @@ const byReview = Object.freeze({
     'netent igrosoft egt-digital zitro elk-studios booming-games egaming jili 3-oaks hacksaw-gaming playson amusnet',
   ].join(' '),
   casinoso: 'platipus bgaming booongo novomatic playson pg-soft netent nolimit-city red-tiger turbo-games 100hp-gaming 1spin4win iconic21 habanero 77-gaming avatarux ruby-play aviatrix gamzix',
+  goldenmina: [
+    'hacksaw-gaming pragmatic-play netent red-tiger evolution pragmatic-live spribe bgaming inout evoplay',
+    'nolimit-city push-gaming spinomenal playson 1spin4win amatic avatarux belatra betgames big-time-gaming',
+    'booongo ela-games endorphina ezugi galaxsys gaming-corps habanero ka-gaming mascot microgaming',
+    'netgame novomatic onlyplay penguin-king pg-soft platipus play-n-go playtech quickspin relax-gaming',
+    'slotmill swintt tada-gaming thunderkick turbo-games wazdan yggdrasil',
+  ].join(' '),
   rioace: [
     'pragmatic-play hacksaw-gaming playson bgaming belatra iconic21 imagine-live evolution netent play-n-go',
     'playtech evoplay betgames betsoft-gaming 1x2gaming 3-oaks amatic amusnet apollo-games barbara-bang betsolutions',

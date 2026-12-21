@@ -2848,6 +2848,21 @@ export const BRANDS = [
     hasDetailPage: true,
   },
   {
+    name: 'GoldenMina',
+    bonus: 'Up to €3,000 and 360 free spins across three deposits',
+    cta: 'Play Now',
+    urlDetail: 'brands/goldenmina.html',
+    reviewUpdatedAt: '2026-12-21T16:05:00Z',
+    urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=129241',
+    image: 'images/goldenmina.svg',
+    bgColor: '#2A2D33',
+    // Campaign targeting is not verified player eligibility for country rankings.
+    offerCountries: ['IT', 'SE', 'GR', 'DE', 'FR'],
+    countries: [],
+    payments: ['visa', 'mastercard', 'banktransfer', 'revolut', 'applepay', 'googlepay', 'crypto'],
+    hasDetailPage: true,
+  },
+  {
     name: 'Crorewin',
     bonus: '125% +250 Free Spins - Start Fast With Crorewin',
     cta: 'Play Now',

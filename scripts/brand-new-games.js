@@ -65,6 +65,17 @@ export const BRAND_NEW_GAMES = {
     name,
     image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1797354013/spincresta/brands/casinoso/new-games/casinoso-new-game-${id}.webp`,
   })),
+  goldenmina: [
+    ['Flip the Bird: Max Chaos', 'flip-the-bird-max-chaos_rcjcyd'],
+    ['Aztec Legends Spins', 'aztec-legends-spins_v0qo5n'],
+    ['Hellmageddon', 'hellmageddon_hehw0e'],
+    ['Divine Fortune Gold Christmas', 'divine-fortune-gold-christmas_gllsnf'],
+    ['Sweet Bonanza Xmas 2500', 'sweet-bonanza-xmas-2500_ha9oay'],
+    ['Starlight Princess POP', 'starlight-princess-pop_pupr5y'],
+  ].map(([name, id]) => ({
+    name,
+    image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/spincresta/brands/goldenmina/new-games/goldenmina-new-game-${id}.webp`,
+  })),
   rioace: [
     ['Chests of Cai Shen Infinity', 1795956099, 'chests-of-cai-shen-infinity_njltln'],
     ['Jewels of Ra', 1795956102, 'jewels-of-ra_dxrelg'],
