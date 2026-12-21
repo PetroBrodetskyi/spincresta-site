@@ -152,7 +152,6 @@ export async function initArticleFeedback({ section, teaser, locale = 'en', endp
   const renderSummary = summary => {
     if (teaser) {
       teaser.innerHTML = renderRatingTeaser(summary, locale, feedbackCounts(summary, locale));
-      teaser.hidden = false;
     }
   };
   const load = async () => {

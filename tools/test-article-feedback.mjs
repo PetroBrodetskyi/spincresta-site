@@ -24,8 +24,11 @@ test('all editorial pages have one feedback section, a shared locale-independent
       assert.ok(html.includes('data-article-feedback="'+slug+'"'),path);
       assert.ok(html.includes('data-article="'+slug+'"'),path);
       assert.ok(html.includes('data-article-feedback-nav'),path);
-      assert.ok(html.includes('data-article-rating-teaser hidden'),path);
-      assert.match(html, /<div class="article-meta-row">\s*<div class="blog-article-meta">[\s\S]*?<\/div>\s*<a class="brand-rating-teaser article-rating-teaser"[^>]*><\/a>\s*<\/div>/,path);
+      const teaser = html.match(/<div class="article-meta-row">\s*<div class="blog-article-meta">[\s\S]*?<\/div>\s*<a class="brand-rating-teaser article-rating-teaser" href="#article-feedback" data-article-rating-teaser>([\s\S]*?)<\/a>\s*<\/div>/)?.[1];
+      assert.ok(teaser, path);
+      assert.equal((teaser.match(/class="brand-rating-star"/g) || []).length, 5, path);
+      assert.ok(teaser.includes(copy.rateTitle), path);
+      assert.doesNotMatch(teaser, /brand-rating-teaser-score|--rating-fill/, path);
       assert.match(html, /<div class="account-layout">[\s\S]*?<div class="account-panel editorial-article-prose[^>]*>[\s\S]*?<\/div>\s*<section class="brand-player-feedback article-feedback"[\s\S]*?<\/section>\s*<\/div>\s*<\/article>/,path);
       assert.ok(html.match(/<a href="#article-feedback" data-article-feedback-nav>[\s\S]*?<\/a>/)[0].includes(copy.rateTitle),path);
       assert.doesNotMatch(html, /id="article-feedback-title"|data-article-score|class="brand-feedback-heading"/,path);

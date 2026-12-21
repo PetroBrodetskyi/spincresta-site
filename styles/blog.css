@@ -110,7 +110,6 @@ html:root .editorial-reading-heading .blog-article-meta > span {
 }
 
 /* Editorial feedback uses the existing casino-feedback controls and cards. */
-.article-rating-teaser[hidden],
 .article-feedback [hidden] {
   display: none !important;
 }
@@ -129,7 +128,10 @@ html:root .editorial-reading-heading .blog-article-meta > span {
 }
 
 .article-meta-row .article-rating-teaser {
+  inline-size: 17rem;
   max-width: 100%;
+  justify-items: center;
+  line-height: 1.15;
 }
 
 .article-feedback {

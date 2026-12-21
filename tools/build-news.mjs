@@ -163,7 +163,7 @@ function content(lang, post) {
     <header class="account-dashboard-heading editorial-reading-heading">
       <h1 id="news-title">${newsIcon} ${escape(title)}</h1>
       <p class="news-lead">${prose(post,lead || summary,lang)}</p>
-      ${articleMetaRow(articleMeta(lang,post))}
+      ${articleMetaRow(articleMeta(lang,post), lang)}
     </header>
     <div class="account-layout">
       <aside class="account-sidebar editorial-contents"><p id="contents">${ui.contents}</p><nav class="account-menu" aria-labelledby="contents" data-editorial-contents>

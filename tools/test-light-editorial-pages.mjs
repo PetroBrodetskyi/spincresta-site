@@ -29,7 +29,7 @@ test('all localized editorial pages use the light shell with unique and addressa
       assert.match(main, /<nav class="account-menu" aria-labelledby="article-contents-title" data-editorial-contents>/, file);
       const contents = main.match(/<nav class="account-menu"[^>]*data-editorial-contents>[\s\S]*?<\/nav>/)[0];
       assert.deepEqual([...contents.matchAll(/href="#([^"]+)"/g)].map(match => match[1]), [...articleSections,'article-feedback'], file);
-      assert.match(main, /data-article-rating-teaser hidden/);
+      assert.match(main, /data-article-rating-teaser>\s*<span class="brand-rating-teaser-summary">/);
       assert.deepEqual([...main.matchAll(/<section aria-labelledby="([^"]+)"><h2 id="\1"/g)].map(match => match[1]), articleSections, file);
       assert.doesNotMatch(main, /data-editorial-panel/, file);
     } else {
