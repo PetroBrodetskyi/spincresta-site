@@ -135,7 +135,8 @@ function cards(lang, { home = false, except } = {}) {
   }));
   items.push(guide(lang));
   const tag = home || except ? 'h3' : 'h2';
-  return '<div class="news-grid">' + items.slice(0, home || except ? 3 : undefined).map(item =>
+  const limit = home ? 4 : except ? 3 : undefined;
+  return '<div class="news-grid">' + items.slice(0, limit).map(item =>
     `<article class="news-card" data-article-category="${item.category}"><div class="news-art${item.artStyle === 'illustration' ? ' news-art--illustration' : ''}"><img src="${item.image}" alt="" loading="lazy" /></div>
       <div class="news-copy"><${tag}><a href="${item.href}">${item.title}</a></${tag}>${item.meta || ''}</div></article>`).join('\n') + '</div>';
 }
