@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { NATIONAL_COPY } from './national-casino-review-copy.mjs';
 import { BRANDS } from '../scripts/brands.js';
+import { syncUnavailableBrandMarkup } from './sync-brand-availability.mjs';
 import { BRAND_HOMEPAGE_SCREENSHOTS } from '../scripts/brand-homepage-screenshots.js';
 import { REVIEW_IMAGE_LABELS } from './localized-editorial-corrections.mjs';
 
@@ -15,8 +16,8 @@ const bonusTitles = {en:'Welcome Bonuses & Wagering',de:'Willkommensboni & Umsat
 const brand = BRANDS.find(item => item.name === 'National Casino');
 const screenshot = BRAND_HOMEPAGE_SCREENSHOTS['national-casino'];
 const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
-const sectionPattern = id => new RegExp(`<section class="container" id="${id}">[\\s\\S]*?<\\/section>`);
-const title = (html, id) => html.match(sectionPattern(id))?.[0].match(/<h2 class="title">(.*?)<\/h2>/)?.[1];
+const sectionPattern = id => new RegExp(`<section class="container" id="${id}"[^>]*>[\\s\\S]*?<\\/section>`);
+const title = (html, id) => html.match(sectionPattern(id))?.[0].match(/<h2 class="title"[^>]*>(.*?)<\/h2>/)?.[1];
 const cards = rows => `<div class="features-grid premium-grid">${rows.map(([h,p]) => `<article class="feature-card glass-card"><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join('')}</div>`;
 const table = (heads, rows) => `<div class="table-wrap"><table><thead><tr>${heads.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map(value => `<td>${esc(value)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 if (!brand || !screenshot) throw new Error('Missing National Casino registry');
@@ -29,7 +30,6 @@ for (const locale of locales) {
     .replaceAll('20Bet', 'National Casino').replaceAll('20bet', 'national-casino')
     .replaceAll('alt="National Casino logo"', `alt="${esc(REVIEW_IMAGE_LABELS[locale].logo('National Casino'))}"`)
     .replaceAll('images/national-casino.webp', 'images/national-casino.svg')
-    .replaceAll('offer_id=127265', 'offer_id=127266')
     .replaceAll('20261004-20bet-1', '20261004-national-casino-1');
   if (locale === 'fi') html = html.replaceAll('National Casinoin', 'National Casinon').replaceAll('National Casinoista', 'National Casinosta');
   const labels = Object.fromEntries(['verdict','bonus','games','sports','payments','safety'].map(id => [id,title(html,`national-casino-${id}`)]));
@@ -76,6 +76,14 @@ for (const locale of locales) {
     return open+JSON.stringify(schema)+close;
   });
   if (/Pinco|pinco|Planbet|planbet|20Bet|20bet|50x|Carlitta|Sources Checked/.test(html)) throw new Error(`${locale}: template facts leaked`);
+  html = syncUnavailableBrandMarkup(html, brand, locale);
+  if (!brand.temporarilyUnavailable) {
+    const hero = fs.readFileSync(prefix(locale) + 'brands/pinco/index.html', 'utf8')
+      .match(/<div class="hero-cta-wrapper">[\s\S]*?<\/div>/)?.[0];
+    if (!hero || !brand.urlCasino) throw new Error(locale + ': missing hero CTA');
+    html = html.replace(/<div class="hero-cta-wrapper">[\s\S]*?<\/div>/,
+      () => hero.replace(/href="[^"]+"/, () => 'href="' + esc(brand.urlCasino) + '"'));
+  }
   const output=`${prefix(locale)}brands/national-casino/index.html`;
   fs.mkdirSync(path.dirname(output), {recursive:true});
   fs.writeFileSync(output,html);
@@ -87,7 +95,9 @@ for (const locale of locales) {
   const sourceRow=catalog.match(rowPattern('casinova'))?.[0];
   if (!sourceRow) throw new Error(`${locale}: catalogue template missing`);
   let row=sourceRow.replaceAll('Casinova','National Casino').replaceAll('casinova','national-casino')
-    .replace(/href="https?:[^"]+"/g, () => `href="${esc(brand.urlCasino)}"`).replaceAll('#1E1F2B', brand.bgColor);
+    .replaceAll('#1E1F2B', brand.bgColor);
+  row = syncUnavailableBrandMarkup(row, brand, locale)
+    .replace(/href="https?:[^"]+"/g, () => `href="${esc(brand.urlCasino)}"`);
   const names=new Intl.DisplayNames([locale],{type:'region'});
   const countries=brand.countries.map(code => names.of(code)).join(', ');
   let para=0;

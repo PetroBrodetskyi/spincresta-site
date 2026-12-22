@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { BET20_COPY } from './20bet-review-copy.mjs';
 import { BRANDS } from '../scripts/brands.js';
+import { syncUnavailableBrandMarkup } from './sync-brand-availability.mjs';
 import { BRAND_HOMEPAGE_SCREENSHOTS } from '../scripts/brand-homepage-screenshots.js';
 
 // Reuse the established layout, replacing every template fact with researched copy.
@@ -12,8 +13,8 @@ const conditions = {en:'Conditions',de:'Bedingungen',es:'Condiciones',it:'Condiz
 const brand = BRANDS.find(item => item.name === '20Bet');
 const screenshot = BRAND_HOMEPAGE_SCREENSHOTS['20bet'];
 const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
-const sectionPattern = id => new RegExp(`<section class="container" id="${id}">[\\s\\S]*?<\\/section>`);
-const title = (html, id) => html.match(sectionPattern(id))?.[0].match(/<h2 class="title">(.*?)<\/h2>/)?.[1];
+const sectionPattern = id => new RegExp(`<section class="container" id="${id}"[^>]*>[\\s\\S]*?<\\/section>`);
+const title = (html, id) => html.match(sectionPattern(id))?.[0].match(/<h2 class="title"[^>]*>(.*?)<\/h2>/)?.[1];
 const cards = rows => `<div class="features-grid premium-grid">${rows.map(([h,p]) => `<article class="feature-card glass-card"><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join('')}</div>`;
 const table = (heads, rows) => `<div class="table-wrap"><table><thead><tr>${heads.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map(value => `<td>${esc(value)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 if (!brand || !screenshot) throw new Error('Missing 20Bet registry');
@@ -25,7 +26,6 @@ for (const locale of locales) {
     .replaceAll(BRAND_HOMEPAGE_SCREENSHOTS.pinco, screenshot)
     .replaceAll('Pinco', '20Bet').replaceAll('pinco', '20bet')
     .replaceAll('images/20bet.svg', 'images/20bet.webp')
-    .replaceAll('offer_id=123113', 'offer_id=127265')
     .replaceAll('width="3024" height="1582"', 'width="3024" height="1572"')
     .replaceAll('20261004-pinco-1', '20261004-20bet-1');
   if (locale === 'fi') html = html.replace(/20Betn\b/g, '20Betin').replaceAll('20Betsta', '20Betista');
@@ -72,6 +72,14 @@ for (const locale of locales) {
     return open+JSON.stringify(schema)+close;
   });
   if (/Pinco|pinco|Planbet|planbet|50x|Carlitta|Sources Checked/.test(html)) throw new Error(`${locale}: template facts leaked`);
+  html = syncUnavailableBrandMarkup(html, brand, locale);
+  if (!brand.temporarilyUnavailable) {
+    const hero = fs.readFileSync(prefix(locale) + 'brands/pinco/index.html', 'utf8')
+      .match(/<div class="hero-cta-wrapper">[\s\S]*?<\/div>/)?.[0];
+    if (!hero || !brand.urlCasino) throw new Error(locale + ': missing hero CTA');
+    html = html.replace(/<div class="hero-cta-wrapper">[\s\S]*?<\/div>/,
+      () => hero.replace(/href="[^"]+"/, () => 'href="' + esc(brand.urlCasino) + '"'));
+  }
   const output=`${prefix(locale)}brands/20bet/index.html`;
   fs.mkdirSync(path.dirname(output), {recursive:true});
   fs.writeFileSync(output,html);
@@ -84,7 +92,9 @@ for (const locale of locales) {
   if (!sourceRow) throw new Error(`${locale}: catalogue template missing`);
   let row=sourceRow.replaceAll('Casinova','20Bet').replaceAll('casinova','20bet')
     .replaceAll('images/20bet.svg','images/20bet.webp')
-    .replace(/href="https?:[^"]+"/g, () => `href="${esc(brand.urlCasino)}"`).replaceAll('#1E1F2B', brand.bgColor);
+    .replaceAll('#1E1F2B', brand.bgColor);
+  row = syncUnavailableBrandMarkup(row, brand, locale)
+    .replace(/href="https?:[^"]+"/g, () => `href="${esc(brand.urlCasino)}"`);
   const names=new Intl.DisplayNames([locale],{type:'region'});
   const countries=brand.countries.map(code => names.of(code)).join(', ');
   let para=0;

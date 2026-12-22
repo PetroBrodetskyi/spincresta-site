@@ -3,9 +3,11 @@ import vm from 'node:vm';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { BRANDS } from '../scripts/brands.js';
-import { syncBrandCasinoLinks } from '../scripts/pages/brand-layout.js';
+import { renderBrandNewGamesPanel, syncBrandCasinoLinks } from '../scripts/pages/brand-layout.js';
+import { BRAND_NEW_GAMES } from '../scripts/brand-new-games.js';
 import { BRAND_HOMEPAGE_SCREENSHOTS } from '../scripts/brand-homepage-screenshots.js';
 import { PINCO_COPY } from './pinco-review-copy.mjs';
+import { unavailableLabel } from './sync-brand-availability.mjs';
 
 const locales = ['en', 'de', 'es', 'it', 'pl', 'uk', 'pt', 'fr', 'hi', 'fi'];
 const migrated = BRANDS.filter(brand => brand.urlCasino?.startsWith('https://offers-armada.com/click?'));
@@ -104,7 +106,7 @@ test('unknown, blocked and temporarily unavailable brands never re-enable CTAs',
 test('game and sticky links use the approved registry destination', () => {
   const layout = fs.readFileSync('scripts/pages/brand-layout.js', 'utf8');
   assert.ok(layout.indexOf('syncBrandCasinoLinks(document.body, pageBrand)') < layout.indexOf('applyBrandStickyReviewLayout();'));
-  assert.match(layout, /const casinoHref = !pageBrand\?\.notRecommended && !pageBrand\?\.temporarilyUnavailable &&\s*typeof pageBrand\?\.urlCasino === 'string' \? pageBrand\.urlCasino\.trim\(\) : ''/);
+  assert.match(layout, /const casinoHref = getBrandReviewCasinoHref\(pageBrand\)/);
   assert.match(layout, /if \(!casinoHref\) return `<article class="brand-new-game-card">/);
   const page = fs.readFileSync('scripts/pages/brand.js', 'utf8');
   assert.ok(page.includes("const casinoHref = heroCta?.getAttribute('href')?.trim() || ''"));
@@ -160,4 +162,37 @@ test('Pinco regenerates every locale without Planbet or changes to the review sh
     },
     BRANDS, PINCO_COPY, console: { log() {} },
   });
+});
+
+test('20Bet and National Casino keep disabled actions in reviews and catalogs', () => {
+  for (const slug of ['20bet', 'national-casino']) {
+    const brand = BRANDS.find(item => item.urlDetail === 'brands/' + slug + '.html');
+    assert.equal(brand.urlCasino, '');
+    assert(brand.hasDetailPage && brand.notRecommended && brand.temporarilyUnavailable);
+    for (const locale of locales) {
+      const prefix = locale === 'en' ? '' : locale + '/';
+      const review = fs.readFileSync(prefix + 'brands/' + slug + '/index.html', 'utf8');
+      assert.deepEqual(externalClicks(review), []);
+      assert(review.includes('href="https://spincresta.com/' + prefix + 'brands/' + slug + '/"'));
+      const catalog = fs.readFileSync(prefix + 'casinos-and-betting/index.html', 'utf8');
+      const row = catalog.match(/<article class="casino-list-row"[^>]*>[\s\S]*?<\/article>/g)
+        .find(item => item.includes('href="/' + prefix + 'brands/' + slug + '/"'));
+      assert(row);
+      assert.deepEqual(externalClicks(row), []);
+      for (const [markup, name] of [[review, 'cta-brands'], [row, 'cta']]) {
+        assert(markup.includes('<button class="' + name + ' cta-blocked" type="button" disabled aria-disabled="true">' + unavailableLabel(locale) + '</button>'));
+        assert(!markup.includes('href=""'));
+      }
+    }
+    const games = BRAND_NEW_GAMES[slug].slice(0, 1);
+    const render = pageBrand => renderBrandNewGamesPanel({
+      games, pageBrand, brandName: brand.name, heading: 'Games',
+      escapeHtml: value => value.replaceAll('&', '&amp;'), localeText: en => en,
+    });
+    assert.match(render(brand), /<article class="brand-new-game-card">/);
+    const replacement = { ...brand, notRecommended: false, temporarilyUnavailable: false, urlCasino: 'https://tracker.example/click?offer_id=99' };
+    assert.deepEqual(externalClicks(render({...replacement, temporarilyUnavailable: true})), []);
+    assert.deepEqual(externalClicks(render(replacement)), [replacement.urlCasino]);
+    assert.equal(syncBrandCasinoLinks(root([link('/not-an-affiliate')]), brand), 0);
+  }
 });

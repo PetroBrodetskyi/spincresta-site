@@ -2,10 +2,33 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
 import { COUNTRIES } from '../scripts/countries.js';
+import { BRANDS } from '../scripts/brands.js';
+import { getCountryCardBrands } from '../scripts/featured-brands.js';
 import { HOME_LABELS } from './polish-homepage-labels.mjs';
 import { simplifyCountryCatalog } from './simplify-country-catalogs.mjs';
 
 const root = new URL('../', import.meta.url);
+
+test('country cards skip disabled offers and retain priority and registry order for ties', () => {
+  const brands = [
+    { name: 'First', countries: ['ES'] },
+    { name: 'Paused', countries: ['ES'], temporarilyUnavailable: true, countryPagePriority: 1 },
+    { name: 'Blocked', countries: ['ES'], notRecommended: true },
+    { name: 'Other market', countries: ['IT'] },
+    { name: 'Priority', countries: ['es'], countryPagePriority: 2 },
+    { name: 'Last', countries: ['ES'] },
+  ];
+  assert.deepEqual(getCountryCardBrands(brands, 'ES').map(b => b.name), ['Priority', 'First', 'Last']);
+  assert.deepEqual(getCountryCardBrands(brands.slice(1, 3), 'ES'), []);
+});
+
+test('each country grid includes all and only eligible brands', () => {
+  for (const { code } of COUNTRIES) {
+    const expected = BRANDS.filter(brand => !brand.notRecommended && !brand.temporarilyUnavailable &&
+      brand.countries?.some(market => market.toLowerCase() === code));
+    assert.deepEqual(new Set(getCountryCardBrands(BRANDS, code)), new Set(expected), code);
+  }
+});
 
 for (const locale of Object.keys(HOME_LABELS)) {
   test(`${locale}: all country catalogs retain their original routes and editorial sections`, () => {

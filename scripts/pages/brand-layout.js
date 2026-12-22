@@ -5,11 +5,16 @@ import { bindImagePreview } from '../image-preview.js?v=20261119-preview-loader'
 export const resolveBrandNewGames = (pageKey, registry, normalizeKey) =>
   registry[pageKey] || registry[normalizeKey(pageKey)] || [];
 
+export const getBrandReviewCasinoHref = brand => {
+  if (brand?.notRecommended || brand?.temporarilyUnavailable) return '';
+  return typeof brand?.urlCasino === 'string' ? brand.urlCasino.trim() : '';
+};
+
 // brands.js is authoritative even when an older review contains a stale href.
 // Run before the layout copies the hero CTA into the sticky bar.
 export const syncBrandCasinoLinks = (root, brand) => {
-  const href = typeof brand?.urlCasino === 'string' ? brand.urlCasino.trim() : '';
-  if (!href || brand.notRecommended || brand.temporarilyUnavailable) return 0;
+  const href = getBrandReviewCasinoHref(brand);
+  if (!href) return 0;
   let updated = 0;
   root.querySelectorAll('a.cta-brands, a.brand-sticky-title, a.brand-new-game-card').forEach(link => {
     if (link.getAttribute('aria-disabled') === 'true' || link.dataset.blockedCta === 'true') return;
@@ -54,8 +59,7 @@ export const isBrandSportsSection = ({kind, id, heading}) => {
 // Shared by the browser layout and reviews that pre-render game cards.
 export const renderBrandNewGamesPanel = ({ games, pageBrand, brandName, heading, escapeHtml, localeText }) => {
   if (!games.length) return '';
-  const casinoHref = !pageBrand?.notRecommended && !pageBrand?.temporarilyUnavailable &&
-    typeof pageBrand?.urlCasino === 'string' ? pageBrand.urlCasino.trim() : '';
+  const casinoHref = getBrandReviewCasinoHref(pageBrand);
   const cardMarkup = game => {
     const cardContent = `<div class="brand-new-game-media game-art-backdrop">
         <img

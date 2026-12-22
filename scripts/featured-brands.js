@@ -13,9 +13,21 @@ export const getBrandDetailSlug = brand =>
     .replace(/\.html$/i, '')
     .replace(/^\/+|\/+$/g, '');
 
+const isAvailable = brand => !brand.notRecommended && !brand.temporarilyUnavailable;
+
+export const getCountryCardBrands = (brands, countryCode) => {
+  const market = countryCode.toUpperCase();
+  const priority = brand => Number.isFinite(brand.countryPagePriority)
+    ? brand.countryPagePriority
+    : Number.MAX_SAFE_INTEGER;
+  return brands
+    .filter(brand => isAvailable(brand) && brand.countries?.some(code => code.toUpperCase() === market))
+    .sort((a, b) => priority(a) - priority(b));
+};
+
 const selectFeaturedBrands = (brands, slugs) => {
   const brandBySlug = new Map(brands.filter(brand =>
-    brand.hasDetailPage && brand.urlDetail && !brand.notRecommended && !brand.temporarilyUnavailable
+    brand.hasDetailPage && brand.urlDetail && isAvailable(brand)
   ).map(brand => [getBrandDetailSlug(brand), brand]));
   return slugs.map(slug => brandBySlug.get(slug)).filter(Boolean);
 };

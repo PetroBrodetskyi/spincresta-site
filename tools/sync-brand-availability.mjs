@@ -35,7 +35,13 @@ export function syncUnavailableBrandMarkup(html, brand, locale) {
   const slug = slugFor(brand);
   const label = unavailableLabel(locale);
   const pageBrand = html.match(/<body\b[^>]*\bdata-brand="([^"]+)"/)?.[1];
-  if (pageBrand === slug) return disableCtas(html, 'cta-brands', label);
+  if (pageBrand === slug) {
+    const disabled = disableCtas(html, 'cta-brands', label);
+    // Some compact reviews already had the outgoing link removed entirely.
+    if (disabled.includes('class="hero-cta-wrapper"')) return disabled;
+    return disabled.replace(/(<section class="hero container"><div class="hero-content glass-card">[\s\S]*?<p class="hero-subtitle editorial-meta">[^<]*<\/p>)(<\/div><\/section>)/,
+      `$1<div class="hero-cta-wrapper"><button class="cta-brands cta-blocked" type="button" disabled aria-disabled="true">${label}</button></div>$2`);
+  }
 
   return html.replace(/<article\b[^>]*class="casino-list-row"[\s\S]*?<\/article>/g, row => {
     if (!row.includes(`brands/${slug}/`) && !row.includes(`brands/${slug}.html`)) return row;

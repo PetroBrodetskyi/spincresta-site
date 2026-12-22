@@ -8,7 +8,7 @@ import { BET20_COPY } from './20bet-review-copy.mjs';
 
 const locales=['en','de','es','it','pl','uk','pt','fr','hi','fi'];
 const brand=BRANDS.find(item => item.name === '20Bet');
-assert.equal(brand.urlCasino,'https://armadaapp.media-412.com/click?pid=3862&offer_id=127265');
+assert.equal(brand.urlCasino, '');
 assert.equal(brand.bgColor,'#0D1D34');
 assert.equal(brand.image,'images/20bet.webp');
 assert(fs.existsSync(brand.image));
@@ -19,7 +19,7 @@ for (const code of ['AU','BE','EE','FR','IS','LV','LT','LU','NL','RU','TR','UG',
 assert(brand.countries.includes('JP'));
 for (const locale of locales) assert(brand.bonusByCountry.JP[locale]);
 assert.equal(brand.hasDetailPage,true);
-assert(!brand.notRecommended && !brand.temporarilyUnavailable);
+assert(brand.notRecommended && brand.temporarilyUnavailable);
 assert.deepEqual(brand.payments,['visa','mastercard','skrill','neteller','webmoney','ecopayz','banktransfer']);
 for (const method of brand.payments) assert(fs.existsSync(`icons/payments/${method}.svg`));
 assert.equal(BRAND_NEW_GAMES['20bet'].length,6);
@@ -50,7 +50,7 @@ for (const locale of locales) {
   assert.deepEqual(sections,expectedSections,`${file}: section parity`);
   for (const id of ['verdict','bonus','games','sports','payments','safety']) assert(sections.includes(`20bet-${id}`),file);
   assert(html.includes(esc(c.snapshot)),`${file}: public Snapshot introduction`);
-  assert(!html.match(/<section class="container" id="20bet-payments">[\s\S]*?<\/section>/)[0].includes('class="section-intro"'),`${file}: removed payment introduction returned`);
+  assert(!html.match(/<section class="container" id="20bet-payments"[^>]*>[\s\S]*?<\/section>/)[0].includes('class="section-intro"'),`${file}: removed payment introduction returned`);
   assert(/id="brand-payments"><\/div><\/div><\/section>/.test(html),`${file}: payment logos must remain without the removed paragraph`);
   assert.equal(BRAND_SNAPSHOT_CONFIGS['20bet'].notes[locale],c.note);
   for (const phrase of ['support@20bet.com','OGL/2024/590/0758','TechSolutions Group N.V.','144920','120','180','500','90','24']) assert(html.includes(phrase),`${file}: missing ${phrase}`);

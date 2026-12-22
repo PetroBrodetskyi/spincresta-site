@@ -8,7 +8,7 @@ import { NATIONAL_COPY } from './national-casino-review-copy.mjs';
 
 const locales=['en','de','es','it','pl','uk','pt','fr','hi','fi'];
 const brand=BRANDS.find(item => item.name === 'National Casino');
-assert.equal(brand.urlCasino,'https://armadaapp.media-412.com/click?pid=3862&offer_id=127266');
+assert.equal(brand.urlCasino, '');
 assert.equal(brand.bgColor,'#292526');
 assert.equal(brand.image,'images/national-casino.svg');
 assert(fs.existsSync(brand.image));
@@ -21,7 +21,7 @@ for (const locale of locales) for (const country of ['FI','JP']) assert(brand.bo
 assert(brand.countries.includes('AU'));
 assert(brand.countries.includes('FI'));
 assert.equal(brand.hasDetailPage,true);
-assert(!brand.notRecommended && !brand.temporarilyUnavailable);
+assert(brand.notRecommended && brand.temporarilyUnavailable);
 assert.deepEqual(brand.payments,['visa','mastercard','skrill','neteller','banktransfer','flexepin']);
 for (const method of brand.payments) assert(fs.existsSync(`icons/payments/${method}.svg`));
 assert.equal(BRAND_NEW_GAMES['national-casino'].length,6);
@@ -52,7 +52,7 @@ for (const locale of locales) {
   assert.deepEqual(sections,expectedSections,`${file}: section parity`);
   for (const id of ['verdict','bonus','games','sports','payments','safety']) assert(sections.includes(`national-casino-${id}`),file);
   assert(html.includes(esc(c.snapshot)),`${file}: public Snapshot introduction`);
-  assert(!html.match(/<section class="container" id="national-casino-payments">[\s\S]*?<\/section>/)[0].includes('class="section-intro"'),`${file}: removed payment introduction returned`);
+  assert(!html.match(/<section class="container" id="national-casino-payments"[^>]*>[\s\S]*?<\/section>/)[0].includes('class="section-intro"'),`${file}: removed payment introduction returned`);
   assert(/id="brand-payments"><\/div><\/div><\/section>/.test(html),`${file}: payment logos must remain without the removed paragraph`);
   assert.equal(BRAND_SNAPSHOT_CONFIGS['national-casino'].notes[locale],c.note);
   for (const phrase of ['support@nationalcasino.com','OGL/2024/590/0758','TechSolutions Group N.V.','144920','100','500','750','90','24','14']) assert(html.includes(phrase),`${file}: missing ${phrase}`);

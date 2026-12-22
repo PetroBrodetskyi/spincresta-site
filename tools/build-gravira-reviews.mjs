@@ -18,7 +18,7 @@ const casinoType = {en:'Casino',de:'Casino',es:'Casino',it:'Casinò',pl:'Kasyno'
 const brand = BRANDS.find(item => item.name === 'Gravira');
 const screenshot = BRAND_HOMEPAGE_SCREENSHOTS.gravira;
 const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
-const sectionPattern = id => new RegExp(`<section class="container" id="${id}">[\\s\\S]*?<\\/section>`);
+const sectionPattern = id => new RegExp(`<section class="container" id="${id}"[^>]*>[\\s\\S]*?<\\/section>`);
 const title = (html,id) => html.match(sectionPattern(id))?.[0].match(/<h2 class="title"[^>]*>(.*?)<\/h2>/)?.[1];
 const cards = rows => `<div class="features-grid premium-grid">${rows.map(([h,p]) => `<article class="feature-card glass-card"><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join('')}</div>`;
 const table = (heads,rows) => `<div class="table-wrap"><table><thead><tr>${heads.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(row => `<tr>${row.map(value => `<td>${esc(value)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
@@ -30,8 +30,16 @@ for (const locale of locales) {
   let html = fs.readFileSync(`${prefix(locale)}brands/national-casino/index.html`,'utf8')
     .replaceAll(BRAND_HOMEPAGE_SCREENSHOTS['national-casino'],screenshot)
     .replaceAll('National Casino','Gravira').replaceAll('national-casino','gravira')
-    .replaceAll('offer_id=127266','offer_id=126829')
     .replaceAll('20261004-gravira-1',version);
+  const templateHero = fs.readFileSync(prefix(locale) + 'brands/pinco/index.html', 'utf8')
+    .match(/<div class="hero-cta-wrapper">[\s\S]*?<\/div>/)?.[0];
+  if (!templateHero || !brand.urlCasino) throw new Error(locale + ': Gravira hero CTA unavailable');
+  const graviraHero = templateHero.replace(/href="[^"]+"/, () => 'href="' + esc(brand.urlCasino) + '"');
+  if (html.includes('class="hero-cta-wrapper"')) {
+    html = html.replace(/<div class="hero-cta-wrapper">[\s\S]*?<\/div>/, graviraHero);
+  } else {
+    html = html.replace(/<\/div><\/section>/, match => graviraHero + match);
+  }
   const labels = Object.fromEntries(['verdict','bonus','games','payments','safety'].map(id => [id,title(html,`gravira-${id}`)]));
   labels.bonus = esc(bonusTitles[locale]);
   labels.rewards = esc(c.rewardsTitle);
@@ -84,17 +92,17 @@ for (const locale of locales) {
   const catalogFile=`${prefix(locale)}casinos-and-betting/index.html`;
   let catalog=fs.readFileSync(catalogFile,'utf8');
   const rowPattern=slug => new RegExp(`<article class="casino-list-row"[^>]*data-brand-slug="${slug}">[\\s\\S]*?<\\/article>`);
-  const sourceRow=catalog.match(rowPattern('national-casino'))?.[0];
+  const sourceRow=catalog.match(rowPattern('casinova'))?.[0];
   if (!sourceRow) throw new Error(`${locale}: catalogue template missing`);
-  let row=sourceRow.replaceAll('National Casino','Gravira').replaceAll('national-casino','gravira')
-    .replaceAll('offer_id=127266','offer_id=126829').replaceAll('#292526',brand.bgColor)
+  let row=sourceRow.replaceAll('Casinova','Gravira').replaceAll('casinova','gravira')
+    .replace(/href="https?:[^"]+"/g, () => `href="${esc(brand.urlCasino)}"`).replaceAll('#1E1F2B',brand.bgColor)
     .replace('data-type="casino-betting"','data-type="casino"');
   const country=new Intl.DisplayNames([locale],{type:'region'}).of('CA');
   let para=0;
   const values=[casinoType[locale],c.headline,`${country}. ${c.catalogNote}`];
   row=row.replace(/(<p class="casino-bonus"><strong>.*?<\/strong>)\s*[\s\S]*?(<\/p>)/g,(_,open,close) => `${open} ${esc(values[para++])}${close}`);
   if (para !== 3) throw new Error(`${locale}: catalogue fields changed`);
-  catalog=rowPattern('gravira').test(catalog) ? catalog.replace(rowPattern('gravira'),row) : catalog.replace(rowPattern('national-casino'),sourceRow+'\n            '+row);
+  catalog=rowPattern('gravira').test(catalog) ? catalog.replace(rowPattern('gravira'),row) : catalog.replace(rowPattern('casinova'),sourceRow+'\n            '+row);
   catalog=catalog.replaceAll('20261004-national-casino-1',version);
   fs.writeFileSync(catalogFile,catalog);
   console.log(`Built ${output} and catalogue row`);

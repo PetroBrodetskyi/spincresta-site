@@ -1,9 +1,9 @@
 ﻿// =====================
 // IMPORTS
 // =====================
-import { BRANDS } from './brands.js?v=20261217-getx';
+import { BRANDS } from './brands.js?v=20261222-availability';
 import { COUNTRIES } from './countries.js';
-import { getFeaturedHomeBrands } from './featured-brands.js?v=20261119-shared-search';
+import { getCountryCardBrands, getFeaturedHomeBrands } from './featured-brands.js?v=20261222-availability';
 import { initFaqSections } from './faq.js?v=20261119-faq-layout';
 import { initFooterNewsletter } from './footer-newsletter.js?v=20261206-search-snippet';
 import { layoutFooter } from './footer-layout.js?v=20261217-news';
@@ -2573,11 +2573,15 @@ const applyNotRecommendedBrandPage = brand => {
 
 const applyNotRecommendedCasinoRows = () => {
   const blockedByPath = new Map(
-    BRANDS.filter(brand => brand.notRecommended && brand.urlDetail).flatMap(brand => [
+    BRANDS.filter(brand => (brand.notRecommended || brand.temporarilyUnavailable) && brand.urlDetail).flatMap(brand => [
       [getBrandDetailPath(brand), brand],
       [brandPagePath(brand), brand],
     ])
   );
+
+  document.querySelectorAll('.country-review-directory nav a[href]').forEach(link => {
+    link.classList.toggle('is-unavailable', blockedByPath.has(normalizePagePath(link.getAttribute('href'))));
+  });
 
   document.querySelectorAll('body.casinos-page .casino-list-row').forEach(row => {
     const detailLink = row.querySelector('.home-new-review-card[href], .casino-name a[href], .casino-list-logo a[href]');
@@ -3032,23 +3036,6 @@ const renderBrandList = (brands, containerSelector, emptyText) => {
 
   renderNextBatch();
 };
-
-const sortCountryBrands = brands =>
-  brands
-    .map((brand, index) => ({ brand, index }))
-    .sort((a, b) => {
-      const blockedA = a.brand.notRecommended || a.brand.temporarilyUnavailable ? 1 : 0;
-      const blockedB = b.brand.notRecommended || b.brand.temporarilyUnavailable ? 1 : 0;
-      const priorityA = Number.isFinite(a.brand.countryPagePriority)
-        ? a.brand.countryPagePriority
-        : Number.MAX_SAFE_INTEGER;
-      const priorityB = Number.isFinite(b.brand.countryPagePriority)
-        ? b.brand.countryPagePriority
-        : Number.MAX_SAFE_INTEGER;
-
-      return blockedA - blockedB || priorityA - priorityB || a.index - b.index;
-    })
-    .map(({ brand }) => brand);
 
 const getCountryFilterDefinitions = () => [
   {
@@ -3584,9 +3571,7 @@ export const initCasinoPage = async () => {
 
   if (pageCountry) {
     initCountryGuideCarousels();
-    const brands = sortCountryBrands(
-      BRANDS.filter(b => b.countries?.some(c => c.toUpperCase() === pageCountry))
-    );
+    const brands = getCountryCardBrands(BRANDS, pageCountry);
 
     initCountryBrandFilters(pageCountry, brands, filteredBrands => {
       renderBrandList(filteredBrands, '#brand-cards', uiCopy.noFilterMatches);

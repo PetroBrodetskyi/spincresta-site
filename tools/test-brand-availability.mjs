@@ -78,7 +78,7 @@ test('localized A–Z review tiles display the unavailable status outside the se
     normalizePagePath: String,
     getBrandDetailPath: brand => '/' + brand.urlDetail.replace('.html', '/'),
     brandPagePath: brand => '/uk/' + brand.urlDetail.replace('.html', '/'),
-    document: { querySelectorAll: () => [row], createElement: () => ({}) },
+    document: { querySelectorAll: selector => selector.includes('.casino-list-row') ? [row] : [], createElement: () => ({}) },
     getDisabledBrandCopy: () => ({ cta: 'Наразі недоступне' }),
   });
   run();
@@ -89,6 +89,31 @@ test('localized A–Z review tiles display the unavailable status outside the se
   const existing = status;
   run();
   assert.equal(status, existing);
+});
+
+test('country review links stay navigable and only inactive brands get muted text', () => {
+  const source = fs.readFileSync('scripts/main.js', 'utf8')
+    .match(/const applyNotRecommendedCasinoRows = \(\) => \{[\s\S]*?\n};/)?.[0];
+  const brands = [
+    { urlDetail: '/brands/active/' },
+    { urlDetail: '/brands/paused/', temporarilyUnavailable: true },
+    { urlDetail: '/brands/blocked/', notRecommended: true },
+  ];
+  const links = brands.map(({ urlDetail }) => ({
+    getAttribute: key => key === 'href' ? '/uk' + urlDetail : null,
+    classList: { toggle(name, on) { assert.equal(name, 'is-unavailable'); this.muted = on; } },
+  }));
+  const run = vm.runInNewContext(source + '\napplyNotRecommendedCasinoRows;', {
+    BRANDS: brands, normalizePagePath: String,
+    getBrandDetailPath: brand => brand.urlDetail,
+    brandPagePath: brand => '/uk' + brand.urlDetail,
+    document: { querySelectorAll: selector => selector === '.country-review-directory nav a[href]' ? links : [] },
+  });
+  run();
+  assert.deepEqual(links.map(link => link.classList.muted), [false, true, true]);
+  brands[1].temporarilyUnavailable = false;
+  run();
+  assert.equal(links[1].classList.muted, false);
 });
 
 test('unavailable grid cards omit the Review button but still open their brand page', () => {
