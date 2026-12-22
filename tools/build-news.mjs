@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { articleCategories, newsCopy } from './news-copy.mjs';
 import { syncDefaultTheme } from './sync-default-theme.mjs';
+import { renderTags, socialTags, syncSocialPreview } from './social-preview.mjs';
 import { siteIconMarkup } from '../scripts/site-icons.js';
 import { renderCountryHubLinks } from './country-hub-links.mjs';
 import { latestReviewSection } from './latest-review-section.mjs';
@@ -202,7 +203,7 @@ function head(lang, post) {
   const title = (post ? post.translations[lang].title : ui.news);
   const name = title.includes('SpinCresta') ? title : title + ' | SpinCresta';
   const description = post ? post.translations[lang].summary.replace(/\[([^\]]+)\]/g, '$1') : ui.description;
-  const image = origin + (post?.image || posts[0].image);
+  const share = socialTags(post ? 'articles/' + post.slug : 'articles', lang);
   const org = { '@type': 'Organization', name: 'SpinCresta', url: origin + '/', logo: origin + '/images/email/spincresta.png' };
   const trail = [['SpinCresta', root(lang)], [ui.news, archive(lang)]];
   if (post) trail.push([title, route(lang, post)]);
@@ -212,7 +213,7 @@ function head(lang, post) {
       { '@type': 'BreadcrumbList', itemListElement: trail.map(([name, href], i) =>
         ({ '@type': 'ListItem', name, position: i + 1, item: origin + href })) },
       post ? {
-        '@type': 'Article', url, mainEntityOfPage: url, headline: title, description, image,
+        '@type': 'Article', url, mainEntityOfPage: url, headline: title, description, image: origin + post.image,
         inLanguage: lang, articleSection: category(lang, post), datePublished: post.date, dateModified: post.updatedAt || post.date, author: org, publisher: org,
         ...(Object.keys(sourcesFor(post, lang)).length ? {citation: Object.values(sourcesFor(post, lang))} : {}),
       } : {
@@ -233,11 +234,11 @@ function head(lang, post) {
     <meta property="og:site_name" content="SpinCresta" />
     <meta property="og:title" content="${escape(name)}" />
     <meta property="og:description" content="${escape(description)}" />
-    <meta property="og:image" content="${image}" />
-    <meta name="twitter:card" content="summary" />
+    ${renderTags(share['og:image'])}
+    ${renderTags(share['twitter:card'])}
     <meta name="twitter:title" content="${escape(name)}" />
     <meta name="twitter:description" content="${escape(description)}" />
-    <meta name="twitter:image" content="${image}" />
+    ${renderTags(share['twitter:image'])}
     <script type="application/ld+json">${json(graph)}</script>
     <link rel="stylesheet" href="/styles.css" />${post ? '\n    <link rel="stylesheet" href="/styles/blog.css" />' : ''}
     ${stylesheet}${post ? '\n    ' + articleFeedbackScript : '\n    <script type="module" src="/scripts/pages/article-filters.js?v=20261218"></script>'}
@@ -271,10 +272,8 @@ const search = {};
 for (const lang of languages) {
   const guideFile = '.' + root(lang) + 'blog/how-to-choose-an-online-casino/index.html';
   const guideHtml = fs.readFileSync(guideFile, 'utf8');
-  const oldCover = guideHtml.match(/property="og:image" content="([^"]+)"/)?.[1];
-  if (!oldCover || !fs.existsSync('.' + guideCover)) throw Error('Missing guide cover: ' + lang);
-  // Keep the guide itself, sharing metadata, and all discovery cards in sync.
-  output.set(guideFile, syncGuideFeedback(guideHtml.replaceAll(oldCover, origin + guideCover),lang));
+  if (!fs.existsSync('.' + guideCover)) throw Error('Missing guide cover: ' + lang);
+  output.set(guideFile, syncSocialPreview(syncGuideFeedback(guideHtml, lang), 'blog/how-to-choose-an-online-casino', lang));
   const homeFile = '.' + root(lang) + 'index.html';
   const home = updateHome(fs.readFileSync(homeFile, 'utf8'), lang);
   output.set(homeFile, home);

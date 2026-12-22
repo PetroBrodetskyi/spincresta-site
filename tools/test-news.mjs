@@ -152,8 +152,11 @@ test('each news archive links the same localized articles as search, newest firs
     const guideCover = '/images/articles/casino-checklist.png';
     const guideHtml = read(guide);
     assert.ok(fs.existsSync('.' + guideCover));
-    assert.ok(guideHtml.includes('property="og:image" content="https://spincresta.com' + guideCover + '"'));
-    assert.ok(guideHtml.includes('name="twitter:image" content="https://spincresta.com' + guideCover + '"'));
+    const guideShare = 'https://spincresta.com/images/social/blog-how-to-choose-an-online-casino-v1.png';
+    assert.ok(guideHtml.includes('property="og:image" content="' + guideShare + '"'));
+    assert.ok(guideHtml.includes('name="twitter:image" content="' + guideShare + '"'));
+    const schema = JSON.parse(guideHtml.match(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/)[1]);
+    assert.ok(schema['@graph'].some(item => item.image?.includes('https://spincresta.com' + guideCover)), lang);
     assert.match(main, /data-article-category="guides"><div class="news-art news-art--illustration"><img src="\/images\/articles\/casino-checklist.png"/);
     for (const [card] of main.matchAll(/<article class="news-card"[\s\S]*?<\/article>/g)) {
       assert.match(card, /<div class="news-meta"><span>[^<]+<\/span><time datetime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/);
