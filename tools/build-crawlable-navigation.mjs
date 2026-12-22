@@ -44,8 +44,10 @@ const countryLinks = (locale, prefix, rankings = false) => {
   return COUNTRIES.filter(country => indexable(`${prefix}online-casinos/${country.slug}/`)).map(country => {
     const code = country.code.toUpperCase() === 'UK' ? 'GB' : country.code.toUpperCase();
     const name = escape(locale === 'en' ? country.name : names.of(code));
+    const short = country.shortLabels?.[locale];
+    const accessibleName = short ? ` aria-label="${escape(short)} — ${name}"` : '';
     const picker = rankings ? ` data-top-casino-country="${country.slug}"` : '';
-    return `<a class="country-link" href="${prefix}online-casinos/${country.slug}/"${picker}><img class="flag" src="/icons/${country.slug}-flag-icon.svg" alt="" loading="lazy" decoding="async"><span>${name}</span></a>`;
+    return `<a class="country-link" href="${prefix}online-casinos/${country.slug}/"${picker}${accessibleName}><img class="flag" src="/icons/${country.slug}-flag-icon.svg" alt="" loading="lazy" decoding="async"><span>${short ? escape(short) : name}</span></a>`;
   }).join('\n');
 };
 let updated = 0;

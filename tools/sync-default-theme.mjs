@@ -34,7 +34,8 @@ export function syncDefaultTheme(html) {
   const hasCountryExpertReview = isCountry && html.includes('id="expert-review"');
   const styleVersion = isBrand ? BRAND_STYLE_VERSION : SITE_STYLE_VERSION;
   const isTopCasinos = /<body\b[^>]*\bdata-page="top-casinos"/.test(html);
-  const pageVersion = html.includes('data-provider-directory') ? PROVIDER_DIRECTORY_VERSION
+  const pageVersion = html.includes('data-editorial-contents') ? '20261222-mobile-contents'
+    : html.includes('data-provider-directory') ? PROVIDER_DIRECTORY_VERSION
     : html.includes('<!-- home-language-switcher:start -->') ? HOME_PAGE_ASSET_VERSION
     : isTopCasinos ? TOP_CASINOS_VERSION
     : html.includes('data-country-hub-grid') || html.includes('class="partners-telegram-icon"') ? COUNTRY_HUB_VERSION

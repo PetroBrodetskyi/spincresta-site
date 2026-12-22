@@ -65,7 +65,7 @@ export const COUNTRIES = [
   { code: 'sg', slug: 'singapore', name: 'Singapore' },
   { code: 'sk', slug: 'slovakia', name: 'Slovakia' },
   { code: 'si', slug: 'slovenia', name: 'Slovenia' },
-  { code: 'za', slug: 'south-africa', name: 'South Africa' },
+  { code: 'za', slug: 'south-africa', name: 'South Africa', shortLabels: { uk: 'ПАР' } },
   { code: 'kr', slug: 'south-korea', name: 'South Korea' },
   { code: 'es', slug: 'spain', name: 'Spain' },
   { code: 'se', slug: 'sweden', name: 'Sweden' },

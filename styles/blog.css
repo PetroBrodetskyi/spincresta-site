@@ -67,6 +67,68 @@ html:root .editorial-reading-heading .blog-article-meta > span {
   }
 }
 
+@media (max-width: 820px) {
+  /* The contents menu docks immediately under the site header. */
+  body:has(.editorial-reading-page) .header.hidden { transform: none; }
+  .editorial-reading-page .account-sidebar { display: contents; }
+  .editorial-contents > p {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .editorial-reading-page .account-menu {
+    display: flex;
+    position: sticky;
+    top: var(--header-height, 68px);
+    z-index: 2;
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    background: var(--surface-card);
+    border-bottom: 1px solid var(--surface-border);
+  }
+
+  .editorial-reading-page .account-menu a {
+    flex: 1 0 auto;
+    flex-direction: column;
+    gap: 5px;
+    padding: 9px 0 6px;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    font-size: clamp(var(--type-caption), 3.25vw, var(--type-ui));
+    outline-offset: -2px;
+  }
+
+  .editorial-reading-page .account-menu a[aria-current] {
+    border-bottom-color: currentColor;
+    background: transparent;
+  }
+
+  [data-article-catalog] .account-menu a { white-space: nowrap; }
+
+  /* Article section titles need more room than the short category names. */
+  [data-article] .editorial-contents .account-menu a {
+    flex-basis: clamp(126px, 33.333%, 160px);
+    padding-inline: 6px;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  .editorial-reading-page :is(.editorial-article-prose h2, .article-feedback) {
+    scroll-margin-block-start: calc(var(--header-height, 68px) + var(--contents-height, 80px) + 16px);
+  }
+
+  .article-meta-row .article-rating-teaser {
+    align-self: center;
+    text-align: center;
+    --rating-summary-layout: grid;
+  }
+}
+
 .editorial-article-prose.account-panel {
   gap: clamp(20px, 3vw, 32px);
 }

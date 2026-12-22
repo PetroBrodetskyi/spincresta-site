@@ -16,8 +16,7 @@ const archive = lang => root(lang) + 'articles/';
 const route = (lang, post) => archive(lang) + (post ? post.slug + '/' : '');
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
-const stylesheet = '<link rel="stylesheet" href="/styles/news.css?v=20261218-shared-editorial" />';
-const archiveStylesheet = '<link rel="stylesheet" href="/styles/news.css?v=20261222-shared-layout" />';
+const stylesheet = '<link rel="stylesheet" href="/styles/news.css?v=20261222-mobile-row" />';
 const categoryIcons = { spincresta: 'star', news: 'news', igaming: 'games', events: 'calendar', guides: 'book' };
 const newsIcon = siteIconMarkup('news', 'site-icon site-icon--heading');
 const guideCover = '/images/articles/casino-checklist.png';
@@ -180,7 +179,7 @@ function archiveContent(lang) {
         ${groups.map(({key, label, entries}) => `<section aria-labelledby="category-${key}">
           <h2 id="category-${key}">${label}</h2>
           ${entries.length ? `<ul>
-            ${entries.map(item => `<li><a href="${item.href}">${escape(item.title)}</a> <small><time datetime="${item.date}">(${formattedDate(lang, item.date).replaceAll(' ', '&nbsp;')})</time></small></li>`).join('\n            ')}
+            ${entries.map(item => `<li><a href="${item.href}"><span>${escape(item.title)}</span><time datetime="${item.date}">${formattedDate(lang, item.date)}</time>${siteIconMarkup('chevron-down', 'site-icon', 16)}</a></li>`).join('\n            ')}
           </ul>` : `<p>${escape(ui.emptyCategory)}</p>`}
         </section>`).join('\n        ')}
       </div>
@@ -275,7 +274,7 @@ function head(lang, post) {
     <script type="application/ld+json">${json(graph)}</script>
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/styles/blog.css" />
-    ${post ? stylesheet + '\n    ' + articleFeedbackScript : archiveStylesheet}
+    ${stylesheet}${post ? '\n    ' + articleFeedbackScript : ''}
     <link rel="icon" type="image/png" href="/favicon-64.png" />
   </head>
   <body class="blog-article-page"${post ? ' data-article="' + post.slug + '"' : ''} data-page="articles" data-language="${lang}">`;
@@ -307,7 +306,7 @@ for (const lang of languages) {
   const guideFile = '.' + root(lang) + 'blog/how-to-choose-an-online-casino/index.html';
   const guideHtml = fs.readFileSync(guideFile, 'utf8');
   if (!fs.existsSync('.' + guideCover)) throw Error('Missing guide cover: ' + lang);
-  output.set(guideFile, syncSocialPreview(syncGuideFeedback(guideHtml, lang), 'blog/how-to-choose-an-online-casino', lang));
+  output.set(guideFile, syncDefaultTheme(syncSocialPreview(syncGuideFeedback(guideHtml, lang), 'blog/how-to-choose-an-online-casino', lang)));
   const homeFile = '.' + root(lang) + 'index.html';
   const home = updateHome(fs.readFileSync(homeFile, 'utf8'), lang);
   output.set(homeFile, home);

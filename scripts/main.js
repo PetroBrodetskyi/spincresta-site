@@ -12,7 +12,7 @@ import { initAccountAuth, prepareAccountHeader } from './account-auth.js?v=20261
 import { headerSearchIcon } from './header-controls.js?v=20261124-static-header';
 import { bindMobileEditorialCards } from './editorial-accordion.js?v=20261125-country-guides';
 import { initSiteIcons, siteIconMarkup } from './site-icons.js?v=20261217-news';
-import { bindEditorialContents } from './editorial-contents.js?v=20261222-archive';
+import { bindEditorialContents } from './editorial-contents.js?v=20261222-mobile-tabs';
 import { initSectionNavigation } from './section-navigation.js?v=20261119-light-editorial';
 import { bindImagePreview } from './image-preview.js?v=20261119-preview-loader';
 import { labelStaticPaymentIcons, paymentMethodLabel } from './payment-method-labels.js?v=20261215-betflare';
@@ -2073,7 +2073,7 @@ const getSiteSearchItems = () => {
                         : SITE_LOCALE === 'fi'
                           ? `Nettikasinot ja vedonlyönti: ${countryName}`
               : `Online casinos and betting in ${countryName}`,
-      keywords: `${country.code} ${country.slug}`,
+      keywords: [country.code, country.slug, country.shortLabels?.[SITE_LOCALE]].filter(Boolean).join(' '),
     });
   });
 
@@ -3905,9 +3905,12 @@ export const initCasinoPage = async () => {
       const a = document.createElement('a');
       a.href = countryPagePath(c.slug);
       a.className = 'country-link';
+      const short = c.shortLabels?.[SITE_LOCALE];
+      const name = normalizeText(localizedCountryName(c));
+      if (short) a.setAttribute('aria-label', short + ' — ' + name);
       a.innerHTML = `
-        <img class="flag" data-country-flag-src="${iconPath(c.slug)}" alt="${normalizeText(localizedCountryName(c))}" loading="lazy" decoding="async">
-        <span>${normalizeText(localizedCountryName(c))}</span>
+        <img class="flag" data-country-flag-src="${iconPath(c.slug)}" alt="" loading="lazy" decoding="async">
+        <span>${short || name}</span>
       `;
       return a;
     })
@@ -4046,7 +4049,7 @@ export const initCasinoPage = async () => {
   };
 
   document.querySelectorAll('a[href^="#"]:not([href="#"], [data-account-nav], [data-partners-nav], [data-about-nav], [data-editorial-nav], [data-editorial-jump])').forEach(link => {
-    if (articleContents?.contains(link)) return;
+    if (articleContents?.contains(link) || link.matches('[data-article-rating-teaser]')) return;
     link.addEventListener('click', event => {
       if (event.defaultPrevented) return;
       const hash = link.getAttribute('href');

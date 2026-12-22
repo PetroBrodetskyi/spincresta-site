@@ -17,6 +17,15 @@ export function bindEditorialContents(nav, doc = document, win = window) {
   if (!items.length) return;
   const sidebar = nav.closest('.editorial-contents');
   const isArchive = nav.closest('[data-article-catalog]');
+  const layout = nav.closest('.account-layout');
+  // The number of lines in a tab depends on the translation and text size.
+  const measure = () => {
+    if (win.getComputedStyle(nav).position === 'sticky') {
+      layout.style.setProperty('--contents-height', nav.offsetHeight + 'px');
+    } else {
+      layout.style.removeProperty('--contents-height');
+    }
+  };
   let frame = 0;
   let active = -1;
   const select = index => {
@@ -28,7 +37,12 @@ export function bindEditorialContents(nav, doc = document, win = window) {
     });
     // Keep an active item visible within a short, sticky rail without
     // scrolling the document or overriding native fragment navigation.
-    if (sidebar && win.getComputedStyle(sidebar).position === 'sticky' && sidebar.scrollHeight > sidebar.clientHeight) {
+    if (nav.scrollWidth > nav.clientWidth) {
+      const bounds = nav.getBoundingClientRect();
+      const current = items[index].link.getBoundingClientRect();
+      if (current.left < bounds.left) nav.scrollLeft += current.left - bounds.left;
+      else if (current.right > bounds.right) nav.scrollLeft += current.right - bounds.right;
+    } else if (sidebar && win.getComputedStyle(sidebar).position === 'sticky' && sidebar.scrollHeight > sidebar.clientHeight) {
       const bounds = sidebar.getBoundingClientRect();
       const current = items[index].link.getBoundingClientRect();
       if (current.top < bounds.top) sidebar.scrollTop += current.top - bounds.top;
@@ -38,9 +52,8 @@ export function bindEditorialContents(nav, doc = document, win = window) {
   const update = () => {
     frame = 0;
     const header = doc.querySelector('.header');
-    // Archive sections can be shorter than the article reading offset. Track
-    // the actual anchor position even when the mobile header slides away.
-    const readingLine = isArchive
+    // On mobile the reading line must clear both the header and the tabs.
+    const readingLine = isArchive || win.getComputedStyle(nav).position === 'sticky'
       ? parseFloat(win.getComputedStyle(items[0].target).scrollMarginBlockStart) + 1
       : Math.max(0, header?.getBoundingClientRect().bottom || 0) + Math.max(32, win.innerHeight * .11);
     select(activeEditorialIndex(items.map(({target}) => target.getBoundingClientRect().top), readingLine));
@@ -54,6 +67,11 @@ export function bindEditorialContents(nav, doc = document, win = window) {
   win.addEventListener('scroll', schedule, {passive: true});
   win.addEventListener('resize', schedule, {passive: true});
   win.addEventListener('hashchange', syncFragment);
+  measure();
+  if (win.ResizeObserver) new win.ResizeObserver(() => {
+    measure();
+    schedule();
+  }).observe(nav);
   doc.fonts?.ready.then(schedule);
   syncFragment();
 }

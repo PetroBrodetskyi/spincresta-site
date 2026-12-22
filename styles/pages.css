@@ -2589,6 +2589,16 @@ html:root .countries-cloud .country-link:hover {
     line-height: 1.25;
   }
 
+  /* Size each column to its longest label. Allow two lines on narrow phones
+     without stretching every button in the same row. */
+  .all-countries .countries-cloud { grid-auto-columns: max-content; }
+
+  .all-countries .countries-cloud > .country-link {
+    min-width: 174px;
+    max-width: calc(100vw - 56px);
+    padding-block: 3px;
+  }
+
   .countries-cloud a:nth-child(4n + 1),
   .countries-cloud .country-link:nth-child(4n + 1) {
     scroll-snap-align: start;
@@ -5404,6 +5414,14 @@ body[data-brand] .brand-profile-showcase__preview img:not([width][height]) {
   body[data-brand] .brand-profile-showcase__actions > .hero-cta-wrapper,
   body[data-brand] .brand-profile-showcase__actions > .hero-cta-wrapper .cta-brands {
     width: 100%;
+  }
+
+  body[data-brand] .brand-profile-showcase .brand-profile-rating {
+    width: 17rem;
+    margin-inline: auto;
+    justify-items: center;
+    text-align: center;
+    --rating-summary-layout: grid;
   }
 }
 
@@ -8865,7 +8883,9 @@ body:is([data-brand], [data-article]) .brand-rating-teaser:focus-visible {
 }
 
 body:is([data-brand], [data-article]) .brand-rating-teaser-summary {
-  display: flex;
+  display: var(--rating-summary-layout, flex);
+  /* In the centered mobile layout, reserve equal space on both sides of the stars. */
+  grid-template-columns: 1fr auto 1fr;
   flex-wrap: wrap;
   align-items: center;
   gap: 4px 10px;
@@ -8883,6 +8903,7 @@ body:is([data-brand], [data-article]) .brand-rating-teaser-meta {
 }
 
 body:is([data-brand], [data-article]) .brand-rating-teaser-stars {
+  grid-column: 2;
   display: flex;
   gap: 3px;
   color: #818c9b;
@@ -8914,6 +8935,7 @@ body:is([data-brand], [data-article]) .brand-rating-star .brand-rating-star__fil
 }
 
 body:is([data-brand], [data-article]) .brand-rating-teaser-score {
+  justify-self: start;
   color: var(--text-muted);
   font-size: var(--type-caption);
   font-variant-numeric: tabular-nums;

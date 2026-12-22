@@ -37,6 +37,16 @@ test('all archive categories have navigation and a section, including empty ones
   }
 });
 
+test('mobile article cards share one compact, horizontally scrollable row', () => {
+  const css = fs.readFileSync('styles/news.css', 'utf8');
+  const mobile = css.match(/@media \(width < 900px\) \{([\s\S]*?)\n\}/)?.[1];
+  const grid = mobile?.match(/\.news-grid\s*\{([^}]+)\}/)?.[1];
+  assert.match(grid, /grid-auto-flow:\s*column/);
+  assert.match(grid, /overflow-x:\s*auto/);
+  assert.match(grid, /grid-auto-columns:\s*clamp\(164px, 45%, 208px\)/);
+  assert.match(mobile, /\.news-card\s*\{[^}]*scroll-snap-align:\s*start/);
+});
+
 test('news pages and discovery links match the editorial source', () => {
   execFileSync(process.execPath, ['tools/build-news.mjs', '--check']);
 });
@@ -183,6 +193,11 @@ test('each news archive links the same localized articles as search, newest firs
     assert.ok(main.includes(newsCopy[lang].categoryLabel));
     const countries = main.match(/<div class="countries-cloud" data-static-article-countries>([\s\S]*?)<\/div>/)[1];
     const countryHrefs = [...countries.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
+    if (lang === 'uk') {
+      const southAfrica = countries.split('href="/uk/online-casinos/south-africa/"')[1].split('</a>')[0];
+      assert.ok(southAfrica.includes('aria-label="ПАР — Південно-Африканська Республіка"'));
+      assert.ok(southAfrica.includes('<span>ПАР</span>'));
+    }
     assert.deepEqual(countryHrefs, renderCountryHubLinks(lang).map(link => link.match(/href="([^"]+)"/)[1]));
     assert.ok(main.indexOf('data-static-article-countries') > main.indexOf('data-article-catalog'));
     const sharedReviews = latestReviewSection(read(root));

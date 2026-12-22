@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import test, {afterEach} from 'node:test';
 import { articleFeedbackCopy } from '../scripts/article-feedback-copy.js';
 import { fetchArticleFeedback, renderArticleComment, starRatingLabel } from '../scripts/pages/article-feedback.js';
-import { activeEditorialIndex } from '../scripts/editorial-contents.js';
+import { activeEditorialIndex, bindEditorialContents } from '../scripts/editorial-contents.js';
 
 const originalFetch = globalThis.fetch;
 afterEach(()=>{ globalThis.fetch=originalFetch; });
@@ -39,6 +39,37 @@ test('all editorial pages have one feedback section, a shared locale-independent
       assert.ok(html.includes('data-article-updated><span class="blog-meta-label">'+copy.updated+'</span> <time datetime="'+schema.dateModified+'"'),path);
     }
   }
+});
+
+test('mobile contents reveal the rating tab and reserve space for wrapped labels', () => {
+  const layout = { style: { setProperty(key, value) { this[key] = value; } } };
+  const links = ['#section-1', '#article-feedback'].map((hash, i) => ({
+    hash,
+    setAttribute(key, value) { this[key] = value; },
+    removeAttribute(key) { delete this[key]; },
+    getBoundingClientRect: () => ({ left: i * 160, right: (i + 1) * 160 }),
+  }));
+  const nav = {
+    closest: selector => selector === '.account-layout' ? layout : null,
+    querySelectorAll: () => links,
+    offsetHeight: 95, scrollWidth: 320, clientWidth: 280, scrollLeft: 0,
+    getBoundingClientRect: () => ({ left: 0, right: 280 }),
+  };
+  const doc = {
+    getElementById: id => ({ getBoundingClientRect: () => ({ top: id === 'article-feedback' ? 176 : -300 }) }),
+    querySelector: () => null,
+  };
+  let update;
+  const win = {
+    location: { hash: '' }, innerHeight: 924, addEventListener() {},
+    requestAnimationFrame(fn) { update = fn; return 1; },
+    getComputedStyle: el => el === nav ? { position: 'sticky' } : { scrollMarginBlockStart: '176px' },
+  };
+  bindEditorialContents(nav, doc, win);
+  update();
+  assert.equal(layout.style['--contents-height'], '95px');
+  assert.equal(links[1]['aria-current'], 'location');
+  assert.equal(nav.scrollLeft, 40);
 });
 
 test('public discussion escapes all authored text, validates avatars and supports replies without casino badges',()=>{

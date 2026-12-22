@@ -21,10 +21,14 @@ export function renderCountryHubLinks(locale, include = hasGuide) {
   const collator = new Intl.Collator(locale, { sensitivity: 'base' });
   return COUNTRIES.map(country => {
     const { code, slug, name } = country;
-    const label = locale === 'en' ? name : names.of(code === 'uk' ? 'GB' : code.toUpperCase());
-    return { slug, label, href: `${prefix}/online-casinos/${slug}/`, words: [name, code, aliases[code]].filter(Boolean).join(' ') };
+    const fullName = locale === 'en' ? name : names.of(code === 'uk' ? 'GB' : code.toUpperCase());
+    const short = country.shortLabels?.[locale];
+    const label = short || fullName;
+    const accessibleName = short ? ` aria-label="${escape(short)} — ${escape(fullName)}"` : '';
+    const words = [name, code, aliases[code], short && fullName].filter(Boolean).join(' ');
+    return { slug, label, href: `${prefix}/online-casinos/${slug}/`, words, accessibleName };
   }).filter(({ href }) => include(href)).sort((a, b) => collator.compare(a.label, b.label))
-    .map(({ slug, label, href, words }) => `<a class="country-hub-link" href="${href}" data-country-keywords="${escape(words)}"><img src="/icons/${slug}-flag-icon.svg" alt="" width="32" height="24" loading="lazy" decoding="async"><span>${escape(label)}</span></a>`);
+    .map(({ slug, label, href, words, accessibleName }) => `<a class="country-hub-link" href="${href}" data-country-keywords="${escape(words)}"${accessibleName}><img src="/icons/${slug}-flag-icon.svg" alt="" width="32" height="24" loading="lazy" decoding="async"><span>${escape(label)}</span></a>`);
 }
 
 export function syncCountryHubLinks(html, locale, include) {
