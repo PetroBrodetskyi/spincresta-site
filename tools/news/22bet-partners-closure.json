@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-22",
+  "category": "news",
+  "sectionIcons": [
+    "calendar",
+    "wallet",
+    "balance",
+    "review",
+    "chat"
+  ],
+  "links": {
+    "22Bet": "brands/22bet/",
+    "Betlabel": "brands/betlabel/",
+    "Azurslot": "brands/azurslot/",
+    "22Casino": "brands/22casino/",
+    "KoiFortune": "brands/koifortune/",
+    "SafeCasino": "brands/safecasino/",
+    "22BIT": "brands/22bit/",
+    "Planbet": "brands/planbet/"
+  },
+  "translations": {
+    "uk": {
+      "title": "22Bet Partners закривається: що зміниться для гравців і партнерів",
+      "summary": "З 1 січня 2027 року 22Bet Partners не прийматиме нового трафіку. Що буде з виплатами за RevShare і CPA та які вісім оглядів SpinCresta залишить в архіві?",
+      "introduction": [
+        "22Bet Partners прийматиме партнерський трафік до **23:59 UTC 31 грудня 2026 року**. До цього часу партнери мають прибрати рекламні посилання та банери. Причину закриття програма не назвала."
+      ],
+      "navLabels": [
+        "Історія програми",
+        "Виплати за RevShare і CPA",
+        "Ставки та звіти",
+        "Вісім оглядів",
+        "Що варто знати гравцям"
+      ],
+      "sections": [
+        [
+          "Майже десять років роботи",
+          "За даними 22Bet Partners, програма залучає гравців через партнерів з **2017 року**. Партнерська угода набула чинності 1 січня того року. Точну дату публічного запуску програми вона не підтверджує."
+        ],
+        [
+          "Які реєстрації зарахують партнерам?",
+          "Для нарахування комісії важливо, **коли гравець зареєструвався**, а не коли він перейшов за посиланням. За гравців, які зареєструються до 23:59 UTC 31 грудня включно, партнери отримуватимуть винагороду на чинних умовах. Пізніші реєстрації програма не відстежуватиме й не оплачуватиме.",
+          "- **RevShare:** партнер отримуватиме частку доходу від залученого гравця протягом усього періоду його гри.",
+          "- **CPA:** партнер отримає разову винагороду після виконання умов пропозиції, навіть якщо гравець зробить перший депозит (FTD) вже у 2027 році.",
+          "Наприклад, гравець зареєструвався 30 грудня, а вперше поповнив рахунок 3 січня. Якщо решту умов виконано, партнер отримає виплату за CPA. А якщо 30 грудня гравець лише перейшов за посиланням, а зареєструвався 3 січня, комісії не буде."
+        ],
+        [
+          "Чи збережеться ставка RevShare?",
+          "За умовами угоди, ставка партнера знижується до **15%**, якщо протягом шести місяців жоден із залучених ним гравців не поповнить рахунок уперше. Після дванадцяти місяців без таких поповнень ставка знижується до **5%**. У повідомленні про закриття не сказано, чи діятиме це правило, коли програма перестане приймати трафік. Якщо у вас індивідуальні умови, попросіть менеджера письмово підтвердити ставку.",
+          "За повідомленням 22Bet Partners, виплати й надалі надходитимуть щомісяця за звичним графіком. Чи залишиться доступ до партнерського кабінету, поки невідомо. До кінця грудня варто зберегти звіти за активними кампаніями й уточнити, як надалі звіряти нарахування."
+        ],
+        [
+          "Які огляди SpinCresta залишить в архіві?",
+          "Ми вже вимкнули партнерські посилання та кнопки реєстрації для восьми брендів. **З 1 січня 2027 року** їхні огляди залишаться на сайті як архівні матеріали. Ми більше не оновлюватимемо інформацію про бонуси, способи оплати й доступність цих брендів у різних країнах.",
+          "[22Bet] · [Betlabel] · [Azurslot] · [22Casino] · [KoiFortune] · [SafeCasino] · [22BIT] · [Planbet]"
+        ],
+        [
+          "Чи закриваються самі казино?",
+          "22Bet Partners повідомляє про закриття **партнерської програми**. Про закриття казино чи букмекерських сайтів, зміни на рахунках гравців або розгляд заявок на виведення коштів в оголошенні не йдеться.",
+          "Якщо ви відкрили огляд із закладок чи через пошук, перевірте актуальні умови на сайті бренду. Щодо конкретної виплати, бонусу чи відкритої ставки зверніться до служби підтримки."
+        ]
+      ]
+    },
+    "en": {
+      "title": "22Bet Partners is closing: what changes for players and affiliates?",
+      "summary": "22Bet Partners will stop accepting new traffic on January 1, 2027. What does that mean for affiliate commissions and the eight brands we review?",
+      "introduction": [
+        "22Bet Partners has asked affiliates to stop sending traffic by **11:59 p.m. UTC on December 31, 2026** and to remove promotional links and ads before then. The program gave no reason for closing."
+      ],
+      "navLabels": [
+        "Program history",
+        "Commission payments",
+        "Rates and reports",
+        "Eight reviews",
+        "What it means for players"
+      ],
+      "sections": [
+        [
+          "Nearly a decade of referrals",
+          "22Bet Partners says it has worked with affiliates since **2017**. Its affiliate agreement took effect on January 1 of that year. That date doesn’t establish when the program opened to the public."
+        ],
+        [
+          "Which referrals still earn commissions?",
+          "What counts is **when the player registered**, not when they clicked. Registrations through 11:59 p.m. UTC on December 31 qualify under the affiliate’s existing terms. The program won’t track or pay for later sign-ups.",
+          "- **RevShare:** Affiliates will continue to receive a share of revenue for the lifetime of each player they referred.",
+          "- **CPA:** The one-time commission is payable once the offer’s requirements are met, even if the player makes their first deposit (FTD) in 2027.",
+          "Suppose a player signs up on December 30 and makes a first deposit on January 3. The affiliate still earns the CPA commission if the other conditions are met. But if the player clicks the link on December 30 and waits until January 3 to sign up, the affiliate earns nothing."
+        ],
+        [
+          "Will the RevShare rate stay the same?",
+          "Under the published agreement, the rate falls to **15%** if none of an affiliate’s referrals makes a first deposit for six months. After twelve months without a first deposit, it falls to **5%**. The notice doesn’t say whether those reductions will apply once the program stops accepting traffic. Affiliates with individual deals may want to get their rate confirmed in writing.",
+          "22Bet Partners says payments will continue on the usual monthly schedule. It hasn’t confirmed whether affiliates will keep access to their dashboards. Before the cutoff, save reports for active campaigns and ask your account manager how to check future payments against commission records."
+        ],
+        [
+          "Eight SpinCresta reviews will stay online",
+          "We’ve disabled affiliate links and sign-up buttons for the eight brands below. Starting **January 1, 2027**, we’ll keep the reviews online as an archive and stop updating bonus terms, payment methods and availability by country.",
+          "[22Bet] · [Betlabel] · [Azurslot] · [22Casino] · [KoiFortune] · [SafeCasino] · [22BIT] · [Planbet]"
+        ],
+        [
+          "Does this mean the casinos are closing?",
+          "The closure notice applies to the **affiliate program**. It doesn’t say that any casino or sportsbook is shutting down, and it doesn’t address player balances or pending withdrawals.",
+          "If you find an archived review through search or a bookmark, check the brand’s current terms. Contact its support team about a specific withdrawal, bonus or unsettled bet."
+        ]
+      ]
+    },
+    "de": {
+      "title": "22Bet Partners schließt: Was ändert sich für Spieler und Affiliates?",
+      "summary": "Ab dem 1. Januar 2027 nimmt 22Bet Partners keinen neuen Traffic mehr an. Was bedeutet das für RevShare, CPA und acht Anbieterbewertungen auf SpinCresta?",
+      "introduction": [
+        "22Bet Partners hat den **31. Dezember 2026 um 23:59 Uhr UTC** als Stichtag festgelegt. Bis dahin müssen Affiliates die Weiterleitung an die Anbieter einstellen und alle Werbelinks und Werbemittel entfernen. Einen Grund für die Schließung nennt das Unternehmen nicht."
+      ],
+      "navLabels": [
+        "Seit 2017",
+        "Provisionen",
+        "Provisionssätze und Berichte",
+        "Acht Bewertungen",
+        "Hinweise für Spieler"
+      ],
+      "sections": [
+        [
+          "Fast zehn Jahre Partnerprogramm",
+          "Nach eigenen Angaben arbeitet 22Bet Partners seit **2017** mit Affiliates zusammen. Die Partnervereinbarung trat am 1. Januar 2017 in Kraft. Ob das Programm an diesem Tag auch öffentlich startete, geht daraus nicht hervor."
+        ],
+        [
+          "Für welche Anmeldungen gibt es noch Provisionen?",
+          "Es zählt **der Zeitpunkt der Registrierung**, nicht der Klick auf den Link. Für Anmeldungen bis einschließlich 31. Dezember, 23:59 Uhr UTC, gelten die bisherigen Konditionen. Spätere Registrierungen erfasst und vergütet das Programm nicht mehr.",
+          "- **RevShare:** Partner erhalten weiterhin eine Umsatzbeteiligung, solange der geworbene Spieler aktiv ist.",
+          "- **CPA:** Die einmalige Provision wird fällig, sobald die vereinbarten Bedingungen erfüllt sind. Das gilt auch bei einer Ersteinzahlung (FTD) im Jahr 2027.",
+          "Registriert sich ein Spieler am 30. Dezember und zahlt erstmals am 3. Januar ein, erhält der Partner die CPA-Provision, sofern die übrigen Bedingungen erfüllt sind. Klickt er am 30. Dezember nur auf den Link und meldet sich erst am 3. Januar an, entfällt die Provision."
+        ],
+        [
+          "Bleibt der RevShare-Satz gleich?",
+          "Laut der veröffentlichten Vereinbarung sinkt der Anteil nach sechs Monaten ohne neue Ersteinzahlungen auf **15 %**, nach zwölf Monaten auf **5 %**. Ob diese Regel nach der Schließung greift, bleibt offen. Gerade bei Sonderkonditionen lohnt es sich, den Satz schriftlich bestätigen zu lassen.",
+          "22Bet Partners will weiterhin monatlich zum gewohnten Termin auszahlen. Ob das Partnerkonto zugänglich bleibt, ist unklar. Partner sollten vor dem Stichtag die Berichte laufender Kampagnen sichern und klären, wie sie künftig ihre Abrechnungen prüfen können."
+        ],
+        [
+          "Acht Bewertungen bleiben im Archiv",
+          "Wir haben die Partnerlinks und Registrierungsbuttons für diese acht Anbieter deaktiviert. Ab dem **1. Januar 2027** sind die Bewertungen im Archiv von SpinCresta abrufbar. Angaben zu Boni, Zahlungsmethoden und Verfügbarkeit nach Land aktualisieren wir dann nicht mehr.",
+          "[22Bet] · [Betlabel] · [Azurslot] · [22Casino] · [KoiFortune] · [SafeCasino] · [22BIT] · [Planbet]"
+        ],
+        [
+          "Schließen auch die Casinos?",
+          "Die Mitteilung betrifft das **Partnerprogramm**. Sie kündigt keine Schließung von Casinos oder Wettseiten an und enthält keine Angaben zu Spielerguthaben oder offenen Auszahlungen.",
+          "Wer über ein Lesezeichen oder die Suche auf eine ältere Bewertung stößt, sollte die aktuellen Bedingungen beim Anbieter prüfen. Fragen zu einer Auszahlung, einem Bonus oder einer offenen Wette beantwortet der jeweilige Kundendienst."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Cierra 22Bet Partners: ¿qué cambia para jugadores y afiliados?",
+      "summary": "A partir del 1 de enero de 2027, 22Bet Partners dejará de aceptar tráfico nuevo. Así afectará el cierre a las comisiones y a ocho reseñas de SpinCresta.",
+      "introduction": [
+        "22Bet Partners ha pedido a sus afiliados que dejen de enviar tráfico a más tardar el **31 de diciembre de 2026 a las 23:59 UTC** y retiren antes los enlaces y materiales publicitarios. No ha explicado el motivo del cierre."
+      ],
+      "navLabels": [
+        "Desde 2017",
+        "Comisiones",
+        "Porcentajes e informes",
+        "Ocho reseñas",
+        "Información para jugadores"
+      ],
+      "sections": [
+        [
+          "Casi una década de actividad",
+          "Según 22Bet Partners, el programa trabaja con afiliados desde **2017**. El contrato entró en vigor el 1 de enero de ese año, lo que no confirma que el programa se abriera al público ese mismo día."
+        ],
+        [
+          "¿Qué registros darán derecho a comisión?",
+          "Cuenta **el momento del registro**, no el del clic. Los afiliados cobrarán según las condiciones vigentes por los registros realizados hasta las 23:59 UTC del 31 de diciembre, inclusive. El programa no contabilizará los registros posteriores ni pagará comisiones por ellos.",
+          "- **RevShare:** el afiliado seguirá percibiendo una parte de los ingresos mientras el jugador que se registró a través de su enlace siga activo.",
+          "- **CPA:** la comisión única se abonará al cumplirse los requisitos de la oferta, aunque el primer depósito (FTD) se haga en 2027.",
+          "Si alguien se registra el 30 de diciembre y deposita por primera vez el 3 de enero, el afiliado cobrará la comisión por CPA si se cumplen los demás requisitos. Si el día 30 solo hace clic y se registra el 3 de enero, no habrá comisión."
+        ],
+        [
+          "¿Se mantendrá el porcentaje de RevShare?",
+          "Según el contrato, si durante seis meses ningún jugador referido por el afiliado hace su primer depósito, el porcentaje baja al **15 %**. Si pasan doce meses sin un primer depósito, baja al **5 %**. El aviso no aclara si la cláusula seguirá vigente tras el cierre. Conviene pedir confirmación por escrito, sobre todo si se han pactado condiciones particulares.",
+          "22Bet Partners mantendrá el calendario mensual de pagos. No ha confirmado si seguirá dando acceso al panel de afiliados. Antes del cierre, conviene guardar los informes de campañas activas y consultar al gestor cómo comprobar las futuras liquidaciones."
+        ],
+        [
+          "Ocho reseñas de SpinCresta pasarán al archivo",
+          "Ya hemos desactivado los enlaces de afiliación y los botones de registro de estas ocho marcas. Desde el **1 de enero de 2027** conservaremos las reseñas como archivo, sin actualizar los datos de bonos, métodos de pago ni disponibilidad por país.",
+          "[22Bet] · [Betlabel] · [Azurslot] · [22Casino] · [KoiFortune] · [SafeCasino] · [22BIT] · [Planbet]"
+        ],
+        [
+          "¿Cierran también los casinos?",
+          "Lo que cierra es el **programa de afiliación**. El comunicado no menciona el cierre de casinos o casas de apuestas ni hace referencia a los saldos de los jugadores o a las retiradas pendientes.",
+          "Si llegas a una reseña antigua desde un buscador o un marcador, comprueba las condiciones actuales de la marca. Para consultas sobre una retirada, un bono o una apuesta abierta, contacta con su servicio de atención al cliente."
+        ]
+      ]
+    },
+    "it": {
+      "title": "22Bet Partners chiude: cosa cambia per giocatori e affiliati?",
+      "summary": "Dal 1° gennaio 2027 22Bet Partners non accetterà più nuovo traffico. Ecco cosa cambia per RevShare e CPA e quali recensioni archivieremo su SpinCresta.",
+      "introduction": [
+        "22Bet Partners ha chiesto agli affiliati di interrompere l’invio di traffico entro le **23:59 UTC del 31 dicembre 2026** e di rimuovere prima della scadenza i link e i materiali promozionali. Non ha spiegato il motivo della chiusura."
+      ],
+      "navLabels": [
+        "Dal 2017",
+        "Commissioni",
+        "Percentuali e rendiconti",
+        "Otto recensioni",
+        "Per chi gioca"
+      ],
+      "sections": [
+        [
+          "Quasi dieci anni di attività",
+          "22Bet Partners dichiara di collaborare con gli affiliati dal **2017**. Il contratto di affiliazione è entrato in vigore il 1° gennaio di quell’anno. La data non indica necessariamente il giorno di apertura al pubblico."
+        ],
+        [
+          "Quali iscrizioni daranno diritto alla commissione?",
+          "Conta **quando il giocatore si registra**, non quando fa clic. Per chi si registra entro le 23:59 UTC del 31 dicembre valgono le condizioni attuali. Dopo questa scadenza il programma non terrà più traccia delle nuove iscrizioni e non riconoscerà alcuna commissione per quei giocatori.",
+          "- **RevShare:** l’affiliato riceverà una quota dei ricavi finché il giocatore segnalato resterà attivo.",
+          "- **CPA:** il compenso una tantum spetta all’affiliato quando sono soddisfatti i requisiti dell’offerta, anche se il primo deposito (FTD) avviene nel 2027.",
+          "Se un giocatore si iscrive il 30 dicembre e versa denaro per la prima volta il 3 gennaio, l’affiliato avrà diritto alla commissione CPA, purché siano rispettate le altre condizioni. Se il 30 dicembre fa solo clic e si iscrive il 3 gennaio, non matura alcuna commissione."
+        ],
+        [
+          "La percentuale RevShare resterà invariata?",
+          "Secondo il contratto, se per sei mesi nessuno dei giocatori segnalati effettua il primo deposito, la quota dell’affiliato scende al **15%**. Se la situazione si protrae per dodici mesi, scende al **5%**. Non è chiaro se la clausola si applicherà dopo la chiusura. Chi ha concordato condizioni individuali dovrebbe chiedere conferma scritta della percentuale.",
+          "22Bet Partners manterrà le consuete scadenze mensili per i pagamenti. Non ha chiarito se l’area affiliati resterà accessibile. Prima della scadenza conviene salvare i rendiconti delle campagne attive e chiedere al proprio referente come verificare le commissioni future."
+        ],
+        [
+          "Otto recensioni di SpinCresta resteranno in archivio",
+          "Abbiamo già disattivato i link di affiliazione e i pulsanti di registrazione per questi otto marchi. Dal **1° gennaio 2027** le recensioni resteranno consultabili in archivio, ma non aggiorneremo più bonus, metodi di pagamento e disponibilità nei vari Paesi.",
+          "[22Bet] · [Betlabel] · [Azurslot] · [22Casino] · [KoiFortune] · [SafeCasino] · [22BIT] · [Planbet]"
+        ],
+        [
+          "Chiudono anche i casinò?",
+          "Il comunicato riguarda il **programma di affiliazione**. Non si parla di chiusura dei casinò o dei siti di scommesse, né dei saldi dei giocatori o delle richieste di prelievo in sospeso.",
+          "Se ritrovi una recensione tramite un motore di ricerca o tra i preferiti, verifica le condizioni attuali sul sito del marchio. Per dubbi su un prelievo, un bonus o una scommessa aperta, rivolgiti all’assistenza."
+        ]
+      ]
+    },
+    "pl": {
+      "title": "22Bet Partners kończy działalność. Co się zmieni dla graczy i partnerów?",
+      "summary": "Od 1 stycznia 2027 r. 22Bet Partners nie będzie przyjmować nowego ruchu. Co to oznacza dla rozliczeń RevShare i CPA oraz ośmiu recenzji na SpinCresta?",
+      "introduction": [
+        "22Bet Partners prosi partnerów, aby najpóźniej **31 grudnia 2026 r. o 23:59 UTC** przestali kierować ruch do ofert programu, a wcześniej usunęli linki i materiały reklamowe. Firma nie podała powodu zamknięcia programu."
+      ],
+      "navLabels": [
+        "Od 2017 roku",
+        "Rozliczenia",
+        "Stawki i raporty",
+        "Osiem recenzji",
+        "Dla graczy"
+      ],
+      "sections": [
+        [
+          "Prawie dekada współpracy",
+          "Według 22Bet Partners program działa od **2017 roku**. Umowa partnerska weszła w życie 1 stycznia 2017 r. Nie oznacza to, że dokładnie tego dnia program udostępniono publicznie."
+        ],
+        [
+          "Za które rejestracje partner otrzyma prowizję?",
+          "Liczy się to, **kiedy gracz założył konto**, a nie kiedy kliknął w link. Za graczy zarejestrowanych do godz. 23:59 UTC 31 grudnia włącznie partnerzy otrzymają wynagrodzenie na dotychczasowych zasadach. Późniejszych rejestracji program nie będzie śledzić ani rozliczać.",
+          "- **RevShare:** partner będzie otrzymywał część przychodów przez cały okres aktywności poleconego gracza.",
+          "- **CPA:** jednorazowa prowizja przysługuje po spełnieniu warunków oferty, nawet jeśli gracz dokona pierwszej wpłaty (FTD) już w 2027 roku.",
+          "Jeżeli gracz założy konto 30 grudnia, a pieniądze wpłaci po raz pierwszy 3 stycznia, partner otrzyma prowizję CPA po spełnieniu pozostałych warunków. Jeśli 30 grudnia gracz tylko kliknie w link, a konto założy 3 stycznia, prowizji nie będzie."
+        ],
+        [
+          "Czy stawka RevShare pozostanie bez zmian?",
+          "Zgodnie z opublikowaną umową po sześciu miesiącach bez pierwszych wpłat od nowych graczy stawka spada do **15%**, a po dwunastu do **5%**. Nie wiadomo, czy po zamknięciu programu ta zasada nadal będzie obowiązywać. Warto poprosić opiekuna o pisemne potwierdzenie stawki, zwłaszcza przy indywidualnych ustaleniach.",
+          "22Bet Partners zapowiada, że wypłaty będą realizowane co miesiąc według dotychczasowego harmonogramu. Nie wiadomo, czy partnerzy zachowają dostęp do panelu. Przed końcem grudnia warto pobrać raporty z aktywnych kampanii i ustalić, jak weryfikować przyszłe rozliczenia."
+        ],
+        [
+          "Osiem recenzji w archiwum SpinCresta",
+          "Wyłączyliśmy już linki partnerskie i przyciski rejestracji dla ośmiu marek. Od **1 stycznia 2027 r.** recenzje pozostaną dostępne jako materiały archiwalne. Nie będziemy już aktualizować informacji o bonusach, płatnościach ani dostępności w poszczególnych krajach.",
+          "[22Bet] · [Betlabel] · [Azurslot] · [22Casino] · [KoiFortune] · [SafeCasino] · [22BIT] · [Planbet]"
+        ],
+        [
+          "Czy kasyna też się zamykają?",
+          "Komunikat dotyczy **programu partnerskiego**. Nie zapowiada zamknięcia kasyn ani serwisów bukmacherskich. Nie odnosi się też do sald graczy ani oczekujących wypłat.",
+          "Jeśli trafisz na archiwalną recenzję z wyszukiwarki lub zakładki, sprawdź aktualne warunki u operatora. Pytania o wypłatę, bonus lub nierozliczony zakład skieruj do jego działu obsługi klienta."
+        ]
+      ]
+    },
+    "pt": {
+      "title": "A 22Bet Partners vai encerrar: o que muda para jogadores e afiliados?",
+      "summary": "A partir de 1 de janeiro de 2027, a 22Bet Partners deixa de aceitar novo tráfego. O que muda nos pagamentos e nas oito análises da SpinCresta?",
+      "introduction": [
+        "A 22Bet Partners pediu aos afiliados que deixem de enviar tráfego até às **23:59 UTC de 31 de dezembro de 2026** e retirem os links e materiais publicitários antes dessa hora. Não indicou o motivo do encerramento."
+      ],
+      "navLabels": [
+        "Desde 2017",
+        "Comissões",
+        "Taxas e relatórios",
+        "Oito análises",
+        "O que muda para os jogadores"
+      ],
+      "sections": [
+        [
+          "Quase uma década de atividade",
+          "A 22Bet Partners afirma que trabalha com afiliados desde **2017**. O contrato de afiliação entrou em vigor a 1 de janeiro desse ano. Esta data não confirma o dia em que o programa abriu ao público."
+        ],
+        [
+          "Que registos dão direito a comissão?",
+          "O que conta é **o momento em que o jogador se regista**, não aquele em que clica no link. Aos registos efetuados até às 23:59 UTC de 31 de dezembro, inclusive, aplicam-se as condições atuais. O programa não vai contabilizar os registos posteriores nem pagar comissões por eles.",
+          "- **RevShare:** o afiliado recebe uma parte das receitas enquanto o jogador que angariou se mantiver ativo.",
+          "- **CPA:** a comissão única é devida assim que se cumprirem os requisitos da oferta, mesmo que o primeiro depósito (FTD) só ocorra em 2027.",
+          "Se o jogador se registar a 30 de dezembro e fizer o primeiro depósito a 3 de janeiro, o afiliado recebe a comissão CPA desde que se cumpram as restantes condições. Se a 30 de dezembro apenas clicar no link e só se registar a 3 de janeiro, não há comissão."
+        ],
+        [
+          "A percentagem de RevShare mantém-se?",
+          "Segundo o contrato, se durante seis meses nenhum dos jogadores angariados fizer o primeiro depósito, a percentagem do afiliado desce para **15%**. Ao fim de doze meses nas mesmas condições, desce para **5%**. O aviso não esclarece se a cláusula se aplicará após o encerramento. Quem negociou condições próprias deve pedir ao gestor que confirme a percentagem por escrito.",
+          "A 22Bet Partners mantém o calendário mensal de pagamentos. Ainda não confirmou se os afiliados continuarão a ter acesso à área reservada. Antes do fim do ano, convém guardar os relatórios das campanhas ativas e perguntar como conferir as comissões futuras."
+        ],
+        [
+          "Oito análises no arquivo da SpinCresta",
+          "Já desativámos os links de afiliado e os botões de registo destas oito marcas. A partir de **1 de janeiro de 2027**, as análises ficarão disponíveis para consulta, mas deixaremos de atualizar as informações sobre bónus, meios de pagamento e disponibilidade por país.",
+          "[22Bet] · [Betlabel] · [Azurslot] · [22Casino] · [KoiFortune] · [SafeCasino] · [22BIT] · [Planbet]"
+        ],
+        [
+          "Os casinos também vão encerrar?",
+          "O aviso diz respeito ao **programa de afiliados**. Não anuncia o encerramento de casinos ou casas de apostas, nem trata dos saldos dos jogadores ou dos pedidos de levantamento pendentes.",
+          "Se encontrar uma análise antiga através da pesquisa ou dos favoritos, confirme as condições atuais junto da marca. Para esclarecer dúvidas sobre um levantamento, um bónus ou uma aposta em aberto, contacte o apoio ao cliente."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Fermeture de 22Bet Partners : qu’est-ce qui change pour les joueurs et les affiliés ?",
+      "summary": "À compter du 1er janvier 2027, 22Bet Partners n’acceptera plus de nouveau trafic. Quelles conséquences pour les affiliés et pour huit avis de SpinCresta ?",
+      "introduction": [
+        "22Bet Partners demande à ses affiliés de ne plus diriger de visiteurs vers les sites des marques partenaires à partir du **31 décembre 2026 à 23 h 59 UTC**. Les affiliés doivent retirer leurs liens et supports publicitaires avant cette échéance. Le programme ne précise pas les raisons de sa fermeture."
+      ],
+      "navLabels": [
+        "Depuis 2017",
+        "Commissions",
+        "Taux et relevés",
+        "Huit avis",
+        "Pour les joueurs"
+      ],
+      "sections": [
+        [
+          "Près de dix ans d’activité",
+          "22Bet Partners indique travailler avec des affiliés depuis **2017**. Le contrat d’affiliation est entré en vigueur le 1er janvier de cette année-là. Ce n’est pas nécessairement la date d’ouverture du programme au public."
+        ],
+        [
+          "Quelles inscriptions donneront droit à une commission ?",
+          "C’est **l’heure d’inscription du joueur** qui compte, pas celle du clic. Les conditions actuelles s’appliquent aux inscriptions enregistrées jusqu’au 31 décembre à 23 h 59 UTC inclus. Les inscriptions ultérieures ne seront ni comptabilisées ni rémunérées.",
+          "- **RevShare :** l’affilié continuera à percevoir une part des revenus tant que le joueur qu’il a parrainé restera actif.",
+          "- **CPA :** la commission forfaitaire sera versée une fois les conditions de l’offre remplies, même si le premier dépôt (FTD) intervient en 2027.",
+          "Un joueur s’inscrit le 30 décembre et effectue son premier dépôt le 3 janvier. Si les autres conditions sont remplies, l’affilié touche la commission CPA. Si le joueur se contente de cliquer le 30 décembre et ne s’inscrit que le 3 janvier, aucune commission n’est due."
+        ],
+        [
+          "Le taux de RevShare restera-t-il le même ?",
+          "Selon le contrat, la part de l’affilié tombe à **15 %** si aucun des joueurs qu’il a parrainés n’effectue de premier dépôt pendant six mois. Elle passe à **5 %** si cette période atteint douze mois. Le communiqué ne dit pas si cette clause s’appliquera après la fermeture. Mieux vaut demander une confirmation écrite du taux, surtout en cas de conditions particulières.",
+          "22Bet Partners maintient son calendrier de versements mensuels. Le programme n’a pas précisé si les affiliés garderont accès à leur espace personnel. Avant la fermeture, pensez à sauvegarder les rapports des campagnes en cours et à demander à votre interlocuteur comment vérifier les futurs décomptes."
+        ],
+        [
+          "Huit avis resteront dans les archives de SpinCresta",
+          "Nous avons déjà désactivé les liens d’affiliation et les boutons d’inscription de ces huit marques. À partir du **1er janvier 2027**, nos avis resteront consultables, mais nous ne mettrons plus à jour les informations sur les bonus, les moyens de paiement et la disponibilité par pays.",
+          "[22Bet] · [Betlabel] · [Azurslot] · [22Casino] · [KoiFortune] · [SafeCasino] · [22BIT] · [Planbet]"
+        ],
+        [
+          "Les casinos ferment-ils aussi ?",
+          "Le communiqué porte sur le **programme d’affiliation**. Il n’annonce pas la fermeture des casinos ni des sites de paris et ne traite ni des soldes des joueurs ni des demandes de retrait en cours.",
+          "Si vous retrouvez un avis archivé dans vos favoris ou via un moteur de recherche, vérifiez les conditions actuelles auprès de la marque. Pour toute question sur un retrait, un bonus ou un pari en cours, contactez son service client."
+        ]
+      ]
+    },
+    "fi": {
+      "title": "22Bet Partners lopettaa: mikä muuttuu pelaajille ja kumppaneille?",
+      "summary": "22Bet Partners lopettaa uuden kumppaniliikenteen vastaanottamisen 1.1.2027. Mitä tämä tarkoittaa kumppaneille ja SpinCrestan kahdeksalle arvostelulle?",
+      "introduction": [
+        "22Bet Partners pyytää kumppaneitaan lopettamaan liikenteen ohjaamisen sivustoille viimeistään **31.12.2026 klo 23.59 UTC** ja poistamaan mainoslinkit ja mainosmateriaalit sitä ennen. Ohjelman lopettamiselle ei kerrottu syytä."
+      ],
+      "navLabels": [
+        "Vuodesta 2017",
+        "Palkkiot",
+        "Palkkio-osuus ja raportit",
+        "Kahdeksan arvostelua",
+        "Tietoa pelaajille"
+      ],
+      "sections": [
+        [
+          "Lähes kymmenen vuotta toimintaa",
+          "22Bet Partners kertoo tehneensä yhteistyötä kumppanien kanssa vuodesta **2017** lähtien. Kumppanisopimus tuli voimaan 1.1.2017. Sopimuksesta ei käy ilmi, avattiinko ohjelma yleisölle juuri tuolloin."
+        ],
+        [
+          "Mistä rekisteröitymisistä maksetaan palkkio?",
+          "Ratkaisevaa on **pelaajan rekisteröitymisaika**, ei linkin klikkaushetki. Kumppanille maksetaan palkkio nykyisin ehdoin, jos pelaaja rekisteröityy viimeistään 31.12. klo 23.59 UTC. Myöhempiä rekisteröitymisiä ei seurata eikä niistä makseta palkkiota.",
+          "- **RevShare:** kumppani saa osuuden pelaajan tuottamista tuloista niin kauan kuin tämä jatkaa pelaamista.",
+          "- **CPA:** kertapalkkio maksetaan sovittujen ehtojen täytyttyä, vaikka pelaaja tekisi ensitalletuksen (FTD) vasta vuonna 2027.",
+          "Jos pelaaja rekisteröityy 30.12. ja tekee ensitalletuksen 3.1., kumppani saa CPA-palkkion muiden ehtojen täyttyessä. Jos pelaaja vain klikkaa linkkiä 30.12. ja rekisteröityy vasta 3.1., palkkiota ei makseta."
+        ],
+        [
+          "Pysyykö RevShare-osuus ennallaan?",
+          "Julkaistun sopimuksen mukaan kumppanin osuus laskee **15 prosenttiin**, jos uusia ensitalletuksia ei tule kuuteen kuukauteen. Kahdentoista kuukauden jälkeen osuus laskee **5 prosenttiin**. Tiedotteessa ei kerrota, sovelletaanko ehtoa ohjelman päätyttyä. Osuus kannattaa vahvistaa kirjallisesti etenkin, jos ehdoista on sovittu erikseen.",
+          "22Bet Partners maksaa palkkiot jatkossakin kuukausittain entisen aikataulun mukaan. Vielä ei tiedetä, pääsevätkö kumppanit kirjautumaan tileilleen ohjelman päätyttyä. Käynnissä olevien kampanjoiden raportit kannattaa tallentaa ennen vuodenvaihdetta ja kysyä yhteyshenkilöltä, miten palkkiot voi jatkossa tarkistaa."
+        ],
+        [
+          "Kahdeksan arvostelua jää SpinCrestan arkistoon",
+          "Olemme jo poistaneet näiden kahdeksan brändin kumppanilinkit ja rekisteröitymispainikkeet käytöstä. **1.1.2027** alkaen arvostelut säilyvät arkistossa, mutta emme enää päivitä tietoja bonuksista, maksutavoista tai saatavuudesta eri maissa.",
+          "[22Bet] · [Betlabel] · [Azurslot] · [22Casino] · [KoiFortune] · [SafeCasino] · [22BIT] · [Planbet]"
+        ],
+        [
+          "Sulkeutuvatko myös kasinot?",
+          "Kyse on **kumppaniohjelman** päättymisestä. Tiedotteessa ei puhuta kasinoiden tai vedonlyöntisivustojen sulkemisesta, pelitilien saldoista eikä keskeneräisistä kotiutuksista.",
+          "Jos löydät vanhan arvostelun hakukoneella tai kirjanmerkeistäsi, tarkista voimassa olevat ehdot palveluntarjoajalta. Kotiutusta, bonusta tai avointa vetoa koskeviin kysymyksiin vastaa sivuston asiakaspalvelu."
+        ]
+      ]
+    },
+    "hi": {
+      "title": "22Bet Partners बंद हो रहा है: खिलाड़ियों और पार्टनरों के लिए क्या बदलेगा?",
+      "summary": "1 जनवरी 2027 से 22Bet Partners नया ट्रैफ़िक स्वीकार नहीं करेगा। इससे पार्टनरों के कमीशन और SpinCresta की आठ समीक्षाओं पर क्या असर पड़ेगा?",
+      "introduction": [
+        "22Bet Partners ने पार्टनरों से कहा है कि वे **31 दिसंबर 2026 को 23:59 UTC** तक ट्रैफ़िक भेजना बंद कर दें और उससे पहले विज्ञापन और लिंक हटा लें। कंपनी ने प्रोग्राम बंद करने की वजह नहीं बताई है।"
+      ],
+      "navLabels": [
+        "2017 से अब तक",
+        "कमीशन",
+        "दरें और रिपोर्ट",
+        "आठ समीक्षाएँ",
+        "खिलाड़ियों के लिए"
+      ],
+      "sections": [
+        [
+          "करीब दस साल का सफ़र",
+          "22Bet Partners के मुताबिक, यह प्रोग्राम **2017** से चल रहा है। साझेदारी का समझौता 1 जनवरी 2017 को लागू हुआ था। हालाँकि, समझौते से यह पता नहीं चलता कि प्रोग्राम आम लोगों के लिए कब शुरू हुआ।"
+        ],
+        [
+          "कमीशन किसे और कब मिलेगा?",
+          "कमीशन के लिए यह मायने रखता है कि **खिलाड़ी ने खाता कब खोला**, न कि उसने लिंक पर कब क्लिक किया। 31 दिसंबर को 23:59 UTC तक के रजिस्ट्रेशन पर मौजूदा शर्तें लागू रहेंगी। इसके बाद खोले गए खाते पार्टनर के नाम दर्ज नहीं होंगे और उन पर कोई कमीशन नहीं मिलेगा।",
+          "- **RevShare:** पार्टनर के ज़रिए आया खिलाड़ी जब तक खेलता रहेगा, पार्टनर को उससे होने वाली आय का हिस्सा मिलता रहेगा।",
+          "- **CPA:** ऑफ़र की शर्तें पूरी होने पर एकमुश्त कमीशन मिलेगा, भले ही खिलाड़ी पहला डिपॉज़िट (FTD) 2027 में करे।",
+          "अगर खिलाड़ी 30 दिसंबर को खाता खोलता है और 3 जनवरी को पहली बार पैसे जमा करता है, तो बाकी शर्तें पूरी होने पर पार्टनर को CPA के तहत कमीशन मिलेगा। अगर उसने 30 दिसंबर को सिर्फ़ लिंक पर क्लिक किया और खाता 3 जनवरी को खोला, तो कमीशन नहीं मिलेगा।"
+        ],
+        [
+          "क्या RevShare की दर वही रहेगी?",
+          "प्रोग्राम की प्रकाशित शर्तों के मुताबिक, अगर पार्टनर के लिंक से आए खिलाड़ियों में से कोई भी छह महीने तक अपना पहला डिपॉज़िट नहीं करता, तो पार्टनर की हिस्सेदारी घटकर **15%** रह जाती है। लगातार बारह महीने तक ऐसा होने पर यह दर **5%** हो जाती है। प्रोग्राम बंद होने के बाद यह नियम लागू होगा या नहीं, इसकी जानकारी नहीं दी गई है। खासकर अगर आपकी शर्तें अलग हैं, तो अपने मैनेजर से दर की लिखित पुष्टि लें।",
+          "22Bet Partners के अनुसार भुगतान पहले की तरह हर महीने होगा। पार्टनर अपने खाते में लॉग इन कर पाएँगे या नहीं, यह अभी साफ़ नहीं है। समय सीमा से पहले चालू अभियानों की रिपोर्ट सेव कर लें और पूछ लें कि आगे कमीशन का हिसाब कैसे जाँच सकेंगे।"
+        ],
+        [
+          "SpinCresta की आठ समीक्षाएँ संग्रह में रहेंगी",
+          "हमने इन आठ ब्रांडों के अफ़िलिएट लिंक और रजिस्ट्रेशन बटन बंद कर दिए हैं। **1 जनवरी 2027** से पुरानी समीक्षाएँ पढ़ी जा सकेंगी, लेकिन हम बोनस, भुगतान के तरीकों और अलग-अलग देशों में उपलब्धता की जानकारी अपडेट नहीं करेंगे।",
+          "[22Bet] · [Betlabel] · [Azurslot] · [22Casino] · [KoiFortune] · [SafeCasino] · [22BIT] · [Planbet]"
+        ],
+        [
+          "क्या कसीनो भी बंद हो रहे हैं?",
+          "घोषणा **अफ़िलिएट प्रोग्राम** के बारे में है। इसमें कसीनो या सट्टेबाज़ी की साइटें बंद होने की बात नहीं कही गई है। खिलाड़ियों के खातों में बची रकम या निकासी के लंबित अनुरोधों का भी ज़िक्र नहीं है।",
+          "अगर आपने कोई पुरानी समीक्षा सर्च करके या बुकमार्क से खोली है, तो ब्रांड की मौजूदा शर्तें भी देख लें। पैसे निकालने, बोनस या किसी ऐसे दाँव के बारे में सवाल हो जिसका निपटारा अभी बाकी है, तो संबंधित ब्रांड की ग्राहक सेवा टीम से संपर्क करें।"
+        ]
+      ]
+    }
+  },
+  "textOnly": true
+}

@@ -96,7 +96,7 @@
   padding: 16px;
 }
 
-.news-copy :is(h2,h3) {
+.news-copy :is(h2,h3), [data-article-catalog] h2 {
   --heading-size: var(--type-subheading);
   text-wrap: initial;
   overflow-wrap: anywhere;
@@ -141,52 +141,17 @@
 
 
 .news-page { padding-top: var(--header-collapsed-height,68px); }
-.news-page > .country-catalog-heading { padding-block: 28px 4px; }
-.news-page > .country-catalog-results { padding-block: 20px 48px; background: var(--surface-card-hover,#f4f5f7); }
-.news-page > .country-catalog-results > .container { display: block; width: 100%; }
-.article-filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding-bottom: 20px;
-}
-.article-filters .filter-btn {
-  min-height: var(--pill-action-height, 44px);
-  padding: 8px 18px;
-  border: 1px solid var(--surface-border-strong);
-  border-radius: 999px;
-  background: #fff;
-  color: var(--text-main);
-  font-size: var(--type-ui);
-  font-weight: 700;
-  line-height: 1.3;
-  text-transform: none;
-  cursor: pointer;
-}
-.article-filters .filter-btn:focus-visible {
-  outline: 2px solid var(--text-main);
-  outline-offset: 3px;
-}
-.article-empty {
-  padding-block: 24px;
-  margin: 0;
-  color: var(--text-muted);
-}
-.article-filters[hidden],
-[data-article-catalog] [hidden] {
-  display: none !important;
-}
 .article-related h2 { margin: 0 0 12px; }
 .article-related { max-width: 1180px; margin-block-start: var(--section-gap, 40px); border-top: 1px solid var(--surface-border-strong); padding-block: 24px 48px; }
 .article-latest-reviews { margin-block: var(--section-gap); }
 @media (min-width: 541px) {
-  :is(.news-home, [data-article-catalog]) .news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .news-home .news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 900px) {
-  :is(.news-home, [data-article-catalog]) .news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .news-home .news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (min-width: 1200px) {
-  :is(.news-home, [data-article-catalog]) .news-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .news-home .news-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 @media (max-width: 540px) {
   .news-grid { grid-template-columns: minmax(0,1fr); }

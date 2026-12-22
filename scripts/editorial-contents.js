@@ -16,6 +16,7 @@ export function bindEditorialContents(nav, doc = document, win = window) {
   })).filter(item => item.target);
   if (!items.length) return;
   const sidebar = nav.closest('.editorial-contents');
+  const isArchive = nav.closest('[data-article-catalog]');
   let frame = 0;
   let active = -1;
   const select = index => {
@@ -37,7 +38,11 @@ export function bindEditorialContents(nav, doc = document, win = window) {
   const update = () => {
     frame = 0;
     const header = doc.querySelector('.header');
-    const readingLine = Math.max(0, header?.getBoundingClientRect().bottom || 0) + Math.max(32, win.innerHeight * .11);
+    // Archive sections can be shorter than the article reading offset. Track
+    // the actual anchor position even when the mobile header slides away.
+    const readingLine = isArchive
+      ? parseFloat(win.getComputedStyle(items[0].target).scrollMarginBlockStart) + 1
+      : Math.max(0, header?.getBoundingClientRect().bottom || 0) + Math.max(32, win.innerHeight * .11);
     select(activeEditorialIndex(items.map(({target}) => target.getBoundingClientRect().top), readingLine));
   };
   const schedule = () => { if (!frame) frame = win.requestAnimationFrame(update); };

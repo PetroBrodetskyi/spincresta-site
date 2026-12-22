@@ -74,7 +74,7 @@ const articles = {
     "Muita artikkeleita"
   ]
 };
-// A single category registry for archive filters, article cards and metadata.
+// A single category registry for archive sections, article cards and metadata.
 export const articleCategories = ['spincresta', 'news', 'igaming', 'events', 'guides'];
 const categoryCopy = {
   en: ['News', 'iGaming', 'Events', 'Guides', 'Article categories', 'No articles in this category yet.'],

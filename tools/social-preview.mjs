@@ -9,7 +9,7 @@ badges.set('blog/how-to-choose-an-online-casino', '/images/articles/casino-check
 const news = new URL('./news/', import.meta.url);
 for (const file of readdirSync(news).filter(name => name.endsWith('.json'))) {
   const post = JSON.parse(readFileSync(new URL(file, news), 'utf8'));
-  badges.set('articles/' + file.slice(0, -5), post.image);
+  if (!post.textOnly) badges.set('articles/' + file.slice(0, -5), post.image);
 }
 
 export function previewPath(route) {

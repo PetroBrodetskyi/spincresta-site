@@ -17,6 +17,8 @@ const route = (lang, post) => archive(lang) + (post ? post.slug + '/' : '');
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const stylesheet = '<link rel="stylesheet" href="/styles/news.css?v=20261218-shared-editorial" />';
+const archiveStylesheet = '<link rel="stylesheet" href="/styles/news.css?v=20261222-shared-layout" />';
+const categoryIcons = { spincresta: 'star', news: 'news', igaming: 'games', events: 'calendar', guides: 'book' };
 const newsIcon = siteIconMarkup('news', 'site-icon site-icon--heading');
 const guideCover = '/images/articles/casino-checklist.png';
 
@@ -26,7 +28,9 @@ function readPost(file) {
   const post = JSON.parse(fs.readFileSync('tools/news/' + file, 'utf8'));
   const slug = path.basename(file, '.json');
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || !articleCategories.includes(post.category)
-      || !/^\/images\/[\w/-]+\.(png|jpe?g|webp)$/.test(post.image) || !fs.existsSync('.' + post.image)
+      || (Object.hasOwn(post, 'textOnly') && typeof post.textOnly !== 'boolean')
+      || (post.textOnly ? Object.hasOwn(post, 'image') :
+        !/^\/images\/[\w/-]+\.(png|jpe?g|webp)$/.test(post.image) || !fs.existsSync('.' + post.image))
       || new Date(post.date).toISOString().slice(0, 10) !== post.date) throw Error('Invalid news entry: ' + file);
   if (post.updatedAt && (new Date(post.updatedAt).toISOString().slice(0, 10) !== post.updatedAt || post.updatedAt < post.date)) throw Error('Invalid article update date: ' + file);
   const hasText = value => typeof value === 'string' && value.trim();
@@ -127,19 +131,21 @@ function guide(lang) {
   if (!date) throw Error('Missing guide publication date: ' + lang);
   return { href, title: html.match(/<h1 id="article-title">([^<]+)<\/h1>/)[1],
     image: guideCover, artStyle: 'illustration',
-    category: 'guides', meta: meta(lang, {category:'guides', date}) };
+    category: 'guides', date };
+}
+
+function articleItems(lang, { cardsOnly = false, except } = {}) {
+  const items = posts.filter(p => p !== except && !(cardsOnly && p.textOnly)).map(p => ({
+    title: p.translations[lang].title, href: route(lang, p), image: p.image, date: p.date, category: p.category, artStyle: p.artStyle
+  }));
+  items.push(guide(lang));
+  return items.sort((a, b) => b.date.localeCompare(a.date));
 }
 
 function cards(lang, { home = false, except } = {}) {
-  const items = posts.filter(p => p !== except).map(p => ({
-    title: escape(p.translations[lang].title), href: route(lang, p), image: p.image, meta: meta(lang,p), category: p.category, artStyle: p.artStyle
-  }));
-  items.push(guide(lang));
-  const tag = home || except ? 'h3' : 'h2';
-  const limit = home ? 5 : except ? 3 : undefined;
-  return '<div class="news-grid">' + items.slice(0, limit).map(item =>
+  return '<div class="news-grid">' + articleItems(lang, { cardsOnly: true, except }).slice(0, home ? 5 : 3).map(item =>
     `<article class="news-card" data-article-category="${item.category}"><div class="news-art${item.artStyle === 'illustration' ? ' news-art--illustration' : ''}"><img src="${item.image}" alt="" loading="lazy" /></div>
-      <div class="news-copy"><${tag}><a href="${item.href}">${item.title}</a></${tag}>${item.meta || ''}</div></article>`).join('\n') + '</div>';
+      <div class="news-copy"><h3><a href="${item.href}">${escape(item.title)}</a></h3>${meta(lang,item)}</div></article>`).join('\n') + '</div>';
 }
 
 function homeSection(lang) {
@@ -151,14 +157,40 @@ function homeSection(lang) {
         <!-- news:end -->`;
 }
 
+function archiveGroups(lang) {
+  const items = articleItems(lang);
+  return articleCategories.map(key => ({
+    key, label: escape(newsCopy[lang].categories[key]), entries: items.filter(item => item.category === key),
+  }));
+}
+
+function archiveContent(lang) {
+  const ui = newsCopy[lang];
+  const groups = archiveGroups(lang);
+  return `<section class="news-story account-dashboard editorial-dashboard editorial-reading-page container" aria-labelledby="news-title" data-article-catalog>
+    <div class="account-layout">
+      <aside class="account-sidebar editorial-contents">
+        <header class="account-dashboard-heading editorial-reading-heading"><h1 id="news-title">${newsIcon} ${ui.news}</h1></header>
+        <p id="contents">${escape(ui.categoryLabel)}</p>
+        <nav class="account-menu" aria-labelledby="contents" data-editorial-contents>
+          ${groups.map(({key, label}, i) => `<a href="#category-${key}"${i === 0 ? ' aria-current="location"' : ''}>${siteIconMarkup(categoryIcons[key], 'site-icon', 20)}<span>${label}</span></a>`).join('\n          ')}
+        </nav>
+      </aside>
+      <div class="account-panel editorial-article-prose article-prose">
+        ${groups.map(({key, label, entries}) => `<section aria-labelledby="category-${key}">
+          <h2 id="category-${key}">${label}</h2>
+          ${entries.length ? `<ul>
+            ${entries.map(item => `<li><a href="${item.href}">${escape(item.title)}</a> <small><time datetime="${item.date}">(${formattedDate(lang, item.date).replaceAll(' ', '&nbsp;')})</time></small></li>`).join('\n            ')}
+          </ul>` : `<p>${escape(ui.emptyCategory)}</p>`}
+        </section>`).join('\n        ')}
+      </div>
+    </div>
+  </section>`;
+}
+
 function content(lang, post) {
   const ui = newsCopy[lang];
-  if (!post) return `<section class="home-country-hero country-catalog-heading container">
-    <div class="home-country-hero-heading"><div class="country-catalog-title"><h1 id="news-title">${newsIcon} ${ui.news}</h1></div></div>
-    <div class="article-filters" role="group" aria-label="${escape(ui.categoryLabel)}" data-article-filters hidden>
-      ${['all', ...articleCategories].map(key => `<button type="button" class="filter-btn${key === 'all' ? ' active' : ''}" data-category="${key}" aria-pressed="${key === 'all'}">${escape(key === 'all' ? ui.all : ui.categories[key])}</button>`).join('\n      ')}
-    </div>
-    </section><section class="content country-catalog-results" aria-labelledby="news-title" data-article-catalog><div class="container">${cards(lang)}<p class="article-empty" data-article-empty role="status" hidden>${escape(ui.emptyCategory)}</p></div></section>`;
+  if (!post) return archiveContent(lang);
   const {title, lead, summary, introduction, navLabels, sections, reviewLink} = post.translations[lang];
   return `<article class="news-story account-dashboard editorial-dashboard editorial-reading-page container" aria-labelledby="news-title">
     <header class="account-dashboard-heading editorial-reading-heading">
@@ -213,12 +245,13 @@ function head(lang, post) {
       { '@type': 'BreadcrumbList', itemListElement: trail.map(([name, href], i) =>
         ({ '@type': 'ListItem', name, position: i + 1, item: origin + href })) },
       post ? {
-        '@type': 'Article', url, mainEntityOfPage: url, headline: title, description, image: origin + post.image,
+        '@type': 'Article', url, mainEntityOfPage: url, headline: title, description,
+        ...(post.image ? {image: origin + post.image} : {}),
         inLanguage: lang, articleSection: category(lang, post), datePublished: post.date, dateModified: post.updatedAt || post.date, author: org, publisher: org,
         ...(Object.keys(sourcesFor(post, lang)).length ? {citation: Object.values(sourcesFor(post, lang))} : {}),
       } : {
         '@type': 'CollectionPage', url, name, description, inLanguage: lang,
-        mainEntity: { '@type': 'ItemList', itemListElement: [...posts.map(p => ({href: route(lang,p), title: p.translations[lang].title})), guide(lang)].map((item, i) =>
+        mainEntity: { '@type': 'ItemList', itemListElement: archiveGroups(lang).flatMap(group => group.entries).map((item, i) =>
           ({ '@type': 'ListItem', position: i + 1, url: origin + item.href, name: item.title })) },
       },
     ],
@@ -240,11 +273,12 @@ function head(lang, post) {
     <meta name="twitter:description" content="${escape(description)}" />
     ${renderTags(share['twitter:image'])}
     <script type="application/ld+json">${json(graph)}</script>
-    <link rel="stylesheet" href="/styles.css" />${post ? '\n    <link rel="stylesheet" href="/styles/blog.css" />' : ''}
-    ${stylesheet}${post ? '\n    ' + articleFeedbackScript : '\n    <script type="module" src="/scripts/pages/article-filters.js?v=20261218"></script>'}
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/styles/blog.css" />
+    ${post ? stylesheet + '\n    ' + articleFeedbackScript : archiveStylesheet}
     <link rel="icon" type="image/png" href="/favicon-64.png" />
   </head>
-  <body${post ? ' class="blog-article-page" data-article="' + post.slug + '"' : ''} data-page="articles" data-language="${lang}">`;
+  <body class="blog-article-page"${post ? ' data-article="' + post.slug + '"' : ''} data-page="articles" data-language="${lang}">`;
 }
 
 function footer(html, lang) {
@@ -283,7 +317,7 @@ for (const lang of languages) {
   const blog = fs.readFileSync('.' + root(lang) + 'blog/index.html', 'utf8');
   for (const post of [null, ...posts]) {
     const shell = blog.replace(/<title>[\s\S]*?<body[^>]*>/, () => head(lang, post))
-      .replace(/<main\b[\s\S]*?<\/main>/, () => `<main class="news-page"${post ? ' data-editorial-reading' : ''}>
+      .replace(/<main\b[\s\S]*?<\/main>/, () => `<main class="news-page" data-editorial-reading>
       ${content(lang, post)}
       <div class="container article-latest-reviews">${latestReviewSection(home)}</div>
       ${countryDirectory(lang)}

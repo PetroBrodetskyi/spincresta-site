@@ -41,13 +41,13 @@
     <meta name="twitter:description" content="Novidades da SpinCresta e notícias do setor dos casinos online sobre avaliações, métodos de pagamento e proteção dos jogadores." />
     <meta name="twitter:image" content="https://spincresta.com/images/spincresta-social-v1.png" />
     <meta name="twitter:image:alt" content="SpinCresta" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"SpinCresta","position":1,"item":"https://spincresta.com/pt/"},{"@type":"ListItem","name":"Artigos","position":2,"item":"https://spincresta.com/pt/articles/"}]},{"@type":"CollectionPage","url":"https://spincresta.com/pt/articles/","name":"Artigos | SpinCresta","description":"Novidades da SpinCresta e notícias do setor dos casinos online sobre avaliações, métodos de pagamento e proteção dos jogadores.","inLanguage":"pt","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://spincresta.com/pt/articles/sports-betting/","name":"Apostas desportivas: basta acertar no vencedor?"},{"@type":"ListItem","position":2,"url":"https://spincresta.com/pt/articles/slots-vs-crash/","name":"Slots e jogos crash: quem está a ganhar?"},{"@type":"ListItem","position":3,"url":"https://spincresta.com/pt/articles/how-casino-game-providers-work/","name":"Fornecedores de jogos de casino: como funcionam"},{"@type":"ListItem","position":4,"url":"https://spincresta.com/pt/articles/first-player-review/","name":"A nossa primeira avaliação: Robert conta como foi jogar no GETX"},{"@type":"ListItem","position":5,"url":"https://spincresta.com/pt/blog/how-to-choose-an-online-casino/","name":"Como escolher um casino online: uma lista de verificação prática"}]}}]}</script>
-    <link rel="stylesheet" href="/styles.css?v=20261119-catalog-partners-static-header-stable-nav" />
-    <link rel="stylesheet" href="/styles/news.css?v=20261218-shared-editorial" />
-    <script type="module" src="/scripts/pages/article-filters.js?v=20261218"></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","name":"SpinCresta","position":1,"item":"https://spincresta.com/pt/"},{"@type":"ListItem","name":"Artigos","position":2,"item":"https://spincresta.com/pt/articles/"}]},{"@type":"CollectionPage","url":"https://spincresta.com/pt/articles/","name":"Artigos | SpinCresta","description":"Novidades da SpinCresta e notícias do setor dos casinos online sobre avaliações, métodos de pagamento e proteção dos jogadores.","inLanguage":"pt","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://spincresta.com/pt/articles/first-player-review/","name":"A nossa primeira avaliação: Robert conta como foi jogar no GETX"},{"@type":"ListItem","position":2,"url":"https://spincresta.com/pt/articles/22bet-partners-closure/","name":"A 22Bet Partners vai encerrar: o que muda para jogadores e afiliados?"},{"@type":"ListItem","position":3,"url":"https://spincresta.com/pt/articles/slots-vs-crash/","name":"Slots e jogos crash: quem está a ganhar?"},{"@type":"ListItem","position":4,"url":"https://spincresta.com/pt/articles/how-casino-game-providers-work/","name":"Fornecedores de jogos de casino: como funcionam"},{"@type":"ListItem","position":5,"url":"https://spincresta.com/pt/articles/sports-betting/","name":"Apostas desportivas: basta acertar no vencedor?"},{"@type":"ListItem","position":6,"url":"https://spincresta.com/pt/blog/how-to-choose-an-online-casino/","name":"Como escolher um casino online: uma lista de verificação prática"}]}}]}</script>
+    <link rel="stylesheet" href="/styles.css?v=20261119-light-profile-guide-static-header-stable-nav" />
+    <link rel="stylesheet" href="/styles/blog.css?v=20261119-light-profile-guide-static-header" />
+    <link rel="stylesheet" href="/styles/news.css?v=20261222-shared-layout" />
     <link rel="icon" type="image/png" href="/favicon-64.png" />
   </head>
-  <body data-page="articles" data-language="pt">
+  <body class="blog-article-page" data-page="articles" data-language="pt">
     <header class="header">
       <div class="header-container header-inner">
         <a href="/pt/" class="logo">
@@ -94,27 +94,54 @@
       </nav>
     </header>
 
-    <main class="news-page">
-      <section class="home-country-hero country-catalog-heading container">
-    <div class="home-country-hero-heading"><div class="country-catalog-title"><h1 id="news-title"><svg class="site-icon site-icon--heading" width="24" height="24" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261217-news#news"></use></svg> Artigos</h1></div></div>
-    <div class="article-filters" role="group" aria-label="Categorias de artigos" data-article-filters hidden>
-      <button type="button" class="filter-btn active" data-category="all" aria-pressed="true">Todos os artigos</button>
-      <button type="button" class="filter-btn" data-category="spincresta" aria-pressed="false">SpinCresta</button>
-      <button type="button" class="filter-btn" data-category="news" aria-pressed="false">Notícias</button>
-      <button type="button" class="filter-btn" data-category="igaming" aria-pressed="false">iGaming</button>
-      <button type="button" class="filter-btn" data-category="events" aria-pressed="false">Eventos</button>
-      <button type="button" class="filter-btn" data-category="guides" aria-pressed="false">Guias</button>
+    <main class="news-page" data-editorial-reading>
+      <section class="news-story account-dashboard editorial-dashboard editorial-reading-page container" aria-labelledby="news-title" data-article-catalog>
+    <div class="account-layout">
+      <aside class="account-sidebar editorial-contents">
+        <header class="account-dashboard-heading editorial-reading-heading"><h1 id="news-title"><svg class="site-icon site-icon--heading" width="24" height="24" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261217-news#news"></use></svg> Artigos</h1></header>
+        <p id="contents">Categorias de artigos</p>
+        <nav class="account-menu" aria-labelledby="contents" data-editorial-contents>
+          <a href="#category-spincresta" aria-current="location"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#star"></use></svg><span>SpinCresta</span></a>
+          <a href="#category-news"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261217-news#news"></use></svg><span>Notícias</span></a>
+          <a href="#category-igaming"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#games"></use></svg><span>iGaming</span></a>
+          <a href="#category-events"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#calendar"></use></svg><span>Eventos</span></a>
+          <a href="#category-guides"><svg class="site-icon" width="20" height="20" aria-hidden="true" focusable="false"><use href="/icons/ui/review-method.svg?v=20261119-catalog-partners#book"></use></svg><span>Guias</span></a>
+        </nav>
+      </aside>
+      <div class="account-panel editorial-article-prose article-prose">
+        <section aria-labelledby="category-spincresta">
+          <h2 id="category-spincresta">SpinCresta</h2>
+          <ul>
+            <li><a href="/pt/articles/first-player-review/">A nossa primeira avaliação: Robert conta como foi jogar no GETX</a> <small><time datetime="2026-12-17">(17&nbsp;de&nbsp;dezembro&nbsp;de&nbsp;2026)</time></small></li>
+          </ul>
+        </section>
+        <section aria-labelledby="category-news">
+          <h2 id="category-news">Notícias</h2>
+          <ul>
+            <li><a href="/pt/articles/22bet-partners-closure/">A 22Bet Partners vai encerrar: o que muda para jogadores e afiliados?</a> <small><time datetime="2026-12-22">(22&nbsp;de&nbsp;dezembro&nbsp;de&nbsp;2026)</time></small></li>
+          </ul>
+        </section>
+        <section aria-labelledby="category-igaming">
+          <h2 id="category-igaming">iGaming</h2>
+          <ul>
+            <li><a href="/pt/articles/slots-vs-crash/">Slots e jogos crash: quem está a ganhar?</a> <small><time datetime="2026-12-19">(19&nbsp;de&nbsp;dezembro&nbsp;de&nbsp;2026)</time></small></li>
+            <li><a href="/pt/articles/how-casino-game-providers-work/">Fornecedores de jogos de casino: como funcionam</a> <small><time datetime="2026-12-18">(18&nbsp;de&nbsp;dezembro&nbsp;de&nbsp;2026)</time></small></li>
+          </ul>
+        </section>
+        <section aria-labelledby="category-events">
+          <h2 id="category-events">Eventos</h2>
+          <p>Ainda não há artigos nesta categoria.</p>
+        </section>
+        <section aria-labelledby="category-guides">
+          <h2 id="category-guides">Guias</h2>
+          <ul>
+            <li><a href="/pt/articles/sports-betting/">Apostas desportivas: basta acertar no vencedor?</a> <small><time datetime="2026-12-21">(21&nbsp;de&nbsp;dezembro&nbsp;de&nbsp;2026)</time></small></li>
+            <li><a href="/pt/blog/how-to-choose-an-online-casino/">Como escolher um casino online: uma lista de verificação prática</a> <small><time datetime="2026-07-22">(22&nbsp;de&nbsp;julho&nbsp;de&nbsp;2026)</time></small></li>
+          </ul>
+        </section>
+      </div>
     </div>
-    </section><section class="content country-catalog-results" aria-labelledby="news-title" data-article-catalog><div class="container"><div class="news-grid"><article class="news-card" data-article-category="guides"><div class="news-art news-art--illustration"><img src="/images/articles/sports-betting.png" alt="" loading="lazy" /></div>
-      <div class="news-copy"><h2><a href="/pt/articles/sports-betting/">Apostas desportivas: basta acertar no vencedor?</a></h2><div class="news-meta"><span>Guias</span><time datetime="2026-12-21">21 de dezembro de 2026</time></div></div></article>
-<article class="news-card" data-article-category="igaming"><div class="news-art news-art--illustration"><img src="/images/articles/slots-vs-crash.png" alt="" loading="lazy" /></div>
-      <div class="news-copy"><h2><a href="/pt/articles/slots-vs-crash/">Slots e jogos crash: quem está a ganhar?</a></h2><div class="news-meta"><span>iGaming</span><time datetime="2026-12-19">19 de dezembro de 2026</time></div></div></article>
-<article class="news-card" data-article-category="igaming"><div class="news-art news-art--illustration"><img src="/images/articles/game-providers.png" alt="" loading="lazy" /></div>
-      <div class="news-copy"><h2><a href="/pt/articles/how-casino-game-providers-work/">Fornecedores de jogos de casino: como funcionam</a></h2><div class="news-meta"><span>iGaming</span><time datetime="2026-12-18">18 de dezembro de 2026</time></div></div></article>
-<article class="news-card" data-article-category="spincresta"><div class="news-art news-art--illustration"><img src="/images/email/reply.png" alt="" loading="lazy" /></div>
-      <div class="news-copy"><h2><a href="/pt/articles/first-player-review/">A nossa primeira avaliação: Robert conta como foi jogar no GETX</a></h2><div class="news-meta"><span>SpinCresta</span><time datetime="2026-12-17">17 de dezembro de 2026</time></div></div></article>
-<article class="news-card" data-article-category="guides"><div class="news-art news-art--illustration"><img src="/images/articles/casino-checklist.png" alt="" loading="lazy" /></div>
-      <div class="news-copy"><h2><a href="/pt/blog/how-to-choose-an-online-casino/">Como escolher um casino online: uma lista de verificação prática</a></h2><div class="news-meta"><span>Guias</span><time datetime="2026-07-22">22 de julho de 2026</time></div></div></article></div><p class="article-empty" data-article-empty role="status" hidden>Ainda não há artigos nesta categoria.</p></div></section>
+  </section>
       <div class="container article-latest-reviews"><section class="home-showcase-section home-new-reviews" aria-labelledby="new-reviews-title">
           <div class="home-showcase-heading">
             <div>
@@ -239,6 +266,6 @@
         </nav>
       </div>
     </footer>
-    <script type="module" src="/scripts/main.js?v=20261119-catalog-partners-static-header"></script>
+    <script type="module" src="/scripts/main.js?v=20261119-light-profile-guide-static-header"></script>
   </body>
 </html>

@@ -4,6 +4,10 @@ export const newsIndex = {
     "label": "Articles",
     "items": [
       {
+        "label": "22Bet Partners is closing: what changes for players and affiliates?",
+        "href": "/articles/22bet-partners-closure/"
+      },
+      {
         "label": "Sports Betting: Is Picking the Winner Enough?",
         "href": "/articles/sports-betting/"
       },
@@ -24,6 +28,10 @@ export const newsIndex = {
   "de": {
     "label": "Artikel",
     "items": [
+      {
+        "label": "22Bet Partners schließt: Was ändert sich für Spieler und Affiliates?",
+        "href": "/de/articles/22bet-partners-closure/"
+      },
       {
         "label": "Sportwetten: Richtig getippt und trotzdem verloren?",
         "href": "/de/articles/sports-betting/"
@@ -46,6 +54,10 @@ export const newsIndex = {
     "label": "Artículos",
     "items": [
       {
+        "label": "Cierra 22Bet Partners: ¿qué cambia para jugadores y afiliados?",
+        "href": "/es/articles/22bet-partners-closure/"
+      },
+      {
         "label": "Apuestas deportivas: ¿basta con acertar el ganador?",
         "href": "/es/articles/sports-betting/"
       },
@@ -66,6 +78,10 @@ export const newsIndex = {
   "it": {
     "label": "Articoli",
     "items": [
+      {
+        "label": "22Bet Partners chiude: cosa cambia per giocatori e affiliati?",
+        "href": "/it/articles/22bet-partners-closure/"
+      },
       {
         "label": "Scommesse sportive: basta indovinare chi vince?",
         "href": "/it/articles/sports-betting/"
@@ -88,6 +104,10 @@ export const newsIndex = {
     "label": "Artykuły",
     "items": [
       {
+        "label": "22Bet Partners kończy działalność. Co się zmieni dla graczy i partnerów?",
+        "href": "/pl/articles/22bet-partners-closure/"
+      },
+      {
         "label": "Zakłady sportowe: czy wystarczy wytypować zwycięzcę?",
         "href": "/pl/articles/sports-betting/"
       },
@@ -108,6 +128,10 @@ export const newsIndex = {
   "uk": {
     "label": "Статті",
     "items": [
+      {
+        "label": "22Bet Partners закривається: що зміниться для гравців і партнерів",
+        "href": "/uk/articles/22bet-partners-closure/"
+      },
       {
         "label": "Бетінг — вгадаєш і виграєш?",
         "href": "/uk/articles/sports-betting/"
@@ -130,6 +154,10 @@ export const newsIndex = {
     "label": "Artigos",
     "items": [
       {
+        "label": "A 22Bet Partners vai encerrar: o que muda para jogadores e afiliados?",
+        "href": "/pt/articles/22bet-partners-closure/"
+      },
+      {
         "label": "Apostas desportivas: basta acertar no vencedor?",
         "href": "/pt/articles/sports-betting/"
       },
@@ -150,6 +178,10 @@ export const newsIndex = {
   "fr": {
     "label": "Articles",
     "items": [
+      {
+        "label": "Fermeture de 22Bet Partners : qu’est-ce qui change pour les joueurs et les affiliés ?",
+        "href": "/fr/articles/22bet-partners-closure/"
+      },
       {
         "label": "Paris sportifs : suffit-il de trouver le vainqueur ?",
         "href": "/fr/articles/sports-betting/"
@@ -172,6 +204,10 @@ export const newsIndex = {
     "label": "लेख",
     "items": [
       {
+        "label": "22Bet Partners बंद हो रहा है: खिलाड़ियों और पार्टनरों के लिए क्या बदलेगा?",
+        "href": "/hi/articles/22bet-partners-closure/"
+      },
+      {
         "label": "खेलों पर सट्टा: क्या विजेता का सही अंदाज़ा लगाना काफ़ी है?",
         "href": "/hi/articles/sports-betting/"
       },
@@ -192,6 +228,10 @@ export const newsIndex = {
   "fi": {
     "label": "Artikkelit",
     "items": [
+      {
+        "label": "22Bet Partners lopettaa: mikä muuttuu pelaajille ja kumppaneille?",
+        "href": "/fi/articles/22bet-partners-closure/"
+      },
       {
         "label": "Vedonlyönti: riittääkö, että tietää voittajan?",
         "href": "/fi/articles/sports-betting/"
