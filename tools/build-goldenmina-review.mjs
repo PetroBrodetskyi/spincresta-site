@@ -64,7 +64,7 @@ for (const [i, lang] of locales.entries()) {
   const eur = value => fmt.format(value);
   const dateText = new Intl.DateTimeFormat(currencyLocale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date));
   const names = new Intl.DisplayNames(currencyLocale, { type: 'region' });
-  const countries = brand.offerCountries.map(code => {
+  const countries = brand.countries.map(code => {
     const country = COUNTRIES.find(entry => entry.code === code.toLowerCase());
     const flag = `/icons/${country.slug}-flag-icon.svg`;
     const localized = `${prefix(lang)}online-casinos/${country.slug}/`;

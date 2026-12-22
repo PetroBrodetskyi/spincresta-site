@@ -6,6 +6,7 @@ import { BRAND_HOMEPAGE_SCREENSHOTS } from '../scripts/brand-homepage-screenshot
 import { BRAND_NEW_GAMES } from '../scripts/brand-new-games.js';
 import { BRAND_SNAPSHOT_CONFIGS } from '../scripts/brand-snapshot-configs.js';
 import { COUNTRIES } from '../scripts/countries.js';
+import { getCountryCardBrands } from '../scripts/featured-brands.js';
 import { getReviewProviders } from '../scripts/brand-review-providers.js';
 import { escapeReview as esc } from './brand-review-template.mjs';
 import { locales } from './jackspay-review-copy.mjs';
@@ -19,7 +20,12 @@ const read = file => readFileSync(file, 'utf8');
 const sitemap = read('sitemap.xml');
 
 test('GoldenMina: offer markets, affiliate destination, payments, provider list and snapshot', () => {
-  assert.deepEqual(brand.offerCountries, codes);
+  assert.deepEqual(brand.countries, codes);
+  assert.equal(brand.countryAvailabilityConfirmed, false);
+  for (const { code } of COUNTRIES) {
+    const cards = getCountryCardBrands(BRANDS, code).filter(b => b.urlDetail === brand.urlDetail);
+    assert.equal(cards.length, codes.includes(code.toUpperCase()) ? 1 : 0, code);
+  }
   assert.equal(brand.urlCasino, 'https://armadaapp.media-412.com/click?pid=3862&offer_id=129241');
   assert.equal(brand.bgColor, '#2A2D33');
   assert.equal(brand.bonus, goldenminaCopy.en.bonus);
@@ -73,12 +79,14 @@ for (const lang of locales) test(`GoldenMina (${lang}): review, ranking links, l
   const faq = graph.find(node => node['@type'] === 'FAQPage').mainEntity;
   assert.equal(faq.length, 8);
   for (const q of faq) assert.ok(main.includes(`<h3>${esc(q.name)}</h3><p>${esc(q.acceptedAnswer.text)}</p>`));
-  const relevant = [];
   for (const { code, slug } of COUNTRIES) {
     const file = `.${prefix}online-casinos/${slug}/index.html`;
-    if (existsSync(file) && read(file).includes(`href="${route}"`)) relevant.push(code.toUpperCase());
+    const country = read(file);
+    const links = country.match(/<details class="country-review-directory">[\s\S]*?<\/details>/)?.[0] || '';
+    const expected = codes.includes(code.toUpperCase()) ? 1 : 0;
+    assert.equal(links.split(`href="${route}"`).length - 1, expected, file);
+    assert.equal(html.includes(`href="${prefix}online-casinos/${slug}/"`), Boolean(expected), slug);
   }
-  assert.deepEqual(relevant, []);
   assert.equal([...html.matchAll(/<a class="flag-container"/g)].length, 5);
   const directory = read(`.${prefix}casinos-and-betting/index.html`);
   const listing = [...directory.matchAll(/<article class="casino-list-row"[^>]*>[\s\S]*?<\/article>/g)]

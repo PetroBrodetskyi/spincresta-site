@@ -140,5 +140,5 @@ test('brand masthead reuses the actual review title, original CTA and optional p
 test('review identity overlaps only when the real screenshot is present', () => {
   assert.match(css[1], /\.brand-profile-showcase__preview \+ \.brand-profile-showcase__bar > \.brand-profile-showcase__identity\s*\{[^}]*margin-block-start:\s*calc\(-1 \*/);
   const layout = fs.readFileSync(path.join(root, 'scripts/pages/brand-layout.js'), 'utf8');
-  assert.match(layout, /pageBrand\?\.notRecommended \|\| pageBrand\?\.temporarilyUnavailable\s*\? 0\s*: new Set\(pageBrand\?\.countries/);
+  assert.match(layout, /pageBrand\?\.notRecommended \|\| pageBrand\?\.temporarilyUnavailable \|\| pageBrand\?\.countryAvailabilityConfirmed === false\s*\? 0\s*: new Set\(pageBrand\?\.countries/);
 });

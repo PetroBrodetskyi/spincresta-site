@@ -3,11 +3,20 @@ import fs from 'node:fs';
 import test from 'node:test';
 import { COUNTRIES } from '../scripts/countries.js';
 import { BRANDS } from '../scripts/brands.js';
-import { getCountryCardBrands } from '../scripts/featured-brands.js';
+import { getBrandDetailSlug, getCountryCardBrands } from '../scripts/featured-brands.js';
 import { HOME_LABELS } from './polish-homepage-labels.mjs';
 import { simplifyCountryCatalog } from './simplify-country-catalogs.mjs';
 
 const root = new URL('../', import.meta.url);
+const published = BRANDS.filter(brand => brand.hasDetailPage && !brand.reviewComingSoon &&
+  fs.existsSync(new URL(`brands/${getBrandDetailSlug(brand)}/index.html`, root)));
+
+test('every published review has a market in the country directory', () => {
+  const markets = new Set(COUNTRIES.map(country => country.code.toUpperCase()));
+  for (const brand of published) {
+    assert.ok(brand.countries?.some(code => markets.has(code.toUpperCase())), brand.urlDetail);
+  }
+});
 
 test('country cards skip disabled offers and retain priority and registry order for ties', () => {
   const brands = [
@@ -42,6 +51,11 @@ for (const locale of Object.keys(HOME_LABELS)) {
       assert.match(html, /class="content country-catalog-results"/);
       assert.match(html, /data-carousel="gambling-guide"/, pathname);
       assert.match(html, /id="brand-cards"/);
+      const directory = html.match(/<details class="country-review-directory">[\s\S]*?<\/details>/)?.[0] || '';
+      const links = [...directory.matchAll(/<a href="([^"]+)"/g)].map(match => match[1]);
+      const expected = published.filter(brand => brand.countries.includes(country.code.toUpperCase()))
+        .map(brand => `${prefix}brands/${getBrandDetailSlug(brand)}/`);
+      assert.deepEqual(links.sort(), expected.sort(), pathname);
       assert.doesNotMatch(html, /class="country-catalog-intro"/);
       assert.match(html, /id="expert-review"/);
       assert.match(html, /href="\/styles\.css\?v=[^"]+-expert-contrast"/, pathname);

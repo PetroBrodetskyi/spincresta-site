@@ -2860,9 +2860,8 @@ export const BRANDS = [
     urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=129241',
     image: 'images/goldenmina.svg',
     bgColor: '#2A2D33',
-    // Campaign targeting is not verified player eligibility for country rankings.
-    offerCountries: ['IT', 'SE', 'GR', 'DE', 'FR'],
-    countries: [],
+    countries: ['IT', 'SE', 'GR', 'DE', 'FR'],
+    countryAvailabilityConfirmed: false,
     payments: ['visa', 'mastercard', 'banktransfer', 'revolut', 'applepay', 'googlepay', 'crypto'],
     hasDetailPage: true,
   },
