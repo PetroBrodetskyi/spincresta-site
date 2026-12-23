@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-23",
+  "category": "igaming",
+  "textOnly": true,
+  "links": {
+    "slots": "articles/slots-vs-crash/",
+    "GETX": "brands/getx/#getx-games",
+    "studios": "articles/compare-slot-providers/"
+  },
+  "sources": {
+    "rules": "https://www.gamblingcommission.gov.uk/manual/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning",
+    "interrupt": "https://www.gamblingcommission.gov.uk/standards/remote-gambling-and-software-technical-standards/rts-10-interrupted-gambling"
+  },
+  "translations": {
+    "en": {
+      "title": "Mobile Slots vs. Desktop Slots: What’s Different?",
+      "summary": "The Spin button moved. Did the odds change too? Compare the game version, paytable and stake before interpreting a different result.",
+      "sections": [
+        [
+          "Check the version",
+          "Screen size alone doesn’t change the odds. Open the information panel on both devices. Compare the version, paytable and theoretical return to player (RTP). Britain’s [game information standard|rules] explains what players should be able to check. A bonus filter like the one in our [GETX] review tells you which games qualify, not their odds.",
+          "Start with a screenshot of the information screen, not the reels. Two editions can share artwork and music, while the rules reveal different ways of paying. Conversely, rotating a phone can move every control without changing the game at all. The useful comparison is between two sets of rules at the same stake."
+        ],
+        [
+          "Comparing two screens",
+          "Imagine opening a familiar game on a laptop. A panel beside the reels lists the stake, recent result and a link to the rules. On the phone only the balance and a large button are immediately visible. Before drawing conclusions from the design, work through these four questions.",
+          "|Check|Look for|Why it matters\n|Identity|Studio, title, edition|A sequel can reuse the artwork.\n|Price|Total bet and currency|Credits and cash may look alike.\n|Rules|Paytable and RTP|A matching title alone proves little.\n|History|Time and round ID|Two devices may display the same round.",
+          "On a narrow screen, try the information or help menu and scroll to the end of the paytable. A symbol chart is only part of the rules. Look for conditions on wild symbols, bonus triggers and jackpot eligibility. A prize attached to a special feature might not be available in the base game.",
+          "If you cannot find a setting on one device, mark it unknown. It’s tempting to copy the value from the desktop version into your notes. That turns a missing detail into an assumed match."
+        ],
+        [
+          "Check the total stake",
+          "Ten lines at 5 cents cost 50 cents per [spin|slots]. Twenty at the same rate cost a dollar. A phone may tuck the line count into a menu. Compare the total, not just the coin value.",
+          "Here’s a second way the display can mislead. One screen reads “Bet 50” in credits worth one cent. The other shows “0.50” in dollars. Those are the same stake. But if a credit on the first screen is worth two cents, the first stake is a dollar.",
+          "Over 30 rounds at 50 cents, total bets add up to $15. At a dollar they add up to $30. These figures measure turnover, not the money lost. Subtract the payouts to calculate a loss, or compare the opening and closing balances after accounting for any transfers."
+        ],
+        [
+          "The same name, a different number",
+          "Our GETX review lists a return of 96.5% for Sugar Rush Xmas. That value belongs to the entry described in the review. It isn’t a promise about every game with Sugar Rush in its name or every version a studio distributes.",
+          "Suppose another information sheet lists 96%. On $1,000 in total stakes the difference in theoretical return is $5. A short sequence of spins can easily show a much larger gap in either direction. A handful of winning rounds on a phone does not establish a mobile advantage.",
+          "Check the published numbers before comparing the outcomes. If the versions differ, record each one separately. Our [guide to comparing providers|studios] shows why a studio name alone is not enough."
+        ],
+        [
+          "How long did the session last?",
+          "A shorter animation changes how much time passes between decisions. It need not change the result of any single round. For example, 40 rounds at 50 cents total $20 in bets. Sixty rounds at the same price total $30. If both sessions lasted the same amount of time, the second put more money into play.",
+          "A phone notification or a switch to another app is a poor marker for the end of a session. Use the timestamps of the first and last rounds in the account history. Check the time zone, especially if one screen shows local time and the other uses UTC."
+        ],
+        [
+          "If the connection drops",
+          "Save the round ID and time. Under [British rules|interrupt], an accepted spin you can no longer influence should stand. A dropped connection alone doesn’t mean a refund.",
+          "The British guidance distinguishes an accepted, final bet from a single-stage game interrupted before any outcome was generated. In the latter case the guidance calls for the deducted stake to be returned. For a game with decisions still to make, the operator should take reasonable steps to restore the last known state.",
+          "### What to send support",
+          "Write down the title, time zone, currency, total bet and balance before and after the interruption. Note whether a choice was still on screen. Ask whether the round was accepted, settled, canceled or left open. A frozen animation can’t tell you which happened."
+        ]
+      ]
+    },
+    "uk": {
+      "title": "Слоти на телефоні й комп’ютері: у чому різниця?",
+      "summary": "Кнопка обертання переїхала в інше місце. А чи змінилися шанси? Порівняймо версію гри, таблицю виплат і суму ставки.",
+      "sections": [
+        [
+          "Версія гри",
+          "Сам розмір екрана не впливає на шанси. На обох пристроях відкрийте правила й звірте версію гри, таблицю виплат і теоретичний відсоток повернення гравцеві (RTP). [Британський стандарт|rules] визначає, які дані мають бути доступні. Фільтр з огляду [GETX] показує, які ігри відповідають умовам бонусу, а не шанси на виграш.",
+          "Почніть зі знімка екрана з правилами. Дві редакції слота можуть мати однакові малюнки й музику, але різні умови виплат. І навпаки: досить повернути телефон горизонтально, щоб усі кнопки опинилися в інших місцях, хоча правила залишилися ті самі. Щоб порівняння мало сенс, спершу переконайтеся, що порівнюєте однакові ставки."
+        ],
+        [
+          "Що шукати на двох екранах",
+          "Уявімо, що на ноутбуці поруч із барабанами видно ставку, результат останнього обертання та посилання на правила. На телефоні в поле зору потрапляють лише баланс і велика кнопка. Де тоді шукати відмінності?",
+          "|Що звіряти|Де шукати|Чому це важливо\n|Назва й версія|Відомості про гру|У продовження може бути та сама заставка.\n|Ціна|Загальна ставка й валюта|Кредити й гроші легко сплутати.\n|Правила|Таблиця виплат і RTP|Самого збігу назв замало.\n|Історія|Час і номер раунду|Два пристрої можуть показувати той самий раунд.",
+          "Відкрийте довідку й перегляньте всю таблицю виплат. Схема з малюнками — це лише частина правил. Перевірте, які символи може замінювати дикий символ, що запускає бонусний раунд і за яких умов розігрують джекпот. Приз з окремого бонусного раунду може бути недоступним в основній грі.",
+          "Якщо на телефоні не знайдете певного параметра, залиште відповідне поле порожнім. Переписавши цифру з комп’ютера, ви створите враження, що перевірили збіг, хоча насправді цього не знаєте."
+        ],
+        [
+          "Ціна обертання",
+          "Десять ліній по 5 центів — це 50 центів за [обертання|slots], а двадцять — уже долар. На телефоні кількість ліній іноді видно лише в меню. Звірте загальну ставку.",
+          "Інша поширена плутанина — одиниці вимірювання. На одному екрані бачите ставку 50 кредитів по центу, на іншому — 0,50 долара. Ціна однакова. Якщо ж на першому пристрої кредит коштує два центи, ставка вже становить долар.",
+          "За 30 обертань по 50 центів загальна сума ставок сягне 15 доларів. По долару — 30. Це ще не програш. Щоб визначити результат, відніміть від суми виплат усі ставки або порівняйте початковий і кінцевий баланси з урахуванням поповнень та виведення коштів."
+        ],
+        [
+          "Та сама назва, інший відсоток",
+          "В огляді GETX для Sugar Rush Xmas вказано RTP 96,5%. Цифра стосується конкретної гри, описаної в огляді. Немає підстав приписувати її кожній версії гри чи всім слотам, у назві яких є слова Sugar Rush.",
+          "Припустімо, в іншій довідці бачимо 96%. За загальної суми ставок 1 000 доларів різниця в очікуваних виплатах становить п’ять доларів. За кілька обертань фактична різниця може бути значно більшою в будь-який бік. Кілька виграшів на телефоні ще не свідчать про перевагу мобільної версії.",
+          "Якщо версії різні, порівнюйте їх окремо. У [матеріалі про розробників слотів|studios] розбираємо, чому навіть назва студії не дає однозначної відповіді."
+        ],
+        [
+          "Темп гри та час",
+          "Коротша анімація може скоротити паузу між рішеннями. Це не обов’язково змінює результат одного обертання. Але за 40 обертань по 50 центів загальна сума ставок становить 20 доларів, а за 60 — уже 30. Навіть якщо обидві сесії тривали однаково, через гру пройшли різні суми.",
+          "Сповіщення чи перехід до іншого застосунку не підкажуть, коли насправді закінчилася сесія. Звірте час першого й останнього раундів в історії. Перевірте часовий пояс: на одному екрані може бути місцевий час, на іншому — UTC."
+        ],
+        [
+          "Якщо зник зв’язок",
+          "Збережіть номер і час раунду. За [британськими правилами|interrupt], якщо система прийняла ставку й гравець уже не може вплинути на результат, він має залишитися чинним. Обрив зв’язку сам по собі не означає повернення коштів.",
+          "Британські рекомендації окремо розглядають ситуацію, коли одноетапна гра для одного учасника перервалася ще до визначення результату. Тоді списану ставку мають повернути на баланс. Якщо ж гра триває кілька етапів і попереду ще є вибір, оператор має докласти обґрунтованих зусиль, щоб відновити останній відомий стан.",
+          "### Що надіслати підтримці",
+          "Вкажіть назву гри, часовий пояс, валюту, повну ставку, залишок до та після збою. Чи пропонувала гра щось обрати в момент розриву? Запитайте, чи прийнято ставку, чи розраховано раунд, скасовано його або залишено відкритим. За застиглою анімацією цього не визначиш."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Slots auf dem Handy und am PC: Was ist anders?",
+      "summary": "Die Starttaste sitzt woanders. Ändern sich auch die Gewinnchancen? Entscheidend sind Spielversion, Gewinntabelle und Gesamteinsatz.",
+      "sections": [
+        [
+          "Spielversion prüfen",
+          "Die Bildschirmgröße allein ändert die Chancen nicht. Vergleichen Sie Version, Gewinntabelle und theoretische Auszahlungsquote (RTP) auf beiden Geräten. Der [britische Standard|rules] legt fest, welche Angaben zugänglich sein müssen. Der Bonusfilter aus unserem [GETX]-Test zeigt, welche Spiele für einen Bonus zählen, nicht die Gewinnchancen.",
+          "Ein Screenshot der Spielregeln sagt mehr aus als ein Foto der Walzen. Zwei Fassungen können dieselbe Musik und Grafik verwenden, obwohl andere Gewinnregeln gelten. Umgekehrt verschiebt sich beim Drehen des Handys oft die gesamte Bedienleiste, ohne dass sich am Spiel etwas ändert."
+        ],
+        [
+          "Zwei Ansichten vergleichen",
+          "Auf dem Laptop stehen Einsatz, letztes Ergebnis und Hilfe direkt neben den Walzen. Auf dem Handy sehen Sie vielleicht nur das Guthaben und die Starttaste. Für den Vergleich brauchen Sie in beiden Ansichten dieselben vier Angaben.",
+          "|Prüfpunkt|Angaben|Möglicher Irrtum\n|Spiel|Studio und Version|Ein Nachfolger kann ähnlich aussehen.\n|Preis|Betrag und Währung|Credits sind nicht immer Cent.\n|Regeln|Gewinnplan und RTP|Der Name allein genügt nicht.\n|Verlauf|Zeit und Rundennummer|Zwei Geräte zeigen dieselbe Runde.",
+          "Blättern Sie in der Hilfe bis zum Ende. Die Symbolübersicht enthält nicht immer alle Bedingungen. Welche Zeichen ersetzt ein Wild? Wann beginnt die Bonusrunde? Ein dort genannter Preis muss im Grundspiel nicht verfügbar sein.",
+          "Fehlt eine Angabe in der App, lassen Sie das Feld offen. Übernehmen Sie den Wert nicht ungeprüft vom Computer."
+        ],
+        [
+          "Einsatz pro Dreh",
+          "Zehn Linien zu je 5 Cent kosten 50 Cent pro [Dreh|slots], zwanzig kosten einen Euro. Auf dem Handy steht die Linienzahl mitunter erst im Menü. Prüfen Sie den Gesamtbetrag.",
+          "Eine Anzeige nennt 50 Credits zu einem Cent, die andere 0,50 Euro. Beide Einsätze sind gleich. Bei zwei Cent pro Credit kostet der erste Dreh jedoch einen Euro. Über 30 Runden ergeben sich 15 oder 30 Euro Umsatz. Um den tatsächlichen Verlust zu ermitteln, müssen Sie die Gewinne davon abziehen."
+        ],
+        [
+          "Gleicher Titel, andere Quote",
+          "Der Bericht zu GETX nennt für Sugar Rush Xmas 96,5 %. Diese Angabe bezieht sich auf den aufgeführten Titel, nicht auf jedes Spiel mit Sugar Rush im Namen.",
+          "Nennt ein anderes Datenblatt 96 %, entspricht die Differenz bei 1.000 Euro Umsatz fünf Euro an theoretischen Auszahlungen. Die tatsächliche Differenz nach wenigen Runden kann in beide Richtungen erheblich größer sein. Einige Gewinne am Handy belegen keinen Vorteil. Mehr dazu im [Vergleich der Spielanbieter|studios]."
+        ],
+        [
+          "Tempo und Spielzeit",
+          "Eine kürzere Animation kann die Pause zwischen zwei Entscheidungen verkürzen. Bei 50 Cent pro Runde ergeben 40 Drehungen 20 Euro Umsatz, 60 dagegen 30 Euro. Auch bei gleicher Spielzeit kann der Betrag also unterschiedlich sein.",
+          "Vergleichen Sie die erste und letzte Runde im Verlauf. Prüfen Sie die Zeitzone: Ein Gerät kann die Ortszeit und das andere UTC anzeigen. Ein App-Wechsel kennzeichnet nicht zwingend das Ende einer Runde."
+        ],
+        [
+          "Verbindung abgebrochen?",
+          "Notieren Sie Rundennummer und Uhrzeit. Nach [britischen Regeln|interrupt] sollte das Ergebnis gelten, wenn der Einsatz angenommen wurde und Sie keinen Einfluss mehr darauf haben. Eine Erstattung gibt es nicht automatisch.",
+          "Bei einem einstufigen Einzelspiel, das vor Ermittlung des Ergebnisses abbricht, sieht die britische Empfehlung die Rückzahlung des abgezogenen Einsatzes vor. Steht in einem mehrstufigen Spiel noch eine Entscheidung aus, soll der Betreiber mit angemessenem Aufwand den letzten bekannten Spielstand wiederherstellen.",
+          "### Angaben für den Kundendienst",
+          "Nennen Sie Titel, Zeitzone, Einsatz, Währung und Guthaben vor und nach dem Abbruch. Fragen Sie, ob die Runde angenommen, abgerechnet, storniert oder noch offen ist. Ein eingefrorenes Bild reicht zur Klärung nicht aus."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Tragaperras en el móvil y en el ordenador: ¿qué cambia?",
+      "summary": "El botón de giro está en otro sitio. ¿Cambian las probabilidades? Compara la versión, la tabla de premios y el importe total de la apuesta.",
+      "sections": [
+        [
+          "Versión del juego",
+          "El tamaño de la pantalla no altera las probabilidades. Comprueba en ambos dispositivos la versión, la tabla de premios y el retorno teórico al jugador (RTP). La [norma británica|rules] detalla qué datos deben estar disponibles. El filtro de la reseña de [GETX] indica qué juegos admiten el bono, no las probabilidades de ganar.",
+          "Haz una captura de las reglas, no solo de los rodillos. Dos ediciones pueden compartir música y dibujos, pero pagar de forma distinta. En cambio, girar el móvil puede mover todos los controles sin cambiar una sola regla."
+        ],
+        [
+          "Compara las dos pantallas",
+          "En el ordenador quizá veas la apuesta, el último resultado y la ayuda junto a los rodillos. En el móvil puede que solo aparezcan el saldo y el botón de giro. Busca los mismos datos en ambos.",
+          "|Dato|Qué mirar|Posible confusión\n|Juego|Estudio y edición|Una secuela puede parecer idéntica.\n|Precio|Total y moneda|Los créditos no siempre son céntimos.\n|Reglas|Premios y RTP|El título no basta.\n|Historial|Hora y ronda|Dos pantallas pueden mostrar la misma ronda.",
+          "Lee hasta el final de la tabla. ¿Qué símbolos sustituye el comodín? ¿Cómo se activa la ronda especial? Un premio de esa ronda puede no estar disponible en el juego base. Si falta un dato en el móvil, déjalo pendiente en lugar de copiar el del ordenador."
+        ],
+        [
+          "Coste por tirada",
+          "Diez líneas a 5 céntimos cuestan 50 céntimos por [tirada|slots]. Veinte cuestan un euro. En el móvil quizá tengas que abrir el menú para ver el número de líneas. Comprueba el total.",
+          "Si una pantalla indica 50 créditos de un céntimo y la otra 0,50 €, el coste coincide. Si cada crédito vale dos céntimos, la primera tirada cuesta un euro. En 30 tiradas el total apostado sería de 15 o 30 €. Para calcular la pérdida hay que restar los premios."
+        ],
+        [
+          "Un título, dos porcentajes",
+          "Nuestra reseña de GETX recoge un RTP del 96,5 % para Sugar Rush Xmas. La cifra se refiere a esa entrada, no a cualquier título que incluya las palabras Sugar Rush.",
+          "Si otra ficha indica un 96 %, la diferencia en premios teóricos sobre 1.000 € apostados es de cinco euros. En unas pocas tiradas la diferencia real puede ser mucho mayor en cualquier sentido. Varias victorias en el móvil no prueban una ventaja. Consulta [cómo comparar proveedores|studios]."
+        ],
+        [
+          "Ritmo y duración",
+          "Una animación breve puede acortar la pausa entre decisiones. A 50 céntimos, 40 tiradas suman 20 € en apuestas y 60 suman 30 €. Aunque las dos sesiones duren lo mismo, el total puede ser distinto.",
+          "Mira las horas de la primera y la última ronda. Comprueba la zona horaria: un dispositivo puede mostrar la hora local y el otro UTC. Cambiar de aplicación no significa que la ronda haya terminado."
+        ],
+        [
+          "Si se corta la conexión",
+          "Anota la hora y el identificador de la ronda. Según la [normativa británica|interrupt], si se aceptó la apuesta y ya no puedes influir en el resultado, este debe mantenerse. No hay reembolso automático.",
+          "Para un juego individual de una sola etapa interrumpido antes de generar el resultado, la guía británica prevé devolver la apuesta descontada. Si quedan decisiones en una partida de varias etapas, el operador debe tomar medidas razonables para recuperar el último estado conocido.",
+          "### Qué enviar a soporte",
+          "Indica título, zona horaria, moneda, apuesta y saldo antes y después del corte. Explica si quedaba una decisión pendiente. Pregunta si se aceptó la apuesta y si la ronda se liquidó, se anuló o sigue abierta. Una imagen congelada no lo aclara."
+        ]
+      ]
+    },
+    "it": {
+      "title": "Slot su smartphone e PC: cosa cambia?",
+      "summary": "Il pulsante per girare i rulli si è spostato. Cambiano anche le probabilità? Confronta versione, tabella delle vincite e puntata totale.",
+      "sections": [
+        [
+          "Versione del gioco",
+          "Le dimensioni dello schermo non cambiano le probabilità. Su entrambi i dispositivi verifica versione, tabella delle vincite e ritorno teorico al giocatore (RTP). Lo [standard britannico|rules] descrive i dati da rendere accessibili. Il filtro nella recensione di [GETX] indica quali giochi ammettono il bonus, non le probabilità di vincita.",
+          "Conserva una schermata delle regole, non solo dei rulli. Due edizioni possono avere musica e grafica identiche ma vincite diverse. Viceversa, ruotando il telefono puoi spostare tutti i comandi senza cambiare il gioco."
+        ],
+        [
+          "Confrontare le schermate",
+          "Sul computer la puntata, l’ultimo risultato e la guida possono comparire accanto ai rulli. Sul telefono magari vedi solo il saldo e il pulsante di avvio. Cerca gli stessi dati su entrambi.",
+          "|Dato|Cosa cercare|Possibile equivoco\n|Gioco|Studio ed edizione|Un seguito può avere la stessa grafica.\n|Prezzo|Totale e valuta|Un credito non vale sempre un centesimo.\n|Regole|Premi e RTP|Il titolo non basta.\n|Cronologia|Ora e codice|Due schermi possono mostrare lo stesso giro.",
+          "Scorri la guida fino in fondo. Quali simboli sostituisce il jolly? Come si attiva il bonus? Un premio riservato al turno speciale potrebbe non essere disponibile nel gioco base. Se manca un dato sul telefono, lascia vuota la casella invece di copiare il valore dal computer."
+        ],
+        [
+          "Costo di un giro",
+          "Dieci linee da 5 centesimi costano 50 centesimi a [giro|slots]. Venti costano un euro. Sul telefono il numero di linee può trovarsi in un sottomenu. Controlla la puntata totale.",
+          "Una schermata indica 50 crediti da un centesimo, l’altra 0,50 €. Il costo coincide. A due centesimi per credito, il primo giro costa invece un euro. Su 30 giri la somma giocata è di 15 o 30 €. Per calcolare la perdita devi sottrarre le vincite."
+        ],
+        [
+          "Stesso titolo, percentuali diverse",
+          "Nella recensione di GETX il valore indicato per Sugar Rush Xmas è 96,5%. Il dato riguarda quella voce, non qualsiasi titolo che contenga le parole Sugar Rush.",
+          "Se un’altra scheda indica il 96%, su 1.000 € puntati la differenza teorica è di cinque euro. In pochi giri lo scarto effettivo può essere molto maggiore in entrambe le direzioni. Qualche vincita sul telefono non dimostra un vantaggio. Vedi [come confrontare i fornitori|studios]."
+        ],
+        [
+          "Ritmo e durata",
+          "Un’animazione più breve può ridurre la pausa tra due decisioni. A 50 centesimi a giro, 40 giri comportano puntate per 20 €, mentre 60 arrivano a 30 €. Due sessioni della stessa durata possono quindi avere costi diversi.",
+          "Controlla l’ora del primo e dell’ultimo giro nella cronologia. Una schermata può usare l’ora locale e l’altra l’ora UTC. Passare a un’altra app non significa che il giro sia terminato."
+        ],
+        [
+          "Se cade la connessione",
+          "Annota ora e codice del turno. Secondo le [regole britanniche|interrupt], se la puntata è stata accettata e non puoi più influire sull’esito, il risultato resta valido. Il rimborso non è automatico.",
+          "Per un gioco individuale in un’unica fase interrotto prima che si determini il risultato, le indicazioni britanniche prevedono la restituzione della puntata addebitata. In una partita a più fasi con scelte ancora da compiere, l’operatore deve adottare misure ragionevoli per ripristinare l’ultimo stato noto.",
+          "### Cosa comunicare all’assistenza",
+          "Indica titolo, fuso orario, valuta, puntata e saldo prima e dopo l’interruzione. Specifica se dovevi ancora scegliere. Chiedi se la puntata è stata accettata e se il giro è concluso, annullato o aperto."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Machines à sous sur mobile et sur ordinateur : quelles différences ?",
+      "summary": "Le bouton pour lancer un tour a changé de place. Les chances de gagner aussi ? Comparez la version du jeu, le tableau des gains et la mise totale.",
+      "sections": [
+        [
+          "Version du jeu",
+          "La taille de l’écran ne change pas les probabilités. Vérifiez sur les deux appareils la version, le tableau des gains et le taux de retour théorique au joueur (TRJ). La [norme britannique|rules] précise les informations à fournir. Le filtre présenté dans notre avis sur [GETX] indique les jeux compatibles avec un bonus, pas les chances de gain.",
+          "Une capture des règles renseigne souvent mieux qu’une photo des rouleaux. Deux éditions peuvent reprendre la même musique et les mêmes dessins tout en proposant des gains différents. À l’inverse, une rotation du téléphone peut déplacer toutes les commandes sans changer le jeu."
+        ],
+        [
+          "Comparer les écrans",
+          "Sur ordinateur, la mise, le dernier résultat et l’aide figurent parfois à côté des rouleaux. Sur mobile, seuls le solde et le bouton de jeu apparaissent au premier regard. Cherchez les mêmes renseignements des deux côtés.",
+          "|Point|À relever|Piège possible\n|Jeu|Studio et édition|Une suite reprend le décor.\n|Prix|Total et devise|Un crédit ne vaut pas toujours un centime.\n|Règles|Gains et TRJ|Le nom seul ne suffit pas.\n|Historique|Heure et numéro|Deux écrans montrent le même tour.",
+          "Lisez le tableau jusqu’au bout. Quels symboles le joker remplace-t-il ? Comment déclencher le tour bonus ? Un prix propre à cette phase n’est pas forcément accessible dans le jeu de base. Si une valeur manque sur mobile, laissez la case vide plutôt que de recopier celle de l’ordinateur."
+        ],
+        [
+          "Coût d’un tour",
+          "Dix lignes à 5 centimes coûtent 50 centimes par [tour|slots]. Vingt coûtent un euro. Sur mobile, le nombre de lignes se trouve parfois dans un menu. Vérifiez la mise totale.",
+          "Avec 50 crédits à un centime sur un écran et 0,50 € sur l’autre, les mises sont identiques. Si le crédit vaut deux centimes, le premier tour coûte un euro. Sur 30 tours, cela fait 15 ou 30 € de mises. Pour calculer la perte, il faut retrancher les gains."
+        ],
+        [
+          "Même nom, taux différent",
+          "L’avis sur GETX indique 96,5 % pour Sugar Rush Xmas. Cette valeur concerne le titre décrit, pas toutes les éditions portant le nom Sugar Rush.",
+          "Si une autre fiche annonce 96 %, la différence théorique sur 1 000 € de mises est de cinq euros. En quelques tours, les résultats réels peuvent s’écarter bien davantage dans les deux sens. Une série gagnante sur téléphone ne prouve aucun avantage. Voir [comment comparer les éditeurs|studios]."
+        ],
+        [
+          "Durée et rythme",
+          "Une animation plus courte peut réduire le délai entre deux décisions. À 50 centimes par tour, 40 tours représentent 20 € de mises, contre 30 € pour 60 tours. Deux séances de même durée peuvent donc engager des sommes différentes.",
+          "Comparez l’heure du premier et du dernier tour. Vérifiez le fuseau horaire : une interface peut afficher l’heure locale et l’autre l’heure UTC. Passer à une autre application ne marque pas nécessairement la fin du tour."
+        ],
+        [
+          "En cas de coupure",
+          "Notez l’heure et le numéro du tour. Selon les [règles britanniques|interrupt], si la mise est acceptée et que vous ne pouvez plus influer sur le résultat, celui-ci reste valable. Le remboursement n’est pas automatique.",
+          "Pour un jeu individuel en une étape interrompu avant la détermination du résultat, les recommandations britanniques prévoient la restitution de la mise débitée. Si une partie en plusieurs étapes exige encore un choix, l’opérateur doit prendre des mesures raisonnables pour rétablir le dernier état connu.",
+          "### Écrire au service client",
+          "Précisez le titre, le fuseau horaire, la devise, la mise et les soldes avant et après la coupure. Signalez tout choix encore en attente. Demandez si le tour a été accepté, réglé, annulé ou s’il reste ouvert."
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Slots no telemóvel e no computador: o que muda?",
+      "summary": "O botão de jogar mudou de sítio. E as probabilidades? Compare a versão do jogo, a tabela de pagamentos e o valor total da aposta.",
+      "sections": [
+        [
+          "Versão do jogo",
+          "O tamanho do ecrã não altera as probabilidades. Confira nos dois dispositivos a versão, a tabela de pagamentos e o retorno teórico ao jogador (RTP). A [norma britânica|rules] indica os dados a disponibilizar. O filtro na análise da [GETX] identifica os jogos elegíveis para o bónus, não as probabilidades de ganhar.",
+          "Compare as regras antes de comparar os desenhos. Duas edições podem partilhar a música e os símbolos, mas ter tabelas diferentes. Inversamente, rodar o telemóvel pode mudar todos os comandos de sítio sem alterar o jogo."
+        ],
+        [
+          "O que procurar em cada ecrã",
+          "|Dado|Onde verificar|Possível engano\n|Identidade|Estúdio e edição|Uma sequela pode ter o mesmo aspeto.\n|Preço|Total e moeda|Créditos não são necessariamente cêntimos.\n|Regras|Tabela e RTP|O título não chega.\n|Histórico|Hora e ronda|Dois ecrãs podem mostrar a mesma ronda.",
+          "Leia as condições dos símbolos especiais. Um prémio da ronda de bónus pode não estar disponível no jogo base. Quando um valor não aparece num dispositivo, deixe-o por confirmar em vez de copiar o do outro."
+        ],
+        [
+          "Custo por jogada",
+          "Dez linhas a 5 cêntimos custam 50 cêntimos por [jogada|slots]. Vinte custam um euro. No telemóvel, o número de linhas pode estar num menu. Confirme a aposta total.",
+          "Se vir 50 créditos de um cêntimo num ecrã e 0,50 € no outro, a aposta é igual. Se o crédito valer dois cêntimos, o primeiro jogo já custa um euro. Em trinta jogadas terá apostado 15 ou 30 euros. A perda só se apura descontando os prémios."
+        ],
+        [
+          "O caso de Sugar Rush Xmas",
+          "Na análise da GETX, o RTP indicado para Sugar Rush Xmas é de 96,5%. O dado não vale automaticamente para todos os jogos com Sugar Rush no título. Se outra ficha indicar 96%, a diferença teórica em mil euros apostados é de cinco euros. Algumas vitórias no telemóvel não provam uma vantagem. Veja [como comparar fornecedores|studios].",
+          "Uma animação mais curta pode alterar o ritmo sem alterar as probabilidades. Quarenta jogadas a 50 cêntimos representam 20 €; sessenta custam 30 €. Compare as horas da primeira e da última ronda e confirme se ambas usam o mesmo fuso horário."
+        ],
+        [
+          "Se a ligação cair",
+          "Anote a hora e o número da ronda. Segundo as [regras britânicas|interrupt], se a aposta foi aceite e já não pode influenciar o resultado, este mantém-se. Não há reembolso automático.",
+          "Num jogo individual de uma só etapa interrompido antes de se gerar o resultado, a orientação britânica prevê devolver a aposta debitada. Se ainda houver escolhas numa partida de várias etapas, o operador deve tentar restabelecer o último estado conhecido.",
+          "Indique à assistência a moeda, a aposta, o saldo anterior e o posterior. Pergunte se a ronda foi aceite, concluída ou anulada. Um débito e um prémio com o mesmo identificador não são duas apostas."
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Automaty na telefonie i komputerze: co się różni?",
+      "summary": "Przycisk startu jest w innym miejscu. Czy zmieniły się też szanse na wygraną? Porównaj wersję gry, tabelę wygranych i łączną stawkę.",
+      "sections": [
+        [
+          "Wersja gry",
+          "Sam rozmiar ekranu nie zmienia szans. Na obu urządzeniach sprawdź wersję, tabelę wygranych i teoretyczny zwrot dla gracza (RTP). [Brytyjska norma|rules] określa zakres dostępnych informacji. Filtr z recenzji [GETX] wskazuje gry objęte bonusem, a nie szanse na wygraną.",
+          "Zrób zdjęcie ekranu z zasadami, nie tylko bębnów. Dwie edycje mogą mieć identyczną muzykę, lecz różne wypłaty. Obrócenie telefonu może za to przenieść wszystkie przyciski bez zmiany zasad."
+        ],
+        [
+          "Co sprawdzić na obu ekranach",
+          "|Element|Gdzie patrzeć|Pułapka\n|Gra|Studio i wersja|Kontynuacja może wyglądać tak samo.\n|Cena|Kwota i waluta|Kredyt nie musi być groszem.\n|Reguły|Tabela i RTP|Tytuł to za mało.\n|Historia|Czas i numer|Dwa ekrany mogą pokazywać jeden obrót.",
+          "Sprawdź wyjątki dla symboli zastępczych i zasady rundy bonusowej. Nagroda dostępna w dodatkowym etapie niekoniecznie występuje w grze podstawowej. Jeśli w jednej wersji brakuje wartości, nie przepisuj jej z drugiego ekranu."
+        ],
+        [
+          "Koszt obrotu",
+          "Dziesięć linii po 5 groszy kosztuje 50 groszy za [obrót|slots], a dwadzieścia już złotówkę. Na telefonie liczba linii bywa widoczna dopiero w menu. Sprawdź łączną stawkę.",
+          "Pięćdziesiąt kredytów po groszu to tyle samo co 0,50 zł. Przy dwóch groszach za kredyt ten sam obrót kosztuje złotówkę. Po trzydziestu obrotach suma stawek wynosi 15 albo 30 zł. To obrót, nie strata: żeby ją wyliczyć, uwzględnij wygrane."
+        ],
+        [
+          "Przykład Sugar Rush Xmas",
+          "W recenzji GETX przy Sugar Rush Xmas figuruje 96,5%. Nie jest to wartość dla wszystkich gier ze słowami Sugar Rush w nazwie. Gdyby druga wersja miała 96%, różnica teoretyczna przy obrocie 1000 zł wyniosłaby pięć złotych. Kilka wygranych na telefonie nie dowodzi przewagi. Zobacz, [jak porównywać dostawców|studios].",
+          "Szybsza animacja może skrócić przerwę między decyzjami. Czterdzieści obrotów po 50 groszy to 20 zł, sześćdziesiąt to 30 zł. Przy porównywaniu czasu sesji uwzględnij strefę czasową historii."
+        ],
+        [
+          "Po zerwaniu połączenia",
+          "Zapisz godzinę i numer rundy. Według [brytyjskich zasad|interrupt] wynik powinien pozostać w mocy, jeśli zakład przyjęto i gracz nie ma już wpływu na wynik. Zwrot nie jest automatyczny.",
+          "W jednoetapowej grze dla jednej osoby przerwanej przed ustaleniem wyniku brytyjskie wytyczne przewidują zwrot pobranej stawki. Jeżeli w grze wieloetapowej pozostawał wybór, operator powinien podjąć uzasadnione działania, by odtworzyć ostatni stan.",
+          "Podaj obsłudze walutę, stawkę, czas oraz saldo przed przerwą i po niej. Zapytaj, czy rundę przyjęto, rozliczono, anulowano czy pozostawiono otwartą. Obciążenie i uznanie z jednym numerem rundy nie oznaczają dwóch zakładów."
+        ]
+      ]
+    },
+    "fi": {
+      "title": "Kolikkopelit puhelimella ja tietokoneella: mikä muuttuu?",
+      "summary": "Pyöräytyspainike vaihtoi paikkaa. Muuttuiko myös voiton todennäköisyys? Vertaa peliversiota, voittotaulukkoa ja kokonaispanosta.",
+      "sections": [
+        [
+          "Peliversio",
+          "Näytön koko ei vaikuta voiton todennäköisyyteen. Tarkista molemmilla laitteilla versio, voittotaulukko ja teoreettinen palautusprosentti (RTP). [Britannian standardi|rules] kertoo, mitkä tiedot pelaajan pitää saada nähtäväkseen. [GETX]-arvostelussa kuvattu suodatin näyttää bonukseen hyväksytyt pelit, ei voittomahdollisuuksia.",
+          "Tallenna säännöt, älä pelkkää rullien kuvaa. Kahdessa versiossa voi olla sama musiikki ja eri voittotaulukko. Toisaalta puhelimen kääntäminen voi siirtää jokaisen painikkeen pelisääntöjen muuttumatta."
+        ],
+        [
+          "Mitä näytöiltä verrataan?",
+          "|Kohta|Tarkistettava tieto|Mahdollinen erehdys\n|Peli|Studio ja versio|Jatko-osa voi näyttää samalta.\n|Hinta|Panos ja valuutta|Kreditti ei aina ole sentti.\n|Säännöt|Voitot ja palautus|Nimi ei yksin riitä.\n|Historia|Aika ja tunnus|Sama kierros voi näkyä kahdesti.",
+          "Tarkista myös erikoissymbolien poikkeukset. Vain bonuskierroksella tarjolla olevaa palkintoa ei välttämättä voi saada peruspelissä. Jos tieto puuttuu puhelimesta, älä täytä aukkoa tietokoneversion luvulla."
+        ],
+        [
+          "Kierroksen hinta",
+          "Kymmenen linjaa viiden sentin panoksella maksaa 50 senttiä [kierrokselta|slots], kaksikymmentä euron. Puhelimessa linjamäärä voi löytyä valikosta. Tarkista kokonaispanos.",
+          "Viisikymmentä yhden sentin kredittiä vastaa 0,50 euron panosta. Kahden sentin krediteillä kierros maksaakin euron. Kolmekymmentä kierrosta tarkoittaa siten joko 15 tai 30 euroa panoksia. Tappiota laskettaessa pitää ottaa voitotkin huomioon."
+        ],
+        [
+          "Sugar Rush Xmas esimerkkinä",
+          "GETX-arvostelussa Sugar Rush Xmas -pelille ilmoitetaan 96,5 prosentin palautus. Lukua ei voi yleistää kaikkiin Sugar Rush -nimisiin peleihin. Jos toisessa versiossa luku on 96, tuhannen euron panoksilla ero teoreettisissa voitoissa on viisi euroa. Muutama voitto puhelimella ei todista laite-etua. Katso [näin vertaat pelivalmistajia|studios].",
+          "Nopeampi animaatio voi lyhentää päätösten välistä aikaa. Neljäkymmentä 50 sentin kierrosta tarkoittaa 20 euroa panoksia, kuusikymmentä jo 30 euroa. Tarkista ensimmäisen ja viimeisen kierroksen aika sekä aikavyöhyke."
+        ],
+        [
+          "Jos yhteys katkeaa",
+          "Kirjaa aika ja kierrostunnus. [Britannian sääntöjen|interrupt] mukaan tuloksen pitäisi jäädä voimaan, jos panos on hyväksytty etkä voi enää vaikuttaa tulokseen. Panosta ei palauteta automaattisesti.",
+          "Britannian ohjeen mukaan yksivaiheisen yksinpelin ennen tuloksen määräytymistä keskeytyessä veloitettu panos pitäisi palauttaa. Jos monivaiheisessa pelissä oli vielä valintoja edessä, toimijan pitää kohtuullisin toimin yrittää palauttaa peli viimeiseen tunnettuun tilaan.",
+          "Ilmoita tuelle valuutta, panos, ajankohta sekä saldo ennen katkosta ja sen jälkeen. Kysy, hyväksyttiinkö, ratkaistiinko vai peruttiinko kierros. Samaan kierrokseen liittyvät veloitus ja voitto eivät ole kaksi panosta."
+        ]
+      ]
+    },
+    "hi": {
+      "title": "मोबाइल और कंप्यूटर पर स्लॉट में क्या फ़र्क है?",
+      "summary": "स्पिन का बटन दूसरी जगह है। क्या जीत की संभावना भी बदल गई? गेम का संस्करण, भुगतान तालिका और कुल दाँव मिलाकर देखें।",
+      "sections": [
+        [
+          "गेम का संस्करण",
+          "सिर्फ़ स्क्रीन का आकार बदलने से जीत की संभावना नहीं बदलती। दोनों डिवाइस पर संस्करण, भुगतान तालिका और खिलाड़ी को मिलने वाले सैद्धांतिक रिटर्न (RTP) की तुलना करें। [ब्रिटिश मानक|rules] बताते हैं कि कौन सी जानकारी उपलब्ध होनी चाहिए। [GETX] की समीक्षा में बताया गया फ़िल्टर बोनस के लिए योग्य गेम दिखाता है, जीत की संभावना नहीं।",
+          "केवल रीलों का नहीं, नियमों का स्क्रीनशॉट लें। दो संस्करणों का संगीत और चित्र एक जैसे हो सकते हैं, लेकिन भुगतान अलग। इसके उलट, फ़ोन घुमाने से सभी बटन जगह बदल सकते हैं, जबकि नियम जस के तस रहते हैं।"
+        ],
+        [
+          "दोनों स्क्रीन पर क्या देखें?",
+          "|जाँच|कहाँ देखें|किस बात का ध्यान रखें\n|पहचान|स्टूडियो और संस्करण|अगले संस्करण की तस्वीर वही हो सकती है।\n|कीमत|कुल दाँव और मुद्रा|एक क्रेडिट हमेशा एक पैसा नहीं होता।\n|नियम|तालिका और RTP|सिर्फ़ नाम काफ़ी नहीं।\n|पुराना रिकॉर्ड|समय और राउंड नंबर|दो स्क्रीन एक ही राउंड दिखा सकती हैं।",
+          "विशेष चिह्नों के अपवाद पढ़ें। बोनस राउंड का इनाम मुख्य खेल में उपलब्ध होना ज़रूरी नहीं। अगर फ़ोन पर कोई आँकड़ा न मिले तो उसे अज्ञात लिखें; कंप्यूटर से देखकर उसे बराबर न मान लें।"
+        ],
+        [
+          "एक स्पिन की लागत",
+          "5 पैसे प्रति लाइन के हिसाब से दस लाइनों पर एक [स्पिन|slots] की लागत 50 पैसे है। बीस लाइनों पर एक रुपया। फ़ोन पर लाइनों की संख्या मेन्यू में हो सकती है। कुल दाँव देखें।",
+          "एक स्क्रीन पर एक पैसे के 50 क्रेडिट हैं और दूसरी पर ₹0.50 है तो रकम बराबर है। यदि एक क्रेडिट दो पैसे का है, तो पहला स्पिन एक रुपये का होगा। तीस राउंड में कुल ₹15 या ₹30 लगेंगे। यह कुल दाँव है, घाटा नहीं। घाटे के लिए भुगतान भी गिनना होगा।"
+        ],
+        [
+          "Sugar Rush Xmas का उदाहरण",
+          "GETX की समीक्षा में Sugar Rush Xmas का RTP 96.5% दर्ज है। नाम में Sugar Rush होने से यही दर हर गेम पर लागू नहीं हो जाती। दूसरे संस्करण में 96% हो तो कुल ₹1,000 के दाँव पर सैद्धांतिक भुगतान में पाँच रुपये का अंतर होगा। फ़ोन पर कुछ जीत मिलने से बेहतर संभावना साबित नहीं होती। [गेम प्रदाताओं की तुलना|studios] भी देखें।",
+          "छोटी ऐनिमेशन से फैसलों के बीच का समय घट सकता है। 50 पैसे के चालीस राउंड में ₹20 लगते हैं, साठ में ₹30। सत्र की अवधि मिलाते समय पहले और आखिरी राउंड का समय तथा समय क्षेत्र जाँचें।"
+        ],
+        [
+          "कनेक्शन टूट जाए तो",
+          "समय और राउंड का नंबर नोट करें। [ब्रिटिश नियमों|interrupt] के अनुसार, अगर दाँव स्वीकार हो चुका है और खिलाड़ी नतीजा नहीं बदल सकता, तो नतीजा मान्य रहना चाहिए। पैसे अपने आप वापस नहीं मिलते।",
+          "ब्रिटिश दिशानिर्देश के अनुसार एक खिलाड़ी के एक चरण वाले गेम में परिणाम तय होने से पहले बाधा आए तो काटा गया दाँव वापस होना चाहिए। कई चरणों वाले गेम में चुनाव बाकी हो तो ऑपरेटर को आखिरी ज्ञात स्थिति बहाल करने के उचित प्रयास करने चाहिए।",
+          "सहायता टीम को मुद्रा, दाँव, समय और रुकावट से पहले व बाद का बैलेंस बताएँ। पूछें कि राउंड स्वीकार हुआ, पूरा हुआ, रद्द हुआ या अभी खुला है। एक ही राउंड की कटौती और भुगतान को दो दाँव न गिनें।"
+        ]
+      ]
+    }
+  }
+}

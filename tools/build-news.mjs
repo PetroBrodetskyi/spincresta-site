@@ -16,7 +16,11 @@ const archive = lang => root(lang) + 'articles/';
 const route = (lang, post) => archive(lang) + (post ? post.slug + '/' : '');
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
-const stylesheet = '<link rel="stylesheet" href="/styles/news.css?v=20261222-mobile-row" />';
+const newsStyles = version => `<link rel="stylesheet" href="/styles/news.css?v=${version}" />`;
+const stylesheet = newsStyles('20261222-mobile-row');
+const sectionsHaveTables = (post, lang) => post?.translations[lang].sections.some(
+  ([, ...body]) => body.some(line => line.startsWith('|'))
+);
 const categoryIcons = { spincresta: 'star', news: 'news', igaming: 'games', events: 'calendar', guides: 'book' };
 const newsIcon = siteIconMarkup('news', 'site-icon site-icon--heading');
 const guideCover = '/images/articles/casino-checklist.png';
@@ -43,8 +47,10 @@ function readPost(file) {
     }
   }
   for (const href of Object.values(post.links || {})) {
+    const article = /^articles\/([a-z0-9-]+)\/$/.exec(href);
+    const generated = article && fs.existsSync('tools/news/' + article[1] + '.json');
     if (!/^(?:[a-z0-9-]+\/)+(?:#[a-z0-9-]+)?$/.test(href) ||
-        languages.some(lang => !fs.existsSync('.' + root(lang) + href.split('#')[0] + 'index.html'))) {
+        (!generated && languages.some(lang => !fs.existsSync('.' + root(lang) + href.split('#')[0] + 'index.html')))) {
       throw Error('Invalid internal news link: ' + href);
     }
   }
@@ -85,6 +91,17 @@ function renderParagraphs(post, paragraphs, lang) {
     if (type) {
       if (!list) { list = type; blocks.push(`<${list}>`); }
       blocks.push(`<li>${prose(post, item[2], lang)}</li>`);
+    } else if (paragraph.startsWith('|')) {
+      const [head, ...rows] = paragraph.split('\n').map(line => line.split('|').slice(1));
+      if (head.length < 2 || !rows.length || [head, ...rows].some(row =>
+        row.length !== head.length || row.some(cell => !cell.trim()))) {
+        throw Error('Invalid comparison table: ' + lang + '/' + post.slug);
+      }
+      const heading = head.map(cell => '<th scope="col">' + prose(post, cell, lang) + '</th>').join('');
+      const body = rows.map(([name, ...values]) =>
+        '<tr><th scope="row">' + prose(post, name, lang) + '</th>' +
+        values.map(cell => '<td>' + prose(post, cell, lang) + '</td>').join('') + '</tr>').join('');
+      blocks.push('<table class="article-comparison"><thead><tr>' + heading + '</tr></thead><tbody>' + body + '</tbody></table>');
     } else if (paragraph.startsWith('### ')) blocks.push(`<h3>${prose(post, paragraph.slice(4), lang)}</h3>`);
     else blocks.push(`<p>${prose(post, paragraph, lang)}</p>`);
   }
@@ -201,8 +218,7 @@ function content(lang, post) {
       <aside class="account-sidebar editorial-contents"><p id="contents">${ui.contents}</p><nav class="account-menu" aria-labelledby="contents" data-editorial-contents>
       ${sections.map(([h],i)=>`<a href="#section-${i+1}"${i===0?' aria-current="location"':''}>${siteIconMarkup(post.sectionIcons?.[i] || 'book', 'site-icon', 20)}<span>${escape(navLabels?.[i] || h)}</span></a>`).join('\n')}
       ${articleFeedbackNav(lang)}</nav></aside>
-      <div class="account-panel editorial-article-prose article-prose">
-      ${(introduction || (lead ? [summary] : [])).map(p => `<p class="article-introduction">${prose(post,p,lang)}</p>`).join('\n      ')}
+      <div class="account-panel editorial-article-prose article-prose">${(introduction || (lead ? [summary] : [])).map(p => `\n      <p class="article-introduction">${prose(post,p,lang)}</p>`).join('')}
       ${sections.map(([h,...paragraphs],i)=>`<section><h2 id="section-${i+1}">${escape(h)}</h2>
       ${renderParagraphs(post,paragraphs,lang)}</section>`).join('\n')}${reviewLink ? `\n      <p><a href="${root(lang)+post.links.GETX}">${escape(reviewLink)}</a></p>` : ''}
       <a class="cta-secondary" href="${archive(lang)}">${ui.all}</a>
@@ -274,7 +290,7 @@ function head(lang, post) {
     <script type="application/ld+json">${json(graph)}</script>
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/styles/blog.css" />
-    ${stylesheet}${post ? '\n    ' + articleFeedbackScript : ''}
+    ${sectionsHaveTables(post, lang) ? newsStyles('20261223-article-tables') : stylesheet}${post ? '\n    ' + articleFeedbackScript : ''}
     <link rel="icon" type="image/png" href="/favicon-64.png" />
   </head>
   <body class="blog-article-page"${post ? ' data-article="' + post.slug + '"' : ''} data-page="articles" data-language="${lang}">`;

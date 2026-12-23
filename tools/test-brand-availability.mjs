@@ -11,6 +11,25 @@ const brandFor = slug => BRANDS.find(brand => brand.urlDetail === `brands/${slug
 const anchors = html => [...html.matchAll(/<a\b[^>]*>[\s\S]*?<\/a\s*>/g)].map(match => match[0]);
 const reference = brandFor('retrobet');
 
+test('former warning pages keep the review link and use the localized unavailable action', () => {
+  for (const slug of ["fugu","beef","sol","lex","legzo","izzi","irwin","gizbo","fresh","martin","drip","flagman"]) {
+    const brand = brandFor(slug);
+    assert(brand.hasDetailPage && brand.notRecommended && brand.temporarilyUnavailable, slug);
+    assert.equal(brand.urlCasino, '', slug);
+    for (const locale of locales) {
+      const base = locale === 'en' ? '' : locale + '/';
+      const review = fs.readFileSync(base + 'brands/' + slug + '/index.html', 'utf8');
+      const row = fs.readFileSync(base + 'casinos-and-betting/index.html', 'utf8')
+        .match(/<article\b[^>]*class="casino-list-row"[\s\S]*?<\/article>/g)
+        .find(item => item.includes('href="/' + base + 'brands/' + slug + '/"'));
+      for (const markup of [review, row]) {
+        assert(markup?.includes('disabled aria-disabled="true">' + unavailableLabel(locale) + '</button>'), locale + '/' + slug);
+        assert(!markup.includes('offer_id='), locale + '/' + slug);
+      }
+    }
+  }
+});
+
 test('Casinobossy and Browinner use the established Retrobet unavailable state', () => {
   for (const slug of slugs) {
     const brand = brandFor(slug);

@@ -26,8 +26,15 @@ export function staticReviewCards(lang, market, sitemap) {
   }).join('\n');
 }
 
+const australiaArticles = ['australian-pokies', 'online-blackjack-australia'].map(slug => ({
+  slug, translations: JSON.parse(fs.readFileSync(new URL('./news/' + slug + '.json', import.meta.url), 'utf8')).translations,
+}));
+
 export function australiaPage(html, lang) {
   const {title,description,guide,faq} = australiaGuide(lang);
+  for (const [i, {slug, translations}] of australiaArticles.entries()) {
+    guide[i][1] += ' <a href="' + prefix(lang) + 'articles/' + slug + '/">' + escape(translations[lang].title) + '</a>';
+  }
   if ([...description].length > 160) throw Error('Overlong summary: '+lang);
   const url = origin+prefix(lang)+'online-casinos/australia/';
   const attr = (value) => escape(value);

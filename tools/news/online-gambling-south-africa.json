@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-23",
+  "category": "guides",
+  "textOnly": true,
+  "links": {
+    "ZA": "online-casinos/south-africa/#gambling-guide",
+    "sports": "articles/sports-betting/",
+    "help": "responsible-gambling/"
+  },
+  "sources": {
+    "NGB": "https://www.ngb.org.za/industry-regulation/enforcement/",
+    "list": "https://www.ngb.org.za/verified-operators/",
+    "faq": "https://www.ngb.org.za/faqs/"
+  },
+  "translations": {
+    "en": {
+      "title": "Online Gambling in South Africa: What Players Should Know",
+      "summary": "A bookmaker’s license doesn’t cover online casino games. Here’s how to match a South African betting site to its license and where to take a complaint.",
+      "sections": [
+        [
+          "What does the license cover?",
+          "The National Gambling Board ([NGB]) distinguishes online betting through provincially licensed bookmakers from prohibited online casino games. A license for a physical casino doesn’t authorize online slots. A balance in rand is no proof of approval either.",
+          "A site can show a rand balance, list a local business address and display a real license number. Those three details still leave an important question unanswered: does that license cover the service on this particular site? The difference matters when a website puts a bet on a soccer match next to a spinning reel.",
+          "South Africa’s NGB describes the online exception in terms of **bookmakers licensed in South Africa for online betting**. Its examples include sports and horse racing. This guide is for adults. It does not treat the presence of a brand in a directory or a review as a recommendation to use it."
+        ],
+        [
+          "Which activity is listed?",
+          "The NGB publishes records supplied by provincial licensing authorities. The same list includes different kinds of businesses. Looking for a familiar word in the name column and stopping at the first result can lead to the wrong conclusion.",
+          "|Record or claim|What it tells you|Still to verify\n|Bookmaker|The business is listed for bookmaking.|Does it cover this online service?\n|Casino|A casino operation is listed.|It does not authorize online slots.\n|Physical address|A premises is identified.|Is this website connected to it?\n|ZAR balance|The account displays rand.|Who holds the license?",
+          "For instance, a record for a betting shop might give a shopping center, street and unit number. A website might show the same trading name without identifying the legal company behind the account. The address identifies the shop. It doesn’t establish who runs the website. Seek confirmation from the licensing authority rather than filling in that gap yourself."
+        ],
+        [
+          "Check the business behind the name",
+          "Look up the operator on the [NGB’s verified list|list]. Match the legal name, province, license number and activity against the site’s terms. If a number belongs to another business, ask the provincial authority before sending money. See the [South Africa guide|ZA] and our explanation of [sports bets|sports].",
+          "1. Locate the licensing statement on the homepage. Copy the full legal name and license number, including any suffix. Save the exact web address, not just the brand in a search result.",
+          "2. Open the account terms. Identify the company that accepts bets. A company named only in the privacy policy may handle data without being the bookmaker.",
+          "3. Find the matching entry and read across it. Check the type of business, the province and any address. Note when the list was last updated. A match for one branch does not establish a match for another.",
+          "4. If anything is unclear, send the authority the exact address and ask whether this company may accept bets online through it. A useful answer should identify both the business and the activity."
+        ],
+        [
+          "A worked example",
+          "Imagine a fictional betting receipt for R100 at decimal odds of 2.40. It shows a market for the result after regular time. The team draws after 90 minutes plus stoppage time but advances in a penalty shootout. A bet on the team to win in regular time and a bet on it to qualify can settle differently.",
+          "Start with the exact selection and settlement period on the receipt. If the bet was on qualification and the bookmaker accepts the result as a win at 2.40, a standard cash bet would return R240, including the R100 stake. The profit would be R140. This assumes no adjustments, fees or bonus conditions.",
+          "If the balance already shows R240 but a bank transfer hasn’t arrived, arguing over the shootout won’t resolve the issue. The relevant evidence is now the withdrawal record. If the bet instead shows a loss, the first question concerns the market and settlement rule, not the bank."
+        ],
+        [
+          "If a payout is missing",
+          "Keep the bet reference, settlement details and messages. First raise the issue with the licensed bookmaker. If unresolved, contact the relevant provincial regulator. See the [NGB’s complaints guidance|faq].",
+          "For a settlement dispute, include the event, market, selection, accepted odds, bet ID and the clause you think applies. Quote the result the operator used. A screenshot saying only “lost” leaves the reviewer to reconstruct the details.",
+          "For a withdrawal dispute, record the date, amount, payment method and current status. Keep the request number and any transfer reference separate. A request accepted by a cashier and a transfer credited by a bank are different events. Never include a password, PIN or one-time code in a complaint."
+        ],
+        [
+          "Who investigates?",
+          "For a complaint involving a licensed business, the NGB directs customers to the provincial authority that issued the license. If that board cannot assist, the NGB describes a further step: escalate in writing to the national board. Include the provincial case number and previous replies so the next reviewer can follow the sequence.",
+          "For a suspected illegal operation, the NGB advises reporting the activity to your provincial gambling board. You don’t need to make a deposit to document what a website advertises. Keep the page address, date and wording of the claim. A report about suspected illegal activity isn’t a guarantee of reimbursement.",
+          "### Example of a specific request",
+          "“My bet record shows R240 credited on settlement. I requested a withdrawal for R240 on Tuesday. The cashier marks it as completed, but my bank has no matching credit. Can you confirm the transfer date and payment reference?” Replace the example with your own dates, amounts and supporting records.",
+          "If the immediate issue is keeping control of spending, you don’t have to wait for a complaint to close before seeking support. Our [guide to limits and self-exclusion|help] explains the options and what to ask about access to existing records."
+        ]
+      ]
+    },
+    "uk": {
+      "title": "Азартні ігри онлайн у ПАР: що варто знати гравцям",
+      "summary": "Букмекерська ліцензія не поширюється на онлайн-казино. Як перевірити сайт у реєстрі ПАР і куди звернутися, якщо виникла суперечка?",
+      "sections": [
+        [
+          "На що дають ліцензію?",
+          "Національна рада з азартних ігор ПАР ([NGB]) розрізняє онлайн-ставки в букмекерів із ліцензією провінції та заборонені ігри онлайн-казино. Ліцензія наземного казино не дає права пропонувати онлайн-слоти. Рахунок у рандах теж не свідчить про наявність дозволу.",
+          "На сайті є баланс у рандах, місцева адреса і навіть справжній номер ліцензії. Залишається з’ясувати найважливіше: чи стосується ця ліцензія саме тієї послуги, яку пропонують за цією адресою в інтернеті? Особливо коли поряд зі ставкою на футбольний матч бачите барабани слота.",
+          "У роз’ясненнях ради йдеться саме про букмекерів, які мають у ПАР дозвіл **приймати ставки онлайн**. Серед прикладів — спорт і кінні перегони. Матеріал призначений для повнолітніх. Наявність бренду в каталозі або огляді не означає, що ми рекомендуємо його послуги."
+        ],
+        [
+          "Що шукати в реєстрі",
+          "Національна рада публікує дані, отримані від органів ліцензування провінцій. В одному списку є компанії з різними видами діяльності. Якщо обмежитися пошуком знайомого слова в назві й відкрити перший збіг, легко помилитися.",
+          "|Запис|Що підтверджує|Що ще з’ясувати\n|Bookmaker|Компанія є серед букмекерів.|Чи має право приймати ставки на цьому сайті?\n|Casino|У переліку є казино.|Запис не дає дозволу на онлайн-слоти.\n|Фізична адреса|Місце роботи закладу.|Який зв’язок із сайтом?\n|Баланс у ZAR|Валюта рахунку — ранд.|Хто має ліцензію?",
+          "Наприклад, у реєстрі для пункту приймання ставок можуть зазначити назву торговельного центру, вулицю та номер приміщення. Сайт під тією самою назвою може не вказувати юридичної особи, яка веде рахунок. За адресою можна знайти пункт, але не встановити власника сайту. Уточніть це в органу, який видав ліцензію."
+        ],
+        [
+          "Хто стоїть за брендом?",
+          "У [переліку NGB|list] звірте з даними на сайті назву компанії, провінцію, номер ліцензії та вид діяльності. Якщо номер належить іншій компанії, зверніться до регулятора провінції, перш ніж переказувати гроші. Докладніше про [правила в ПАР|ZA] і [ставки на спорт|sports].",
+          "1. Знайдіть дані про ліцензію на головній сторінці. Скопіюйте повну назву компанії та номер разом із літерами й цифрами після риски. Збережіть точну адресу сторінки, а не лише назву бренду з пошукової видачі.",
+          "2. У правилах користування рахунком знайдіть компанію, яка приймає ставки. Організація, зазначена в політиці конфіденційності, може лише обробляти дані.",
+          "3. Прочитайте весь запис у реєстрі. Звірте вид діяльності, провінцію й адресу. Зверніть увагу на дату оновлення списку. Запис про одну філію не підтверджує статус іншої.",
+          "4. Якщо залишилися сумніви, надішліть регулятору адресу сайту. Запитайте, чи дозволено цій компанії приймати через нього ставки онлайн. Важливо отримати відповідь і про компанію, і про вид діяльності."
+        ],
+        [
+          "Приклад розрахунку ставки",
+          "Візьмімо умовну квитанцію на 100 рандів із десятковим коефіцієнтом 2,40. У ній зазначено результат матчу в основний час. Після 90 хвилин і компенсованого часу нічия, а команда проходить далі після серії пенальті. Ставка на її перемогу в основний час і ставка на прохід до наступного раунду можуть мати різні результати.",
+          "Перевірте точне формулювання у квитанції та період, за який визначають результат. Якщо ви обрали прохід команди й букмекер зарахував виграш за коефіцієнтом 2,40, то зі звичайної грошової ставки отримаєте 240 рандів. У них уже є початкові 100. Чистий виграш — 140 рандів. У прикладі немає комісій, коригувань чи бонусних умов.",
+          "Якщо 240 рандів зарахували на баланс, але переказ до банку не надійшов, сперечатися про пенальті немає сенсу. Потрібна історія виведення коштів. Якщо ж у квитанції стоїть «програш», спершу з’ясуйте, на яку саме подію прийняли ставку та за яким правилом її розрахували."
+        ],
+        [
+          "Якщо немає виплати",
+          "Збережіть номер ставки, дані про її розрахунок і листування. Спершу зверніться до ліцензованого букмекера. Якщо питання не вирішено, подайте скаргу регулятору відповідної провінції. [Роз’яснення NGB|faq].",
+          "Для суперечки щодо результату знадобляться назва події, вид ставки, ваш вибір, прийнятий коефіцієнт, номер ставки й відповідний пункт правил. Вкажіть, який результат використав букмекер. Якщо на знімку видно тільки слово «програш», співробітнику доведеться відновлювати решту подій за записами.",
+          "Якщо не надійшов переказ, зафіксуйте дату, суму, спосіб виведення й поточний статус. Збережіть окремо номер заявки та ідентифікатор банківського переказу. Прийнята заявка в касі та зарахування банком — різні події. Не надсилайте у скарзі пароль, PIN-код чи одноразовий код підтвердження."
+        ],
+        [
+          "Хто розглядає скаргу",
+          "Якщо йдеться про ліцензовану компанію, рада радить звертатися до регулятора провінції, що видала ліцензію. Якщо він не зміг допомогти, можна письмово звернутися до національної ради. Додайте номер справи й попередні відповіді, щоб було зрозуміло, які питання вже розглянули.",
+          "Якщо підозрюєте, що компанія працює незаконно, повідомте про це орган нагляду у своїй провінції. Щоб зафіксувати зміст реклами, не потрібно вносити депозит. Збережіть адресу сторінки, дату та текст пропозиції. Саме повідомлення про ймовірне порушення не гарантує відшкодування.",
+          "### Як сформулювати запит",
+          "«В історії ставок бачу зарахування 240 рандів. У вівторок я подав заявку на виведення цієї суми. У касі статус “Виконано”, але в банку відповідного платежу немає. Підкажіть дату переказу й номер банківської операції». Замість даних із прикладу вкажіть свої дати, суми та номери.",
+          "Якщо зараз найважливіше — зупинити витрати, не чекайте завершення розгляду скарги. Перегляньте [способи встановити ліміти чи обмежити доступ до гри|help]. Заздалегідь збережіть записи, які можуть знадобитися у справі."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Online-Glücksspiel in Südafrika: Was Spieler wissen sollten",
+      "summary": "Eine Wettlizenz gilt nicht für Online-Casinospiele. So prüfen Sie den Anbieter in Südafrika und finden die zuständige Beschwerdestelle.",
+      "sections": [
+        [
+          "Was deckt die Lizenz ab?",
+          "Das National Gambling Board ([NGB]) unterscheidet zwischen Onlinewetten bei Buchmachern mit Provinzlizenz und verbotenen Online-Casinospielen. Die Erlaubnis für eine Spielbank vor Ort gilt nicht für Online-Slots. Ein Guthaben in Rand belegt ebenfalls keine Zulassung.",
+          "Ein Anbieter zeigt ein Konto in Rand, eine Adresse in Südafrika und eine echte Lizenznummer. Offen bleibt, ob die Erlaubnis genau das Angebot auf dieser Internetseite abdeckt. Das ist besonders wichtig, wenn neben der Wette auf ein Fußballspiel ein Automatensymbol erscheint.",
+          "Das NGB nennt als Beispiele für Onlinewetten Sport und Pferderennen. Entscheidend ist, dass der Buchmacher in Südafrika ausdrücklich für Onlinewetten zugelassen ist. Dieser Ratgeber richtet sich an Erwachsene. Eine Erwähnung im Verzeichnis ist keine Empfehlung."
+        ],
+        [
+          "Was der Eintrag aussagt",
+          "Das NGB veröffentlicht Daten der zuständigen Provinzbehörden. Die Liste enthält unterschiedliche Arten von Betrieben. Wer beim ersten vertrauten Namen aufhört zu lesen, kann leicht einen anderen Betrieb erwischen.",
+          "|Angabe|Bedeutung|Offene Frage\n|Bookmaker|Buchmacher|Gilt die Erlaubnis für diese Website?\n|Casino|Spielbank|Keine Erlaubnis für Online-Slots.\n|Anschrift|Standort|Wer betreibt die Website?\n|ZAR|Kontowährung|Wer besitzt die Lizenz?",
+          "Eine Filiale kann etwa mit Einkaufszentrum, Straße und Ladennummer eingetragen sein. Dieselbe Marke im Kopf einer Webseite verrät nicht, welche Firma die Wetten annimmt. Im Zweifel kann die zuständige Behörde die Zuordnung klären."
+        ],
+        [
+          "Wer steckt hinter der Marke?",
+          "Vergleichen Sie Firmenname, Provinz, Lizenznummer und Tätigkeit in der [NGB-Liste|list] mit den Geschäftsbedingungen. Gehört die Nummer einer anderen Firma, fragen Sie vor einer Zahlung bei der Provinzbehörde nach. Mehr zu den [Regeln in Südafrika|ZA] und zu [Sportwetten|sports].",
+          "1. Kopieren Sie den vollständigen Firmennamen und die Lizenznummer einschließlich aller Zusätze von der Startseite. Speichern Sie die genaue Internetadresse.",
+          "2. Prüfen Sie in den Kontobedingungen, wer die Wette annimmt. Eine Firma in der Datenschutzerklärung kann lediglich Daten verarbeiten.",
+          "3. Lesen Sie die ganze Zeile im Verzeichnis. Achten Sie auf Tätigkeit, Provinz, Anschrift und Stand der Liste. Eine Übereinstimmung bei einer Filiale gilt nicht automatisch für weitere Standorte.",
+          "4. Fragen Sie bei Unklarheiten gezielt, ob die genannte Firma über genau diese Adresse Onlinewetten annehmen darf."
+        ],
+        [
+          "Abrechnung oder Überweisung?",
+          "Ein fiktiver Wettschein lautet auf 100 Rand zur Dezimalquote 2,40. Nach 90 Minuten plus Nachspielzeit steht es unentschieden. Eine Mannschaft kommt im Elfmeterschießen weiter. Eine Wette auf den Sieg in der regulären Spielzeit und eine Wette auf das Weiterkommen können deshalb unterschiedlich abgerechnet werden.",
+          "Sehen Sie auf dem Wettschein nach, welcher Markt und welcher Zeitraum vereinbart waren. Bei einer gewonnenen Geldwette auf das Weiterkommen ergeben 100 Rand zur Quote 2,40 eine Gutschrift von 240 Rand. Darin stecken die eingesetzten 100 Rand. Der Reingewinn beträgt 140 Rand, sofern keine Gebühren, Anpassungen oder Bonusregeln hinzukommen.",
+          "Sind die 240 Rand bereits gutgeschrieben, aber noch nicht auf dem Bankkonto angekommen, hilft eine Diskussion über das Elfmeterschießen nicht weiter. Jetzt geht es um die Auszahlung. Steht die Wette dagegen auf „verloren“, ist zunächst die Abrechnungsregel zu klären."
+        ],
+        [
+          "Wenn die Auszahlung fehlt",
+          "Bewahren Sie Wettnummer, Abrechnung und Schriftverkehr auf. Wenden Sie sich zuerst an den lizenzierten Buchmacher. Bleibt die Frage offen, kontaktieren Sie die zuständige Provinzbehörde. [Hinweise des NGB zu Beschwerden|faq].",
+          "Zu einer strittigen Wette gehören Veranstaltung, Markt, Auswahl, angenommene Quote, Wettnummer und die betreffende Regel. Nennen Sie das Ergebnis, das der Buchmacher zugrunde gelegt hat. Ein Bild mit dem Wort „verloren“ enthält diese Angaben nicht.",
+          "Bei einer Auszahlung notieren Sie Datum, Betrag, Zahlungsweg und Status. Die Antragsnummer ist nicht unbedingt die Referenz der Überweisung. Geben Sie in einer Beschwerde weder Passwort noch PIN oder Einmalcode weiter."
+        ],
+        [
+          "Die richtige Beschwerdestelle",
+          "Bei Streitigkeiten mit einem lizenzierten Unternehmen verweist das NGB an die Provinzbehörde, die die Lizenz ausgestellt hat. Kann sie nicht helfen, wenden Sie sich schriftlich an das NGB. Fügen Sie das Aktenzeichen und die bisherigen Antworten bei.",
+          "Vermutete illegale Angebote melden Sie der Glücksspielbehörde Ihrer Provinz. Um Werbung zu dokumentieren, müssen Sie kein Geld einzahlen. Behalten Sie Adresse, Datum und Wortlaut. Die Meldung garantiert keine Erstattung.",
+          "### Beispiel für eine Rückfrage",
+          "„Nach der Abrechnung wurden mir 240 Rand gutgeschrieben. Am Dienstag habe ich die Auszahlung beantragt. Der Vorgang ist als abgeschlossen markiert, aber auf dem Bankkonto fehlt der Betrag. Bitte nennen Sie Überweisungsdatum und Zahlungsreferenz.“",
+          "Wenn Sie Ihre Ausgaben begrenzen möchten, müssen Sie nicht bis zur Entscheidung warten. Hier finden Sie [Informationen zu Limits und Selbstsperren|help]. Sichern Sie vorher die Unterlagen zum offenen Fall."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Juego online en Sudáfrica: qué deben saber los jugadores",
+      "summary": "Una licencia de apuestas no cubre los juegos de casino online. Cómo comprobar los datos de una casa de apuestas y dónde presentar una reclamación.",
+      "sections": [
+        [
+          "¿Qué cubre la licencia?",
+          "El regulador nacional ([NGB]) distingue entre las apuestas online con casas autorizadas por una provincia y los juegos de casino online, que están prohibidos. La licencia de un casino físico no permite ofrecer tragaperras online. Un saldo en rands tampoco acredita autorización.",
+          "Una web puede mostrar saldo en rands, dirección local y un número de licencia auténtico. Aún falta saber si el permiso cubre el servicio concreto de esa web. La diferencia importa cuando junto a una apuesta de fútbol aparece una tragaperras.",
+          "El NGB cita las apuestas deportivas e hípicas como ejemplos. La excepción se refiere a casas autorizadas en Sudáfrica para recibir apuestas online. Esta guía se dirige a adultos. La inclusión en un directorio no es una recomendación."
+        ],
+        [
+          "Cómo interpretar la ficha",
+          "La lista reúne datos de las autoridades provinciales y de distintos tipos de negocios. El primer nombre conocido no siempre corresponde al servicio buscado.",
+          "|Dato|Qué indica|Qué falta\n|Bookmaker|Casa de apuestas|¿Cubre esta web?\n|Casino|Casino presencial|No autoriza slots online.\n|Dirección|Ubicación del local|¿Quién gestiona la web?\n|ZAR|Moneda|¿Quién tiene la licencia?",
+          "Una ficha puede indicar un centro comercial, una calle y un número de local. Si una web usa la misma marca pero no identifica a la empresa que acepta apuestas, esa dirección solo identifica el establecimiento. Pide confirmación al regulador."
+        ],
+        [
+          "¿Quién está detrás de la marca?",
+          "Compara la razón social, la provincia, el número de licencia y la actividad de la [lista del NGB|list] con las condiciones del sitio. Si el número pertenece a otra empresa, consulta al regulador provincial antes de pagar. Más sobre [Sudáfrica|ZA] y las [apuestas deportivas|sports].",
+          "1. Copia de la portada la razón social y el número completo de licencia, incluidos los sufijos. Guarda la dirección exacta de la web.",
+          "2. Lee el contrato de la cuenta. Una empresa citada solo en la política de privacidad podría limitarse a gestionar datos.",
+          "3. Revisa la actividad, la provincia, la dirección y la fecha de actualización de la lista. Una coincidencia para una sucursal no confirma otra.",
+          "4. Si hay dudas, pregunta al regulador si la empresa puede aceptar apuestas online a través de esa dirección."
+        ],
+        [
+          "Ejemplo de liquidación",
+          "Un resguardo ficticio muestra 100 rands a cuota decimal 2,40. El mercado es el resultado en tiempo reglamentario. El partido acaba en empate tras 90 minutos y el descuento, pero el equipo pasa en los penaltis. Una apuesta a ganar en tiempo reglamentario y otra a clasificarse pueden liquidarse de forma distinta.",
+          "Comprueba el mercado y el periodo del resguardo. Si la selección era la clasificación y la casa reconoce el acierto, la apuesta en efectivo devuelve 240 rands. Incluye los 100 iniciales, por lo que el beneficio es de 140, sin ajustes, comisiones ni condiciones promocionales.",
+          "Si los 240 rands figuran en el saldo pero faltan en el banco, discutir los penaltis no aclara el problema. Necesitas la referencia de la retirada. Si la apuesta figura como perdida, empieza por la regla de liquidación."
+        ],
+        [
+          "Si falta un pago",
+          "Guarda el número de apuesta, la liquidación y los mensajes. Reclama primero a la casa de apuestas autorizada. Si no se resuelve, acude al regulador provincial correspondiente. [Orientaciones del NGB|faq].",
+          "Para revisar un resultado, incluye evento, mercado, selección, cuota aceptada, referencia y la cláusula aplicable. Indica el marcador que usó la casa. Una captura que solo diga «perdida» aporta muy poco.",
+          "Para una retirada, anota fecha, importe, método y estado. Distingue el número de solicitud de la referencia bancaria. Una solicitud aceptada por la caja y un abono en el banco son operaciones distintas. No envíes contraseñas, PIN ni códigos de un solo uso."
+        ],
+        [
+          "Dónde reclamar",
+          "Para una empresa autorizada, el NGB remite al organismo provincial que expidió la licencia. Si este no puede ayudar, puedes dirigirte por escrito al NGB. Adjunta el número de expediente y las respuestas anteriores.",
+          "Si sospechas que se trata de una actividad ilegal, informa al regulador de tu provincia. No hace falta depositar para documentar un anuncio. Conserva la dirección, la fecha y el texto de la oferta. Comunicar el caso no garantiza la devolución.",
+          "### Ejemplo de consulta",
+          "«La apuesta generó un abono de 240 rands. Solicité retirarlos el martes. La caja indica que la operación terminó, pero no aparece en mi banco. ¿Pueden confirmar la fecha y la referencia de la transferencia?».",
+          "Si necesitas controlar el gasto, no esperes a que se resuelva la reclamación. Consulta las [opciones de límites y autoexclusión|help] y guarda la documentación del caso."
+        ]
+      ]
+    },
+    "it": {
+      "title": "Gioco online in Sudafrica: cosa sapere",
+      "summary": "Una licenza per le scommesse non copre i giochi da casinò online. Come verificare i dati di un bookmaker e a chi presentare un reclamo.",
+      "sections": [
+        [
+          "Cosa copre la licenza?",
+          "Il National Gambling Board ([NGB]) distingue le scommesse online presso bookmaker autorizzati dalle province dai giochi da casinò online, che sono vietati. La licenza di un casinò fisico non autorizza le slot online. Neppure un saldo in rand dimostra che il sito sia autorizzato.",
+          "Un sito può mostrare un saldo in rand, un indirizzo locale e un numero di licenza autentico. Resta da capire se la licenza copre proprio quel servizio su quel sito. Fra gli esempi di scommesse online consentite, il NGB cita sport e ippica presso bookmaker autorizzati per l’attività."
+        ],
+        [
+          "Leggere la scheda",
+          "|Dato|Cosa indica|Cosa manca\n|Bookmaker|Società di scommesse|La licenza copre il sito?\n|Casino|Casinò fisico|Non autorizza slot online.\n|Indirizzo|Sede del locale|Chi gestisce il sito?\n|ZAR|Valuta del conto|Chi possiede la licenza?",
+          "Una scheda può identificare un punto vendita con il nome del centro commerciale e il numero del negozio. Lo stesso marchio sul sito non rivela la società che accetta le puntate. Cerca la ragione sociale nel contratto del conto, non soltanto nell’informativa sulla privacy. Verifica il numero completo della licenza e la data di aggiornamento dell’elenco."
+        ],
+        [
+          "Chi gestisce il sito?",
+          "Confronta ragione sociale, provincia, numero di licenza e attività nell’[elenco del NGB|list] con le condizioni del sito. Se il numero appartiene a un’altra società, contatta l’autorità provinciale prima di pagare. Approfondimenti sul [Sudafrica|ZA] e sulle [scommesse sportive|sports]."
+        ],
+        [
+          "Liquidazione o prelievo?",
+          "Una ricevuta ipotetica indica 100 rand a quota decimale 2,40. Dopo i 90 minuti e il recupero le squadre sono in parità, poi una passa ai rigori. Una puntata sulla vittoria nei tempi regolamentari e una sulla qualificazione possono avere esiti diversi.",
+          "Se la scommessa sulla qualificazione è vincente, il ritorno in denaro è di 240 rand, inclusi i 100 puntati. Il guadagno è di 140 prima di eventuali oneri, rettifiche o bonus. Se i 240 rand figurano sul conto gioco ma non in banca, discutere dei rigori non serve. Occorre la ricevuta del prelievo."
+        ],
+        [
+          "Se manca un pagamento",
+          "Conserva il codice della scommessa, il conteggio della vincita e i messaggi. Rivolgiti prima al bookmaker autorizzato. Se il problema persiste, contatta l’autorità provinciale competente. [Indicazioni del NGB|faq].",
+          "Per contestare l’esito indica evento, mercato, selezione, quota accettata, codice e clausola applicabile. Per un prelievo servono data, importo, metodo di pagamento, stato e riferimento. Il codice della richiesta non è sempre quello del bonifico. Non comunicare password, PIN o codici monouso."
+        ],
+        [
+          "Quale provincia contattare",
+          "Per una controversia con un operatore autorizzato, il NGB indica l’autorità della provincia che ha rilasciato la licenza. Se non riesce ad aiutarti puoi scrivere al NGB con numero di pratica e risposte ricevute. Per segnalare attività sospette rivolgiti all’autorità della tua provincia. Conserva indirizzo, data e testo dell’annuncio. Non occorre versare denaro per documentare l’offerta.",
+          "La segnalazione non garantisce un rimborso. Se vuoi limitare la spesa non devi attendere la conclusione della pratica: consulta gli [strumenti di limite e autoesclusione|help] e conserva i documenti del reclamo."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Jeux en ligne en Afrique du Sud : ce qu’il faut savoir",
+      "summary": "Une licence de paris ne couvre pas les jeux de casino en ligne. Comment vérifier l’identité d’un opérateur et à qui adresser une réclamation ?",
+      "sections": [
+        [
+          "Que couvre la licence ?",
+          "Le National Gambling Board ([NGB]) distingue les paris en ligne auprès d’opérateurs agréés par une province des jeux de casino en ligne, qui sont interdits. La licence d’un casino physique ne couvre pas les machines à sous en ligne. Un solde en rands ne prouve rien non plus.",
+          "Un site peut indiquer un solde en rands, une adresse locale et un vrai numéro de licence. Reste à savoir si cette licence couvre le service proposé sur ce site précis. La question se pose notamment lorsqu’une machine à sous apparaît à côté d’un pari sur un match.",
+          "Le NGB cite les paris sportifs et hippiques. L’exception concerne les opérateurs autorisés en Afrique du Sud à prendre des paris en ligne. Ce guide s’adresse aux adultes. Une mention dans un annuaire ne constitue pas une recommandation."
+        ],
+        [
+          "Ce que dit la fiche",
+          "Le NGB rassemble les données des autorités provinciales. Plusieurs catégories d’entreprises figurent dans la liste. Le premier nom connu ne correspond pas forcément au service recherché.",
+          "|Mention|Signification|Point à éclaircir\n|Bookmaker|Opérateur de paris|Ce site est-il couvert ?\n|Casino|Établissement physique|Pas de droit aux machines en ligne.\n|Adresse|Lieu d’activité|Qui exploite le site ?\n|ZAR|Devise|Qui détient la licence ?",
+          "Une fiche peut donner le nom d’un centre commercial, une rue et le numéro d’une boutique. Si un site reprend la marque sans nommer l’entreprise qui accepte les paris, l’adresse identifie seulement la boutique. Demandez confirmation au régulateur."
+        ],
+        [
+          "Qui exploite le site ?",
+          "Comparez la raison sociale, la province, le numéro de licence et l’activité dans la [liste du NGB|list] avec les conditions du site. Si le numéro correspond à une autre société, interrogez le régulateur provincial avant de payer. Voir les [règles en Afrique du Sud|ZA] et les [paris sportifs|sports].",
+          "1. Relevez sur la page d’accueil la raison sociale, le numéro complet avec ses éventuels suffixes et l’adresse exacte du site.",
+          "2. Cherchez dans le contrat qui accepte les paris. Une entreprise citée uniquement dans la politique de confidentialité peut se limiter au traitement des données.",
+          "3. Comparez l’activité, la province et l’adresse. Notez la date de mise à jour. La fiche d’une agence ne confirme pas celle d’une autre.",
+          "4. Si un doute persiste, demandez à l’autorité si cette entreprise peut prendre des paris en ligne à cette adresse précise."
+        ],
+        [
+          "Un pari, deux interprétations",
+          "Un ticket fictif porte sur 100 rands à la cote décimale de 2,40. Le marché concerne le temps réglementaire. Les équipes sont à égalité après 90 minutes et le temps additionnel. L’une se qualifie aux tirs au but. Un pari sur la victoire dans le temps réglementaire et un pari sur la qualification peuvent être réglés différemment.",
+          "Lisez le libellé et la période inscrits sur le ticket. Pour une qualification donnée gagnante à 2,40, un pari en argent réel rapporte 240 rands, mise de 100 rands comprise. Le bénéfice est donc de 140 rands, hors frais, ajustements et conditions promotionnelles.",
+          "Si les 240 rands sont déjà crédités sur le compte de jeu mais absents du compte bancaire, discuter des tirs au but ne résoudra rien. Cherchez la référence du retrait. Si le pari apparaît comme perdu, commencez par le règlement du marché."
+        ],
+        [
+          "En cas de paiement manquant",
+          "Gardez la référence du pari, le décompte et les échanges. Contactez d’abord l’opérateur agréé, puis, si nécessaire, le régulateur de la province concernée. [Conseils du NGB|faq].",
+          "Pour contester le résultat, indiquez la rencontre, le marché, la sélection, la cote acceptée, la référence et la clause concernée. Précisez le score retenu par l’opérateur. Une capture montrant seulement « perdu » ne suffit pas.",
+          "Pour un retrait, relevez la date, le montant, le mode de paiement et le statut. Distinguez le numéro de demande de la référence du virement. Une demande acceptée par la caisse ne prouve pas que la banque a crédité le compte. Ne transmettez jamais de mot de passe ni de code confidentiel."
+        ],
+        [
+          "Qui examine la réclamation ?",
+          "Pour une entreprise agréée, le NGB renvoie à l’autorité provinciale qui a délivré la licence. Si elle ne peut pas vous aider, saisissez le NGB par écrit. Joignez le numéro du dossier et les réponses déjà reçues.",
+          "Pour une activité potentiellement illégale, contactez le régulateur de votre province. Inutile de déposer de l’argent pour documenter une publicité. Gardez l’adresse de la page, la date et le texte de l’offre. Le signalement ne garantit aucun remboursement.",
+          "### Exemple de demande",
+          "« Le règlement de mon pari a crédité mon compte de 240 rands. J’ai demandé le retrait mardi. L’opération apparaît comme terminée, mais ma banque n’a reçu aucun virement. Pouvez-vous confirmer la date et la référence du transfert ? »",
+          "Pour limiter vos dépenses, vous pouvez agir sans attendre la décision. Consultez les [outils de limitation et d’auto-exclusion|help] et conservez les pièces du dossier."
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Jogo online na África do Sul: o que deve saber",
+      "summary": "Uma licença de apostas não abrange jogos de casino online. Como confirmar os dados de uma casa de apostas e onde apresentar uma reclamação.",
+      "sections": [
+        [
+          "O que abrange a licença?",
+          "O National Gambling Board ([NGB]) distingue as apostas online em casas licenciadas pelas províncias dos jogos de casino online, que são proibidos. A licença de um casino físico não permite disponibilizar slots online. Um saldo em rands também não comprova a autorização.",
+          "Um site pode mostrar rands, uma morada e um número de licença verdadeiro. Falta confirmar se essa licença abrange o serviço naquele endereço. O NGB cita apostas desportivas e em corridas de cavalos como exemplos de apostas online permitidas a operadores com a devida licença."
+        ],
+        [
+          "Como interpretar o registo",
+          "|Indicação|O que identifica|Questão em aberto\n|Bookmaker|Casa de apostas|Abrange este site?\n|Casino|Casino físico|Não autoriza slots online.\n|Morada|Local do estabelecimento|Quem gere o site?\n|ZAR|Moeda|Quem detém a licença?",
+          "Uma ficha pode indicar um centro comercial e o número da loja. O mesmo nome comercial numa página não prova quem aceita as apostas. Compare a empresa nas condições da conta, não apenas a entidade que trata os dados pessoais. Anote os sufixos da licença e a data de atualização da lista."
+        ],
+        [
+          "Quem gere o site?",
+          "Compare o nome da empresa, a província, o número da licença e a atividade na [lista do NGB|list] com os dados nos termos do site. Se o número pertencer a outra empresa, consulte o regulador provincial antes de pagar. Mais sobre a [África do Sul|ZA] e as [apostas desportivas|sports]."
+        ],
+        [
+          "Liquidação da aposta ou levantamento?",
+          "Num exemplo fictício, o bilhete indica 100 rands à quota decimal de 2,40. Há empate após 90 minutos e descontos, mas uma equipa passa no desempate por penáltis. Uma aposta na vitória no tempo regulamentar e outra no apuramento podem ter resultados diferentes.",
+          "Se a aposta no apuramento vencer, o retorno em dinheiro é de 240 rands, incluindo os cem apostados. O lucro é de 140, sem ajustes, comissões ou bónus. Se o saldo já foi creditado mas o banco não recebeu a transferência, a questão é o levantamento e não o desempate."
+        ],
+        [
+          "Se faltar um pagamento",
+          "Guarde a referência da aposta, o apuramento do resultado e as mensagens. Contacte primeiro a casa de apostas licenciada. Se a questão ficar por resolver, recorra ao regulador da respetiva província. [Orientações do NGB|faq].",
+          "Para contestar o resultado, reúna mercado, seleção, quota aceite, número da aposta e cláusula aplicável. Para um levantamento, indique data, montante, método, estado e referência. O número do pedido e o da transferência podem ser diferentes. Nunca envie códigos de acesso ou de utilização única."
+        ],
+        [
+          "Qual é a autoridade competente?",
+          "Para um operador licenciado, o NGB indica a autoridade da província que emitiu a licença. Se esta não conseguir ajudar, pode escrever ao NGB, juntando o número do processo e as respostas anteriores. Para comunicar uma atividade suspeita, contacte a autoridade da sua província. Não precisa de depositar para guardar o anúncio, a data e o endereço exato.",
+          "Uma comunicação não garante reembolso. Se precisar de controlar as despesas, não tem de esperar pela resolução: consulte as [opções de limites e autoexclusão|help] e conserve os documentos da reclamação."
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Hazard online w RPA: co warto wiedzieć?",
+      "summary": "Licencja bukmacherska nie obejmuje gier kasynowych online. Jak sprawdzić dane bukmachera w RPA i gdzie złożyć skargę?",
+      "sections": [
+        [
+          "Co obejmuje licencja?",
+          "National Gambling Board ([NGB]) odróżnia zakłady online u bukmacherów z licencją prowincji od zakazanych gier kasynowych online. Licencja kasyna stacjonarnego nie uprawnia do oferowania automatów przez internet. Saldo w randach też nie potwierdza zezwolenia.",
+          "Saldo w randach, lokalny adres i prawdziwy numer licencji nadal nie rozstrzygają, czy zezwolenie obejmuje konkretną usługę pod konkretnym adresem internetowym. Wśród przykładów dozwolonych zakładów NGB wymienia sport i wyścigi konne u odpowiednio licencjonowanych bukmacherów."
+        ],
+        [
+          "Jak czytać wpis",
+          "|Wpis|Co potwierdza|Co pozostaje do sprawdzenia\n|Bookmaker|Działalność bukmacherska|Czy dotyczy tej strony?\n|Casino|Kasyno stacjonarne|Nie zezwala na automaty online.\n|Adres|Lokalizacja punktu|Kto prowadzi serwis?\n|ZAR|Waluta rachunku|Kto posiada licencję?",
+          "Wpis może wskazywać centrum handlowe i numer lokalu. Ta sama marka w nagłówku strony nie dowodzi, kto przyjmuje zakłady. Zajrzyj do umowy rachunku, nie tylko do polityki prywatności. Porównaj pełny numer licencji z końcówką i datę aktualizacji wykazu."
+        ],
+        [
+          "Kto prowadzi serwis?",
+          "Porównaj nazwę firmy, prowincję, numer licencji i rodzaj działalności na [liście NGB|list] z regulaminem serwisu. Jeśli numer należy do innej firmy, przed wpłatą zapytaj o to organ nadzoru prowincji. Więcej o [przepisach w RPA|ZA] i [zakładach sportowych|sports]."
+        ],
+        [
+          "Wynik zakładu czy przelew?",
+          "Przykładowy kupon opiewa na 100 randów przy kursie dziesiętnym 2,40. Po 90 minutach i doliczonym czasie pada remis, a drużyna awansuje po karnych. Zakład na zwycięstwo w regulaminowym czasie i zakład na awans mogą mieć różne wyniki.",
+          "Wygrany zakład gotówkowy na awans daje zwrot 240 randów, w tym 100 stawki. Zysk wynosi 140, jeśli nie ma opłat, korekt ani bonusu. Jeżeli na koncie gracza jest już 240 randów, ale przelew nie dotarł do banku, spór o karne nie rozwiąże problemu."
+        ],
+        [
+          "Gdy brakuje wypłaty",
+          "Zachowaj numer zakładu, rozliczenie i korespondencję. Zgłoś sprawę licencjonowanemu bukmacherowi. Jeśli to nie pomoże, skontaktuj się z właściwym organem nadzoru prowincji. [Wskazówki NGB|faq].",
+          "W sprawie wyniku podaj spotkanie, rynek, wybór, kurs, numer kuponu i właściwy punkt regulaminu. W sprawie wypłaty przygotuj datę, kwotę, metodę, status i identyfikator przelewu. Numer zlecenia nie zawsze jest numerem transakcji bankowej. Nie podawaj hasła ani kodów jednorazowych."
+        ],
+        [
+          "Gdzie złożyć skargę",
+          "W sporze z licencjonowanym operatorem NGB wskazuje organ prowincji, która wydała licencję. Jeśli nie pomoże, można pisemnie zwrócić się do NGB, podając numer sprawy i wcześniejsze odpowiedzi. Podejrzenie nielegalnej działalności zgłasza się organowi swojej prowincji. Zachowaj datę, adres strony i treść reklamy. Aby udokumentować ofertę, nie trzeba wpłacać pieniędzy.",
+          "Zgłoszenie nie gwarantuje zwrotu. Jeśli chcesz ograniczyć wydatki, nie musisz czekać na rozpatrzenie sprawy. Sprawdź [limity i samowykluczenie|help] oraz zachowaj dokumenty potrzebne do reklamacji."
+        ]
+      ]
+    },
+    "fi": {
+      "title": "Rahapelit verkossa Etelä-Afrikassa: mitä pelaajan on hyvä tietää?",
+      "summary": "Vedonlyöntilupa ei kata nettikasinopelejä. Näin tarkistat vedonvälittäjän tiedot ja selvität, minne voit tehdä valituksen.",
+      "sections": [
+        [
+          "Mitä lupa kattaa?",
+          "National Gambling Board ([NGB]) erottaa toisistaan provinssin luvalla toimivien vedonvälittäjien nettivedot ja kielletyt nettikasinopelit. Kivijalkakasinon lupa ei kata nettikolikkopelejä. Myöskään randimääräinen saldo ei todista, että toimilupa on kunnossa.",
+          "Randimääräinen saldo, paikallinen osoite ja oikea lupanumero eivät vielä osoita, että lupa kattaa juuri kyseisen sivuston palvelun. NGB mainitsee sallituista verkkovedoista esimerkkeinä urheilu- ja hevosvedot välittäjillä, joilla on asianmukainen lupa."
+        ],
+        [
+          "Rekisterimerkinnän lukeminen",
+          "|Merkintä|Mitä se kertoo?|Mitä jää auki?\n|Bookmaker|Vedonvälittäjä|Kattaako lupa sivuston?\n|Casino|Fyysinen kasino|Ei oikeuta nettikolikkopeleihin.\n|Osoite|Toimipaikka|Kuka ylläpitää sivustoa?\n|ZAR|Tilin valuutta|Kuka omistaa luvan?",
+          "Merkinnässä voi olla kauppakeskus ja liikkeen numero. Sama tuotemerkki verkossa ei kerro, mikä yhtiö hyväksyy vedot. Tarkista yhtiö tilisopimuksesta, ei vain tietosuojaselosteesta. Vertaa lupanumeroa päätteineen ja katso luettelon päivityspäivä."
+        ],
+        [
+          "Kuka ylläpitää sivustoa?",
+          "Vertaa [NGB:n luetteloon|list] merkittyä yrityksen nimeä, provinssia, lupanumeroa ja toimintaa sivuston ehtoihin. Jos numero kuuluu toiselle yritykselle, kysy asiasta provinssin viranomaiselta ennen maksua. Lue lisää [Etelä-Afrikan säännöistä|ZA] ja [urheiluvedonlyönnistä|sports]."
+        ],
+        [
+          "Vedon ratkaisu vai pankkisiirto?",
+          "Kuvitteellisessa tositteessa panos on sata randia ja desimaalikerroin 2,40. Peli päättyy tasan 90 minuutin ja lisäajan jälkeen, mutta joukkue etenee jatkoon rangaistuspotkuilla. Varsinaisen peliajan voittoa ja jatkoonpääsyä koskevat vedot voivat ratketa eri tavoin.",
+          "Voittava jatkoonpääsyveto palauttaa 240 randia, josta sata on omaa panosta. Nettovoitto on 140 ennen mahdollisia maksuja, oikaisuja tai bonusehtoja. Jos 240 randia näkyy jo pelitilillä mutta ei pankissa, rangaistuspotkuista kiisteleminen ei auta. Etsi kotiutuksen viite."
+        ],
+        [
+          "Jos maksu puuttuu",
+          "Tallenna vedon tunnus, tuloslaskelma ja viestit. Ota ensin yhteyttä luvan saaneeseen vedonvälittäjään. Jos asia ei ratkea, käänny kyseisen provinssin valvontaviranomaisen puoleen. [NGB:n ohjeet|faq].",
+          "Liitä tuloskiistaan ottelu, vedon kohde, valinta, hyväksytty kerroin, tositetunnus ja sovellettava sääntö. Kotiutuksesta tarvitaan päivä, summa, maksutapa, tila ja viite. Pyynnön tunnus voi poiketa pankkisiirron tunnuksesta. Älä lähetä salasanaa, PIN-koodia tai kertakäyttökoodia."
+        ],
+        [
+          "Mikä provinssi käsittelee asian?",
+          "Luvallisen toimijan riita kuuluu luvan myöntäneen provinssin viranomaiselle. Jos sieltä ei saada apua, NGB:lle voi kirjoittaa asianumeron ja aiempien vastausten kera. Epäillystä laittomasta toiminnasta ilmoitetaan oman provinssin viranomaiselle. Tallenna osoite, päiväys ja mainos. Talletusta ei tarvitse tehdä asian dokumentoimiseksi.",
+          "Ilmoitus ei takaa rahojen palautumista. Jos haluat rajoittaa kulutusta, asian ratkaisua ei tarvitse odottaa. Tutustu [pelirajoihin ja pelikieltoihin|help] ja säilytä valituksen asiakirjat."
+        ]
+      ]
+    },
+    "hi": {
+      "title": "दक्षिण अफ़्रीका में ऑनलाइन जुआ: खिलाड़ियों के लिए ज़रूरी बातें",
+      "summary": "सट्टेबाज़ी का लाइसेंस ऑनलाइन कैसीनो गेम की अनुमति नहीं देता। सट्टा लेने वाली कंपनी की जानकारी कैसे जाँचें और शिकायत कहाँ करें?",
+      "sections": [
+        [
+          "लाइसेंस किस काम के लिए है?",
+          "नेशनल गैम्बलिंग बोर्ड ([NGB]) के मुताबिक प्रांत से लाइसेंस पाने वाली कंपनियाँ ऑनलाइन सट्टा ले सकती हैं, लेकिन ऑनलाइन कैसीनो गेम प्रतिबंधित हैं। किसी कैसीनो को अपने परिसर में खेल चलाने की अनुमति मिलने से वह ऑनलाइन स्लॉट नहीं चला सकता। रैंड में बैलेंस भी अनुमति का प्रमाण नहीं है।",
+          "रैंड में बैलेंस, स्थानीय पता और असली लाइसेंस नंबर भी यह साबित नहीं करते कि लाइसेंस उसी पते पर दी जा रही सेवा को कवर करता है। NGB के उदाहरणों में खेल और घुड़दौड़ पर ऑनलाइन दाँव शामिल हैं, बशर्ते कंपनी को वह सेवा देने का लाइसेंस मिला हो।"
+        ],
+        [
+          "रजिस्टर की प्रविष्टि कैसे पढ़ें?",
+          "|प्रविष्टि|क्या बताती है|क्या जाँचना बाकी है\n|Bookmaker|सट्टा लेने वाली कंपनी|क्या यह वेबसाइट भी शामिल है?\n|Casino|कैसीनो परिसर|ऑनलाइन स्लॉट की अनुमति नहीं।\n|पता|भौतिक शाखा|वेबसाइट कौन चलाता है?\n|ZAR|खाते की मुद्रा|लाइसेंस किसका है?",
+          "किसी प्रविष्टि में शॉपिंग सेंटर और दुकान का नंबर हो सकता है। वेबसाइट पर वही ब्रांड दिखने से यह साबित नहीं होता कि दाँव कौन स्वीकार करता है। खाते के अनुबंध में कंपनी का नाम देखें, केवल गोपनीयता नीति में नहीं। पूरा लाइसेंस नंबर और सूची के अपडेट की तारीख मिलाएँ।"
+        ],
+        [
+          "साइट कौन चलाता है?",
+          "[NGB की सूची|list] में कंपनी का नाम, प्रांत, लाइसेंस नंबर और काम का प्रकार साइट की शर्तों से मिलाएँ। नंबर किसी और कंपनी का हो तो पैसे भेजने से पहले प्रांतीय नियामक से पूछें। [दक्षिण अफ़्रीका के नियम|ZA] और [खेलों पर सट्टेबाज़ी|sports] भी पढ़ें।"
+        ],
+        [
+          "दाँव का निपटारा या बैंक ट्रांसफ़र?",
+          "एक काल्पनिक रसीद पर 2.40 के दशमलव भाव पर 100 रैंड लगे हैं। मैच 90 मिनट और जोड़े गए समय के बाद बराबरी पर है। एक टीम पेनल्टी से अगले दौर में जाती है। निर्धारित समय में जीत और अगले दौर में पहुँचने के दाँव अलग नतीजे दे सकते हैं।",
+          "यदि अगले दौर में पहुँचने का नकद दाँव जीतता है, तो 240 रैंड लौटते हैं। इसमें लगाए गए 100 रैंड शामिल हैं। किसी शुल्क, समायोजन या बोनस के बिना लाभ 140 रैंड है। अगर 240 रैंड पहले ही गेम खाते में हैं लेकिन बैंक तक नहीं पहुँचे, तो पेनल्टी पर बहस से मदद नहीं मिलेगी। निकासी का रिकॉर्ड चाहिए।"
+        ],
+        [
+          "भुगतान न मिले तो",
+          "दाँव का नंबर, हिसाब और संदेश सँभालें। पहले लाइसेंसधारक कंपनी से संपर्क करें। समाधान न मिले तो संबंधित प्रांत के नियामक से शिकायत करें। [NGB के निर्देश|faq]।",
+          "नतीजे की शिकायत में मैच, दाँव का प्रकार, चुना गया परिणाम, स्वीकार भाव, रसीद नंबर और संबंधित नियम दें। निकासी के लिए तारीख, रकम, भुगतान विधि, स्थिति और ट्रांसफ़र नंबर दें। अनुरोध नंबर और बैंक का संदर्भ अलग हो सकते हैं। पासवर्ड, PIN या वन-टाइम कोड न भेजें।"
+        ],
+        [
+          "किस नियामक के पास जाएँ?",
+          "लाइसेंसधारक कंपनी से विवाद में NGB उस प्रांत के नियामक से संपर्क करने को कहता है जिसने लाइसेंस दिया। वहाँ समाधान न मिले तो केस नंबर और पहले के उत्तरों के साथ NGB को लिख सकते हैं। संदिग्ध गैरकानूनी गतिविधि अपने प्रांत के नियामक को बताएँ। विज्ञापन का पता, तारीख और शब्द सहेजें। सबूत के लिए पैसे जमा करने की ज़रूरत नहीं।",
+          "रिपोर्ट करने से पैसे लौटने की गारंटी नहीं मिलती। खर्च सीमित करना हो तो शिकायत के निपटारे का इंतज़ार ज़रूरी नहीं। [सीमाएँ और स्वैच्छिक रोक|help] देखें और शिकायत से जुड़े रिकॉर्ड सँभालें।"
+        ]
+      ]
+    }
+  }
+}

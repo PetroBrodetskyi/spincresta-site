@@ -4,6 +4,26 @@ export const newsIndex = {
     "label": "Articles",
     "items": [
       {
+        "label": "What Are Pokies? Australian Slots Explained",
+        "href": "/articles/australian-pokies/"
+      },
+      {
+        "label": "How to Compare Online Slot Providers",
+        "href": "/articles/compare-slot-providers/"
+      },
+      {
+        "label": "Mobile Slots vs. Desktop Slots: What’s Different?",
+        "href": "/articles/mobile-vs-desktop-slots/"
+      },
+      {
+        "label": "Online Blackjack in Australia: Rules and Restrictions",
+        "href": "/articles/online-blackjack-australia/"
+      },
+      {
+        "label": "Online Gambling in South Africa: What Players Should Know",
+        "href": "/articles/online-gambling-south-africa/"
+      },
+      {
         "label": "22Bet Partners is closing: what changes for players and affiliates?",
         "href": "/articles/22bet-partners-closure/"
       },
@@ -28,6 +48,26 @@ export const newsIndex = {
   "de": {
     "label": "Artikel",
     "items": [
+      {
+        "label": "Was sind Pokies? Spielautomaten in Australien",
+        "href": "/de/articles/australian-pokies/"
+      },
+      {
+        "label": "So vergleichen Sie Anbieter von Online-Slots",
+        "href": "/de/articles/compare-slot-providers/"
+      },
+      {
+        "label": "Slots auf dem Handy und am PC: Was ist anders?",
+        "href": "/de/articles/mobile-vs-desktop-slots/"
+      },
+      {
+        "label": "Online-Blackjack in Australien: Regeln und Verbote",
+        "href": "/de/articles/online-blackjack-australia/"
+      },
+      {
+        "label": "Online-Glücksspiel in Südafrika: Was Spieler wissen sollten",
+        "href": "/de/articles/online-gambling-south-africa/"
+      },
       {
         "label": "22Bet Partners schließt: Was ändert sich für Spieler und Affiliates?",
         "href": "/de/articles/22bet-partners-closure/"
@@ -54,6 +94,26 @@ export const newsIndex = {
     "label": "Artículos",
     "items": [
       {
+        "label": "¿Qué son las «pokies» en Australia?",
+        "href": "/es/articles/australian-pokies/"
+      },
+      {
+        "label": "Cómo comparar proveedores de tragaperras online",
+        "href": "/es/articles/compare-slot-providers/"
+      },
+      {
+        "label": "Tragaperras en el móvil y en el ordenador: ¿qué cambia?",
+        "href": "/es/articles/mobile-vs-desktop-slots/"
+      },
+      {
+        "label": "Blackjack online en Australia: reglas y restricciones",
+        "href": "/es/articles/online-blackjack-australia/"
+      },
+      {
+        "label": "Juego online en Sudáfrica: qué deben saber los jugadores",
+        "href": "/es/articles/online-gambling-south-africa/"
+      },
+      {
         "label": "Cierra 22Bet Partners: ¿qué cambia para jugadores y afiliados?",
         "href": "/es/articles/22bet-partners-closure/"
       },
@@ -78,6 +138,26 @@ export const newsIndex = {
   "it": {
     "label": "Articoli",
     "items": [
+      {
+        "label": "Cosa sono le «pokies» australiane?",
+        "href": "/it/articles/australian-pokies/"
+      },
+      {
+        "label": "Come confrontare i fornitori di slot online",
+        "href": "/it/articles/compare-slot-providers/"
+      },
+      {
+        "label": "Slot su smartphone e PC: cosa cambia?",
+        "href": "/it/articles/mobile-vs-desktop-slots/"
+      },
+      {
+        "label": "Blackjack online in Australia: regole e divieti",
+        "href": "/it/articles/online-blackjack-australia/"
+      },
+      {
+        "label": "Gioco online in Sudafrica: cosa sapere",
+        "href": "/it/articles/online-gambling-south-africa/"
+      },
       {
         "label": "22Bet Partners chiude: cosa cambia per giocatori e affiliati?",
         "href": "/it/articles/22bet-partners-closure/"
@@ -104,6 +184,26 @@ export const newsIndex = {
     "label": "Artykuły",
     "items": [
       {
+        "label": "Czym są australijskie „pokies”?",
+        "href": "/pl/articles/australian-pokies/"
+      },
+      {
+        "label": "Jak porównać dostawców automatów online?",
+        "href": "/pl/articles/compare-slot-providers/"
+      },
+      {
+        "label": "Automaty na telefonie i komputerze: co się różni?",
+        "href": "/pl/articles/mobile-vs-desktop-slots/"
+      },
+      {
+        "label": "Blackjack online w Australii: zasady i ograniczenia",
+        "href": "/pl/articles/online-blackjack-australia/"
+      },
+      {
+        "label": "Hazard online w RPA: co warto wiedzieć?",
+        "href": "/pl/articles/online-gambling-south-africa/"
+      },
+      {
         "label": "22Bet Partners kończy działalność. Co się zmieni dla graczy i partnerów?",
         "href": "/pl/articles/22bet-partners-closure/"
       },
@@ -128,6 +228,26 @@ export const newsIndex = {
   "uk": {
     "label": "Статті",
     "items": [
+      {
+        "label": "Що таке pokies і як працюють австралійські автомати",
+        "href": "/uk/articles/australian-pokies/"
+      },
+      {
+        "label": "Як порівнювати розробників онлайн-слотів",
+        "href": "/uk/articles/compare-slot-providers/"
+      },
+      {
+        "label": "Слоти на телефоні й комп’ютері: у чому різниця?",
+        "href": "/uk/articles/mobile-vs-desktop-slots/"
+      },
+      {
+        "label": "Онлайн-блекджек в Австралії: правила гри й обмеження",
+        "href": "/uk/articles/online-blackjack-australia/"
+      },
+      {
+        "label": "Азартні ігри онлайн у ПАР: що варто знати гравцям",
+        "href": "/uk/articles/online-gambling-south-africa/"
+      },
       {
         "label": "22Bet Partners закривається: що зміниться для гравців і партнерів",
         "href": "/uk/articles/22bet-partners-closure/"
@@ -154,6 +274,26 @@ export const newsIndex = {
     "label": "Artigos",
     "items": [
       {
+        "label": "O que são as «pokies» na Austrália?",
+        "href": "/pt/articles/australian-pokies/"
+      },
+      {
+        "label": "Como comparar fornecedores de slots online",
+        "href": "/pt/articles/compare-slot-providers/"
+      },
+      {
+        "label": "Slots no telemóvel e no computador: o que muda?",
+        "href": "/pt/articles/mobile-vs-desktop-slots/"
+      },
+      {
+        "label": "Blackjack online na Austrália: regras e restrições",
+        "href": "/pt/articles/online-blackjack-australia/"
+      },
+      {
+        "label": "Jogo online na África do Sul: o que deve saber",
+        "href": "/pt/articles/online-gambling-south-africa/"
+      },
+      {
         "label": "A 22Bet Partners vai encerrar: o que muda para jogadores e afiliados?",
         "href": "/pt/articles/22bet-partners-closure/"
       },
@@ -178,6 +318,26 @@ export const newsIndex = {
   "fr": {
     "label": "Articles",
     "items": [
+      {
+        "label": "Les « pokies » en Australie : de quoi s’agit-il ?",
+        "href": "/fr/articles/australian-pokies/"
+      },
+      {
+        "label": "Comment comparer les éditeurs de machines à sous en ligne ?",
+        "href": "/fr/articles/compare-slot-providers/"
+      },
+      {
+        "label": "Machines à sous sur mobile et sur ordinateur : quelles différences ?",
+        "href": "/fr/articles/mobile-vs-desktop-slots/"
+      },
+      {
+        "label": "Blackjack en ligne en Australie : règles et restrictions",
+        "href": "/fr/articles/online-blackjack-australia/"
+      },
+      {
+        "label": "Jeux en ligne en Afrique du Sud : ce qu’il faut savoir",
+        "href": "/fr/articles/online-gambling-south-africa/"
+      },
       {
         "label": "Fermeture de 22Bet Partners : qu’est-ce qui change pour les joueurs et les affiliés ?",
         "href": "/fr/articles/22bet-partners-closure/"
@@ -204,6 +364,26 @@ export const newsIndex = {
     "label": "लेख",
     "items": [
       {
+        "label": "ऑस्ट्रेलिया में ‘पोकीज़’ किसे कहते हैं?",
+        "href": "/hi/articles/australian-pokies/"
+      },
+      {
+        "label": "ऑनलाइन स्लॉट बनाने वाली कंपनियों की तुलना कैसे करें?",
+        "href": "/hi/articles/compare-slot-providers/"
+      },
+      {
+        "label": "मोबाइल और कंप्यूटर पर स्लॉट में क्या फ़र्क है?",
+        "href": "/hi/articles/mobile-vs-desktop-slots/"
+      },
+      {
+        "label": "ऑस्ट्रेलिया में ऑनलाइन ब्लैकजैक: नियम और पाबंदियाँ",
+        "href": "/hi/articles/online-blackjack-australia/"
+      },
+      {
+        "label": "दक्षिण अफ़्रीका में ऑनलाइन जुआ: खिलाड़ियों के लिए ज़रूरी बातें",
+        "href": "/hi/articles/online-gambling-south-africa/"
+      },
+      {
         "label": "22Bet Partners बंद हो रहा है: खिलाड़ियों और पार्टनरों के लिए क्या बदलेगा?",
         "href": "/hi/articles/22bet-partners-closure/"
       },
@@ -228,6 +408,26 @@ export const newsIndex = {
   "fi": {
     "label": "Artikkelit",
     "items": [
+      {
+        "label": "Mitä Australian pokies-pelit ovat?",
+        "href": "/fi/articles/australian-pokies/"
+      },
+      {
+        "label": "Näin vertaat kolikkopelien valmistajia",
+        "href": "/fi/articles/compare-slot-providers/"
+      },
+      {
+        "label": "Kolikkopelit puhelimella ja tietokoneella: mikä muuttuu?",
+        "href": "/fi/articles/mobile-vs-desktop-slots/"
+      },
+      {
+        "label": "Nettiblackjack Australiassa: säännöt ja rajoitukset",
+        "href": "/fi/articles/online-blackjack-australia/"
+      },
+      {
+        "label": "Rahapelit verkossa Etelä-Afrikassa: mitä pelaajan on hyvä tietää?",
+        "href": "/fi/articles/online-gambling-south-africa/"
+      },
       {
         "label": "22Bet Partners lopettaa: mikä muuttuu pelaajille ja kumppaneille?",
         "href": "/fi/articles/22bet-partners-closure/"

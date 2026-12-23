@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-23",
+  "category": "igaming",
+  "textOnly": true,
+  "links": {
+    "AU": "online-casinos/australia/#gambling-guide",
+    "slots": "articles/slots-vs-crash/",
+    "help": "responsible-gambling/"
+  },
+  "sources": {
+    "NSW": "https://www.gambleaware.nsw.gov.au/learn-about-gambling/how-gambling-works/poker-machines/",
+    "ACMA": "https://www.acma.gov.au/gambling",
+    "RTP": "https://www.gamblingcommission.gov.uk/public-and-players/guide/return-to-player-how-much-gaming-machines-payout/"
+  },
+  "translations": {
+    "en": {
+      "title": "What Are Pokies? Australian Slots Explained",
+      "summary": "In Australia, “pokies” means poker machines. Why can a spin that pays a prize still leave you with less money, and what changes online?",
+      "sections": [
+        [
+          "Pokies or poker?",
+          "A row of cherries, a button marked Spin and no opponent: in Australia that’s a pokie. Despite the name “poker machine,” you don’t need a hand of cards or a player across the table. The game checks the symbols against its paytable.",
+          "[GambleAware NSW|NSW] explains why previous spins don’t make the next prize more likely. A reel stopping one symbol short tells you nothing about the next spin.",
+          "A useful translation when reading an Australian review is “slot machine.” In a hotel or club in New South Wales, the word generally refers to a machine on the premises. In an ad for “online pokies,” it describes a game delivered over the internet. That distinction matters more than whether both games display the same fruit symbols."
+        ],
+        [
+          "From credits to dollars",
+          "The cost of a spin isn’t always the largest number on the screen. A credit is a unit the machine uses to count a stake. You need to know what one credit is worth and how many credits the machine deducts each time you press Spin.",
+          "Take a machine that lets you select lines. Suppose one credit is worth 1 cent and the game deducts five credits per active line. The price of a single line is 5 cents. With 20 lines active, a press of the button costs a dollar. Switching to two cents per credit doubles the cost even if the display still reads 100 credits.",
+          "|Active lines|Credits at 5 per line|Cost at 1¢ per credit\n|5|25|A$0.25\n|10|50|A$0.50\n|20|100|A$1.00\n|40|200|A$2.00",
+          "This example assumes the same stake on every selected line and no extra charge. Some games quote a single price for all positions. If the screen already shows the total bet, multiplying that number by the number of lines would count them twice."
+        ],
+        [
+          "A prize and a loss",
+          "Suppose a spin costs A$2 across all lines. One line pays 60 cents. The screen may celebrate a win, but the balance falls from A$20 to A$18.60. **The net loss is A$1.40.** The relevant cost is the whole spin, not the price of one line. See [how slots work|slots].",
+          "Now imagine the same A$2 spin pays on three lines: 30 cents, 50 cents and A$1. The display can highlight three winning combinations. Add the payouts first: A$1.80. Subtract the cost once. The result is a loss of 20 cents. Counting the number of highlighted lines would miss it entirely.",
+          "### Reconciling a session",
+          "You start with A$20, add another A$10 and leave with a ticket for A$24. Comparing the ticket with the first note alone suggests a gain of A$4. Including the second note reveals a loss of A$6. Keep additional cash and any money taken out earlier in the calculation. A ticket converted to cash is one payment, not two."
+        ],
+        [
+          "What a near miss tells you",
+          "Imagine two matching symbols and a third just above the payline. If the rules require three on the line, the third symbol contributes nothing to that combination. The distance on the screen doesn’t measure how close the machine came to selecting a different outcome. It certainly isn’t a countdown.",
+          "To read a result, start with the paytable. Does it require adjacent reels starting from the left? Does a particular symbol count anywhere on the screen? The answers explain why three identical symbols can pay in one position and nothing in another. Neither answer lets you forecast the next arrangement."
+        ],
+        [
+          "What does 90% RTP mean?",
+          "Consider a fictional game with a 90% [return to player|RTP]. A hundred spins at A$1 each add up to A$100 in bets. The theoretical average payout on that turnover is A$90, leaving an expected loss of A$10. You could put the same dollar through the machine several times by betting previous payouts again.",
+          "The percentage doesn’t mean that 90 spins out of 100 will pay. Two games could have the same theoretical return even if one awards small amounts often and the other rarely awards much larger sums. A single session can end far above or below the average. There is no point at which the machine owes you the difference."
+        ],
+        [
+          "What changes online?",
+          "A machine in a venue and an app can look identical. [ACMA|ACMA] lists real-money online pokies among the services providers cannot offer to people in Australia. An Australian dollar balance doesn’t change that. See the [Australian guide|AU].",
+          "ACMA warns that a site can accept a deposit and then withhold a payout. The regulator accepts reports about suspected illegal services, but that report won’t recover money held by the site. Keep the web address, dates and transaction records. For help taking a break, see our [guide to gambling limits and support|help]."
+        ]
+      ]
+    },
+    "uk": {
+      "title": "Що таке pokies і як працюють австралійські автомати",
+      "summary": "В Австралії слоти називають pokies. Розбираємося, чому автомат показує виграш, а грошей на рахунку стає менше, і які правила діють онлайн.",
+      "sections": [
+        [
+          "До чого тут покер?",
+          "На барабанах вишні, перед вами кнопка Spin, а суперника за столом немає. В Австралії такий автомат називають pokie, скорочено від poker machine. Попри назву, збирати покерну комбінацію не потрібно. Виплата залежить від того, які символи випали та що за них передбачає таблиця виплат.",
+          "Як пояснює [GambleAware NSW|NSW], попередні обертання не впливають на наступне. Якщо до комбінації забракло одного символу, це не означає, що виграш уже близько.",
+          "У тексті про австралійський клуб слово pokies зазвичай означає автомати в самому закладі. Зокрема, у штаті Новий Південний Уельс вони є в багатьох клубах і готелях. А от у словосполученні online pokies йдеться про гру через інтернет. Для австралійського законодавства різниця принципова, навіть якщо на екрані ті самі вишні."
+        ],
+        [
+          "Як перевести кредити в гроші",
+          "На автоматі написано «1 цент», а після натискання кнопки з балансу зникає долар. Де поділися ще 99 центів? Один цент у цьому прикладі — вартість одного ігрового кредиту. На одне обертання автомат списав сто таких кредитів.",
+          "Припустімо, можна обирати кількість активних ліній. На кожну припадає по п’ять кредитів. Щоб порахувати повну ставку, помножте кількість ліній на п’ять, а результат — на вартість кредиту. Ось як змінюється ціна за незмінної позначки «1 цент».",
+          "|Активні лінії|Кредитів по 5 на лінію|Ціна обертання\n|5|25|0,25 A$\n|10|50|0,50 A$\n|20|100|1,00 A$\n|40|200|2,00 A$",
+          "Якщо кредит коштує два центи, ті самі сто кредитів — це вже два долари. У деяких іграх на екрані одразу вказано суму за всі позиції. Помноживши її ще раз на кількість ліній, ви отримаєте завищену суму. Насамперед з’ясуйте, що саме показує лічильник."
+        ],
+        [
+          "Виплата є, а баланс менший",
+          "Припустімо, одне обертання за всіма лініями коштує 2 австралійські долари. Одна лінія приносить 60 центів. На екрані святкова анімація, але з 20 доларів залишається 18,60. **Чистий програш — 1,40 долара.** Докладніше про [механіку слотів|slots].",
+          "А тепер нехай за тієї самої ставки спрацювали три лінії. Перша принесла 30 центів, друга — 50, третя — долар. Автомат тричі підсвітив комбінації. Складаємо виплати й отримуємо 1,80 долара. Вартість обертання віднімаємо один раз. Навіть із трьома вдалими комбінаціями на рахунку стало на 20 центів менше.",
+          "### Як звірити результат за вечір",
+          "Ви почали з 20 доларів, згодом внесли ще 10, а наприкінці отримали квиток на 24 долари. Якщо порівняти його лише з першою купюрою, виходить чотири долари виграшу. Насправді ви внесли 30, а забрали 24. Результат — мінус шість доларів. Якщо за квитком уже видали готівку, не враховуйте ту саму виплату двічі."
+        ],
+        [
+          "Забракло одного символу",
+          "Дві вишні зупинилися на лінії, третя — трохи вище. Якщо для виплати потрібні три вишні на лінії, відстань до третьої нічого не змінює. За тим, наскільки близько символ опинився до риски, неможливо визначити, коли випаде потрібна комбінація.",
+          "А як бути, якщо всі три символи є на екрані, а автомат нічого не нарахував? Перевірте на схемі, з якого барабана має починатися комбінація, чи мусять символи стояти поряд і чи була ця лінія активною. Для окремих символів може діяти інше правило: важлива лише кількість, незалежно від місця. Умови однієї гри не варто переносити на іншу."
+        ],
+        [
+          "Що означає RTP 90%",
+          "Візьмімо умовну гру, у якої [теоретичний відсоток повернення гравцеві|RTP] становить 90%. Сто обертань по долару — це сто доларів ставок. Для такого обігу математично очікувана сума виплат — 90 доларів, а очікуваний збиток — 10. У загальну суму ставок входять і гроші, які гравець спочатку виграв, а потім знову поставив.",
+          "З цього не випливає, що 90 зі ста обертань принесуть гроші. В одній грі часто випадають дрібні суми, в іншій — рідше, зате більші. Теоретичне повернення може бути однаковим. За окремий вечір можна втратити значно більше, ніж у прикладі. Автомат не зобов’язаний компенсувати різницю до кінця сесії."
+        ],
+        [
+          "А якщо це застосунок?",
+          "Автомат у залі й гра на телефоні можуть виглядати однаково. За роз’ясненням [ACMA|ACMA], операторам заборонено пропонувати онлайн-слоти на гроші людям, які перебувають в Австралії. Валюта рахунку цього не змінює. [Правила в Австралії|AU].",
+          "ACMA попереджає про випадки, коли сайт приймає депозит, але не виплачує виграш. Про підозрілу послугу можна повідомити через форму на сайті регулятора. Збережіть адресу сторінки, дату та підтвердження платежів. Сама скарга не повертає грошей, які утримує нелегальний оператор. Якщо хочете зробити перерву, перегляньте [способи обмежити гру й отримати допомогу|help]."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Was sind Pokies? Spielautomaten in Australien",
+      "summary": "Australier nennen Spielautomaten „Pokies“. Wie kann der Automat einen Gewinn anzeigen, obwohl das Guthaben sinkt? Und was gilt online?",
+      "sections": [
+        [
+          "Hat das mit Poker zu tun?",
+          "Kirschen auf den Walzen, eine Starttaste und kein Gegenüber: Das ist in Australien ein Pokie. Der Name leitet sich von „poker machine“ ab. Eine Pokerhand braucht man dafür nicht. Welche Symbolkombination wie viel auszahlt, steht im Gewinnplan.",
+          "[GambleAware NSW|NSW] erklärt, warum eine knapp verpasste Kombination die Aussicht auf einen Gewinn bei der nächsten Drehung nicht erhöht.",
+          "In einem Bericht über ein Hotel oder einen Club in New South Wales geht es meist um Geräte vor Ort. In einer Anzeige für „Online-Pokies“ dagegen um ein Spiel im Internet. Für die rechtliche Einordnung macht das einen erheblichen Unterschied, auch wenn auf beiden Bildschirmen dieselben Kirschen erscheinen."
+        ],
+        [
+          "Vom Kredit zum Geldbetrag",
+          "Am Automaten steht „1 Cent“, nach einem Tastendruck fehlt aber ein ganzer Dollar. Wo sind die übrigen 99 Cent geblieben? Der Cent ist in diesem Beispiel der Wert einer Spieleinheit, eines Credits. Pro Dreh zieht der Automat hundert solcher Einheiten ab.",
+          "Bei frei wählbaren Linien lässt sich der Gesamtpreis aus drei Angaben ermitteln. Multiplizieren Sie die Zahl der aktiven Linien mit der Zahl der Credits pro Linie und anschließend mit dem Wert eines Credits. Hier kostet jeder Credit einen australischen Cent. Pro Linie sind fünf Credits eingestellt.",
+          "|Linien|Credits insgesamt|Preis pro Dreh\n|5|25|0,25 A$\n|10|50|0,50 A$\n|20|100|1,00 A$\n|40|200|2,00 A$",
+          "Steigt der Creditwert auf zwei Cent, kosten dieselben hundert Credits zwei Dollar. Manche Spiele zeigen direkt den Gesamtbetrag für alle Positionen an. Wer diesen Betrag nochmals mit der Linienzahl multipliziert, zählt den Einsatz mehrfach. Achten Sie deshalb auf den Unterschied zwischen Einsatz pro Linie und Gesamteinsatz."
+        ],
+        [
+          "Gewinnanzeige trotz Verlust",
+          "Eine Drehung kostet über alle Linien hinweg 2 australische Dollar. Auf einer Linie fallen 60 Cent an. Der Automat blinkt, doch vom Guthaben von 20 Dollar bleiben 18,60 Dollar. **Der Verlust beträgt 1,40 Dollar.** Entscheidend ist der gesamte Einsatz, nicht der einer einzelnen Linie. Mehr zur [Funktionsweise von Slots|slots].",
+          "Nehmen wir an, bei einem weiteren Dreh für zwei Dollar leuchten drei Linien auf. Auf die erste entfallen 30 Cent, auf die zweite 50 Cent und auf die dritte ein Dollar. Das ergibt 1,80 Dollar. Ziehen Sie den Einsatz nur einmal ab. Trotz dreier Gewinnkombinationen fehlen am Ende 20 Cent.",
+          "### Die Abrechnung am Ende des Abends",
+          "Sie beginnen mit 20 Dollar, legen später 10 nach und erhalten zum Schluss ein Ticket über 24 Dollar. Wer nur den ersten Schein berücksichtigt, sieht einen Gewinn von vier Dollar. Tatsächlich haben Sie 30 Dollar eingezahlt und 24 mitgenommen, also sechs verloren. Tauschen Sie das Ticket an der Kasse gegen Bargeld, zählt dieser Betrag nur einmal."
+        ],
+        [
+          "Fast getroffen?",
+          "Zwei Kirschen liegen auf der Linie und die dritte knapp darüber. Verlangt der Gewinnplan drei auf der Linie, zählt die dritte nicht. Der sichtbare Abstand verrät weder, wie wahrscheinlich ein anderes Ergebnis war, noch wann eine dritte Kirsche auf der Linie landen wird.",
+          "Bei einer unklaren Abrechnung hilft das Diagramm im Gewinnplan. Auf welcher Walze muss die Kombination beginnen? Müssen die Symbole nebeneinander liegen? Für besondere Symbole kann allein die Anzahl auf dem Bildschirm zählen. Solche Regeln erklären das Ergebnis, erlauben aber keine Vorhersage."
+        ],
+        [
+          "Was bedeuten 90 % RTP?",
+          "Ein fiktives Spiel hat eine [theoretische Auszahlungsquote|RTP] von 90 %. Hundert Drehungen zu je einem Dollar ergeben einen Umsatz von 100 Dollar. Rechnerisch stehen dem 90 Dollar an Auszahlungen gegenüber. Der erwartete Verlust beträgt zehn Dollar. Auch erneut eingesetzte Gewinne gehen in den Umsatz ein.",
+          "Daraus folgt nicht, dass 90 von 100 Drehungen einen Gewinn bringen. Häufige kleine und seltene große Auszahlungen können zur gleichen Quote führen. Das Ergebnis einer einzelnen Sitzung kann erheblich abweichen. Der Automat holt eine rechnerische Differenz nicht bis zum Feierabend nach."
+        ],
+        [
+          "Was gilt für Online-Pokies?",
+          "Der Automat im Lokal und das Spiel in der App können gleich aussehen. Laut [ACMA|ACMA] dürfen Anbieter Personen in Australien keine Online-Pokies um Echtgeld anbieten. Auch ein Konto in australischen Dollar ändert daran nichts. [Zum Australien-Ratgeber|AU].",
+          "Die ACMA warnt vor Anbietern, die Einzahlungen annehmen, Gewinne aber einbehalten. Über das Formular der Behörde können Sie einen Verdacht melden. Halten Sie Internetadresse, Datum und Zahlungsbelege fest. Die Behörde kann einbehaltene Gewinne nicht zurückholen. Informationen zu Spielpausen finden Sie unter [Limits und Hilfsangebote|help]."
+        ]
+      ]
+    },
+    "es": {
+      "title": "¿Qué son las «pokies» en Australia?",
+      "summary": "Una tragaperras puede celebrar un premio aunque baje el saldo. La clave está en cuánto cuesta la tirada completa.",
+      "sections": [
+        [
+          "¿Máquinas de póquer?",
+          "En Australia llaman «pokies» a las tragaperras. El nombre viene de «poker machines», pero no hace falta formar una mano ni jugar contra nadie. Los símbolos se comparan con la tabla de premios.",
+          "Como explica [GambleAware NSW|NSW], quedarse a un símbolo del premio no aumenta las probabilidades en la siguiente tirada.",
+          "En un hotel o club de Nueva Gales del Sur, el término suele referirse a una máquina del local. En un anuncio de «online pokies» describe un servicio por internet. Aunque en ambas pantallas aparezcan las mismas cerezas, la distinción tiene consecuencias legales."
+        ],
+        [
+          "De créditos a dólares",
+          "La máquina dice «1 centavo» y al pulsar el botón desaparece un dólar. ¿Dónde están los otros 99 centavos? El precio indicado corresponde a un crédito. En este ejemplo, cada tirada consume cien.",
+          "Con líneas seleccionables, multiplica las líneas activas por los créditos de cada línea y por el valor de un crédito. La tabla supone cinco créditos por línea a un centavo australiano cada uno.",
+          "|Líneas|Créditos en total|Coste por tirada\n|5|25|0,25 A$\n|10|50|0,50 A$\n|20|100|1,00 A$\n|40|200|2,00 A$",
+          "Si cada crédito vale dos centavos, los mismos cien créditos cuestan dos dólares. Si ya aparece la apuesta total, no vuelvas a multiplicarla por las líneas. Comprueba qué unidad lleva la cifra antes de interpretar el coste."
+        ],
+        [
+          "Un premio que no cubre la apuesta",
+          "Con 20 dólares australianos de saldo, apuestas 2 entre todas las líneas. Una paga 60 centavos. Quedan 18,60 dólares: **has perdido 1,40**. Para [entender el resultado|slots] cuenta la apuesta total.",
+          "Supón ahora que se iluminan tres líneas en una tirada de dos dólares. Pagan 30 centavos, 50 centavos y un dólar. Suma los premios y resta la apuesta una sola vez. Recibes 1,80 y pierdes 20 centavos, pese a ver tres combinaciones premiadas.",
+          "### Las cuentas al salir",
+          "Entras con 20 dólares, añades otros diez y sales con un vale de 24. Comparar el vale con el primer billete daría una ganancia de cuatro dólares. En realidad has puesto 30 y recuperado 24: pierdes seis. Si canjeas el vale por efectivo, no cuentes los dos importes como cobros distintos."
+        ],
+        [
+          "A un símbolo del premio",
+          "Dos cerezas quedan en la línea y la tercera justo encima. Si hacen falta tres en la línea, la distancia visual no aporta ninguna pista sobre la próxima tirada. Tampoco mide la probabilidad de que hubiera salido otra combinación.",
+          "Para revisar un resultado, consulta el diagrama. ¿En qué rodillo debe empezar la combinación? ¿Deben ser símbolos consecutivos? Para algunos símbolos especiales solo importa cuántos aparecen en pantalla. El mismo dibujo puede tener un resultado distinto en otra máquina."
+        ],
+        [
+          "Qué significa un RTP del 90 %",
+          "Imagina un [retorno teórico al jugador|RTP] del 90 %. Cien tiradas de un dólar suman cien dólares apostados. El valor esperado de los premios es de 90 dólares y la pérdida esperada, de diez. Si vuelves a apostar un premio, esa nueva apuesta también forma parte del total.",
+          "Eso no significa que 90 de cada cien tiradas paguen algo. Premios pequeños y frecuentes o premios grandes y poco habituales pueden dar el mismo promedio. El resultado de una sesión puede alejarse mucho de esa cifra. La máquina no tiene que compensar la diferencia antes de que te vayas."
+        ],
+        [
+          "¿Y en internet?",
+          "Según la [ACMA|ACMA], los operadores no pueden ofrecer tragaperras online con dinero real a quienes estén en [Australia|AU], aunque la cuenta esté en dólares australianos.",
+          "La ACMA advierte de servicios que aceptan depósitos y retienen los premios. Si comunicas un caso mediante su formulario, guarda la dirección web, las fechas y los justificantes. El organismo no puede recuperar los premios retenidos. Consulta las [opciones de pausa y ayuda|help]."
+        ]
+      ]
+    },
+    "it": {
+      "title": "Cosa sono le «pokies» australiane?",
+      "summary": "In Australia le slot si chiamano «pokies». Come si spiega una vincita che fa scendere il saldo? E cosa cambia online?",
+      "sections": [
+        [
+          "Che c’entra il poker?",
+          "«Pokies» è l’abbreviazione di «poker machines». Non servono carte né avversari: la slot confronta i simboli con la tabella delle vincite.",
+          "Come spiega [GambleAware NSW|NSW], se manca un solo simbolo per vincere, al giro successivo le probabilità non cambiano.",
+          "In un albergo o in un club del Nuovo Galles del Sud, la parola indica in genere un apparecchio nel locale. In una pubblicità di «online pokies» indica un servizio via Internet. Le stesse ciliegie sullo schermo non implicano che valgano le stesse norme."
+        ],
+        [
+          "Dai crediti alla puntata",
+          "La macchina indica un centesimo ma al primo giro manca un dollaro. Dove sono finiti gli altri 99 centesimi? Il prezzo esposto è quello di un credito e quel giro ne ha consumati cento.",
+          "Quando si possono scegliere le linee, moltiplica il numero di linee attive per i crediti giocati su ciascuna e per il valore di un credito. Qui ogni linea costa cinque crediti da un centesimo di dollaro australiano.",
+          "|Linee|Crediti totali|Costo del giro\n|5|25|0,25 A$\n|10|50|0,50 A$\n|20|100|1,00 A$\n|40|200|2,00 A$",
+          "Se il credito vale due centesimi, gli stessi cento crediti costano due dollari. Alcuni giochi mostrano direttamente la puntata totale. Moltiplicarla ancora per le linee significherebbe contarla più volte."
+        ],
+        [
+          "Una vincita in perdita",
+          "Parti da 20 dollari australiani e ne punti 2 in tutto. Una linea paga 60 centesimi. Sul conto restano 18,60 dollari: **hai perso 1,40 dollari**. Per [calcolare il risultato di un giro|slots] conta la puntata su tutte le linee.",
+          "Immagina che si illuminino tre linee in un giro da due dollari. Pagano 30 centesimi, 50 centesimi e un dollaro. Somma le vincite e sottrai la puntata una volta sola. Incassi 1,80 dollari ma ne perdi 0,20 nonostante le tre combinazioni vincenti.",
+          "### Il conto a fine serata",
+          "Parti da 20 dollari, ne aggiungi dieci e alla fine ritiri un buono da 24. Confrontando il buono con la prima banconota sembrerebbe di aver guadagnato quattro dollari. In realtà ne hai versati 30 e recuperati 24: ne hai persi sei. Quando cambi il buono in contanti, non contare due volte lo stesso importo."
+        ],
+        [
+          "Manca un solo simbolo",
+          "Due ciliegie si fermano sulla linea e la terza appena sopra. Se il gioco ne richiede tre in linea, la terza non conta. La distanza sullo schermo non misura la probabilità di un esito diverso e non dice quando arriverà la combinazione.",
+          "Se tre simboli uguali non pagano, consulta lo schema. Da quale rullo deve partire la combinazione? Devono essere consecutivi? Per alcuni simboli speciali conta solo quanti ne compaiono sullo schermo. Queste regole spiegano l’esito, ma non prevedono quello successivo."
+        ],
+        [
+          "Cosa significa RTP del 90%?",
+          "Prendi un gioco ipotetico con un [ritorno teorico al giocatore|RTP] del 90%. Cento giri da un dollaro fanno cento dollari di puntate. Le vincite attese ammontano a 90 dollari, la perdita attesa a dieci. Se rigiochi una vincita, la nuova puntata entra a sua volta nel totale.",
+          "Non significa che 90 giri su cento paghino un premio. Vincite piccole e frequenti oppure grandi e rare possono dare la stessa media. Una singola serata può discostarsene molto. La macchina non deve recuperare la differenza entro la fine della sessione."
+        ],
+        [
+          "E sul telefono?",
+          "Secondo l’[ACMA|ACMA], gli operatori non possono offrire slot online con denaro reale a chi si trova in [Australia|AU]. La valuta del conto non cambia il divieto.",
+          "L’ACMA segnala casi di siti che accettano depositi ma trattengono le vincite. Per segnalare un servizio sospetto tramite il modulo dell’autorità conserva indirizzo, data e ricevute. L’autorità non può recuperare le vincite trattenute. Consulta gli [strumenti per sospendere il gioco e chiedere aiuto|help]."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Les « pokies » en Australie : de quoi s’agit-il ?",
+      "summary": "Une machine à sous peut annoncer un gain alors que le solde diminue. Comment lire le résultat d’un tour et quelles règles s’appliquent en ligne ?",
+      "sections": [
+        [
+          "Quel rapport avec le poker ?",
+          "En Australie, « pokies » vient de « poker machines ». Pourtant, on joue sans adversaire et sans avoir à composer une main. La machine compare les symboles au tableau des gains.",
+          "D’après [GambleAware NSW|NSW], manquer un gain à un symbole près ne change rien aux chances de gagner au tour suivant.",
+          "Dans un hôtel ou un club de Nouvelle-Galles du Sud, ce mot désigne généralement les appareils de l’établissement. Dans une publicité pour des « online pokies », il s’agit d’un service en ligne. Les mêmes cerises peuvent apparaître sur les deux écrans sans que les mêmes règles juridiques s’appliquent."
+        ],
+        [
+          "Du crédit à la mise",
+          "L’appareil affiche « 1 cent » et le solde baisse d’un dollar au premier tour. Où sont passés les 99 autres cents ? Le chiffre indique la valeur d’un crédit. Dans cet exemple, un tour consomme cent crédits.",
+          "Si le jeu permet de choisir les lignes, multipliez leur nombre par les crédits misés sur chacune, puis par la valeur d’un crédit. Ici, chaque ligne coûte cinq crédits d’un cent australien.",
+          "|Lignes|Crédits au total|Mise par tour\n|5|25|0,25 A$\n|10|50|0,50 A$\n|20|100|1,00 A$\n|40|200|2,00 A$",
+          "À deux cents le crédit, les mêmes cent crédits coûtent deux dollars. Certains jeux indiquent directement la mise globale. La multiplier à nouveau par le nombre de lignes reviendrait à la compter plusieurs fois."
+        ],
+        [
+          "Un gain inférieur à la mise",
+          "Sur un solde de 20 dollars australiens, vous en misez 2 au total. Une ligne rapporte 60 cents. Il reste 18,60 dollars, soit **une perte de 1,40 dollar**. Sur [une machine à sous|slots], il faut compter toutes les lignes jouées.",
+          "Supposons que trois lignes s’allument pour un tour à deux dollars. Elles rapportent 30 cents, 50 cents et un dollar. Additionnez les gains puis déduisez la mise une seule fois. Avec 1,80 dollar de gains, la perte reste de 20 cents malgré les trois combinaisons gagnantes.",
+          "### Faire les comptes en fin de séance",
+          "Vous commencez avec 20 dollars, ajoutez dix dollars et repartez avec un ticket de 24 dollars. Par rapport au premier billet, vous semblez avoir gagné quatre dollars. En réalité, vous avez versé 30 dollars et récupéré 24, soit une perte de six dollars. Si vous échangez le ticket contre des espèces, ne comptez pas deux fois le même paiement."
+        ],
+        [
+          "À un symbole près",
+          "Deux cerises tombent sur la ligne et la troisième juste au-dessus. Si le jeu exige trois cerises alignées, la troisième ne compte pas. L’écart à l’écran ne mesure pas la probabilité d’obtenir une autre combinaison et ne prédit rien pour le tour suivant.",
+          "Si trois symboles identiques ne rapportent rien, vérifiez le schéma. Sur quel rouleau la combinaison doit-elle commencer ? Les symboles doivent-ils se suivre ? Pour certains symboles spéciaux, seul leur nombre à l’écran compte. Cela dépend du règlement du jeu."
+        ],
+        [
+          "Un taux de retour de 90 %",
+          "Prenons un jeu fictif dont le [taux de retour théorique au joueur|RTP] est de 90 %. Cent tours à un dollar font cent dollars de mises. Les gains attendus représentent 90 dollars et la perte attendue dix dollars. Si vous rejouez un gain, il entre à nouveau dans les mises cumulées.",
+          "Cela ne veut pas dire que 90 tours sur cent rapporteront un prix. Des petits gains fréquents et de gros gains rares peuvent donner la même moyenne. Une soirée peut s’en écarter considérablement. La machine n’a aucune différence à rattraper."
+        ],
+        [
+          "Et en ligne ?",
+          "L’[ACMA|ACMA] précise que les opérateurs ne peuvent pas proposer de machines à sous en ligne avec de l’argent réel aux personnes qui se trouvent en [Australie|AU].",
+          "L’ACMA signale que certains sites acceptent les dépôts puis retiennent les gains. Son formulaire permet de signaler un service suspect. Conservez l’adresse, la date et les justificatifs de paiement. L’autorité ne peut pas récupérer les gains retenus. Consultez les [possibilités de pause et d’accompagnement|help]."
+        ]
+      ]
+    },
+    "pt": {
+      "title": "O que são as «pokies» na Austrália?",
+      "summary": "Uma máquina pode anunciar um prémio e, ainda assim, o saldo baixar. Veja como calcular o resultado de uma jogada e o que muda online.",
+      "sections": [
+        [
+          "Máquinas de póquer?",
+          "Na Austrália, «pokies» é a forma abreviada de «poker machines». São máquinas de slots: não há adversário nem é preciso formar uma mão. Os símbolos determinam o prémio de acordo com a tabela de pagamentos.",
+          "Segundo o [GambleAware NSW|NSW], ficar a um símbolo do prémio não aumenta as hipóteses na jogada seguinte.",
+          "Numa notícia sobre um clube de Nova Gales do Sul, a palavra costuma designar uma máquina instalada no local. Num anúncio de «online pokies», designa um serviço pela Internet. As cerejas podem ser iguais no ecrã, mas a distinção importa para saber que regras se aplicam."
+        ],
+        [
+          "Do crédito ao preço da jogada",
+          "A indicação «1 cêntimo» pode ser o valor de um crédito e não o preço da jogada inteira. Multiplique o número de linhas ativas pelos créditos por linha e pelo valor de cada crédito. Neste exemplo são cinco créditos por linha; cada crédito vale um cêntimo de dólar australiano.",
+          "|Linhas ativas|Créditos no total|Preço da jogada\n|5|25|0,25 A$\n|10|50|0,50 A$\n|20|100|1,00 A$\n|40|200|2,00 A$",
+          "Se cada crédito passar a valer dois cêntimos, cem créditos passam a custar dois dólares. Já quando o jogo apresenta uma aposta total, não volte a multiplicá-la pelo número de linhas."
+        ],
+        [
+          "Quando o prémio não cobre a aposta",
+          "Tem 20 dólares australianos e aposta 2 no conjunto das linhas. Uma delas paga 60 cêntimos. Sobram 18,60 dólares. **Perdeu 1,40 dólares.** Nas [slots|slots], conta a aposta total.",
+          "Imagine agora três linhas premiadas na mesma jogada de dois dólares. Pagam 30 cêntimos, 50 cêntimos e um dólar. Recebeu 1,80 dólares e perdeu 20 cêntimos. Some os prémios antes de deduzir a aposta e deduza-a apenas uma vez.",
+          "O mesmo cuidado vale para a sessão: entrou com 20 dólares, acrescentou dez e saiu com um vale de 24. Não ganhou quatro dólares; perdeu seis. Se trocou o vale por dinheiro, não conte o vale e as notas como dois pagamentos."
+        ],
+        [
+          "O que significa um retorno de 90%?",
+          "Num jogo hipotético com [retorno teórico|RTP] de 90%, cem jogadas de um dólar representam cem dólares apostados e 90 dólares de prémios esperados. Uma quantia ganha e novamente apostada volta a contar para o total. Não é preciso ter depositado cem dólares para atingir esse volume.",
+          "Não significa que 90 jogadas em cem atribuam prémios. Prémios pequenos e frequentes ou grandes e raros podem produzir a mesma média. A máquina não tem qualquer diferença a compensar no fim da sessão."
+        ],
+        [
+          "E na Internet?",
+          "A [ACMA|ACMA] esclarece que os operadores não podem disponibilizar slots online a dinheiro real a quem se encontre na [Austrália|AU].",
+          "A ACMA recebe denúncias de serviços suspeitos, mas não consegue recuperar prémios retidos por um operador ilegal. Guarde o endereço exato, as datas e os comprovativos de pagamento. Se precisar de interromper o jogo, consulte os [limites e recursos de apoio|help]."
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Czym są australijskie „pokies”?",
+      "summary": "Automat sygnalizuje wygraną, ale na koncie jest mniej pieniędzy. Jak policzyć wynik obrotu i co zmienia gra przez internet?",
+      "sections": [
+        [
+          "Co to ma wspólnego z pokerem?",
+          "W Australii „pokies” to potoczna nazwa automatów do gry. Pochodzi od „poker machines”, choć nie trzeba układać kart ani grać przeciwko innym. O wypłacie decyduje układ symboli i tabela wygranych.",
+          "Jak wyjaśnia [GambleAware NSW|NSW], nawet jeśli do wygranej zabrakło jednego symbolu, szanse przy kolejnym obrocie się nie zmieniają.",
+          "W opisie hotelu czy klubu w Nowej Południowej Walii chodzi zwykle o urządzenie w lokalu. W reklamie „online pokies” mowa o usłudze internetowej. Dwie identyczne grafiki na ekranie nie oznaczają takich samych zasad prawnych."
+        ],
+        [
+          "Od kredytów do ceny obrotu",
+          "Napis „1 cent” może oznaczać wartość jednego kredytu, a nie koszt całego obrotu. Pomnóż liczbę aktywnych linii przez kredyty na linię i wartość jednego kredytu. W przykładzie każda linia kosztuje pięć kredytów po jednym australijskim cencie.",
+          "|Aktywne linie|Łącznie kredytów|Cena obrotu\n|5|25|0,25 A$\n|10|50|0,50 A$\n|20|100|1,00 A$\n|40|200|2,00 A$",
+          "Jeśli kredyt kosztuje dwa centy, sto kredytów to już dwa dolary. Nie mnoż ponownie przez liczbę linii kwoty oznaczonej jako łączna stawka."
+        ],
+        [
+          "Wygrana poniżej stawki",
+          "Masz 20 dolarów australijskich. Łączna stawka wynosi 2 dolary, a jedna linia daje 60 centów. Zostaje 18,60 dolara. **Strata to 1,40 dolara**. Na [automatach|slots] liczy się koszt całego obrotu.",
+          "Załóżmy, że w obrocie za dwa dolary trzy linie dają kolejno 30 centów, 50 centów i dolara. Zsumuj wypłaty i odejmij stawkę tylko raz. Mimo trzech trafień tracisz 20 centów.",
+          "Tak samo policz całą sesję. Zaczynasz od 20 dolarów, dokładasz dziesięć i wychodzisz z kuponem na 24. Strata wynosi sześć dolarów. Gotówka uzyskana po wymianie kuponu to te same pieniądze, a nie druga wypłata."
+        ],
+        [
+          "Jak rozumieć RTP 90%?",
+          "Przy hipotetycznym [zwrocie teoretycznym|RTP] 90% sto obrotów za dolara daje obrót stu dolarów i oczekiwaną sumę wygranych 90 dolarów. Ponownie postawiona wygrana też wchodzi do obrotu. Nie oznacza to, że 90 ze stu prób przyniesie wygraną. Częste małe i rzadkie duże wypłaty mogą mieć tę samą średnią."
+        ],
+        [
+          "A w internecie?",
+          "Według [ACMA|ACMA] operatorom nie wolno oferować gry na automatach online za prawdziwe pieniądze osobom przebywającym w [Australii|AU].",
+          "ACMA przyjmuje zgłoszenia dotyczące podejrzanych usług, ale nie może odzyskać wygranej zatrzymanej przez nielegalnego operatora. Zachowaj adres strony, daty i potwierdzenia transakcji. Sprawdź również [dostępne limity i formy pomocy|help]."
+        ]
+      ]
+    },
+    "fi": {
+      "title": "Mitä Australian pokies-pelit ovat?",
+      "summary": "Peliautomaatti voi juhlistaa voittoa, vaikka saldo pienenee. Näin lasket kierroksen tuloksen ja erotat automaattipelit verkkopeleistä.",
+      "sections": [
+        [
+          "Liittyykö nimi pokeriin?",
+          "Australialaiset kutsuvat raha-automaatteja nimellä pokies. Nimi tulee sanoista poker machines, vaikka pelissä ei tarvita pokerikättä eikä vastustajaa. Voittotaulukko kertoo, mitä symboliyhdistelmistä maksetaan.",
+          "[GambleAware NSW|NSW] muistuttaa, ettei yhden symbolin päähän jäänyt voitto paranna seuraavan kierroksen mahdollisuuksia.",
+          "Uuden Etelä-Walesin hotellia tai klubia käsittelevässä jutussa sanalla tarkoitetaan yleensä paikan päällä olevaa laitetta. Ilmaus online pokies taas viittaa verkkopalveluun. Kummassakin voi näkyä samoja kirsikoita, mutta palveluihin ei sovelleta samoja sääntöjä."
+        ],
+        [
+          "Kreditit dollareiksi",
+          "Merkintä ”1 sentti” voi tarkoittaa yhden kreditin arvoa, ei kierroksen hintaa. Kerro aktiivisten linjojen määrä linjakohtaisella kreditimäärällä ja yhden kreditin arvolla. Tässä esimerkissä jokaisella linjalla on viisi yhden Australian sentin arvoista kredittiä.",
+          "|Linjoja|Kredittiä yhteensä|Kierroksen hinta\n|5|25|0,25 A$\n|10|50|0,50 A$\n|20|100|1,00 A$\n|40|200|2,00 A$",
+          "Jos kreditti onkin kahden sentin arvoinen, sata kredittiä maksaa kaksi dollaria. Jos näyttö ilmoittaa jo kokonaispanoksen, sitä ei pidä kertoa linjamäärällä uudestaan."
+        ],
+        [
+          "Voittoa vai tappiota?",
+          "Saldo on 20 Australian dollaria. Panostat yhteensä 2 dollaria, ja yksi linja maksaa 60 senttiä. Jäljelle jää 18,60 dollaria. **Hävisit siis 1,40 dollaria.** [Kolikkopelissä|slots] ratkaisee koko kierroksen panos.",
+          "Kahden dollarin kierroksella kolme linjaa voi maksaa 30 senttiä, 50 senttiä ja dollarin. Laske voitot yhteen ja vähennä panos vain kerran. Sait 1,80 dollaria mutta hävisit 20 senttiä.",
+          "Jos aloitat 20 dollarilla, lisäät kymmenen ja saat lopuksi 24 dollarin lunastuslipukkeen, tappio on kuusi dollaria. Lipukkeesta kassalla maksettava käteinen ei ole toinen voitto."
+        ],
+        [
+          "Mitä 90 prosentin palautus tarkoittaa?",
+          "Kuvitteellisessa pelissä [teoreettinen palautusprosentti|RTP] on 90. Sata dollarin kierrosta tarkoittaa sataa dollaria panoksia ja 90 dollarin odotusarvoa voitoille. Myös voitoista uudelleen pelattu raha lasketaan panoksiin. Tämä ei tarkoita, että 90 kierrosta sadasta maksaisi voiton. Sekä toistuvista pienistä että harvoista suurista voitoista voi muodostua sama keskiarvo."
+        ],
+        [
+          "Entä verkossa?",
+          "[ACMA|ACMA] kertoo, että rahapeliyhtiöt eivät saa tarjota oikealla rahalla pelattavia nettikolikkopelejä [Australiassa|AU] oleskeleville. Tilin valuutta ei muuta sääntöä.",
+          "ACMA ottaa vastaan ilmoituksia epäillyistä laittomista palveluista mutta ei voi periä pidätettyjä voittoja takaisin. Tallenna osoite, päivämäärä ja maksutositteet. Jos tarvitset tauon, katso [pelirajat ja tukipalvelut|help]."
+        ]
+      ]
+    },
+    "hi": {
+      "title": "ऑस्ट्रेलिया में ‘पोकीज़’ किसे कहते हैं?",
+      "summary": "स्लॉट मशीन पर जीत का संदेश दिखने के बाद भी बैलेंस घट सकता है। एक स्पिन का हिसाब कैसे लगाएँ और ऑनलाइन खेल के नियम क्या हैं?",
+      "sections": [
+        [
+          "पोकर से क्या संबंध है?",
+          "ऑस्ट्रेलिया में स्लॉट मशीनों को ‘पोकीज़’ कहते हैं। यह नाम ‘पोकर मशीन’ से आया है, लेकिन यहाँ न ताश के पत्ते चाहिए, न कोई प्रतिद्वंद्वी। कितनी रकम मिलेगी, यह चिह्नों के मेल और भुगतान तालिका पर निर्भर है।",
+          "[GambleAware NSW|NSW] के अनुसार, एक चिह्न से चूक जाने पर अगले स्पिन में जीत की संभावना नहीं बढ़ती।",
+          "न्यू साउथ वेल्स के किसी होटल या क्लब की बात हो तो आम तौर पर पोकीज़ का मतलब वहाँ लगी मशीन है। वहीं किसी विज्ञापन में “ऑनलाइन पोकीज़” लिखा हो तो वह इंटरनेट सेवा की बात है। दोनों में चेरी की तस्वीर एक जैसी दिख सकती है, लेकिन उन पर लागू नियम एक जैसे नहीं हैं।"
+        ],
+        [
+          "एक क्रेडिट और पूरे स्पिन की कीमत",
+          "मशीन पर “1 सेंट” लिखा होने का मतलब यह नहीं कि हर स्पिन एक सेंट का होगा। यह एक क्रेडिट की कीमत हो सकती है। सक्रिय लाइनों की संख्या को हर लाइन पर लगे क्रेडिट और फिर एक क्रेडिट की कीमत से गुणा करें। इस उदाहरण में एक लाइन पर पाँच क्रेडिट लगते हैं और हर क्रेडिट एक ऑस्ट्रेलियाई सेंट का है।",
+          "|सक्रिय लाइनें|कुल क्रेडिट|स्पिन की कीमत\n|5|25|0.25 A$\n|10|50|0.50 A$\n|20|100|1.00 A$\n|40|200|2.00 A$",
+          "यदि एक क्रेडिट दो सेंट का हो, तो सौ क्रेडिट के लिए दो डॉलर लगेंगे। अगर स्क्रीन पहले से पूरे स्पिन की रकम दिखाती है, तो उसे दोबारा लाइनों की संख्या से गुणा न करें।"
+        ],
+        [
+          "इनाम मिला, फिर भी घाटा",
+          "मान लें कि आपके पास 20 ऑस्ट्रेलियाई डॉलर हैं। सभी लाइनों पर कुल 2 डॉलर लगे और एक लाइन पर 60 सेंट मिले। अब 18.60 डॉलर बचे। यानी **1.40 डॉलर का नुकसान**। [स्लॉट में|slots] पूरे स्पिन की लागत गिनें।",
+          "मान लें कि दो डॉलर के एक स्पिन में तीन लाइनों पर 30 सेंट, 50 सेंट और एक डॉलर मिलते हैं। पहले तीनों रकम जोड़ें, फिर दाँव एक बार घटाएँ। तीन जीत दिखाई देने पर भी 1.80 डॉलर ही लौटे और 20 सेंट का घाटा हुआ।",
+          "पूरी शाम का हिसाब भी इसी तरह रखें। आपने 20 डॉलर से शुरू किया, दस और डाले और अंत में 24 डॉलर की पर्ची मिली। कुल 30 डॉलर दिए थे, इसलिए छह का घाटा है। पर्ची भुनाने पर मिली नकदी को दूसरी जीत न गिनें।"
+        ],
+        [
+          "90% RTP का मतलब",
+          "मान लें कि किसी गेम का [सैद्धांतिक रिटर्न|RTP] 90% है। एक डॉलर के सौ स्पिन पर कुल सौ डॉलर के दाँव लगते हैं और औसतन 90 डॉलर के भुगतान की अपेक्षा होती है। जीती हुई रकम फिर से लगाने पर वह भी कुल दाँव में गिनी जाती है।",
+          "इसका मतलब यह नहीं कि सौ में से नब्बे स्पिन ज़रूर भुगतान करेंगे। छोटे और बार-बार मिलने वाले इनाम तथा बड़े और दुर्लभ इनाम एक ही औसत दे सकते हैं। मशीन आपकी पिछली हार की भरपाई करने के लिए बाध्य नहीं है।"
+        ],
+        [
+          "ऑनलाइन क्या नियम है?",
+          "[ACMA|ACMA] के मुताबिक कंपनियाँ [ऑस्ट्रेलिया|AU] में मौजूद लोगों को असली पैसे से ऑनलाइन स्लॉट खेलने की सेवा नहीं दे सकतीं।",
+          "संदिग्ध सेवा की सूचना ACMA को दी जा सकती है, लेकिन वह अवैध ऑपरेटर से रोकी गई जीत वापस नहीं दिला सकता। वेबसाइट का पता, तारीख और भुगतान की रसीद रखें। खेल रोकना चाहते हैं तो [सीमाएँ तय करने और सहायता लेने के विकल्प|help] देखें।"
+        ]
+      ]
+    }
+  }
+}

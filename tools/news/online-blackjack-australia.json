@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-23",
+  "category": "guides",
+  "textOnly": true,
+  "links": {
+    "AU": "online-casinos/australia/#gambling-guide",
+    "sports": "articles/sports-betting/",
+    "pokies": "articles/australian-pokies/"
+  },
+  "sources": {
+    "ACMA": "https://www.acma.gov.au/gambling",
+    "register": "https://www.acma.gov.au/check-if-gambling-operator-legal",
+    "QLD": "https://www.publications.qld.gov.au/ckan-publications-attachments-prod/resources/b3bf8085-db9e-404f-b468-0216027d00e8/casino-gaming-rule-qld-24-december-2025.pdf?ETag=52fb844486a5ba7b7f68ede2bb79882e#page=58"
+  },
+  "translations": {
+    "en": {
+      "title": "Online Blackjack in Australia: Rules and Restrictions",
+      "summary": "Does a live dealer change how Australia treats online blackjack? Here’s what a wagering license covers and how an ace changes a hand.",
+      "sections": [
+        [
+          "A dealer on video",
+          "A dealer shuffles real cards in a studio. You place a bet and choose Hit or Stand on your phone. The cards are physical, but the service is online. [ACMA] lists real-money online blackjack among the services providers cannot offer to people in [Australia|AU]. A video feed doesn’t change that.",
+          "Two questions often get mixed up in a search for Australian blackjack rules. What happens when the dealer has 17? And who may offer the game online? For the first, you need the rules of the particular table. For the second, the important facts are the service being offered and where the customer is physically located."
+        ],
+        [
+          "One ace, two totals",
+          "In blackjack you try to beat the dealer without going over 21. An ace and a six count as 7 or 17. Draw a nine and the ace counts as one. You have **16, not 26**. A hand that looked close to 21 can finish well below it.",
+          "A total of 17 that includes an ace counted as 11 is called a **soft 17**. With a ten and a seven, the same total is hard: there’s no ace to revalue if another card would put you over 21. Picture both hands receiving a five. The soft hand becomes 12. The hard one goes to 22 and loses immediately.",
+          "Number cards retain their face value. Jacks, queens and kings count as ten. The suits don’t matter when you total the main hand. An ace and a king on the original deal make blackjack. A seven, a five and a nine also total 21, but the third card makes a difference when the dealer pays out."
+        ],
+        [
+          "What a table sign means",
+          "For a concrete example, see [Schedule 2 of Queensland’s Casino Gaming Rule|QLD]. It describes a physical table where blackjack pays 3 to 2 and the dealer draws on 16 or less and stands on 17. These are rules for that game, not a license to run it online or a promise that every variant uses the same payouts.",
+          "Assume a single A$10 bet with no side wagers. The dealer finishes with 19. Here is the full amount returned to the player, including the original stake when applicable.",
+          "|Player’s hand|Returned|Net result\n|Ace + king|A$25|+A$15\n|7 + 5 + 9|A$20|+A$10\n|10 + 9|A$10|A$0\n|10 + 8|A$0|−A$10",
+          "The table’s 3:2 sign describes **profit on a winning blackjack**, not the total cash returned and not the probability of getting one. A tie between two ordinary 19s is a push. Getting the stake back is different from winning another A$10.",
+          "Under the Queensland example, an ace paired with a ten-value card after splitting aces doesn’t earn the natural blackjack payout. The two-card total alone doesn’t tell the full story."
+        ],
+        [
+          "One seat, more than one bet",
+          "Hit means taking another card. Stand means keeping the current total. Neither choice adds a second stake. Splitting a pair and doubling down are different because they can change the amount committed before a result is known.",
+          "- **Split:** in a simple example, two eights become the starting cards of two hands. Matching the original A$10 stake puts A$20 in play. An ordinary win on one hand and a loss on the other cancel out.",
+          "- **Double down:** adding another A$10 to the original A$10 makes one A$20 bet. Under the Queensland rules cited above the player gets one further card. That differs from holding two separately settled hands.",
+          "- **Insurance:** this is a separate wager on the dealer having blackjack when an ace is showing. It doesn’t protect the main stake against every possible loss.",
+          "Eligibility and settlement rules vary, particularly for split aces and a dealer blackjack. Before interpreting a payment, check which stakes the record includes. A line showing A$20 returned on two hands could mean you broke even."
+        ],
+        [
+          "What the register confirms",
+          "Match the website, trading name and license holder in [ACMA’s register|register]. Authorization for [sports betting|sports] does not extend to blackjack, even under the same brand.",
+          "Read the entry across the row. A familiar trading name beside an unfamiliar website is a reason to stop and check. Even a perfect match for the bookmaker establishes only the listed wagering service. The distinction also matters for [Australian pokies|pokies].",
+          "A casino review can describe a studio, its dealer tables and how a game works without establishing permission to serve a particular location. An Australian flag in a language selector, an AUD cashier or a chat agent quoting Sydney time doesn’t answer that question."
+        ],
+        [
+          "Reporting an offer",
+          "ACMA’s gambling page includes a complaint form for suspected illegal services. Save the exact web address, the date and a screenshot of the offer. If money is already missing, keep the transaction reference separately. ACMA warns it can’t recover winnings withheld by an illegal provider. Reporting the service and disputing a payment are different processes."
+        ]
+      ]
+    },
+    "uk": {
+      "title": "Онлайн-блекджек в Австралії: правила гри й обмеження",
+      "summary": "Чи змінює щось участь живого дилера? Розбираємо, як рахувати очки в блекджеку й на що поширюється букмекерська ліцензія.",
+      "sections": [
+        [
+          "Дилер у студії",
+          "Дилер роздає справжні карти, а ви робите ставку й вирішуєте, чи брати ще одну карту, на телефоні. Це онлайн-гра. За роз’ясненням [ACMA], операторам заборонено пропонувати онлайн-блекджек на гроші людям, які перебувають в [Австралії|AU]. Відеотрансляція не робить гру винятком.",
+          "У запитанні про австралійські правила блекджеку часто змішують дві різні речі. Чи бере дилер карту, коли має 17 очок? І чи може компанія взагалі пропонувати цю гру через інтернет? У першому випадку потрібно знайти правила конкретного столу. У другому важливо, як саме надають послугу й де фізично перебуває гравець."
+        ],
+        [
+          "Скільки очок дає туз?",
+          "Завдання — набрати більше очок, ніж дилер, але не перевищити 21. Туз і шістка дають 7 або 17. Якщо наступною випадає дев’ятка, туз рахується за одне очко. Разом **16, а не 26**.",
+          "Якщо в сумі 17 очок туз дає одинадцять, таку руку називають «м’якою». З десяткою й сімкою теж виходить 17, але це вже «жорстка» рука. Подивімося, що станеться, якщо до кожної додати п’ятірку. У першому випадку туз змінює вартість і разом виходить 12. У другому маємо 22 — перебір і програш.",
+          "Карти від двійки до десятки дають стільки очок, скільки написано на них. Валет, дама й король — по десять. Для підрахунку очок в основній грі масть не важлива. Туз і король із перших двох карт — блекджек. Сімка, п’ятірка та дев’ятка теж дають 21, але виграш розрахують інакше."
+        ],
+        [
+          "Як читати напис 3:2",
+          "Для прикладу візьмімо [додаток 2 до правил казино штату Квінсленд|QLD]. За описаним у ньому столом дилер бере карту, поки має 16 очок або менше, і зупиняється на 17. За виграшний блекджек платять 3:2. Це правила конкретної гри в наземному казино. Вони не надають дозволу проводити її онлайн.",
+          "Уявімо, що гравець поставив 10 австралійських доларів, а дилер набрав 19 очок. Додаткових ставок немає. У другому стовпці — уся сума, яку гравець забирає зі столу, включно з повернутою ставкою. У третьому — на скільки змінилася сума його грошей.",
+          "|Карти гравця|Повернули|Результат\n|Туз і король|25 A$|+15 A$\n|7, 5 і 9|20 A$|+10 A$\n|10 і 9|10 A$|0 A$\n|10 і 8|0 A$|−10 A$",
+          "Напис 3:2 стосується **чистого виграшу за блекджек**. Це не ймовірність отримати потрібні карти. Коли в обох по 19, маємо нічию, або push. Гравцеві повертають десятку, але додаткових грошей він не отримує.",
+          "За наведеними правилами Квінсленду десятка, отримана після поділу двох тузів, дає 21 очко, але не виплату за початковий блекджек."
+        ],
+        [
+          "Звідки береться друга ставка",
+          "Hit означає взяти наступну карту, Stand — зупинитися. Обидві дії залишають початкову ставку без змін. А ось після поділу пари чи подвоєння на кону може опинитися вдвічі більше грошей.",
+          "- **Поділ пари.** З двох вісімок починаються дві окремі руки. Якщо до початкових 10 доларів додати ще 10, то в грі вже 20. Звичайний виграш на одній руці й програш на іншій дають у сумі нуль.",
+          "- **Подвоєння.** Замість двох рук гравець має одну зі ставкою 20 доларів. За наведеними правилами після подвоєння дають лише одну додаткову карту.",
+          "- **Страхування.** Коли відкрита карта дилера — туз, це окрема ставка на те, що в дилера блекджек. Вона не покриває будь-який програш основної руки.",
+          "Щоб звірити виплату, важливо знати, скільки грошей поставили за всю роздачу. Якщо в історії бачите повернення 20 доларів після поділу пари, це може означати, що ви просто вийшли в нуль."
+        ],
+        [
+          "Що підтверджує реєстр",
+          "У [реєстрі ACMA|register] звірте адресу сайту, назву бренду й власника ліцензії. Дозвіл приймати [ставки на спорт|sports] не охоплює блекджек, навіть якщо обидві послуги мають спільну назву.",
+          "Звіряйте дані в межах одного запису. Знайома назва поруч з іншою адресою сайту потребує уточнення. Навіть повний збіг реквізитів букмекера стосується зазначеної послуги. Таке саме розмежування діє для [австралійських ігрових автоматів|pokies].",
+          "Огляд казино може пояснювати, як працює студія з живими дилерами. Це не підтвердження доступності столу в конкретній країні. Прапор Австралії в меню, баланс у місцевих доларах чи розклад підтримки за часом Сіднея теж нічого не доводять."
+        ],
+        [
+          "Як повідомити про порушення",
+          "На сторінці ACMA є форма для повідомлень про ймовірні порушення. Збережіть точну адресу сторінки, дату та знімок пропозиції. Якщо спір стосується грошей, окремо запишіть номер операції. ACMA застерігає, що не може повернути виграш, який утримує нелегальний оператор. Повідомити про послугу й оскаржити платіж — різні процедури."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Online-Blackjack in Australien: Regeln und Verbote",
+      "summary": "Welche Rolle spielt ein Live-Dealer? Wie ein Ass den Kartenwert verändert und warum eine Wettlizenz nicht für Blackjack gilt.",
+      "sections": [
+        [
+          "Live aus dem Studio",
+          "Der Dealer gibt echte Karten, Sie setzen am Handy und entscheiden dort, ob Sie eine weitere Karte ziehen. Das bleibt ein Onlineangebot. Laut [ACMA] dürfen Anbieter Menschen in [Australien|AU] kein Online-Blackjack um echtes Geld anbieten. Auch eine Liveübertragung ändert daran nichts.",
+          "Ob der Dealer bei 17 noch eine Karte ziehen muss und ob ein Unternehmen das Spiel im Internet anbieten darf, sind zwei verschiedene Fragen. Für die erste gilt die jeweilige Tischregel. Bei der zweiten kommt es auf die Art des Angebots und den Aufenthaltsort des Kunden an."
+        ],
+        [
+          "Ein Ass, zwei Werte",
+          "Ziel ist es, mehr Punkte als der Dealer zu erreichen, ohne 21 zu überschreiten. Ass und Sechs zählen als 7 oder 17. Kommt eine Neun dazu, zählt das Ass nur einen Punkt. Das ergibt **16 statt 26**.",
+          "Zählt ein Ass elf Punkte, spricht man bei insgesamt 17 von einer weichen 17, auf Englisch „soft 17“. Zehn und Sieben ergeben eine harte 17. Ziehen beide Hände eine Fünf, wird der Unterschied sichtbar: Ass, Sechs und Fünf ergeben zwölf. Zehn, Sieben und Fünf ergeben 22. Diese Hand hat überkauft und verliert.",
+          "Bube, Dame und König zählen jeweils zehn. Ass und König in den ersten beiden Karten ergeben einen Blackjack. Auch Sieben, Fünf und Neun ergeben 21 Punkte, aber die Auszahlung kann anders ausfallen."
+        ],
+        [
+          "Die Bedeutung von 3:2",
+          "Ein konkretes Beispiel liefert [Anhang 2 der Spielregeln von Queensland|QLD]. Bei dieser Variante zieht der Dealer bis einschließlich 16 und bleibt bei 17 stehen. Ein gewonnener Blackjack zahlt 3:2. Die Regeln gelten für das beschriebene Tischspiel vor Ort und erlauben keinen Onlinebetrieb.",
+          "Wir nehmen zehn australische Dollar Einsatz ohne Nebenwetten an. Der Dealer erreicht 19. Die mittlere Spalte enthält die gesamte Rückzahlung einschließlich des gegebenenfalls zurückgezahlten Einsatzes.",
+          "|Hand|Rückzahlung|Ergebnis\n|A + K|25 A$|+15 A$\n|7 + 5 + 9|20 A$|+10 A$\n|10 + 9|10 A$|0 A$\n|10 + 8|0 A$|−10 A$",
+          "Die Angabe 3:2 beschreibt den **Reingewinn bei einem siegreichen Blackjack**, nicht die Wahrscheinlichkeit dieser Hand. Haben beide Seiten 19, spricht man von einem Push. Die zehn Dollar kommen zurück, weitere zehn gibt es nicht.",
+          "Nach den beschriebenen Regeln ergibt eine Zehn nach dem Teilen von Assen zwar 21 Punkte, aber keinen Anspruch auf die Blackjack-Auszahlung."
+        ],
+        [
+          "Wann steigt der Einsatz?",
+          "Mit „Hit“ verlangen Sie eine Karte, mit „Stand“ beenden Sie das Ziehen. Beides verändert den Einsatz nicht. Anders ist es beim Teilen und Verdoppeln.",
+          "- **Split:** Zwei Achten werden zu zwei Händen. Bei einem zweiten Einsatz von zehn Dollar stehen insgesamt 20 auf dem Spiel. Ein einfacher Gewinn und ein Verlust gleichen einander aus.",
+          "- **Double Down:** Weitere zehn Dollar erhöhen den Einsatz auf einer einzigen Hand auf 20. Nach den genannten Regeln gibt es anschließend nur eine Karte.",
+          "- **Insurance:** Zeigt der Dealer ein Ass, ist die Versicherung eine eigene Wette auf seinen Blackjack. Sie schützt nicht vor jedem Verlust der Haupthand.",
+          "Prüfen Sie bei einer Abrechnung also auch die zusätzlichen Einsätze. Eine Rückzahlung von 20 Dollar nach einem Split kann bedeuten, dass Sie genau Ihren Einsatz zurückerhalten haben."
+        ],
+        [
+          "Was das Register belegt",
+          "Vergleichen Sie im [Register der ACMA|register] Internetadresse, Handelsnamen und Lizenzinhaber. Eine Erlaubnis für [Sportwetten|sports] gilt nicht für Blackjack, auch wenn dieselbe Marke beide Angebote führt.",
+          "Lesen Sie alle Angaben in derselben Zeile. Steht neben einem bekannten Namen eine andere Adresse, klären Sie die Abweichung. Selbst wenn alle Angaben stimmen, bezieht sich die Eintragung auf den genannten Wettdienst. Dieselbe Abgrenzung gilt für [australische Spielautomaten|pokies].",
+          "Ein Bericht über ein Live-Studio beschreibt die Spiele. Er bestätigt keine Zulassung für Australien. Weder ein Konto in australischen Dollar noch Supportzeiten nach Sydneyer Ortszeit belegen eine solche Erlaubnis."
+        ],
+        [
+          "Ein Angebot melden",
+          "Die ACMA nimmt auf ihrer Glücksspielseite Hinweise zu mutmaßlich illegalen Angeboten entgegen. Speichern Sie die genaue Adresse, das Datum und einen Screenshot. Bei einer strittigen Zahlung halten Sie zusätzlich die Transaktionsnummer fest. Die Behörde kann einbehaltene Gewinne eines illegalen Anbieters nicht zurückholen."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Blackjack online en Australia: reglas y restricciones",
+      "summary": "¿Cambia algo si el crupier reparte en directo? Cómo se cuenta el as y qué permite una licencia de apuestas deportivas.",
+      "sections": [
+        [
+          "Un crupier en pantalla",
+          "El crupier reparte cartas reales en un estudio. Desde el móvil apuestas y decides si pides carta o te plantas. Sigue siendo un servicio online. La [ACMA] prohíbe a los operadores ofrecer blackjack online con dinero real a quienes estén en [Australia|AU], incluso en directo.",
+          "Una duda se refiere a las cartas: ¿debe pedir el crupier con 17? Otra, muy distinta, es si una empresa puede ofrecer la partida por internet. Para la primera hay que consultar las reglas de la mesa. Para la segunda importan el servicio y el lugar donde está el cliente."
+        ],
+        [
+          "Un as, dos valores",
+          "El objetivo es superar al crupier sin pasar de 21. Un as y un seis suman 7 o 17. Si sale un nueve, el as pasa a valer un punto. Tienes **16, no 26**.",
+          "Un 17 con un as que vale once es un 17 blando. Un diez y un siete forman un 17 duro. Añade un cinco a ambas manos. En la primera, el as pasa a valer uno y el total queda en doce. En la segunda, el total sube a 22 y la mano pierde.",
+          "La jota, la dama y el rey valen diez puntos. El palo no afecta al valor de la mano principal. As y rey en el reparto inicial forman blackjack. Siete, cinco y nueve también suman 21, pero el pago puede ser distinto."
+        ],
+        [
+          "Cómo leer el pago 3:2",
+          "El [anexo 2 del reglamento de casinos de Queensland|QLD] describe una mesa presencial en la que el crupier pide con 16 o menos y se planta con 17. El blackjack ganador se paga 3:2. Estas reglas no autorizan la oferta online ni se aplican necesariamente a otras variantes.",
+          "Supongamos una apuesta de diez dólares australianos, sin apuestas adicionales. El crupier termina con 19. La segunda columna incluye la devolución de la apuesta cuando procede.",
+          "|Mano|Total cobrado|Resultado\n|A + K|25 A$|+15 A$\n|7 + 5 + 9|20 A$|+10 A$\n|10 + 9|10 A$|0 A$\n|10 + 8|0 A$|−10 A$",
+          "El 3:2 indica el **beneficio de un blackjack ganador**, no la probabilidad de conseguirlo. Si ambos tienen 19, hay empate o push. Recuperas los diez dólares sin ganar otros diez.",
+          "En el ejemplo de Queensland, un diez recibido tras separar dos ases suma 21, pero no se paga como un blackjack inicial."
+        ],
+        [
+          "Cuándo aumenta la apuesta",
+          "Pedir otra carta o plantarse no aumenta la cantidad apostada. Dividir una pareja o doblar sí puede hacerlo.",
+          "- **Dividir:** dos ochos dan lugar a dos manos. Al igualar la apuesta inicial de diez dólares hay 20 en juego. Una victoria ordinaria y una derrota se compensan.",
+          "- **Doblar:** los diez dólares adicionales elevan a 20 la apuesta de una sola mano. Según las reglas citadas se recibe una carta más.",
+          "- **Seguro:** si el crupier muestra un as, se apuesta por separado a que tiene blackjack. No protege contra cualquier pérdida de la mano principal.",
+          "Revisa todas las cantidades de la ronda. Un abono de 20 dólares tras dividir puede ser simplemente la recuperación de lo apostado."
+        ],
+        [
+          "Qué acredita el registro",
+          "Compara la dirección web, el nombre comercial y el titular de la licencia en el [registro de la ACMA|register]. Una licencia de [apuestas deportivas|sports] no cubre el blackjack, aunque se ofrezca bajo la misma marca.",
+          "Lee los datos de una misma fila. Si junto a un nombre conocido aparece otra dirección, pide una aclaración. Incluso una coincidencia completa solo acredita el servicio de apuestas indicado. La distinción también afecta a las [tragaperras australianas|pokies].",
+          "Una reseña describe los juegos del estudio. No certifica una autorización local. Tampoco lo hacen el saldo en dólares australianos ni un horario de atención en hora de Sídney."
+        ],
+        [
+          "Cómo comunicar una oferta",
+          "La página de la ACMA incluye un formulario para notificar posibles servicios ilegales. Conserva la dirección exacta, la fecha y una captura. Si falta dinero, guarda aparte la referencia del pago. La ACMA advierte que no puede recuperar premios retenidos por un operador ilegal. Comunicar una oferta y reclamar un pago son trámites diferentes."
+        ]
+      ]
+    },
+    "it": {
+      "title": "Blackjack online in Australia: regole e divieti",
+      "summary": "Cosa cambia se il croupier è in diretta? Come si calcola il valore dell’asso e quali giochi restano esclusi dalla licenza per le scommesse.",
+      "sections": [
+        [
+          "In diretta dallo studio",
+          "Il croupier distribuisce carte vere, ma dal telefono si punta e si sceglie se chiedere carta o stare. Il servizio resta online. Secondo l’[ACMA], gli operatori non possono offrire il blackjack online con denaro reale a chi si trova in [Australia|AU], nemmeno in diretta.",
+          "Il banco deve chiedere carta a 17? Una società può offrire il gioco via Internet? Per la prima domanda servono le regole del tavolo. Per la seconda contano il servizio offerto e il luogo in cui si trova il cliente."
+        ],
+        [
+          "Quanto vale l’asso?",
+          "Bisogna superare il punteggio del banco senza andare oltre 21. Asso e sei valgono 7 o 17. Se arriva un nove, l’asso vale un punto. Il totale è **16, non 26**.",
+          "Se l’asso vale undici, il totale di 17 si chiama 17 morbido, o soft 17. Un dieci e un sette formano un 17 duro. Aggiungi un cinque a entrambe le mani. Con l’asso il totale scende a dodici. Con il dieci sale a 22 e la mano perde.",
+          "Fante, donna e re valgono dieci. Il seme non incide sul punteggio della mano principale. Asso e re nelle prime due carte formano un blackjack. Anche sette, cinque e nove fanno 21, ma la vincita può essere diversa."
+        ],
+        [
+          "Cosa significa 3:2",
+          "L’[allegato 2 del regolamento dei casinò del Queensland|QLD] descrive un tavolo fisico in cui il banco pesca fino a 16 compreso e si ferma a 17. Il blackjack vincente paga 3 a 2. Queste regole non autorizzano l’offerta online e non valgono per forza per tutte le varianti.",
+          "Immagina una puntata di dieci dollari australiani senza giocate laterali. Il banco chiude a 19. La seconda colonna comprende anche la restituzione della puntata quando prevista.",
+          "|Mano|Incasso|Risultato netto\n|A + K|25 A$|+15 A$\n|7 + 5 + 9|20 A$|+10 A$\n|10 + 9|10 A$|0 A$\n|10 + 8|0 A$|−10 A$",
+          "Il rapporto 3:2 indica il **guadagno netto di un blackjack vincente**, non la probabilità di riceverlo. Con 19 per parte si ha un pareggio, o push. Tornano i dieci dollari iniziali senza guadagnarne altri dieci.",
+          "Nell’esempio del Queensland, un dieci dopo la divisione degli assi dà 21 ma non il premio per il blackjack iniziale."
+        ],
+        [
+          "Quando cambia la puntata",
+          "Chiedere carta o stare non aumenta la somma in gioco. Dividere una coppia o raddoppiare può invece aumentarla.",
+          "- **Divisione:** due otto diventano due mani. Aggiungendo una seconda puntata da dieci dollari se ne impegnano venti. Una vincita ordinaria e una perdita si compensano.",
+          "- **Raddoppio:** altri dieci dollari portano a venti la puntata su una sola mano. Le regole citate prevedono poi una sola carta.",
+          "- **Assicurazione:** con un asso scoperto del banco si scommette a parte sul suo eventuale blackjack. Non copre tutte le perdite della mano principale.",
+          "Controlla quindi quante somme sono state addebitate nella stessa distribuzione. Un accredito di venti dollari dopo una divisione può corrispondere al semplice recupero delle puntate."
+        ],
+        [
+          "Cosa conferma il registro",
+          "Nel [registro dell’ACMA|register] confronta indirizzo web, nome commerciale e titolare della licenza. L’autorizzazione per le [scommesse sportive|sports] non copre il blackjack, anche a parità di marchio.",
+          "Leggi tutti i dati della stessa riga. Se accanto a un nome familiare trovi un indirizzo diverso, chiedi chiarimenti. Anche una corrispondenza completa riguarda solo il servizio di scommesse indicato. La distinzione vale anche per le [slot australiane|pokies].",
+          "Una recensione può descrivere lo studio senza certificare alcuna autorizzazione locale. Non fanno fede neppure il saldo in dollari australiani o gli orari di assistenza espressi nell’ora di Sydney."
+        ],
+        [
+          "Come segnalare l’offerta",
+          "La pagina dell’ACMA contiene un modulo per segnalare servizi potenzialmente illegali. Conserva indirizzo esatto, data e schermata dell’offerta. Se manca un pagamento, annota il riferimento della transazione. L’autorità non può recuperare le vincite trattenute da un operatore illegale."
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Blackjack online na Austrália: regras e restrições",
+      "summary": "O que muda quando há um crupiê em direto? Saiba como contar o ás e o que abrange uma licença de apostas desportivas.",
+      "sections": [
+        [
+          "Em direto do estúdio",
+          "O crupiê distribui cartas reais, mas é no telemóvel que faz a aposta e decide se pede outra carta. O serviço continua a ser online. Segundo a [ACMA], os operadores não podem oferecer blackjack online a dinheiro real a quem se encontre na [Austrália|AU], mesmo em direto.",
+          "A regra usada pelo crupiê para contar os pontos e a autorização para disponibilizar a partida online são questões distintas. A primeira depende da variante; a segunda, do serviço e do local onde o cliente se encontra."
+        ],
+        [
+          "Quanto vale o ás?",
+          "O objetivo é superar a pontuação da banca sem ultrapassar 21. Um ás e um seis valem 7 ou 17. Se sair um nove, o ás passa a valer um ponto. O total é **16 e não 26**.",
+          "Um ás que vale onze torna a mão «suave». Acrescente um cinco a um ás e um seis: o total passa de 17 para 12. Acrescente o mesmo cinco a um dez e um sete: passa de 17 para 22 e perde. Um ás e um rei nas duas cartas iniciais também não equivalem, para efeitos de pagamento, a chegar a 21 com três cartas."
+        ],
+        [
+          "Como interpretar o pagamento de 3:2",
+          "O [anexo 2 do regulamento do Queensland|QLD] descreve uma mesa presencial na qual a banca pede carta até 16 e fica com 17. Um blackjack vencedor paga 3:2. O exemplo pressupõe uma aposta de dez dólares australianos, sem apostas paralelas, e 19 pontos para a banca. A coluna central inclui a aposta devolvida.",
+          "|Mão|Montante recebido|Resultado líquido\n|A + K|25 A$|+15 A$\n|7 + 5 + 9|20 A$|+10 A$\n|10 + 9|10 A$|0 A$\n|10 + 8|0 A$|−10 A$",
+          "O rácio indica o lucro de um blackjack vencedor, não a probabilidade de o receber. No empate a 19 recupera os dez dólares sem ganhar mais dez."
+        ],
+        [
+          "Uma mão ou duas apostas?",
+          "Pedir carta e ficar não aumentam o valor em jogo. Ao dividir dois oitos e igualar uma aposta de dez dólares passa a ter duas mãos com dez dólares cada. Uma vitória normal e uma derrota anulam-se. No dobro há apenas uma mão com vinte dólares em jogo e, neste regulamento, uma única carta adicional.",
+          "O seguro é outra aposta: quando a banca mostra um ás, aposta-se em que tem blackjack. Não cobre todas as perdas da mão principal. Ao rever uma transação, confirme se o total inclui a aposta adicional."
+        ],
+        [
+          "O que confirma o registo",
+          "No [registo da ACMA|register], confira o endereço do site, o nome comercial e o titular da licença. Uma licença para [apostas desportivas|sports] não abrange o blackjack, mesmo que a marca seja a mesma.",
+          "Um nome comercial reconhecível com outro endereço não é uma correspondência completa. Mesmo quando todos os dados coincidem, a licença diz respeito às apostas indicadas. A distinção aplica-se também às [slots australianas|pokies].",
+          "A ACMA aceita denúncias sobre ofertas suspeitas. Guarde a página, a data e uma captura da oferta. Se faltar dinheiro, conserve ainda a referência da operação. Denunciar a oferta não equivale a recuperar o pagamento."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Blackjack en ligne en Australie : règles et restrictions",
+      "summary": "La présence d’un croupier en direct change-t-elle la donne ? Le calcul des points avec un as et les limites d’une licence de paris sportifs.",
+      "sections": [
+        [
+          "Un croupier à l’écran",
+          "Le croupier distribue de vraies cartes en studio. Sur votre téléphone, vous misez et décidez de tirer une carte ou de rester. Le service reste en ligne. L’[ACMA] rappelle que les opérateurs ne peuvent pas proposer de blackjack en ligne avec de l’argent réel aux personnes en [Australie|AU], même en direct.",
+          "Le croupier doit-il tirer à 17 ? Une entreprise peut-elle proposer cette partie sur Internet ? La première question relève du règlement de la table. Pour la seconde, il faut identifier le service et le pays où se trouve physiquement le client."
+        ],
+        [
+          "Combien vaut l’as ?",
+          "Il faut battre la banque sans dépasser 21. Un as et un six valent 7 ou 17. Si vous tirez un neuf, l’as compte pour un point. Vous avez **16 et non 26**.",
+          "Un 17 avec un as qui vaut onze est un 17 souple. Un dix et un sept donnent un 17 dur. Ajoutez un cinq à chaque main. Avec l’as, le total retombe à douze. Avec le dix, il monte à 22 et la main est perdue.",
+          "Valets, dames et rois valent dix. La couleur des cartes ne change pas le total de la main principale. Un as et un roi à la distribution initiale forment un blackjack. Sept, cinq et neuf donnent aussi 21 points, mais le paiement peut différer."
+        ],
+        [
+          "Que signifie le rapport 3:2 ?",
+          "L’[annexe 2 du règlement des casinos du Queensland|QLD] décrit une table physique où le croupier tire jusqu’à 16 inclus et s’arrête à 17. Un blackjack gagnant paie 3 pour 2. Ces règles ne constituent pas une autorisation de proposer ce jeu en ligne.",
+          "Prenons une mise de dix dollars australiens, sans pari annexe. Le croupier termine à 19. La colonne centrale indique la somme rendue au joueur, mise comprise le cas échéant.",
+          "|Main|Somme reçue|Résultat net\n|A + K|25 A$|+15 A$\n|7 + 5 + 9|20 A$|+10 A$\n|10 + 9|10 A$|0 A$\n|10 + 8|0 A$|−10 A$",
+          "Le rapport 3:2 indique le **bénéfice sur un blackjack gagnant**, pas la probabilité d’en obtenir un. Si les deux mains valent 19, il y a égalité, ou push. Le joueur récupère ses dix dollars sans en gagner dix autres.",
+          "Dans cet exemple, après séparation des as, un dix donne 21 sans ouvrir droit au paiement du blackjack initial."
+        ],
+        [
+          "Quand la mise augmente",
+          "Tirer une carte ou rester ne change pas la somme engagée. Séparer une paire ou doubler peut en revanche augmenter le montant en jeu.",
+          "- **Séparer :** deux huit donnent deux mains. Avec une seconde mise de dix dollars, vingt sont engagés. Un gain ordinaire sur une main et une perte sur l’autre se compensent.",
+          "- **Doubler :** dix dollars de plus portent la mise d’une seule main à vingt dollars. Le règlement cité prévoit ensuite une seule carte.",
+          "- **Assurance :** si le croupier montre un as, ce pari distinct porte sur son éventuel blackjack. Il ne couvre pas toutes les pertes de la main principale.",
+          "Avant de contester un paiement, additionnez les mises de la donne. Vingt dollars rendus après une séparation peuvent correspondre à un résultat nul."
+        ],
+        [
+          "Que confirme le registre ?",
+          "Vérifiez l’adresse du site, le nom commercial et le titulaire de la licence dans le [registre de l’ACMA|register]. Une autorisation de [paris sportifs|sports] ne couvre pas le blackjack, même sous la même marque.",
+          "Lisez toute la ligne. Si un nom familier figure à côté d’une adresse différente, demandez une confirmation. Même si tout concorde, l’inscription porte sur le service de paris indiqué. La distinction vaut aussi pour les [machines à sous australiennes|pokies].",
+          "La description d’un studio dans un avis ne prouve pas une autorisation locale. Une caisse en dollars australiens ou des horaires affichés à l’heure de Sydney ne la prouvent pas davantage."
+        ],
+        [
+          "Signaler une offre",
+          "Le site de l’ACMA propose un formulaire pour signaler un service potentiellement illégal. Gardez l’adresse exacte, la date et une capture de l’offre. En cas de litige financier, conservez la référence du paiement. L’autorité ne peut pas récupérer les gains retenus par un opérateur illégal."
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Blackjack online w Australii: zasady i ograniczenia",
+      "summary": "Czy obecność krupiera na żywo coś zmienia? Jak liczyć punkty z asem w ręku i co obejmuje licencja bukmacherska?",
+      "sections": [
+        [
+          "Krupier w studiu",
+          "Krupier rozdaje prawdziwe karty, ale to na telefonie stawiasz pieniądze i decydujesz, czy dobrać kartę. Nadal jest to gra online. Jak wyjaśnia [ACMA], operatorom nie wolno oferować blackjacka online na pieniądze osobom przebywającym w [Australii|AU]. Dotyczy to też transmisji na żywo.",
+          "To, czy krupier dobiera przy 17 punktach, zależy od zasad stołu. To, czy firma może prowadzić grę online, zależy od oferowanej usługi i miejsca pobytu klienta. Jedna odpowiedź nie rozstrzyga drugiej kwestii."
+        ],
+        [
+          "Ile punktów daje as?",
+          "Trzeba zdobyć więcej punktów niż krupier, nie przekraczając 21. As i szóstka dają 7 lub 17. Po dobraniu dziewiątki as liczy się jako jeden punkt. Masz **16, a nie 26**.",
+          "As liczony za jedenaście daje tak zwaną miękką siedemnastkę. Po dołożeniu piątki do asa i szóstki masz dwanaście. Dołóż ją do dziesiątki i siódemki: wychodzi 22 i ręka przegrywa. As i król w pierwszym rozdaniu dają blackjacka. Siódemka, piątka i dziewiątka również dają 21, ale mogą przynieść inną wypłatę."
+        ],
+        [
+          "Wypłata 3:2",
+          "[Załącznik 2 do regulaminu kasyn w Queensland|QLD] opisuje stół stacjonarny, przy którym krupier dobiera do 16 włącznie i zatrzymuje się na 17. Wygrany blackjack płaci 3:2. Nie jest to zezwolenie na grę online. W przykładzie stawka wynosi dziesięć dolarów australijskich, krupier ma 19, a środkowa kolumna uwzględnia zwrot stawki.",
+          "|Ręka|Zwrot łącznie|Wynik netto\n|A + K|25 A$|+15 A$\n|7 + 5 + 9|20 A$|+10 A$\n|10 + 9|10 A$|0 A$\n|10 + 8|0 A$|−10 A$",
+          "Współczynnik 3:2 odnosi się do zysku, a nie do szansy na dobranie asa i figury. Przy remisie 19 do 19 wraca początkowa dycha, bez dodatkowej wygranej."
+        ],
+        [
+          "Kiedy rośnie stawka?",
+          "Dobranie karty nie wymaga nowej stawki. Rozdzielając dwie ósemki, tworzysz dwie ręce. Po dołożeniu dziesięciu dolarów grasz łącznie za dwadzieścia. Zwykła wygrana jednej ręki i przegrana drugiej znoszą się. Przy podwojeniu na jednej ręce leży dwadzieścia dolarów, a według wskazanych zasad dostajesz jeszcze tylko jedną kartę.",
+          "Ubezpieczenie to odrębny zakład na blackjacka krupiera, gdy pokazuje asa. Nie zabezpiecza przed każdą przegraną głównej ręki."
+        ],
+        [
+          "Co potwierdza rejestr?",
+          "W [rejestrze ACMA|register] porównaj adres strony, nazwę handlową i posiadacza licencji. Zezwolenie na [zakłady sportowe|sports] nie obejmuje blackjacka, nawet pod tą samą marką.",
+          "Sprawdź dane w jednym wierszu rejestru. Znana nazwa przy innej domenie wymaga wyjaśnienia. Nawet pełna zgodność dotyczy wymienionej usługi bukmacherskiej. Takie samo rozróżnienie opisujemy przy [automatach w Australii|pokies].",
+          "Podejrzaną ofertę można zgłosić ACMA. Zachowaj adres, datę i kopię oferty. Zgłoszenie działalności nie jest równoznaczne z odzyskaniem pieniędzy."
+        ]
+      ]
+    },
+    "fi": {
+      "title": "Nettiblackjack Australiassa: säännöt ja rajoitukset",
+      "summary": "Vaikuttaako suora lähetys pelin laillisuuteen? Näin lasket ässän arvon ja tarkistat, mitä vedonlyöntilupa kattaa.",
+      "sections": [
+        [
+          "Jakaja ruudulla",
+          "Jakaja jakaa oikeita kortteja studiossa. Asetat panoksen ja päätät lisäkortin ottamisesta puhelimella. Kyseessä on yhä verkkopeli. [ACMA] kertoo, että rahapeliyhtiöt eivät saa tarjota nettiblackjackia oikealla rahalla [Australiassa|AU] oleskeleville. Kielto koskee myös livepelejä.",
+          "Se, nostaako jakaja kortin 17 pisteellä, selviää pöydän säännöistä. Se, saako peliä tarjota verkossa, riippuu palvelusta ja asiakkaan fyysisestä sijainnista. Toinen vastaus ei ratkaise toista kysymystä."
+        ],
+        [
+          "Ässän kaksi arvoa",
+          "Tavoitteena on saada enemmän pisteitä kuin jakaja ylittämättä 21:tä. Ässä ja kuutonen ovat yhteensä 7 tai 17. Jos nostat yhdeksikön, ässä lasketaan yhdeksi pisteeksi. Saat siis **16 pistettä etkä 26:ta**.",
+          "Jos ässä on yhdentoista arvoinen, puhutaan pehmeästä seitsemästätoista. Lisää viitonen ässän ja kuutosen seuraksi: tulos on kaksitoista. Lisää sama viitonen kympin ja seiskan seuraksi: tulos on 22 ja käsi häviää. Ässä ja kuningas alkujaossa muodostavat blackjackin. Seiska, viitonen ja yhdeksikkö antavat myös 21, mutta niistä ei välttämättä makseta samaa voittoa."
+        ],
+        [
+          "Mitä 3:2 tarkoittaa?",
+          "[Queenslandin kasinosääntöjen liite 2|QLD] kuvaa fyysistä pöytää, jossa jakaja nostaa enintään 16 pisteellä ja jää 17:ään. Voittava blackjack maksaa suhteessa 3:2. Tämä ei ole lupa tarjota peliä verkossa. Esimerkissä panos on kymmenen Australian dollaria ja jakajalla on 19. Keskisarakkeessa on koko palautettava summa.",
+          "|Käsi|Palautus|Nettotulos\n|A + K|25 A$|+15 A$\n|7 + 5 + 9|20 A$|+10 A$\n|10 + 9|10 A$|0 A$\n|10 + 8|0 A$|−10 A$",
+          "Suhde kertoo blackjackin nettovoiton, ei todennäköisyyttä. Tasatuloksella 19–19 saat alkuperäisen kympin takaisin ilman lisävoittoa."
+        ],
+        [
+          "Milloin panos kasvaa?",
+          "Kortin nostaminen ja jääminen eivät lisää panosta. Jos jaat kaksi kasia ja lisäät toisen kymmenen dollarin panoksen, saat kaksi erillistä kättä. Tavallinen voitto toisesta ja tappio toisesta kumoavat toisensa. Tuplauksessa panos on sen sijaan kaksikymmentä dollaria yhdellä kädellä. Esimerkin säännöillä saat enää yhden kortin.",
+          "Vakuutus on erillinen veto jakajan blackjackista, kun näkyvissä on ässä. Se ei korvaa pääkäden kaikkia tappioita."
+        ],
+        [
+          "Mitä rekisteri kertoo?",
+          "Tarkista [ACMA:n rekisteristä|register] verkko-osoite, markkinointinimi ja luvanhaltija. [Urheiluvedonlyöntiin|sports] myönnetty lupa ei kata saman tuotemerkin blackjackia.",
+          "Lue tiedot samalta rekisteririviltä. Tuttu nimi vieraan verkko-osoitteen kohdalla vaatii selvityksen. Täydellinenkin osuma koskee vain mainittua vedonlyöntipalvelua. Sama ero koskee [Australian kolikkopelejä|pokies].",
+          "Epäillyn laittoman tarjouksen voi ilmoittaa ACMA:lle. Tallenna tarkka osoite, päiväys ja tarjous. Maksukiistassa tarvitset lisäksi maksutunnuksen. Ilmoituksen tekeminen ei palauta pidätettyä voittoa."
+        ]
+      ]
+    },
+    "hi": {
+      "title": "ऑस्ट्रेलिया में ऑनलाइन ब्लैकजैक: नियम और पाबंदियाँ",
+      "summary": "क्या लाइव डीलर होने से नियम बदल जाते हैं? जानें कि इक्के के अंक कैसे गिने जाते हैं और सट्टेबाज़ी का लाइसेंस किन सेवाओं के लिए है।",
+      "sections": [
+        [
+          "स्क्रीन पर लाइव डीलर",
+          "स्टूडियो में डीलर असली पत्ते बाँटता है। आप फ़ोन पर दाँव लगाते हैं और तय करते हैं कि अगला पत्ता लेना है या नहीं। यह भी ऑनलाइन खेल है। [ACMA] के अनुसार कंपनियाँ [ऑस्ट्रेलिया|AU] में मौजूद लोगों को असली पैसे से ऑनलाइन ब्लैकजैक खेलने की सेवा नहीं दे सकतीं। लाइव खेल भी इसी दायरे में है।",
+          "डीलर 17 अंकों पर पत्ता लेगा या नहीं, इसका जवाब उस टेबल के नियमों में है। कंपनी यह सेवा ऑनलाइन दे सकती है या नहीं, यह अलग सवाल है। इसके लिए सेवा का प्रकार और ग्राहक की वास्तविक जगह देखनी होगी।"
+        ],
+        [
+          "इक्के के कितने अंक हैं?",
+          "मकसद है 21 से ऊपर जाए बिना डीलर से ज़्यादा अंक पाना। इक्का और छक्का मिलकर 7 या 17 अंक देते हैं। नौ आने पर इक्का एक अंक का होगा। कुल **16 अंक होंगे, 26 नहीं**।",
+          "जब इक्का 11 अंक का गिना जाता है, तो 17 का योग “सॉफ़्ट 17” कहलाता है। इक्के और छक्के के साथ पाँच आए तो योग 12 हो जाता है। दस और सात के साथ वही पाँच आए तो योग 22 हो जाता है और हाथ हार जाता है। शुरुआती दो पत्तों में इक्का और बादशाह ब्लैकजैक बनाते हैं। सात, पाँच और नौ भी 21 हैं, लेकिन भुगतान अलग हो सकता है।"
+        ],
+        [
+          "भुगतान का अनुपात 3:2",
+          "[क्वींसलैंड के कैसीनो नियमों की अनुसूची 2|QLD] में ऐसी टेबल का विवरण है जहाँ डीलर 16 या कम पर पत्ता लेता है और 17 पर रुकता है। जीतने वाले ब्लैकजैक पर 3:2 मिलता है। यह नियम कैसीनो परिसर का है, ऑनलाइन खेल की अनुमति नहीं। नीचे दस ऑस्ट्रेलियाई डॉलर का दाँव है, कोई अतिरिक्त दाँव नहीं, और डीलर के 19 अंक हैं। बीच वाले कॉलम में लौटाई गई मूल रकम भी शामिल है।",
+          "|हाथ|कुल वापसी|शुद्ध नतीजा\n|A + K|25 A$|+15 A$\n|7 + 5 + 9|20 A$|+10 A$\n|10 + 9|10 A$|0 A$\n|10 + 8|0 A$|−10 A$",
+          "यहाँ A इक्का है और K बादशाह। 3:2 जीतने पर लाभ का अनुपात है, जीतने की संभावना नहीं। दोनों के 19 अंक होने पर मूल दस डॉलर लौटते हैं; दस अतिरिक्त नहीं मिलते।"
+        ],
+        [
+          "दाँव की रकम कब बढ़ती है?",
+          "पत्ता लेने या रुकने से दाँव नहीं बढ़ता। दो आठ अलग करके दूसरी ओर भी दस डॉलर लगाने से दो हाथों में कुल बीस डॉलर लग जाते हैं। एक साधारण जीत और दूसरी हार एक-दूसरे को बराबर कर देती हैं। दाँव दोगुना करने पर एक ही हाथ में बीस डॉलर होते हैं और बताए गए नियम में केवल एक अतिरिक्त पत्ता मिलता है।",
+          "बीमा अलग दाँव है: डीलर का खुला पत्ता इक्का हो तो यह उसके ब्लैकजैक पर लगाया जाता है। यह मुख्य हाथ के हर नुकसान की भरपाई नहीं करता।"
+        ],
+        [
+          "रजिस्टर क्या बताता है?",
+          "[ACMA के रजिस्टर|register] में वेबसाइट का पता, कारोबारी नाम और लाइसेंसधारक का नाम मिलाएँ। [खेलों पर सट्टा|sports] लेने की अनुमति उसी ब्रांड के ब्लैकजैक पर लागू नहीं होती।",
+          "रजिस्टर की एक ही पंक्ति में सभी विवरण मिलाएँ। परिचित नाम के सामने कोई दूसरी वेबसाइट हो तो पहले पुष्टि करें। सभी जानकारी मेल खाने पर भी अनुमति सूचीबद्ध सट्टेबाज़ी सेवा की ही होती है। यही अंतर [ऑस्ट्रेलियाई पोकीज़|pokies] पर भी लागू होता है।",
+          "संदिग्ध ऑफ़र की सूचना देते समय पता, तारीख और स्क्रीनशॉट रखें। भुगतान का विवाद हो तो लेनदेन का नंबर अलग रखें। सेवा की शिकायत करना और पैसे वापस पाना एक बात नहीं है।"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-23",
+  "category": "guides",
+  "textOnly": true,
+  "links": {
+    "studios": "articles/how-casino-game-providers-work/",
+    "GoldenMina": "brands/goldenmina/#goldenmina-games",
+    "directory": "game-providers/",
+    "GETX": "brands/getx/#getx-games"
+  },
+  "sources": {
+    "RTP": "https://www.gamblingcommission.gov.uk/public-and-players/guide/return-to-player-how-much-gaming-machines-payout/",
+    "rules": "https://www.gamblingcommission.gov.uk/manual/remote-gambling-and-software-technical-standards/rts-3-rules-game-descriptions-and-the-likelihood-of-winning"
+  },
+  "translations": {
+    "en": {
+      "title": "How to Compare Online Slot Providers",
+      "summary": "Two slots in the same lobby can come from different studios. Compare the exact games, their payout rules and who handles a withdrawal.",
+      "sections": [
+        [
+          "Match the game to the studio",
+          "The [GoldenMina] review lists Hellmageddon by Hacksaw Gaming and Aztec Legends Spins by Red Tiger. Both appear in one lobby. Use the [provider directory|directory] to identify the studios, then open each game’s paytable. Does a matching symbol have to land on a line or form a cluster?",
+          "A catalog sorted by studio answers one question well: who made the game? It rarely tells you what the next spin costs, which symbols can substitute for others or whether the round counts toward a promotion. Those details come from different documents."
+        ],
+        [
+          "A comparison you can reproduce",
+          "Pick two individual games. Write down their exact names, the date and the operator whose rules you are reading. Keep a separate column for each version, even if both versions have the same title. If the information sheet doesn’t identify a setting, leave it open rather than borrowing a number from a review of a similar game.",
+          "Here’s what we can establish from the SpinCresta reviews alone. The dash means the cited passage doesn’t give us a figure. It doesn’t mean the return is zero.",
+          "|Title|Game studio or source|Listed RTP\n|Hellmageddon|Hacksaw Gaming|—\n|Aztec Legends Spins|Red Tiger|—\n|Sugar Rush Xmas|[GETX] review|96.5%",
+          "The third row is different: GETX is the operator in our example, not the developer. The review gives a percentage for that title. It would be inaccurate to rank the three games by return with two entries missing, or to treat that single figure as the average for an entire studio.",
+          "For another check, look at the live section of the GoldenMina review. It pairs Evolution with Crazy Time and Lightning Roulette. Those entries help identify the studio behind the live games. Counting them toward the number of slots in the lobby would inflate the comparison."
+        ],
+        [
+          "Reading the paytable",
+          "Britain’s [game information standard|rules] gives a useful checklist for comparing rules and prizes. The first step is to identify exactly what makes a combination pay. Read the diagram as well as the multiplier. A row of three matching symbols in a screenshot can represent several different things.",
+          "- **Lines:** find the path a winning combination must follow and the reel where it must start. A symbol on the right row but the wrong path might not count.",
+          "- **Clusters:** look for the minimum group size and whether diagonal neighbors count. Four touching symbols and four scattered across the screen are different arrangements.",
+          "- **Special symbols:** read the exceptions. A wild might substitute for ordinary symbols but not for the one that triggers a feature.",
+          "- **Prize units:** establish whether the table quotes a fixed amount, credits, a multiple of the line stake or a multiple of the full stake.",
+          "Consider a fictional game with ten lines costing 10 cents each. The spin costs $1. A prize labeled 20× pays $2 if the multiplier applies to a single line, but $20 if it applies to the whole spin. The same label produces a tenfold difference. Neither example describes the payout of a title in the table above."
+        ],
+        [
+          "Put RTP in context",
+          "Suppose one version lists a [theoretical return|RTP] of 96% and another 94%. On $10,000 in total bets, the expected payouts are $9,600 and $9,400. **That’s turnover, not a $10,000 deposit.** Repeated bets count every time. Neither figure predicts an evening’s result.",
+          "Another way to read those figures is to look at the expected loss. Subtract the payouts from the same $10,000 turnover. That gives $400 and $600 respectively, a difference of $200. The 2 percentage point gap is not a forecast that one person will finish exactly $200 ahead of another.",
+          "### Can equal returns hide different results?",
+          "Imagine a simplified set of 100 equally likely outcomes for a $1 bet. Game A returns $2 on 48 of them and nothing on the others. Game B returns $24 on four of them and nothing on the rest. The sum of the prizes is $96 in both sets. Both games have a theoretical return of 96%.",
+          "The first distribution pays more often. The second concentrates the same value in much rarer outcomes. That spread is what a discussion of volatility should help you understand. The list describes possible outcomes, not a schedule of prizes over the next 100 spins. A random draw can repeat."
+        ],
+        [
+          "Separate the game from the offer",
+          "A game may appear under a studio filter but disappear when a bonus filter is active. The first list answers who developed it. The second answers whether the operator includes it in an offer. Even if a title appears on both lists, the terms can assign it a partial contribution.",
+          "Suppose qualifying turnover is $100. If a game contributes 20%, $10 in bets reduces the remaining requirement by $2, leaving $98. That percentage measures progress toward a condition. It doesn’t replace the RTP, change the probability of a particular symbol or guarantee a withdrawal. The terms may also set a deadline or maximum stake."
+        ],
+        [
+          "Who handles a dispute?",
+          "The [studio|studios] develops the game. For a missing payout, send the operator the game name, round ID and time. For a delayed withdrawal, include the transaction reference instead.",
+          "For a disputed calculation, attach the relevant rule and show your arithmetic. A useful question is “Does the 20× multiplier apply to my 10-cent line or to the $1 total?” If the issue is bonus progress, ask for the offer name, contribution rate and amount credited. A screenshot of the reels alone cannot resolve either question."
+        ]
+      ]
+    },
+    "uk": {
+      "title": "Як порівнювати розробників онлайн-слотів",
+      "summary": "Дві гри з одного каталогу можуть мати різних розробників. Як звірити правила виплат і до кого звертатися, якщо виграш не зарахували?",
+      "sections": [
+        [
+          "Хто створив гру?",
+          "В огляді [GoldenMina] є Hellmageddon від Hacksaw Gaming і Aztec Legends Spins від Red Tiger. Обидві гри в одному казино. Знайдіть студії в [довіднику провайдерів|directory] і відкрийте таблицю виплат кожної гри. Чи мають однакові символи випасти на лінії, чи достатньо, щоб вони утворили групу?",
+          "Фільтр за студією відповідає на запитання, хто створив гру. А скільки коштує обертання, які символи можуть замінювати інші та чи зарахують ставку до відіграшу бонусу? Відповіді доведеться шукати в різних місцях."
+        ],
+        [
+          "Як скласти порівняння",
+          "Виберіть дві конкретні гри. Запишіть їхні повні назви, дату й назву оператора, у якого читаєте правила. Відведіть окремий стовпець для кожної версії, навіть якщо заголовки збігаються. Якщо параметра немає в довідці, не підставляйте дані схожої гри.",
+          "Ось що вдалося встановити за самими описами ігор на SpinCresta. Риска означає, що у відповідному фрагменті огляду цифри немає. Це не нульовий відсоток повернення.",
+          "|Гра|Студія або джерело|Вказаний RTP\n|Hellmageddon|Hacksaw Gaming|—\n|Aztec Legends Spins|Red Tiger|—\n|Sugar Rush Xmas|Огляд [GETX]|96,5%",
+          "В останньому рядку GETX — оператор, а не розробник. В огляді є показник для конкретного слота. За однією цифрою не можна розставити три гри за рівнем повернення або розрахувати середній показник студії.",
+          "Ще один приклад — розділ ігор із живими дилерами в огляді GoldenMina. Там згадано Crazy Time і Lightning Roulette від Evolution. За цими записами можна встановити постачальника ігор, але якщо додати обидві назви до кількості слотів, порівняння буде хибним."
+        ],
+        [
+          "Як читати таблицю виплат",
+          "[Британський стандарт опису ігор|rules] підказує, що саме шукати в правилах. Почніть із того, за яку комбінацію нараховують гроші. На знімку екрана три однакові символи, але залежно від механіки гри вони можуть мати різну цінність. Подивіться на схему, а не лише на множник біля картинки.",
+          "- **Лінії.** Знайдіть шлях, яким має пройти комбінація, і барабан, з якого вона починається. Символ у потрібному ряду, але поза активною лінією, може не зараховуватися.",
+          "- **Групи символів.** Скільки однакових символів мають торкатися один одного? Чи зараховують сусідів по діагоналі? Чотири символи поряд і чотири в різних кутах поля — це різні комбінації.",
+          "- **Спеціальні символи.** Перевірте винятки. Дикий символ може замінювати звичайні картинки, але не ту, що запускає бонусний раунд.",
+          "- **Одиниці виплати.** З’ясуйте, що вказано в таблиці: суму в грошах, кількість кредитів, множник ставки на лінію чи множник усієї ставки.",
+          "Уявімо слот із десятьма лініями по 1 грн. Обертання коштує 10 грн. Позначка 20× означає 20 грн, якщо множник стосується однієї лінії, і 200 грн, якщо його застосовують до повної ставки. Різниця вдесятеро. Це умовний приклад, а не правила ігор із таблиці вище."
+        ],
+        [
+          "Що означає RTP",
+          "Припустімо, [теоретичне повернення гравцеві|RTP] в одній версії становить 96%, а в іншій — 94%. За загальної суми ставок 10 000 грн очікувані виплати становлять 9 600 і 9 400 грн відповідно. **Це обіг, а не депозит.** Повторні ставки теж враховуються. Результат за вечір може бути зовсім іншим.",
+          "На ці самі цифри можна подивитися з боку очікуваних втрат. Відніміть від 10 000 грн суму виплат у кожному прикладі. Маємо 400 і 600 грн відповідно. Різниця у два відсоткові пункти не означає, що конкретний гравець наприкінці вечора матиме на 200 грн більше за іншого.",
+          "### Однакове повернення, різні результати",
+          "Візьмімо дві уявні гри. У кожної сто рівноймовірних результатів обертання зі ставкою 1 грн. У першій 48 результатів приносять по 2 грн, решта — нічого. У другій лише чотири результати дають по 24 грн. В обох випадках сума виплат за всіма варіантами становить 96 грн, а теоретичне повернення — 96%.",
+          "У першій грі гроші надходять частіше. У другій та сама сума припадає на значно рідкісніші події. Саме такий розкид результатів мають на увазі, коли говорять про волатильність. Сто варіантів — це не розклад виграшів на найближчі сто обертань. Той самий результат може повторитися."
+        ],
+        [
+          "Бонус і правила гри",
+          "Буває, що за назвою студії слот знаходиться, а після ввімкнення фільтра бонусних ігор зникає. Перший список об’єднує ігри одного розробника, а другий — ігри, які оператор допускає до конкретної акції. Навіть якщо назва є в обох списках, ставки можуть зараховувати лише частково.",
+          "Припустімо, для відіграшу залишилося зробити ставок на 100 грн. Якщо враховують лише 20%, після ставки 10 грн вимога зменшиться на 2 грн. Залишиться 98 грн. Це відсоток зарахування до відіграшу, а не RTP. Він не змінює ймовірності випадіння символу й не гарантує виведення коштів. В умовах можуть бути строки та обмеження суми ставки."
+        ],
+        [
+          "Кому писати?",
+          "Гру створює [студія|studios]. Якщо виграш не зарахували, надішліть оператору назву гри, номер і час раунду. Якщо затримали виведення коштів, знадобиться номер заявки.",
+          "Якщо не сходиться сума виплати, додайте відповідний пункт правил і власний розрахунок. Наприклад: «Множник 20× застосували до гривні на лінію чи до загальної ставки 10 грн?» Якщо питання у відіграші, вкажіть назву акції та попросіть підтвердити відсоток і зараховану суму. Самого знімка барабанів в обох випадках замало."
+        ]
+      ]
+    },
+    "de": {
+      "title": "So vergleichen Sie Anbieter von Online-Slots",
+      "summary": "Zwei Slots im selben Casino können von verschiedenen Studios stammen. Was verraten Gewinntabelle und Auszahlungsquote, und wer klärt fehlende Zahlungen?",
+      "sections": [
+        [
+          "Welches Studio steckt dahinter?",
+          "Im Bericht zu [GoldenMina] stehen Hellmageddon von Hacksaw Gaming und Aztec Legends Spins von Red Tiger. Suchen Sie die Studios im [Anbieterverzeichnis|directory] und öffnen Sie die Gewinntabellen. Müssen gleiche Symbole auf einer Linie liegen oder eine Gruppe bilden?",
+          "Ein Studiofilter verrät, wer das Spiel entwickelt hat. Was ein Dreh kostet, welche Symbole als Ersatz dienen und wie viel ein Einsatz zum Bonusumsatz beiträgt, steht dagegen in unterschiedlichen Unterlagen."
+        ],
+        [
+          "Ein überprüfbarer Vergleich",
+          "Notieren Sie den vollständigen Spielnamen, das Datum und den Betreiber. Geben Sie jeder Fassung eine eigene Spalte, selbst wenn die Titel übereinstimmen. Fehlt im Datenblatt eine Zahl, übernehmen Sie nicht den Wert einer ähnlich benannten Ausgabe.",
+          "Die folgende Übersicht beruht ausschließlich auf den genannten Spielbeschreibungen. Ein Strich bedeutet, dass dort keine Quote genannt wird, nicht null Prozent.",
+          "|Spiel|Studio oder Quelle|RTP\n|Hellmageddon|Hacksaw Gaming|—\n|Aztec Legends Spins|Red Tiger|—\n|Sugar Rush Xmas|[GETX]|96,5%",
+          "GETX bezeichnet hier den Betreiber, nicht das Entwicklerstudio. Der Bericht enthält die Quote eines einzelnen Spiels. Mit zwei offenen Feldern lässt sich weder eine Rangliste erstellen noch ein Durchschnitt für das Studio berechnen.",
+          "Im Live-Bereich von GoldenMina nennt der Bericht Crazy Time und Lightning Roulette von Evolution. Damit lässt sich das Studio zuordnen. Wer beide Titel als Slots mitzählt, überschätzt die Auswahl an Automatenspielen."
+        ],
+        [
+          "Den Gewinnplan lesen",
+          "Der [britische Informationsstandard|rules] liefert Anhaltspunkte für die Prüfung von Regeln und Preisen. Lesen Sie das Diagramm neben dem Multiplikator. Drei gleiche Symbole auf dem Bildschirm können je nach Mechanik ganz unterschiedliche Ergebnisse bedeuten.",
+          "- **Linien:** Auf welcher Walze beginnt die Kombination? Ein Symbol kann in der richtigen Reihe, aber außerhalb der aktiven Linie liegen.",
+          "- **Gruppen:** Wie viele Symbole müssen sich berühren? Zählen diagonale Nachbarn oder nur gemeinsame Kanten?",
+          "- **Sondersymbole:** Ein Wild ersetzt möglicherweise gewöhnliche Symbole, aber nicht das Zeichen, das die Bonusrunde auslöst.",
+          "- **Einheit:** Steht die Zahl für Credits, Geld, ein Vielfaches des Linieneinsatzes oder des Gesamteinsatzes?",
+          "Ein fiktives Spiel kostet zehn Cent auf jeder von zehn Linien, also einen Euro pro Dreh. Der Aufdruck 20× ergibt zwei Euro auf den Linieneinsatz, aber 20 Euro auf den Gesamteinsatz. Das Beispiel beschreibt keine der drei Ausgaben in der Tabelle."
+        ],
+        [
+          "RTP richtig lesen",
+          "Angenommen, die [theoretische Auszahlungsquote|RTP] beträgt 96 % bzw. 94 %. Bei insgesamt 10.000 € an Einsätzen sind rechnerisch 9.600 € bzw. 9.400 € an Gewinnen zu erwarten. **Gemeint ist der Umsatz, nicht die Einzahlung.** Jeder erneute Einsatz zählt. Das Ergebnis eines Abends lässt sich daraus nicht ableiten.",
+          "Ziehen Sie die rechnerischen Auszahlungen von 10.000 Euro ab. Der erwartete Verlust beträgt 400 bzw. 600 Euro. Die zwei Prozentpunkte Unterschied sagen nicht voraus, dass ein einzelner Spieler am Ende 200 Euro mehr haben wird.",
+          "### Gleiche Quote, andere Schwankungen",
+          "Zwei vereinfachte Spiele haben jeweils hundert gleich wahrscheinliche Ergebnisse bei einem Euro Einsatz. Spiel A zahlt in 48 Fällen zwei Euro, sonst nichts. Spiel B zahlt in vier Fällen 24 Euro, sonst nichts. Beide Summen ergeben 96 Euro. Beide Spiele haben eine theoretische Quote von 96 %.",
+          "Spiel A zahlt häufiger, Spiel B verteilt denselben Betrag auf wenige größere Gewinne. Diese Streuung ist für die Volatilität wichtig. Hundert mögliche Ergebnisse sind kein Fahrplan für hundert Drehungen. Ein Ergebnis kann mehrfach auftreten."
+        ],
+        [
+          "Bonusbedingungen getrennt prüfen",
+          "Ein Titel erscheint unter dem Namen des Studios, verschwindet aber beim Einschalten des Bonusfilters. Das erste Suchergebnis zeigt den Hersteller, das zweite die Teilnahmebedingungen der Aktion. Selbst bei zugelassenen Spielen muss nicht der ganze Einsatz zählen.",
+          "Fehlen noch 100 Euro Umsatz und rechnet der Betreiber 20 % an, zählen von zehn Euro Einsatz nur zwei. Es bleiben 98 Euro. Der Prozentsatz beschreibt den Fortschritt bei der Umsatzbedingung. Er ändert weder die Quote noch die Wahrscheinlichkeit eines Symbols. Prüfen Sie auch Frist und Einsatzgrenze."
+        ],
+        [
+          "Wer ist zuständig?",
+          "Das [Studio|studios] entwickelt das Spiel. Fehlt eine Gewinngutschrift, nennen Sie dem Betreiber Spiel, Rundennummer und Uhrzeit. Bei einer ausstehenden Auszahlung hilft die Transaktionsnummer.",
+          "Legen Sie bei einer strittigen Berechnung die Regel und Ihre Rechnung bei. Eine konkrete Frage lautet: „Bezieht sich 20× auf zehn Cent pro Linie oder auf einen Euro insgesamt?“ Geht es um Bonusumsatz, nennen Sie die Aktion und fragen Sie nach dem angerechneten Betrag."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Cómo comparar proveedores de tragaperras online",
+      "summary": "Dos juegos de un mismo casino pueden ser de estudios distintos. ¿Cómo se comparan sus premios y a quién se reclama si falta un pago?",
+      "sections": [
+        [
+          "Identifica al estudio",
+          "La reseña de [GoldenMina] incluye Hellmageddon de Hacksaw Gaming y Aztec Legends Spins de Red Tiger. Busca los estudios en el [directorio de proveedores|directory] y abre las tablas de premios. ¿Los símbolos iguales deben quedar en una línea o formar un grupo?",
+          "El filtro de estudio identifica al creador. El coste de la tirada, las funciones del comodín y la contribución al bono se consultan en documentos diferentes."
+        ],
+        [
+          "Una comparación verificable",
+          "Anota el título completo, el operador y la fecha. Reserva una columna para cada versión aunque coincidan los nombres. Si falta un parámetro, no copies el de una edición parecida.",
+          "Con las descripciones de SpinCresta podemos completar esta tabla. El guion significa que el pasaje citado no indica el porcentaje. No significa que sea cero.",
+          "|Juego|Estudio o fuente|RTP\n|Hellmageddon|Hacksaw Gaming|—\n|Aztec Legends Spins|Red Tiger|—\n|Sugar Rush Xmas|[GETX]|96,5%",
+          "En la última fila GETX es el operador, no el estudio. La reseña aporta un porcentaje para un juego concreto. Con dos datos pendientes no se pueden ordenar los tres títulos por retorno ni calcular la media de una empresa.",
+          "En la sección en directo de GoldenMina figuran Crazy Time y Lightning Roulette de Evolution. Esto permite identificar al proveedor de esos juegos. Contarlos como tragaperras inflaría el tamaño del catálogo."
+        ],
+        [
+          "Cómo leer la tabla de premios",
+          "La [norma británica sobre información de juego|rules] sirve de referencia para interpretar los premios. Consulta el diagrama junto al multiplicador. Tres símbolos iguales pueden dar resultados distintos según la mecánica.",
+          "- **Líneas:** averigua en qué rodillo empieza la combinación y qué recorrido sigue la línea activa. Estar en la misma fila no siempre basta.",
+          "- **Grupos:** comprueba el mínimo de símbolos contiguos y si cuentan las diagonales.",
+          "- **Comodines:** busca excepciones. El comodín puede sustituir símbolos normales pero no al que activa una función especial.",
+          "- **Unidades:** distingue una cantidad fija, créditos, un múltiplo de la apuesta por línea y un múltiplo del total.",
+          "Imagina diez líneas de diez céntimos. La tirada cuesta un euro. Si se aplica a una línea, 20× paga dos euros. Si se aplica al total, paga 20. Es un supuesto, no una regla de los juegos de la tabla."
+        ],
+        [
+          "Interpreta el RTP",
+          "Supón que el [retorno teórico|RTP] es del 96 % en una versión y del 94 % en otra. Con 10.000 € en apuestas, los premios esperados serían de 9.600 y 9.400 € respectivamente. **Es el total apostado, no el depósito.** Cada vez que vuelves a apostar, cuenta. No es una previsión para una sesión.",
+          "Resta los premios teóricos de los 10.000 € apostados. Las pérdidas esperadas son de 400 y 600 €. La diferencia de dos puntos porcentuales no permite pronosticar que una persona acabará la sesión con 200 € más que otra.",
+          "### El mismo retorno con premios distintos",
+          "Dos juegos imaginarios tienen cien resultados equiprobables con una apuesta de un euro. El primero paga dos euros en 48 casos y nada en el resto. El segundo paga 24 euros en cuatro casos y nada en los demás. Ambos suman 96 € en premios y tienen un RTP del 96 %.",
+          "Uno paga a menudo y el otro concentra el valor en unos pocos premios mayores. Esa dispersión ayuda a entender la volatilidad. Cien resultados posibles no son un calendario de cien tiradas: el mismo resultado puede repetirse."
+        ],
+        [
+          "Juego y promoción",
+          "Un título puede aparecer al filtrar por estudio y desaparecer al activar el filtro de bonos. La primera lista indica quién hizo el juego. La segunda recoge los títulos aceptados para una oferta. Incluso si aparece en ambas, el operador puede contabilizar solo una parte de la apuesta.",
+          "Si faltan 100 € para cumplir el requisito y el juego contribuye un 20 %, una apuesta de diez euros reduce el saldo pendiente en dos. Quedan 98 €. Ese porcentaje no modifica el RTP ni la probabilidad de obtener un símbolo. Comprueba también el plazo y la apuesta máxima."
+        ],
+        [
+          "¿A quién reclamas?",
+          "El [estudio|studios] desarrolla el juego. Si falta un premio, envía al operador el nombre del juego, el número de ronda y la hora. Si se retrasa una retirada, facilita la referencia de la operación.",
+          "Incluye la regla y tus cálculos. Por ejemplo: «¿Se aplica el 20× a los diez céntimos de una línea o al euro completo?». Para una incidencia con el bono, identifica la promoción y pide el porcentaje y el importe contabilizados. Una foto de los rodillos no resuelve ninguna de las dos dudas."
+        ]
+      ]
+    },
+    "it": {
+      "title": "Come confrontare i fornitori di slot online",
+      "summary": "Due slot nello stesso casinò possono provenire da studi diversi. Come leggere le tabelle delle vincite e a chi rivolgersi se manca un accredito?",
+      "sections": [
+        [
+          "Chi ha creato la slot?",
+          "La recensione di [GoldenMina] cita Hellmageddon di Hacksaw Gaming e Aztec Legends Spins di Red Tiger. Cerca gli studi nell’[elenco dei fornitori|directory] e apri le tabelle delle vincite. I simboli uguali devono stare su una linea o formare un gruppo?",
+          "Il filtro per studio identifica l’autore. Costo del giro, eccezioni ai simboli jolly e contributo al bonus si leggono invece in documenti diversi."
+        ],
+        [
+          "Un confronto verificabile",
+          "Annota titolo esatto, versione, data e operatore. La tabella riporta solo ciò che è indicato nelle recensioni di SpinCresta. Il trattino significa che il dato non compare nel passaggio citato, non che il ritorno sia zero.",
+          "|Gioco|Studio o fonte|RTP\n|Hellmageddon|Hacksaw Gaming|—\n|Aztec Legends Spins|Red Tiger|—\n|Sugar Rush Xmas|[GETX]|96,5%",
+          "GETX è l’operatore, non il produttore. Una percentuale sola non basta per stilare una classifica di tre giochi. Nella sezione live di GoldenMina figurano Crazy Time e Lightning Roulette di Evolution. Contarli come slot gonfierebbe il catalogo."
+        ],
+        [
+          "A cosa si applica il moltiplicatore?",
+          "Lo [standard britannico sulle informazioni di gioco|rules] aiuta a leggere le tabelle delle vincite. Verifica direzione della linea, numero minimo di simboli adiacenti e limiti del jolly. Può sostituire i simboli comuni, ma non quello che attiva il bonus.",
+          "Dieci linee da dieci centesimi costano un euro. Un premio di 20× vale due euro se calcolato sulla linea, venti sul totale. È un esempio di calcolo, non una regola dei titoli elencati."
+        ],
+        [
+          "Come leggere l’RTP",
+          "Supponiamo che il [ritorno teorico|RTP] sia del 96% in una versione e del 94% nell’altra. Su 10.000 € giocati le vincite attese sono rispettivamente 9.600 e 9.400 €. **Conta il totale delle puntate, non il deposito.** Anche gli importi rigiocati contano. Il risultato di una serata può essere molto diverso.",
+          "Sottraendo le vincite attese dai 10.000 € puntati, le perdite attese sono rispettivamente 400 e 600 €. La differenza non predice la serata di un giocatore.",
+          "Immagina cento risultati equiprobabili con una puntata di un euro. Un gioco paga due euro in 48 casi e niente negli altri. Un secondo paga 24 euro in quattro casi e niente negli altri. Entrambi restituiscono in teoria il 96%, ma il secondo concentra le vincite in pochi esiti. Cento possibilità non sono il programma dei prossimi cento giri."
+        ],
+        [
+          "L’offerta è un’altra cosa",
+          "Un titolo può scomparire quando passi dal filtro dello studio al filtro del bonus. Il primo identifica il produttore, il secondo riguarda una promozione. Se restano 100 € di requisito e il gioco contribuisce al 20%, una puntata di dieci euro riduce il requisito di due euro. Restano 98 €. Non cambia l’RTP. Controlla separatamente scadenza e puntata massima."
+        ],
+        [
+          "A chi rivolgersi?",
+          "Lo [studio|studios] sviluppa il gioco. Se manca una vincita, invia all’operatore nome del gioco, codice del turno e ora. Per un prelievo in ritardo serve il riferimento dell’operazione.",
+          "Allega la regola e il calcolo: «Il 20× è stato applicato ai dieci centesimi della linea o all’euro totale?». Se si tratta del bonus, indica la promozione e chiedi quale importo è stato conteggiato. Una foto dei rulli non risponde a queste domande."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Comment comparer les éditeurs de machines à sous en ligne ?",
+      "summary": "Deux jeux du même casino peuvent venir de studios différents. Comment lire leurs tableaux des gains et à qui signaler un paiement manquant ?",
+      "sections": [
+        [
+          "Qui a créé le jeu ?",
+          "Notre avis sur [GoldenMina] présente Hellmageddon de Hacksaw Gaming et Aztec Legends Spins de Red Tiger. Retrouvez les studios dans l’[annuaire des éditeurs|directory] et ouvrez les tableaux des gains. Les symboles identiques doivent-ils former une ligne ou un groupe ?",
+          "Le filtre par studio indique qui a créé le jeu. Le prix d’un tour, les exceptions au rôle du joker et la part des mises retenue pour un bonus relèvent de documents différents."
+        ],
+        [
+          "Une comparaison vérifiable",
+          "Notez le titre complet, la date et l’opérateur dont vous consultez les règles. Réservez une colonne à chaque version, même si les noms sont identiques. Une donnée absente ne se déduit pas de la fiche d’une édition voisine.",
+          "Voici les informations tirées des descriptions de jeux de SpinCresta. Un tiret indique que le passage cité ne donne aucun taux, pas que ce taux vaut zéro.",
+          "|Jeu|Studio ou source|TRJ\n|Hellmageddon|Hacksaw Gaming|—\n|Aztec Legends Spins|Red Tiger|—\n|Sugar Rush Xmas|[GETX]|96,5%",
+          "Dans la dernière ligne, GETX est l’opérateur et non l’éditeur. L’avis donne un taux pour un seul titre. Avec deux valeurs inconnues, impossible de classer ces trois jeux ou d’en déduire une moyenne pour tout un studio.",
+          "La rubrique en direct de GoldenMina attribue Crazy Time et Lightning Roulette à Evolution. Ces références permettent d’identifier le studio. Les compter parmi les machines à sous gonflerait artificiellement le catalogue."
+        ],
+        [
+          "Lire le tableau des gains",
+          "La [norme britannique sur l’information des joueurs|rules] fournit des repères pour comparer règles et gains. Étudiez le schéma à côté du multiplicateur. Trois symboles identiques à l’écran peuvent donner des résultats très différents.",
+          "- **Lignes :** repérez le premier rouleau et le tracé de la ligne active. Des symboles sur la même rangée ne suffisent pas toujours.",
+          "- **Groupes :** combien de symboles doivent se toucher ? Les diagonales comptent-elles ?",
+          "- **Jokers :** vérifiez les exceptions. Un joker peut remplacer un symbole ordinaire sans remplacer celui qui déclenche le bonus.",
+          "- **Unité :** le montant est-il fixe, exprimé en crédits ou calculé sur une ligne ou sur la totalité de la mise ?",
+          "Imaginez dix lignes à dix centimes. Le tour coûte un euro. Un gain de 20× vaut deux euros sur une ligne et vingt euros sur la mise globale. Cet exemple ne décrit aucun des trois jeux du tableau."
+        ],
+        [
+          "Comprendre le TRJ",
+          "Supposons un [taux de retour théorique|RTP] de 96 % pour une version et de 94 % pour l’autre. Pour 10 000 € de mises, les gains attendus sont de 9 600 € et 9 400 € respectivement. **Il s’agit des mises cumulées, pas du dépôt.** Chaque somme rejouée compte. Ces chiffres ne prédisent pas le résultat d’une soirée.",
+          "Retranchez ces montants des 10 000 € engagés. La perte attendue atteint respectivement 400 et 600 €. Les deux points d’écart ne signifient pas qu’un joueur terminera sa soirée avec 200 € de plus qu’un autre.",
+          "### Un même taux, deux répartitions",
+          "Deux jeux fictifs proposent chacun cent résultats équiprobables pour une mise d’un euro. Le premier verse deux euros dans 48 cas et rien dans les autres. Le second verse 24 euros dans quatre cas et rien dans les autres. Le total des gains possibles est de 96 euros dans les deux cas, soit un taux de retour de 96 %.",
+          "Le premier distribue souvent de petits gains. Le second concentre la même valeur sur quelques résultats rares. Cette dispersion permet de comprendre la volatilité. Les cent possibilités ne constituent pas le programme des cent prochains tours. Un résultat peut se répéter."
+        ],
+        [
+          "Jeu et promotion",
+          "Un titre peut figurer dans la liste d’un studio et disparaître lorsque vous activez le filtre des bonus. Le premier filtre indique l’éditeur, le second précise les jeux admis pour une offre. Même un titre admis peut ne compter que partiellement.",
+          "Il reste par exemple 100 € à miser. Si le jeu contribue à hauteur de 20 %, une mise de dix euros réduit l’exigence de deux euros. Il reste 98 €. Ce pourcentage ne modifie ni le TRJ ni la probabilité d’un symbole. Vérifiez aussi l’échéance et la mise maximale."
+        ],
+        [
+          "À qui s’adresser ?",
+          "Le [studio|studios] développe le jeu. Si un gain manque, indiquez à l’opérateur le jeu, le numéro du tour et l’heure. Pour un retrait en retard, donnez la référence de la transaction.",
+          "Joignez la règle et le calcul. « Le multiplicateur 20× porte-t-il sur les dix centimes de la ligne ou sur l’euro du tour ? » Pour un bonus, précisez l’offre et demandez le taux et le montant retenus. Une capture des rouleaux ne suffit pas."
+        ]
+      ]
+    },
+    "pt": {
+      "title": "Como comparar fornecedores de slots online",
+      "summary": "Duas slots do mesmo casino podem ser de estúdios diferentes. Como comparar as tabelas de pagamentos e a quem comunicar a falta de um prémio?",
+      "sections": [
+        [
+          "Quem criou o jogo?",
+          "A análise da [GoldenMina] inclui Hellmageddon da Hacksaw Gaming e Aztec Legends Spins da Red Tiger. Procure os estúdios no [diretório de fornecedores|directory] e abra as tabelas de pagamentos. Os símbolos iguais têm de ficar numa linha ou formar um grupo?",
+          "O filtro do estúdio identifica o criador. O custo de cada jogada, as regras do símbolo substituto e a contribuição para um bónus constam de documentos diferentes."
+        ],
+        [
+          "Uma comparação que se pode verificar",
+          "Anote o título, a versão, a data e o operador. A tabela resume apenas as informações expressas nas análises da SpinCresta. O travessão significa «não indicado nesta passagem», não zero.",
+          "|Jogo|Estúdio ou fonte|RTP\n|Hellmageddon|Hacksaw Gaming|—\n|Aztec Legends Spins|Red Tiger|—\n|Sugar Rush Xmas|[GETX]|96,5%",
+          "GETX é o operador referido na análise, não o criador do jogo. Um único valor não permite ordenar três jogos por retorno. Na secção ao vivo da GoldenMina, Crazy Time e Lightning Roulette são da Evolution. Contá-los como slots inflacionaria o catálogo."
+        ],
+        [
+          "A que se aplica o multiplicador?",
+          "A [norma britânica sobre informação de jogo|rules] ajuda a identificar os elementos a comparar. Verifique a direção das linhas, o número mínimo de símbolos contíguos e as exceções à substituição de símbolos especiais.",
+          "Dez linhas a dez cêntimos custam um euro. Um prémio de 20× vale dois euros se incidir sobre a linha e vinte se incidir sobre o total. Este exemplo é hipotético, não a regra dos jogos da tabela."
+        ],
+        [
+          "Como interpretar o RTP",
+          "Imagine um [retorno teórico|RTP] de 96% numa versão e de 94% noutra. Para 10 000 € em apostas, os prémios esperados são de 9 600 € e 9 400 €, respetivamente. **Conta o total apostado, não o depósito.** Cada nova aposta entra na conta. Não é uma previsão para uma sessão.",
+          "Subtraindo os prémios aos 10 000 € apostados, as perdas esperadas são 400 e 600 €. A diferença de 200 € não prevê o resultado de uma pessoa.",
+          "Imagine cem resultados equiprováveis para uma aposta de um euro. Um jogo paga dois euros em 48 casos e nada nos restantes. Outro paga 24 euros em quatro casos. Ambos têm retorno de 96%, mas o segundo concentra os prémios em menos resultados. As cem possibilidades não são uma sequência programada de cem jogadas."
+        ],
+        [
+          "Elegibilidade para o bónus",
+          "Se faltarem 100 € para cumprir um requisito e o jogo contribuir a 20%, uma aposta de dez euros reduz o montante em falta em dois euros. Restam 98 €. Essa percentagem não altera o RTP. Verifique à parte o prazo e a aposta máxima."
+        ],
+        [
+          "A quem recorrer?",
+          "O [estúdio|studios] desenvolve o jogo. Se faltar um prémio, envie ao operador o nome do jogo, o número da ronda e a hora. Se um levantamento demorar, indique a referência da operação.",
+          "Se o problema for um multiplicador, indique o valor da linha, a aposta total e a regra. Se for o saldo promocional, identifique a oferta e peça a percentagem e o montante contabilizados. A captura dos rolos não responde a nenhuma destas questões."
+        ]
+      ]
+    },
+    "pl": {
+      "title": "Jak porównać dostawców automatów online?",
+      "summary": "Dwie gry w tym samym kasynie mogą pochodzić z różnych studiów. Jak porównać tabele wygranych i komu zgłosić brak wypłaty?",
+      "sections": [
+        [
+          "Kto stworzył grę?",
+          "W recenzji [GoldenMina] wymieniamy Hellmageddon studia Hacksaw Gaming oraz Aztec Legends Spins studia Red Tiger. Odszukaj studia w [katalogu dostawców|directory] i otwórz tabele wygranych. Czy takie same symbole muszą leżeć na linii, czy tworzyć grupę?",
+          "Filtr studia odpowiada na pytanie o twórcę. Koszt obrotu, działanie symbolu zastępczego i udział w obrocie bonusem trzeba sprawdzić osobno."
+        ],
+        [
+          "Porównanie, które da się odtworzyć",
+          "Zapisz pełny tytuł, wersję, operatora i datę. W tabeli podajemy wyłącznie to, co wynika z opisów SpinCresta. Kreska oznacza brak liczby w danym fragmencie, nie zerowy zwrot.",
+          "|Gra|Studio lub źródło|RTP\n|Hellmageddon|Hacksaw Gaming|—\n|Aztec Legends Spins|Red Tiger|—\n|Sugar Rush Xmas|[GETX]|96,5%",
+          "GETX jest tu operatorem, nie producentem. Jedna liczba nie pozwala uszeregować trzech gier. W sekcji gier na żywo GoldenMina przypisuje Crazy Time i Lightning Roulette firmie Evolution. Wliczenie tych tytułów do automatów zawyżyłoby wynik."
+        ],
+        [
+          "Mnożnik czego?",
+          "[Brytyjska norma dotycząca informacji o grach|rules] daje punkt odniesienia do porównania tabel. Sprawdź kierunek linii, minimalną liczbę sąsiadujących symboli i wyjątki dla symbolu zastępczego.",
+          "Przy dziesięciu liniach po 10 groszy obrót kosztuje złotówkę. Mnożnik 20× oznacza dwa złote, jeśli dotyczy linii, albo dwadzieścia złotych, jeśli dotyczy całości. To przykład rachunku, a nie zasada któregoś z wymienionych tytułów."
+        ],
+        [
+          "Jak odczytać RTP?",
+          "Załóżmy, że [teoretyczny zwrot|RTP] w jednej wersji wynosi 96%, a w drugiej 94%. Przy łącznych stawkach 10 000 zł oczekiwana suma wygranych wynosi odpowiednio 9600 i 9400 zł. **Liczy się obrót, nie wpłata.** Każda ponownie postawiona kwota zwiększa obrót. Wynik jednej sesji może być zupełnie inny.",
+          "Oczekiwane straty przy takim obrocie wynoszą odpowiednio 400 i 600 zł. Różnica nie przesądza o wyniku sesji. Wyobraź sobie sto równoprawdopodobnych wyników zakładu za złotówkę. Pierwsza gra płaci po dwa złote w 48 przypadkach, druga po 24 złote w czterech. Pozostałe wyniki nie płacą. Obie mają RTP 96%, ale druga skupia wypłaty w rzadkich zdarzeniach. Sto możliwości nie stanowi harmonogramu stu obrotów."
+        ],
+        [
+          "Warunki promocji",
+          "Jeśli brakuje 100 zł do wykonania obrotu bonusem, a gra liczy się w 20%, zakład za dziesięć złotych zmniejszy wymóg tylko o dwa. Pozostanie 98 zł. Ten procent nie zastępuje RTP. Osobno sprawdź termin i maksymalną stawkę."
+        ],
+        [
+          "Do kogo napisać?",
+          "[Studio|studios] tworzy grę. Jeśli brakuje wygranej, podaj operatorowi tytuł gry, numer rundy i godzinę. Przy opóźnionej wypłacie podaj numer transakcji.",
+          "Do reklamacji dołącz regułę i obliczenie. Zapytaj, czy 20× dotyczyło linii, czy całej stawki. Przy bonusie podaj nazwę promocji i poproś o kwotę zaliczoną do obrotu."
+        ]
+      ]
+    },
+    "fi": {
+      "title": "Näin vertaat kolikkopelien valmistajia",
+      "summary": "Saman kasinon pelit voivat olla eri studioilta. Miten vertaat voittotaulukoita ja kenelle ilmoitat, jos voitto puuttuu tililtä?",
+      "sections": [
+        [
+          "Kuka teki pelin?",
+          "[GoldenMina]-arvostelussa mainitaan Hacksaw Gamingin Hellmageddon ja Red Tigerin Aztec Legends Spins. Etsi studiot [pelivalmistajien luettelosta|directory] ja avaa pelien voittotaulukot. Pitääkö samojen symbolien osua linjalle vai muodostaa ryhmä?",
+          "Studiosuodatin kertoo tekijän. Kierroksen hinta, korvaavan symbolin poikkeukset ja bonuksen kierrätykseen laskettava osuus selviävät eri asiakirjoista."
+        ],
+        [
+          "Vertailu, jonka voi tarkistaa",
+          "Kirjaa koko nimi, versio, päiväys ja operaattori. Taulukossa on vain se, mikä käy ilmi SpinCrestan peliarvioista. Viiva merkitsee puuttuvaa tietoa, ei nollan prosentin palautusta.",
+          "|Peli|Studio tai lähde|Palautus\n|Hellmageddon|Hacksaw Gaming|—\n|Aztec Legends Spins|Red Tiger|—\n|Sugar Rush Xmas|[GETX]|96,5%",
+          "GETX on tässä operaattori, ei pelivalmistaja. Yksi luku ei riitä kolmen pelin järjestämiseen. GoldenMinan liveosiossa Crazy Time ja Lightning Roulette yhdistetään Evolutioniin. Niitä ei pidä laskea mukaan kolikkopelien määrään."
+        ],
+        [
+          "Mistä kerroin lasketaan?",
+          "[Britannian pelitietoja koskeva standardi|rules] auttaa voittotaulukoiden vertailussa. Tarkista linjan suunta, vierekkäisten symbolien vähimmäismäärä ja se, mitä erikoismerkkiä villi symboli ei korvaa.",
+          "Kymmenen linjaa kymmenen sentin linjapanoksella maksaa euron. Merkintä 20× antaa kaksi euroa linjapanoksesta tai kaksikymmentä euroa kokonaispanoksesta. Tämä on laskuesimerkki, ei taulukon pelien sääntö."
+        ],
+        [
+          "Mitä RTP kertoo?",
+          "Oletetaan, että [teoreettinen palautusprosentti|RTP] on yhdessä versiossa 96 ja toisessa 94. Kun panokset ovat yhteensä 10 000 euroa, voittojen odotusarvot ovat 9 600 ja 9 400 euroa. **Kyse on panosten summasta, ei talletuksesta.** Myös uudelleen pelattu raha lasketaan mukaan. Luvut eivät ennusta yhden illan tulosta.",
+          "Kun odotetut voitot vähentää panoksista, odotetut tappiot ovat 400 ja 600 euroa. Ero ei ennusta illan lopputulosta. Kuvittele sata yhtä todennäköistä tulosta euron panokselle. Yksi peli maksaa kahden euron voiton 48 tapauksessa ja muuten ei mitään. Toinen maksaa 24 euroa neljässä tapauksessa. Molempien palautus on 96 %, mutta jälkimmäisen voitot ovat harvemmassa. Mahdollisten tulosten luettelo ei määrää seuraavien sadan kierroksen järjestystä."
+        ],
+        [
+          "Bonus on eri asia",
+          "Jos kierrätettävää on sata euroa ja peli kerryttää kierrätystä 20 %, kymmenen euron panos pienentää vaatimusta vain kahdella eurolla. Jäljelle jää 98 euroa. Tämä prosentti ei muuta palautusprosenttia. Tarkista myös määräaika ja enimmäispanos."
+        ],
+        [
+          "Keneen otat yhteyttä?",
+          "[Pelistudio|studios] kehittää pelin. Jos voitto puuttuu, kerro kasinolle pelin nimi, kierrostunnus ja kellonaika. Jos kotiutus viipyy, ilmoita maksutapahtuman tunnus.",
+          "Liitä riitatilanteessa mukaan sääntö ja laskelma. Kysy, koskiko 20× linjaa vai koko panosta. Jos kyse on bonuksesta, kerro tarjouksen nimi ja pyydä kierrätykseen kirjattua summaa."
+        ]
+      ]
+    },
+    "hi": {
+      "title": "ऑनलाइन स्लॉट बनाने वाली कंपनियों की तुलना कैसे करें?",
+      "summary": "एक ही कैसीनो में अलग-अलग स्टूडियो के गेम मिलते हैं। उनकी भुगतान तालिका कैसे पढ़ें और जीत की रकम न मिले तो किससे बात करें?",
+      "sections": [
+        [
+          "गेम किसने बनाया?",
+          "[GoldenMina] की समीक्षा में Hacksaw Gaming का Hellmageddon और Red Tiger का Aztec Legends Spins शामिल हैं। [कंपनियों की सूची|directory] में स्टूडियो ढूँढें और दोनों गेम की भुगतान तालिकाएँ खोलें। क्या एक जैसे चिह्न एक लाइन में आने चाहिए या उनका समूह बनना चाहिए?",
+          "स्टूडियो फ़िल्टर से पता चलता है कि गेम किसने बनाया। एक स्पिन की लागत, दूसरे चिह्न की जगह लेने वाले चिह्न के अपवाद और बोनस में गिनी जाने वाली रकम अलग-अलग जगहों पर देखनी पड़ती है।"
+        ],
+        [
+          "ऐसा मिलान जिसे फिर जाँचा जा सके",
+          "पूरा नाम, संस्करण, तारीख और ऑपरेटर लिखें। तालिका में केवल वही आँकड़े हैं जो SpinCresta की गेम समीक्षाओं में बताए गए हैं। डैश का मतलब उस विवरण में आँकड़ा नहीं मिला है, शून्य रिटर्न नहीं।",
+          "|गेम|स्टूडियो या स्रोत|RTP\n|Hellmageddon|Hacksaw Gaming|—\n|Aztec Legends Spins|Red Tiger|—\n|Sugar Rush Xmas|[GETX]|96.5%",
+          "यहाँ GETX समीक्षा का ऑपरेटर है, गेम बनाने वाला स्टूडियो नहीं। एक आँकड़े से तीनों गेम की रैंकिंग नहीं बन सकती। GoldenMina के लाइव सेक्शन में Crazy Time और Lightning Roulette को Evolution के गेम बताया गया है। इन्हें स्लॉट में गिनने से कैटलॉग का आकार बढ़ा-चढ़ाकर दिखेगा।"
+        ],
+        [
+          "गुणक किस रकम पर लगता है?",
+          "[खेल की जानकारी पर ब्रिटिश मानक|rules] तालिकाएँ समझने के लिए उपयोगी संदर्भ है। लाइन की दिशा, पास-पास आने वाले चिह्नों की न्यूनतम संख्या और वाइल्ड चिह्न के अपवाद देखें।",
+          "दस लाइनों पर दस-दस पैसे लगाने से एक स्पिन की कीमत एक रुपया है। 20× यदि एक लाइन पर लागू है तो दो रुपये और कुल दाँव पर लागू है तो बीस रुपये मिलेंगे। यह गणना का उदाहरण है, ऊपर की तालिका के किसी गेम का नियम नहीं।"
+        ],
+        [
+          "RTP का मतलब",
+          "मान लें कि एक संस्करण में [सैद्धांतिक रिटर्न|RTP] 96% और दूसरे में 94% है। कुल ₹10,000 के दाँव पर अपेक्षित भुगतान क्रमशः ₹9,600 और ₹9,400 है। **यह कुल दाँव है, जमा राशि नहीं।** दोबारा लगाई गई रकम भी गिनी जाती है। इससे एक शाम के नतीजे का अनुमान नहीं लगाया जा सकता।",
+          "कुल दाँव में से अपेक्षित भुगतान घटाने पर अपेक्षित घाटा ₹400 और ₹600 है। यह अंतर किसी एक शाम का नतीजा नहीं बताता। एक रुपये के दाँव के सौ बराबर संभावना वाले नतीजे मानें। पहला गेम 48 नतीजों में दो-दो रुपये देता है। दूसरा चार में 24-24 रुपये देता है। बाकी में कुछ नहीं मिलता। दोनों का रिटर्न 96% है, लेकिन दूसरे में इनाम दुर्लभ हैं। सौ संभावनाएँ अगले सौ स्पिन का तय क्रम नहीं हैं।"
+        ],
+        [
+          "बोनस की शर्त अलग है",
+          "अगर बोनस की शर्त पूरी करने के लिए अभी ₹100 का दाँव बाकी है और गेम का योगदान 20% है, तो दस रुपये लगाने से केवल दो रुपये गिने जाएँगे। ₹98 बाकी रहेंगे। यह प्रतिशत RTP नहीं बदलता। समय सीमा और अधिकतम दाँव अलग से देखें।"
+        ],
+        [
+          "किससे संपर्क करें?",
+          "[स्टूडियो|studios] गेम बनाता है। जीत की रकम न मिले तो ऑपरेटर को गेम का नाम, राउंड नंबर और समय बताएँ। निकासी में देरी हो तो लेनदेन का नंबर दें।",
+          "शिकायत में नियम और अपनी गणना दें। पूछें कि 20× एक लाइन पर लगा था या पूरे स्पिन पर। बोनस का मामला हो तो ऑफ़र का नाम और उसमें गिनी गई रकम माँगें।"
+        ]
+      ]
+    }
+  }
+}

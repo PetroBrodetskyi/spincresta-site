@@ -179,6 +179,39 @@ test('22Bet Partners news is text-only with eight localized reviews and no homep
   }
 });
 
+test('text-only gambling guides retain their evidence and localized links in static HTML', () => {
+  const slugs = ['australian-pokies', 'online-blackjack-australia', 'mobile-vs-desktop-slots',
+    'compare-slot-providers', 'online-gambling-south-africa'];
+  const read = path => fs.readFileSync('.' + path + 'index.html', 'utf8');
+  for (const slug of slugs) {
+    const source = JSON.parse(fs.readFileSync('tools/news/' + slug + '.json', 'utf8'));
+    assert.equal(source.textOnly, true);
+    for (const lang of Object.keys(newsIndex)) {
+      const root = lang === 'en' ? '/' : '/' + lang + '/';
+      const href = root + 'articles/' + slug + '/';
+      const story = read(href).split('<article class="news-story')[1].split('</article>')[0];
+      assert.doesNotMatch(story, /<img\b/);
+      const tables = [...story.matchAll(/<table class="article-comparison">([\s\S]*?)<\/table>/g)];
+      assert.equal(tables.length, 1, href);
+      const [head, ...rows] = [...tables[0][1].matchAll(/<tr>(.*?)<\/tr>/g)].map(match => match[1]);
+      assert.equal((head.match(/scope="col"/g) || []).length, 3, href);
+      assert.ok(rows.length >= 3, href);
+      for (const row of rows) {
+        assert.match(row, /^<th scope="row">.+?<\/th><td>.+?<\/td><td>.+?<\/td>$/, href);
+      }
+      assert.ok(!read(root).includes(href), href);
+      for (const url of Object.values(source.sources)) assert.ok(story.includes('href="' + url + '"'), href + url);
+      for (const target of Object.values(source.links)) {
+        const [path, fragment] = (root + target).split('#');
+        assert.ok(story.includes('href="' + root + target + '"'), href + target);
+        const destination = read(path);
+        if (fragment) assert.ok(destination.includes('id="' + fragment + '"'), path + fragment);
+        if (target === source.links.AU) assert.ok(destination.includes('href="' + href + '"'), path + href);
+      }
+    }
+  }
+});
+
 test('each news archive links the same localized articles as search, newest first', () => {
   assert.equal(Object.keys(newsIndex).length, 10);
   const read = route => fs.readFileSync('.' + route + 'index.html', 'utf8');

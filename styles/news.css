@@ -131,6 +131,29 @@
   color: var(--editorial-blue, #164586);
 }
 
+.article-comparison {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: var(--type-small, 0.875rem);
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+.article-comparison :is(th, td) {
+  padding: clamp(6px, 1vw, 12px);
+  border: 1px solid var(--surface-border);
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.article-comparison th {
+  color: var(--section-accent);
+  background: var(--surface-section);
+}
+
 .news-story .cta-secondary {
   display: flex;
   margin-inline-start: auto;
