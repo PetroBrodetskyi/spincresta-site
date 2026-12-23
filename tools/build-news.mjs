@@ -17,10 +17,7 @@ const route = (lang, post) => archive(lang) + (post ? post.slug + '/' : '');
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const json = value => JSON.stringify(value).replaceAll('<', '\\u003c');
 const newsStyles = version => `<link rel="stylesheet" href="/styles/news.css?v=${version}" />`;
-const stylesheet = newsStyles('20261222-mobile-row');
-const sectionsHaveTables = (post, lang) => post?.translations[lang].sections.some(
-  ([, ...body]) => body.some(line => line.startsWith('|'))
-);
+const stylesheet = newsStyles('20261223-article-lists');
 const categoryIcons = { spincresta: 'star', news: 'news', igaming: 'games', events: 'calendar', guides: 'book' };
 const newsIcon = siteIconMarkup('news', 'site-icon site-icon--heading');
 const guideCover = '/images/articles/casino-checklist.png';
@@ -146,29 +143,33 @@ function guide(lang) {
   const date = html.match(/<time datetime="(\d{4}-\d{2}-\d{2})"/)?.[1];
   if (!date) throw Error('Missing guide publication date: ' + lang);
   return { href, title: html.match(/<h1 id="article-title">([^<]+)<\/h1>/)[1],
-    image: guideCover, artStyle: 'illustration',
     category: 'guides', date };
 }
 
-function articleItems(lang, { cardsOnly = false, except } = {}) {
-  const items = posts.filter(p => p !== except && !(cardsOnly && p.textOnly)).map(p => ({
-    title: p.translations[lang].title, href: route(lang, p), image: p.image, date: p.date, category: p.category, artStyle: p.artStyle
+function articleItems(lang, except) {
+  const items = posts.filter(p => p !== except).map(p => ({
+    title: p.translations[lang].title, href: route(lang, p), date: p.date, category: p.category
   }));
   items.push(guide(lang));
   return items.sort((a, b) => b.date.localeCompare(a.date));
 }
 
-function cards(lang, { home = false, except } = {}) {
-  return '<div class="news-grid">' + articleItems(lang, { cardsOnly: true, except }).slice(0, home ? 5 : 3).map(item =>
-    `<article class="news-card" data-article-category="${item.category}"><div class="news-art${item.artStyle === 'illustration' ? ' news-art--illustration' : ''}"><img src="${item.image}" alt="" loading="lazy" /></div>
-      <div class="news-copy"><h3><a href="${item.href}">${escape(item.title)}</a></h3>${meta(lang,item)}</div></article>`).join('\n') + '</div>';
+function relatedCards(lang, post) {
+  return '<div class="news-grid">' + articleItems(lang, post).slice(0, 4).map(item =>
+    `<article class="news-card"><div class="news-copy"><h3><a href="${item.href}">${escape(item.title)}</a></h3>${meta(lang,item)}</div></article>`).join('\n') + '</div>';
 }
 
 function homeSection(lang) {
+  const groups = archiveGroups(lang).filter(group => group.entries.length)
+    .sort((a, b) => b.entries[0].date.localeCompare(a.entries[0].date));
   return `<!-- news:start -->
         <section class="home-showcase-section news-home" aria-labelledby="news-title">
           <div class="news-row"><h2 id="news-title">${newsIcon} ${newsCopy[lang].news}</h2><a class="cta-secondary" href="${archive(lang)}">${newsCopy[lang].all}</a></div>
-          ${cards(lang, {home:true})}
+          <div class="news-grid news-categories">${groups.map(({key, label, entries}) =>
+            `<section class="news-category" aria-labelledby="home-articles-${key}">
+              <h3 id="home-articles-${key}">${label}</h3>
+              <ul>${entries.map(item => `<li><a href="${item.href}">${escape(item.title)}<time datetime="${item.date}">${formattedDate(lang, item.date)}</time></a></li>`).join('\n')}</ul>
+            </section>`).join('\n')}</div>
         </section>
         <!-- news:end -->`;
 }
@@ -196,7 +197,7 @@ function archiveContent(lang) {
         ${groups.map(({key, label, entries}) => `<section aria-labelledby="category-${key}">
           <h2 id="category-${key}">${label}</h2>
           ${entries.length ? `<ul>
-            ${entries.map(item => `<li><a href="${item.href}"><span>${escape(item.title)}</span><time datetime="${item.date}">${formattedDate(lang, item.date)}</time>${siteIconMarkup('chevron-down', 'site-icon', 16)}</a></li>`).join('\n            ')}
+            ${entries.map(item => `<li><a href="${item.href}"><span>${escape(item.title)}</span><time datetime="${item.date}">${formattedDate(lang, item.date)}</time></a></li>`).join('\n            ')}
           </ul>` : `<p>${escape(ui.emptyCategory)}</p>`}
         </section>`).join('\n        ')}
       </div>
@@ -225,7 +226,7 @@ function content(lang, post) {
       </div>
       ${articleFeedbackSection(lang,post.slug)}
     </div>
-    </article><section class="article-related container" aria-labelledby="related"><h2 id="related">${ui.more}</h2>${cards(lang,{except:post})}</section>`;
+    </article><section class="article-related container" aria-labelledby="related"><h2 id="related">${newsIcon} ${ui.more}</h2>${relatedCards(lang,post)}</section>`;
 }
 
 function countryDirectory(lang) {
@@ -290,7 +291,7 @@ function head(lang, post) {
     <script type="application/ld+json">${json(graph)}</script>
     <link rel="stylesheet" href="/styles.css" />
     <link rel="stylesheet" href="/styles/blog.css" />
-    ${sectionsHaveTables(post, lang) ? newsStyles('20261223-article-tables') : stylesheet}${post ? '\n    ' + articleFeedbackScript : ''}
+    ${stylesheet}${post ? '\n    ' + articleFeedbackScript : ''}
     <link rel="icon" type="image/png" href="/favicon-64.png" />
   </head>
   <body class="blog-article-page"${post ? ' data-article="' + post.slug + '"' : ''} data-page="articles" data-language="${lang}">`;

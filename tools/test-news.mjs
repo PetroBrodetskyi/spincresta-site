@@ -19,7 +19,7 @@ test('all archive categories have navigation and a section, including empty ones
     const sections = [...catalog.matchAll(/<h2 id="category-([\w-]+)">[^<]+<\/h2>\s*([\s\S]*?)<\/section>/g)];
     assert.deepEqual(keys, sections.map(m => m[1]), lang);
     assert.deepEqual(keys, articleCategories, lang);
-    assert.doesNotMatch(catalog, /<button|news-card|cta-secondary|data-article-filters/);
+    assert.doesNotMatch(catalog, /<button|news-card|cta-secondary|data-article-filters|#chevron-down/);
     assert.doesNotMatch(html, /article-filters\.js/);
     for (const [, key, list] of sections) {
       assert.ok(menu.includes('<span>' + newsCopy[lang].categories[key] + '</span>'));
@@ -128,7 +128,7 @@ test('slots and crash comparison preserves shared facts, reference parity, artwo
     assert.ok(newsIndex[lang].items.some(item => item.href === href), lang);
     for(const page of [root,root+'articles/']) {
       const listing=fs.readFileSync('.'+page+'index.html','utf8');
-      assert.equal(listing.includes(`src="${post.image}"`), page === root, lang);
+      assert.ok(!listing.includes(`src="${post.image}"`), lang);
       assert.ok(listing.includes(`href="${href}"`),lang);
     }
   }
@@ -159,7 +159,7 @@ test('sports betting keeps the same evidence, localized reviews and cover in eve
   }
 });
 
-test('22Bet Partners news is text-only with eight localized reviews and no homepage link', () => {
+test('22Bet Partners news is text-only with eight localized reviews and a homepage link', () => {
   const slug = '22bet-partners-closure';
   const brands = ['22bet', 'betlabel', 'azurslot', '22casino', 'koifortune', 'safecasino', '22bit', 'planbet'];
   for (const [lang, { items }] of Object.entries(newsIndex)) {
@@ -167,7 +167,7 @@ test('22Bet Partners news is text-only with eight localized reviews and no homep
     const read = path => fs.readFileSync('.' + path + 'index.html', 'utf8');
     const href = root + 'articles/' + slug + '/';
     assert.ok(items.some(item => item.href === href), lang);
-    assert.ok(!read(root).includes(slug), lang);
+    assert.ok(read(root).includes('href="' + href + '"'), lang);
     assert.ok(read(root + 'articles/').split('id="category-news">')[1].split('</section>')[0].includes(href), lang);
     const html = read(href);
     const story = html.split('<article class="news-story')[1].split('</article>')[0];
@@ -199,7 +199,7 @@ test('text-only gambling guides retain their evidence and localized links in sta
       for (const row of rows) {
         assert.match(row, /^<th scope="row">.+?<\/th><td>.+?<\/td><td>.+?<\/td>$/, href);
       }
-      assert.ok(!read(root).includes(href), href);
+      assert.ok(read(root).includes('href="' + href + '"'), href);
       for (const url of Object.values(source.sources)) assert.ok(story.includes('href="' + url + '"'), href + url);
       for (const target of Object.values(source.links)) {
         const [path, fragment] = (root + target).split('#');
@@ -218,10 +218,7 @@ test('each news archive links the same localized articles as search, newest firs
   for (const [lang, { items }] of Object.entries(newsIndex)) {
     const root = lang === 'en' ? '/' : '/' + lang + '/';
     const archive = root + 'articles/';
-    const cardLinks = items.filter(({ href }) => {
-      const source = JSON.parse(fs.readFileSync('tools/news/' + href.split('/').at(-2) + '.json', 'utf8'));
-      return !source.textOnly;
-    }).map(item => item.href);
+    const cardLinks = items.map(item => item.href);
     const main = read(archive).match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
     assert.ok(main.includes(newsCopy[lang].categoryLabel));
     const countries = main.match(/<div class="countries-cloud" data-static-article-countries>([\s\S]*?)<\/div>/)[1];
@@ -241,6 +238,7 @@ test('each news archive links the same localized articles as search, newest firs
     const guide = root + 'blog/how-to-choose-an-online-casino/';
     const guideCover = '/images/articles/casino-checklist.png';
     const guideHtml = read(guide);
+    assert.doesNotMatch(guideHtml, /article-archive-link/);
     assert.ok(fs.existsSync('.' + guideCover));
     const guideShare = 'https://spincresta.com/images/social/blog-how-to-choose-an-online-casino-v1.png';
     assert.ok(guideHtml.includes('property="og:image" content="' + guideShare + '"'));
@@ -254,6 +252,7 @@ test('each news archive links the same localized articles as search, newest firs
     const dates = items.map(({ label, href }) => {
       assert.ok(href.startsWith(archive));
       const html = read(href);
+      assert.doesNotMatch(html, /article-archive-link/);
       const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/)[1]);
       const story = graph['@graph'].find(node => node['@type'] === 'Article');
       assert.equal(story.headline, label);
@@ -273,8 +272,10 @@ test('each news archive links the same localized articles as search, newest firs
       assert.ok(html.includes('class="cta-secondary" href="' + archive + '"'));
       const menu = html.match(/<nav [^>]*data-editorial-contents>([\s\S]*?)<\/nav>/)[1];
       const related = html.match(/<section class="article-related container"[\s\S]*?<\/section>/)[0];
+      assert.match(related, /<h2 id="related"><svg [^>]*aria-hidden="true"[^>]*><use href="[^"]+#news"/);
       assert.ok(html.indexOf(related) > html.indexOf('</article>'));
-      const expectedRelated = [...cardLinks, guide].filter(path => path !== href).slice(0, 3);
+      assert.doesNotMatch(related, /<img\b/);
+      const expectedRelated = [...cardLinks, guide].filter(path => path !== href).slice(0, 4);
       assert.deepEqual([...related.matchAll(/<h3><a href="([^"]+)"/g)].map(m => m[1]), expectedRelated);
       assert.ok(html.indexOf('data-static-article-countries') > html.indexOf(related));
       assert.equal(latestReviewSection(html), sharedReviews);
@@ -292,13 +293,23 @@ test('each news archive links the same localized articles as search, newest firs
     });
     assert.deepEqual(dates, dates.toSorted().reverse());
     const home = read(root).split('<!-- news:start -->')[1].split('<!-- news:end -->')[0];
-    assert.match(home, /data-article-category="guides"><div class="news-art news-art--illustration"><img src="\/images\/articles\/casino-checklist.png"/);
-    for (const [card] of home.matchAll(/<article class="news-card"[\s\S]*?<\/article>/g)) {
-      assert.match(card, /<div class="news-meta"><span>[^<]+<\/span><time datetime="\d{4}-\d{2}-\d{2}">[^<]+<\/time>/);
+    assert.doesNotMatch(home, /<img\b|#chevron-down/);
+    const newest = [];
+    for (const [,key,list] of home.matchAll(/<h3 id="home-articles-([\w-]+)">[^<]+<\/h3>\s*<ul>([\s\S]*?)<\/ul>/g)) {
+      const entries = [...list.matchAll(/<li><a href="([^"]+)">[^<]+<time datetime="([\d-]+)">/g)];
+      assert.ok(entries.length, key);
+      const dates = entries.map(m => m[2]);
+      assert.deepEqual(dates, dates.toSorted().reverse(), key);
+      newest.push(dates[0]);
+      for (const [,href] of entries) {
+        assert.equal(key, href === guide ? 'guides' : JSON.parse(fs.readFileSync('tools/news/' + href.split('/').at(-2) + '.json')).category);
+      }
     }
+    assert.ok(newest.length);
+    assert.deepEqual(newest, newest.toSorted().reverse());
     assert.ok(home.includes('href="' + archive + '"'));
     assert.match(home, /<h2 id="news-title"><svg [^>]+>[\s\S]*?#news"/);
     assert.doesNotMatch(home, /[←→]/);
-    assert.deepEqual([...home.matchAll(/<h3><a href="([^"]+)"/g)].map(m => m[1]), [...cardLinks, guide].slice(0, 5));
+    assert.deepEqual([...home.matchAll(/<li><a href="([^"]+)"/g)].map(m => m[1]).sort(), [...cardLinks, guide].sort());
   }
 });
