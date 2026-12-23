@@ -3,6 +3,7 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { applySearchPriority } from './apply-search-priorities.mjs';
+import { countryReviewScope } from './country-review-scope.mjs';
 
 const ROOT = process.cwd();
 const YEAR = '2026';
@@ -295,7 +296,7 @@ const countryMetadata = (html, locale) => {
   return { title, description, location: `in ${country}`, displayCountry: country };
 };
 
-const replaceCountryExpertReview = (html, locale, data) => {
+const replaceCountryExpertReview = (html, locale) => {
   const header =
     locale === 'de'
       ? `<div class="expert-header">
@@ -325,8 +326,7 @@ const replaceCountryExpertReview = (html, locale, data) => {
   const body =
     locale === 'de'
       ? `<div class="expert-body">
-              <p>Unser Länder-Vergleich bündelt aktuelle Angaben von Anbietern, die Spieler ${data.location} ansprechen. Geprüft werden Lizenzhinweise, regionale Einschränkungen, Bonusbedingungen, Kassenlimits, KYC-Anforderungen und Werkzeuge für verantwortungsvolles Spielen.</p>
-              <p>Die Bewertung ist eine redaktionelle Einordnung öffentlich verfügbarer Informationen. Sie ist kein Nachweis dafür, dass wir bei jedem Anbieter ein Echtgeldkonto eröffnet oder Auszahlungen in jedem Land selbst durchgeführt haben.</p>
+              <p>${countryReviewScope.de}</p>
               <h3>Was wir bei jedem Anbieter prüfen</h3>
               <ul class="expert-methodology">
                 <li>Lizenzangaben, Betreiberidentität und Zulässigkeit für den Wohnsitz des Spielers</li>
@@ -337,11 +337,10 @@ const replaceCountryExpertReview = (html, locale, data) => {
               </ul>
               <h3>So entstehen die Ranglisten</h3>
               <p>Anbieter mit klaren Bedingungen, nachvollziehbaren Lizenzangaben, geeigneten Zahlungswegen und wirksamen Spielerschutzfunktionen werden höher eingeordnet. Werbepartnerschaften ersetzen diese Kriterien nicht.</p>
-              <p class="expert-disclaimer">Redaktionell aktualisiert: August ${YEAR}. Angaben und regionale Regeln können sich ändern. Prüfen Sie vor Registrierung und Einzahlung die aktuellen Bedingungen des Anbieters sowie die Hinweise der zuständigen Behörde. Glücksspiel ist nur für Volljährige und kann abhängig machen.</p>
+              <p class="expert-disclaimer">Angaben und regionale Regeln können sich ändern. Prüfen Sie vor Registrierung und Einzahlung die aktuellen Bedingungen des Anbieters sowie die Hinweise der zuständigen Behörde. Glücksspiel ist nur für Volljährige und kann abhängig machen.</p>
             </div>`
       : `<div class="expert-body">
-              <p>Our country comparison reviews current information published by operators serving players ${data.location}. We check licence disclosures, regional restrictions, bonus rules, cashier limits, KYC requirements, and safer-play controls.</p>
-              <p>The rating is an editorial assessment of publicly available information. It does not claim that we opened a real-money account or completed a withdrawal with every operator in every country.</p>
+              <p>${countryReviewScope.en}</p>
               <h3>What we check for every operator</h3>
               <ul class="expert-methodology">
                 <li>Licence details, operator identity, and eligibility for the player's place of residence</li>
@@ -352,7 +351,7 @@ const replaceCountryExpertReview = (html, locale, data) => {
               </ul>
               <h3>How rankings are decided</h3>
               <p>Operators rank higher when their terms are clear, licence information is traceable, payment routes fit the market, and safer-play controls are easy to find. Commercial relationships do not replace these criteria.</p>
-              <p class="expert-disclaimer">Editorially updated: August ${YEAR}. Offers and regional rules can change. Before registering or depositing, verify the operator's current terms and guidance from the relevant authority. Gambling is for adults only and can be addictive.</p>
+              <p class="expert-disclaimer">Offers and regional rules can change. Before registering or depositing, verify the operator's current terms and guidance from the relevant authority. Gambling is for adults only and can be addictive.</p>
             </div>`;
   html = html.replace(
     /<div class=["']expert-header["']>\s*<div class=["']expert-info["']>[\s\S]*?<\/div>\s*<\/div>/i,
@@ -447,7 +446,7 @@ for (const absolute of files) {
   } else if (countryPage) {
     const metadata = countryMetadata(html, locale);
     html = setMetadata(html, metadata.title, metadata.description);
-    html = replaceCountryExpertReview(html, locale, metadata);
+    html = replaceCountryExpertReview(html, locale);
     const legal = replaceLegalCopy(html, locale, metadata);
     html = legal.html;
     html = syncJsonLd(html, { ...metadata, locale, legalAnswer: legal.answer });

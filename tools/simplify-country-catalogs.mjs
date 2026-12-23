@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { COUNTRIES } from '../scripts/countries.js';
+import { countryReviewScope } from './country-review-scope.mjs';
 
 const labels = {
   en: 'Choose a country',
@@ -17,12 +18,30 @@ const labels = {
 };
 
 const root = new URL('../', import.meta.url);
+// Remove only the obsolete template stamp, not the localized player notice.
+const legacyReviewStamp = {
+  en: 'Editorially updated: August 2026.',
+  de: 'Redaktionell aktualisiert: August 2026.',
+  uk: 'Редакційне оновлення: серпень 2026 р.',
+  es: 'Actualizado editorialmente: agosto de 2026.',
+  fr: 'Mise à jour éditoriale\u00a0: août 2026.',
+  fi: 'Toimituksellisesti päivitetty: elokuu 2026.',
+  it: 'Aggiornamento editoriale: agosto 2026.',
+  pl: 'Aktualizacja redakcyjna: sierpień 2026 r.',
+  hi: 'अंतिम संपादकीय अपडेट: अगस्त 2026।',
+  pt: 'Última atualização editorial: agosto de 2026.',
+};
 
 export function simplifyCountryCatalog(html, locale, country) {
   const choose = labels[locale];
+  const notice = '<p class="expert-disclaimer">';
+  html = html.replace(notice + legacyReviewStamp[locale] + ' ', notice);
   if (!new RegExp(`<body\\b[^>]*\\bdata-country="${country.code.toUpperCase()}"`).test(html)) {
     throw new Error('Expected the country guide for ' + country.slug);
   }
+  // Normalize only the template introduction; leave criteria and rankings intact.
+  html = html.replace(/(<div class="expert-body">\s*)<p>[^<]*<\/p>\s*<p>[^<]*<\/p>(?=\s*<h3>[^<]*<\/h3>\s*<ul class="expert-methodology">)/,
+    (_, opening) => `${opening}<p>${countryReviewScope[locale]}</p>`);
   if (html.includes('class="content country-catalog-results"')) {
     return html.replace(/\n[ \t]*<details class="country-catalog-intro">[\s\S]*?<\/details>/, '');
   }

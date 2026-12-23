@@ -97,35 +97,45 @@ html:root body[data-country] .country-guide-carousel > div h3 {
 html:root body[data-country] .expert-review {
   --expert-accent: var(--editorial-blue);
   padding-block: var(--editorial-band-block-padding);
-  background: #f1f4f9;
+  background: #fff;
 }
 
-html:root body[data-country] .expert-review .expert-card {
+html:root body[data-country] .expert-review > .container {
+  width: 100%;
+  max-width: none;
+  margin-inline: auto;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 0;
-  padding: clamp(16px, 2.6vw, 36px);
-  border: 1px solid var(--surface-border);
-  border-radius: var(--radius-lg);
-  background: #fff;
-  box-shadow: none;
+  gap: clamp(16px, 2vw, 28px);
+}
+
+html:root body[data-country] .expert-review .container > .title {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  align-self: center;
+}
+
+/* Keep the byline in reading order while placing it in the section masthead. */
+html:root body[data-country] .expert-review .expert-card {
+  display: contents;
 }
 
 html:root body[data-country] .expert-review .expert-card > .expert-header {
   display: flex;
   flex-direction: row;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: flex-start;
   gap: 14px;
-  max-width: none;
+  max-width: 100%;
   min-height: 0;
-  margin: 0 0 20px;
-  padding: 0 0 20px;
+  margin: 0;
+  width: fit-content;
+  padding: 0;
   border: 0;
-  border-bottom: 1px solid var(--surface-border);
   border-radius: 0;
-  background: none;
+  background: transparent;
   box-shadow: none;
   text-align: left;
 }
@@ -136,17 +146,22 @@ html:root body[data-country] .expert-review .expert-header::after {
 }
 
 html:root body[data-country] .expert-review .expert-avatar {
-  width: 70px;
-  height: 70px;
-  flex: 0 0 70px;
+  width: 58px;
+  height: 58px;
+  flex: none;
   margin: 0;
   border: 0;
   box-shadow: none;
 }
 
 html:root body[data-country] .expert-review .expert-info {
-  flex: 1 1 175px;
-  align-items: start;
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: baseline;
+  justify-content: start;
+  gap: 3px 10px;
+  width: auto;
+  padding: 0;
   max-width: 100%;
   text-align: left;
 }
@@ -159,11 +174,16 @@ html:root body[data-country] .expert-review .expert-avatar img {
 }
 
 html:root body[data-country] .expert-review .expert-meta {
+  grid-column: 1 / -1;
   max-width: none;
   text-align: left;
 }
 
-/* The light card needs its own text palette at every viewport width. */
+html:root body[data-country] .expert-review .expert-byline-label {
+  grid-column: 1 / -1;
+}
+
+/* Text and controls share the light editorial palette at every viewport width. */
 html:root body[data-country] .expert-review .expert-card :is(
   .expert-byline-label, .expert-meta, .expert-body > p, .expert-criteria li
 ) {
@@ -177,12 +197,23 @@ html:root body[data-country] .expert-review .expert-card :is(
 }
 
 html:root body[data-country] .expert-review .expert-role {
-  color: var(--editorial-blue);
+  color: var(--text-main);
+  font-size: var(--type-ui);
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
 }
 
 html:root body[data-country] .expert-review .expert-card .expert-linkedin {
   color: var(--editorial-blue);
-  border-color: var(--surface-border-strong);
+  grid-column: 1 / -1;
+  justify-self: start;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: .15em;
 }
 
 html:root body[data-country] .expert-review .expert-card .expert-linkedin:hover {
@@ -197,10 +228,13 @@ html:root body[data-country] .expert-review .expert-card
 
 html:root body[data-country] .expert-review .expert-card > .expert-body {
   display: grid;
+  grid-column: 1 / -1;
   grid-template-columns: minmax(0, 1fr);
-  gap: 12px;
-  padding: 0;
+  gap: 14px;
+  padding: clamp(20px, 2vw, 32px) 0 0;
   border: 0;
+  border-top: 1px solid var(--surface-border-strong);
+  border-radius: 0;
   background: none;
   box-shadow: none;
 }
@@ -224,14 +258,21 @@ html:root body[data-country] .expert-review .expert-card > .expert-body > :is(p,
 }
 
 html:root body[data-country] .expert-review .expert-card > .expert-body > h3 {
-  margin-block-start: 8px;
+  margin-block-start: 10px;
   color: var(--text-main);
+}
+
+html:root body[data-country] .expert-review .expert-card > .expert-body > p {
+  max-inline-size: 80ch;
+  text-wrap: pretty;
 }
 
 html:root body[data-country] .expert-review .expert-card > .expert-body > .expert-methodology {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 8px 16px;
+  gap: 2px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
   list-style: none;
 }
 
@@ -243,9 +284,9 @@ html:root body[data-country] .expert-review .expert-methodology > li:nth-child(n
   min-height: 0;
   max-width: none;
   margin: 0;
-  padding: 9px 12px;
+  padding: clamp(14px, 1.3vw, 22px);
   border: 0;
-  border-radius: 8px;
+  border-radius: 0;
   background: #f1f4f9;
   color: var(--text-muted);
   box-shadow: none;
@@ -263,7 +304,9 @@ html:root body[data-country] .expert-review .expert-methodology > li::after {
 }
 
 html:root body[data-country] .expert-review .expert-card > .expert-body > .expert-disclaimer {
-  padding-block-start: 12px;
+  max-inline-size: none;
+  margin-block-start: 4px;
+  padding-block-start: 14px;
   border-top: 1px solid var(--surface-border);
   font-size: var(--type-ui);
 }
@@ -414,8 +457,39 @@ html:root body[data-brand] :is(.content-review, .content-article) > section.cont
 }
 
 @media (max-width: 640px) {
+  html:root body[data-country] .expert-review .expert-info {
+    grid-template-columns: minmax(0, 1fr);
+  }
   html:root body[data-country] .expert-review .expert-card > .expert-body > .expert-methodology {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  html:root body[data-country] .expert-review > .container {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  html:root body[data-country] .expert-review .expert-card > .expert-body {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: clamp(16px, 2vw, 36px);
+    align-items: start;
+  }
+  html:root body[data-country] .expert-review .expert-card > .expert-body > :is(p:first-child, h3, .expert-methodology, .expert-disclaimer) {
+    grid-column: 1 / -1;
+  }
+  html:root body[data-country] .expert-review .expert-card > .expert-body > .expert-methodology {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    margin-block-end: 10px;
+  }
+  html:root body[data-country] .expert-review .expert-methodology > li:nth-child(n) {
+    flex-direction: column;
+  }
+  html:root body[data-country] .expert-review .expert-card > .expert-body > h3:nth-of-type(2) {
+    grid-column: span 4;
+    margin: 0;
+  }
+  html:root body[data-country] .expert-review .expert-card > .expert-body > h3:nth-of-type(2) + p {
+    grid-column: span 8;
   }
 }
 

@@ -6,6 +6,7 @@ import { BRANDS } from '../scripts/brands.js';
 import { getBrandDetailSlug, getCountryCardBrands } from '../scripts/featured-brands.js';
 import { HOME_LABELS } from './polish-homepage-labels.mjs';
 import { simplifyCountryCatalog } from './simplify-country-catalogs.mjs';
+import { countryReviewScope } from './country-review-scope.mjs';
 
 const root = new URL('../', import.meta.url);
 const published = BRANDS.filter(brand => brand.hasDetailPage && !brand.reviewComingSoon &&
@@ -58,6 +59,9 @@ for (const locale of Object.keys(HOME_LABELS)) {
       assert.deepEqual(links.sort(), expected.sort(), pathname);
       assert.doesNotMatch(html, /class="country-catalog-intro"/);
       assert.match(html, /id="expert-review"/);
+      const notice = html.match(/<p class="expert-disclaimer">([^<]+)<\/p>/)?.[1];
+      assert.ok(notice && !notice.includes('2026'), pathname);
+      assert.equal(html.match(/<div class="expert-body">\s*<p>([^<]*)<\/p>\s*<h3>[^<]*<\/h3>\s*<ul class="expert-methodology">/)?.[1], countryReviewScope[locale], pathname);
       assert.match(html, /href="\/styles\.css\?v=[^"]+-expert-contrast"/, pathname);
       assert.equal(simplifyCountryCatalog(html, locale, country), html);
     }
@@ -70,7 +74,7 @@ test('the shared light expert card sets readable colors without depending on a d
   const style = css.slice(css.indexOf('html:root body[data-country] .expert-review {'),
     css.indexOf('html:root body :is(.brand-related-reviews, .country-new-games)'));
   assert.doesNotMatch(style, /@media/);
-  assert.match(style, /\.expert-card\s*\{[^}]*background: #fff;/);
+  assert.match(style, /\.expert-review\s*\{[^}]*background: #fff;/);
   assert.match(style, /\.expert-byline-label, \.expert-meta, \.expert-body > p, \.expert-criteria li\s*\)\s*\{\s*color: var\(--text-muted\)/);
   assert.match(style, /\.expert-info h3, \.expert-body > p:first-of-type\s*\)\s*\{\s*color: var\(--text-main\)/);
   assert.match(style, /\.expert-methodology > li:nth-child\(n\)\s*\{[^}]*background: #f1f4f9;\s*color: var\(--text-muted\)/);
