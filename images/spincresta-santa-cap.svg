@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="36" viewBox="0 0 46 36" fill="none">
+  <!-- The ends of the cuff turn behind the sloping ribbon edge and its top. -->
+  <path d="M9 29q-1 6 5 5l3-7Zm29-19q6-3 6 3l-5 3Z" fill="#9c8b7b"/>
+  <path d="M4 20C3 11 6 4 13 2c8-2 18 2 28 10L13 30c-4-4-4-9-3-15-2 1-3 4-3 6Z" fill="#c52d3a" stroke="#812735" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M7 11c2-7 9-9 17-6-8-1-13 2-17 6Z" fill="#ed5654"/>
+  <path d="M10 15c2-2 4-3 6-3-3 4-3 9-1 14l-3 2c-3-4-3-9-2-13Z" fill="#9e2332"/>
+  <path d="M9 27c6-8 19-16 30-18 2-1 5 2 5 5 0 1-1 2-3 2-10 3-22 11-27 17-2 3-7-2-5-6Z" fill="#fff9ee" stroke="#a69b90" stroke-width="1.2"/>
+  <path d="M13 31c7-8 18-14 28-17" stroke="#e2d8ca" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="5.2" cy="21.5" r="4.3" fill="#fff9ee" stroke="#a69b90" stroke-width="1.1"/>
+</svg>

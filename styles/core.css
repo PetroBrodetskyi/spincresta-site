@@ -357,6 +357,36 @@ input::file-selector-button {
   object-fit: contain;
 }
 
+/* Dress the ribbon ends without changing the original artwork or its hit area. */
+.header .logo.has-new-year-pin {
+  position: relative;
+}
+
+.header .logo.has-new-year-pin::before,
+.header .logo.has-new-year-pin::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  top: 50%;
+  background: center / contain no-repeat;
+}
+
+.header .logo.has-new-year-pin::before {
+  width: 18%;
+  aspect-ratio: 46 / 36;
+  left: -3.6%;
+  transform: translateY(-118%);
+  background-image: url('/images/spincresta-santa-cap.svg');
+}
+
+.header .logo.has-new-year-pin::after {
+  width: 25%;
+  aspect-ratio: 62 / 64;
+  right: -12%;
+  transform: translateY(-51%);
+  background-image: url('/images/spincresta-snowman-reels.svg');
+}
+
 .dice {
   width: 100px;
 }

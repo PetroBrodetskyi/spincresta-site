@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="64" viewBox="0 0 62 64" fill="none">
+  <!-- A curved palm with an open, fan-shaped crown. -->
+  <path d="M41 59c5-11 8-24 6-38l2-1c4 15 2 30-2 40Z" fill="#b7814c" stroke="#795431" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="m47 34 3 1m-4 7 3.5 1m-5.5 7 4 1" stroke="#865b36" stroke-width="1.5" stroke-linecap="round"/>
+  <g stroke-linejoin="round" stroke-width=".8">
+    <path d="M48 22C43 12 37 10 32 13c6 0 9 6 16 9Zm0 0c-8-7-15-6-19 1 7-3 12-1 19-1Zm0 0c-9 0-13 6-13 13 4-5 8-9 13-13Z" fill="#17664f" stroke="#14533f"/>
+    <path d="M47 22c3-10 7-13 13-12-5 3-8 9-13 12Zm1 0c6-7 11-5 13 1-4-2-8-2-13-1Zm0 0c8 0 12 6 11 14-3-6-7-10-11-14Z" fill="#28835b" stroke="#195c43"/>
+  </g>
+  <circle cx="47" cy="23" r="2" fill="#9a6636"/>
+  <!-- Two snowballs, a tilted felt hat, a carrot nose and a red wool scarf. -->
+  <path d="M8 47c-2-8 2-14 8-17 5-3 13-2 18 2 6 5 9 14 6 21-2 6-8 8-16 8-10 0-17-4-16-14Z" fill="#fdf9ef" stroke="#536775" stroke-width="1.4"/>
+  <path d="M12 52c6 7 19 8 26-1-3 10-20 12-26 1Z" fill="#c4d7da"/>
+  <circle cx="22" cy="23" r="11.1" fill="#fffaf0" stroke="#536775" stroke-width="1.4"/>
+  <g transform="rotate(-9 22 15)">
+    <path d="m14 14-1-10q8-2 17 0l-1 10Z" fill="#182a38"/>
+    <path d="m14 10 15-.2v3.7H14Z" fill="#bb3842"/>
+    <rect x="8" y="13" width="28" height="3.6" rx="1.7" fill="#182a38"/>
+  </g>
+  <g fill="#27353d"><circle cx="18" cy="22.2" r="1.4"/><circle cx="25" cy="21.5" r="1.4"/></g>
+  <path d="m22 24 11 1-10 2Z" fill="#db7638"/>
+  <path d="M17 27.1q2.6 2.5 5.3 1.6" stroke="#526372" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="m27 32 7 2 3 7-5 2Z" fill="#a92b38"/>
+  <path d="M12 30q8 4 18-1l2 4q-11 6-21 1Z" fill="#c63442" stroke="#95303b" stroke-width=".8"/>
+  <!-- Three enamel reels. Draw the sevens to keep them crisp without a font. -->
+  <rect x="4" y="39" width="36" height="16" rx="3.5" fill="#263646" stroke="#cda864" stroke-width="2"/>
+  <g fill="#fff6dd">
+    <rect x="7" y="42" width="9" height="10" rx="1.3"/><rect x="17.5" y="42" width="9" height="10" rx="1.3"/><rect x="28" y="42" width="9" height="10" rx="1.3"/>
+  </g>
+  <path d="M9 44.6h5l-3.2 5.1m8.6-5.1h5l-3.2 5.1m8.7-5.1h5l-3.2 5.1" stroke="#a32936" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

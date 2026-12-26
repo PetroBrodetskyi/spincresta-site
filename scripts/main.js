@@ -17,6 +17,18 @@ import { initSectionNavigation } from './section-navigation.js?v=20261119-light-
 import { bindImagePreview } from './image-preview.js?v=20261119-preview-loader';
 import { labelStaticPaymentIcons, paymentMethodLabel } from './payment-method-labels.js?v=20261215-betflare';
 
+// One New Year only, in the visitor's local time. No JS leaves the original logo.
+function syncNewYearPin() {
+  const now = new Date();
+  document.querySelector('.header .logo')?.classList.toggle('has-new-year-pin',
+    now >= new Date(2026, 11, 26) && now < new Date(2027, 0, 8));
+}
+syncNewYearPin();
+window.addEventListener('pageshow', syncNewYearPin);
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) syncNewYearPin();
+});
+
 let BRAND_SNAPSHOT_CONFIGS = {};
 let BRAND_NEW_GAMES = {};
 let BRAND_HOMEPAGE_SCREENSHOTS = {};
