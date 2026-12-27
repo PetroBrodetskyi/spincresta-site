@@ -239,7 +239,7 @@ export const initBrandLayout = context => {
 
     const bonus = localizedBrandBonusText(brand.bonus || '');
     const editorialFact = layout.querySelector('.brand-sticky-main [id][data-review-fact-label][data-review-fact-value]');
-    const countryCount = brand.countryAvailabilityConfirmed !== false && Array.isArray(brand.countries)
+    const countryCount = Array.isArray(brand.countries)
       ? brand.countries.length : 0;
     if (!bonus && !countryCount && !editorialFact) return;
     const slavicCountryForm = (one, few, many) =>
@@ -337,7 +337,7 @@ export const initBrandLayout = context => {
       const actions = showcase.querySelector('.brand-profile-showcase__actions');
       identity.prepend(logo);
       title.appendChild(heading);
-      const countries = pageBrand?.notRecommended || pageBrand?.temporarilyUnavailable || pageBrand?.countryAvailabilityConfirmed === false
+      const countries = pageBrand?.notRecommended || pageBrand?.temporarilyUnavailable
         ? 0
         : new Set(pageBrand?.countries?.map(country => country.toUpperCase()) || []).size;
       if (countries) {

@@ -177,5 +177,6 @@ export default {
   "Up to €1,000 over three deposits in eligible markets": "Jusqu’à 1 000 € sur trois dépôts dans les pays concernés",
   "No welcome bonus for residents of France": "Pas de bonus de bienvenue pour les résidents français",
   "350% and 250 free spins across five deposits": "350 % et 250 tours gratuits sur cinq dépôts",
-  "Up to €3,000 and 360 free spins across three deposits": "Jusqu’à 3 000 € et 360 tours gratuits sur trois dépôts"
+  "Up to €3,000 and 360 free spins across three deposits": "Jusqu’à 3 000 € et 360 tours gratuits sur trois dépôts",
+  "First deposit: 75% up to €450 + 45 free spins": "Premier dépôt : 75 % jusqu’à 450 € et 45 tours gratuits"
 };

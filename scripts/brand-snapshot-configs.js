@@ -827,6 +827,17 @@ export const BRAND_SNAPSHOT_CONFIGS = {
   highnooncasino: casinoSnapshot([...sharedRtgGames, 'Scratch cards']),
   manhattanslots: casinoSnapshot(sharedRtgGames),
   ripper: casinoSnapshot(['Slots', 'Roulette', 'Scratch cards', 'Crash games']),
+  norsewin: {
+    gamesOnly: true,
+    showTabNotes: false,
+    labels: casinoSnapshotLabels,
+    tabs: [
+      createCategoryTab('Games', [...GAME_CATEGORIES, 'Bonus buy'],
+        ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Bingo', 'Craps and dice', 'Crash games', 'Live games', 'Bonus buy']),
+      createCategoryTab('Live games', LIVE_GAME_CATEGORIES,
+        ['Live roulette', 'Live blackjack', 'Live baccarat', 'Live dice games', 'Live shows', 'Live bingo', 'Other live games']),
+    ],
+  },
   goldenmina: {
     ...createGamesLiveConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Live games', 'Poker', 'Craps and dice', 'Keno', 'Crash games'],

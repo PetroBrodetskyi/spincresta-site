@@ -2807,7 +2807,6 @@ const createCasinoCard = ({
   payments = [],
   advertisedPayments = [],
   countries = [],
-  countryAvailabilityConfirmed = true,
   bgColor,
   isNew = false,
   isExclusive = false,
@@ -2864,7 +2863,7 @@ const createCasinoCard = ({
         <div class="casino-card-brand">
           <h3 class="casino-name">${brandTitle}</h3>
           ${isBlocked ? `<img class="casino-card-risk-icon" src="${isUnavailable ? UNAVAILABLE_BRAND_ICON : BLOCKED_BRAND_ICON}" alt="" aria-hidden="true" loading="lazy" decoding="async" />` : ''}
-          ${!isBlocked && countryAvailabilityConfirmed && countryCount ? `<div class="casino-card-coverage">${escapeHtml(countryLabel)}: ${countryCount}</div>` : ''}
+          ${!isBlocked && countryCount ? `<div class="casino-card-coverage">${escapeHtml(countryLabel)}: ${countryCount}</div>` : ''}
         </div>
       </div>
       ${cardDescription ? `<p class="casino-bonus">${escapeHtml(cardDescription)}</p>` : ''}

@@ -21,7 +21,6 @@ const sitemap = read('sitemap.xml');
 
 test('GoldenMina: offer markets, affiliate destination, payments, provider list and snapshot', () => {
   assert.deepEqual(brand.countries, codes);
-  assert.equal(brand.countryAvailabilityConfirmed, false);
   for (const { code } of COUNTRIES) {
     const cards = getCountryCardBrands(BRANDS, code).filter(b => b.urlDetail === brand.urlDetail);
     assert.equal(cards.length, codes.includes(code.toUpperCase()) ? 1 : 0, code);

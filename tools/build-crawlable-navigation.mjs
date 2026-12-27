@@ -7,6 +7,7 @@ import { syncCountryHubLinks } from './country-hub-links.mjs';
 import { syncTopCasinoMarkets } from './top-casino-markets.mjs';
 import { renderCountryCloudRows } from './country-cloud-rows.mjs';
 import { syncHomeLanguageSwitcher } from './sync-home-language-switcher.mjs';
+import { placeCountryReviewLinks } from './country-review-links.mjs';
 
 const root = process.cwd();
 const countryHeaderOnly = process.argv.includes('--country-header-only');
@@ -59,7 +60,7 @@ for (const [url, page] of pages) {
   if (countryReviewOrderOnly && !orderMarkets.has(country?.code.toUpperCase())) continue;
   if (onlyBrand && (!country || (!onlyBrand.countries?.includes(country.code.toUpperCase()) &&
     !page.html.includes(`href="${prefix}brands/${brandSlug}/"`)))) continue;
-  let html = countryReviewOrderOnly ? page.html : syncCountryHeader(page.html, prefix);
+  let html = countryReviewOrderOnly || onlyBrand ? page.html : syncCountryHeader(page.html, prefix);
   if (!countryHeaderOnly && url === prefix) html = syncHomeLanguageSwitcher(html, locale);
   // Home and country hubs expose the complete directory before JS executes.
   if (!countryHeaderOnly && url === `${prefix}top-casinos/`) {
@@ -91,9 +92,9 @@ for (const [url, page] of pages) {
     if (countryReviewOrderOnly) {
       if (!current) continue;
       const existing = current.match(/^<a href="[^"]+">.*<\/a>$/gm) || [];
-      const byHref = new Map(existing.map(link => [link.match(/^<a href="([^"]+)"/)[1], link]));
-      // Reorder only URLs already present: do not change availability or surrounding copy.
-      const ordered = brands.map(link => byHref.get(link.match(/^<a href="([^"]+)"/)[1])).filter(Boolean);
+      const present = new Set(existing.map(row => row.match(/^<a href="([^"]+)"/)[1]));
+      const selected = new Set(orderBrands.map(b => prefix + b.urlDetail.replace(/\.html$/, '/')).filter(url => present.has(url)));
+      const ordered = placeCountryReviewLinks(existing, brands, selected);
       if (ordered.length !== existing.length) throw Error(`Unexpected review links on ${url}`);
       let index = 0;
       const reordered = current.replace(/^<a href="[^"]+">.*<\/a>$/gm, () => ordered[index++]);
@@ -115,8 +116,11 @@ for (const [url, page] of pages) {
           html = html.replace(current, renamed);
         } else {
           const count = [...current.matchAll(/<a\b/g)].length + 1;
-          html = html.replace(current, current.replace(/<span>\(\d+\)<\/span>/, `<span>(${count})</span>`)
-            .replace('</nav></details>', `${link}\n</nav></details>`));
+          const rows = current.match(/^<a href="[^"]+">.*<\/a>$/gm) || [];
+          const ordered = placeCountryReviewLinks(rows, brands, new Set([href]));
+          const next = current.replace(/<span>\(\d+\)<\/span>/, `<span>(${count})</span>`)
+            .replace(/(<nav\b[^>]*>)[\s\S]*?(<\/nav>)/, (_, a, b) => a + '\n' + ordered.join('\n') + '\n' + b);
+          html = html.replace(current, () => next);
         }
       } else if (existing) {
         const reduced = current.split('\n').filter(row => !row.startsWith(`<a href="${href}">`)).join('\n');
@@ -128,7 +132,8 @@ for (const [url, page] of pages) {
     }
     html = html.replace(/\n?<!-- crawlable-reviews:start -->[\s\S]*?<!-- crawlable-reviews:end -->/g, '');
     if (brands.length) {
-      const directory = `\n${start}\n<details class="country-review-directory"><summary>${labels[locale]} <span>(${brands.length})</span></summary><nav aria-label="${labels[locale]}">\n${brands.join('\n')}\n</nav></details>\n${end}`;
+      const ordered = placeCountryReviewLinks(current?.match(/^<a href="[^"]+">.*<\/a>$/gm) || [], brands);
+      const directory = `\n${start}\n<details class="country-review-directory"><summary>${labels[locale]} <span>(${ordered.length})</span></summary><nav aria-label="${labels[locale]}">\n${ordered.join('\n')}\n</nav></details>\n${end}`;
       html = html.replace(/(<div class="load-more-wrapper">[\s\S]*?<\/div>)/, `$1${directory}`);
     }
   }

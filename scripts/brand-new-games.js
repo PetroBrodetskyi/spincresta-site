@@ -1,4 +1,9 @@
 export const BRAND_NEW_GAMES = {
+  norsewin: [
+    ['Falcon Crown', 'falcon-crown_fmv0ar'], ['Mourning Glory', 'mourning-glory_q6zf0p'],
+    ['Purrfect Copies', 'purrfect-copies_w864ek'], ['Sunveil', 'sunveil_ugz3xx'],
+    ['Sweet Majesty', 'sweet-majesty_a8qyzi'], ['Tip Included', 'tip-included_qj1zes'],
+  ].map(([name, id]) => ({ name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1797453587/spincresta/brands/norsewin/new-games/norsewin-new-game-${id}.webp` })),
   'spinko-2': [
     ['Pump+', 1797452809, 'pump-plus'],
     ['Royal Bet Chess', 1797452809, 'royal-bet-chess'],
