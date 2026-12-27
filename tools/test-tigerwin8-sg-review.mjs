@@ -6,6 +6,8 @@ import {COUNTRIES} from '../scripts/countries.js';
 import {getCountryCardBrands} from '../scripts/featured-brands.js';
 import {BRAND_SNAPSHOT_CONFIGS} from '../scripts/brand-snapshot-configs.js';
 import {paymentMethodLabel} from '../scripts/payment-method-labels.js';
+import {BRAND_HOMEPAGE_SCREENSHOTS} from '../scripts/brand-homepage-screenshots.js';
+import {BRAND_NEW_GAMES} from '../scripts/brand-new-games.js';
 import {tigerwin8Copy} from './tigerwin8-sg-review-copy.mjs';
 import {tigerwin8MyCopy} from './tigerwin8-my-review-copy.mjs';
 import {escapeReview as esc} from './brand-review-template.mjs';
@@ -15,6 +17,14 @@ for (const [market, copy, offer, otherOffer, payments] of [
 ]) {
 const slug='tigerwin8-'+market;
 const [brand]=BRANDS.filter(b=>b.urlDetail==='brands/'+slug+'.html');
+test('TigerWin8 '+market+' uses complete market-specific assets',()=>{
+ const folder=market==='my'?'tigerwin8-my':'tigerwin8';
+ const screenshot=BRAND_HOMEPAGE_SCREENSHOTS[slug];
+ assert.ok(screenshot.includes('/spincresta/brands/'+folder+'/main-page/'));
+ assert.doesNotMatch(screenshot,/c_crop/);
+ assert.equal(BRAND_NEW_GAMES[slug].length,6);
+ for(const game of BRAND_NEW_GAMES[slug]) assert.ok(game.image.includes('/spincresta/brands/'+folder+'/new-games/'));
+});
 test('TigerWin8 '+market+' registry and snapshot',()=>{
  assert.equal(BRANDS.filter(b=>b.urlDetail===brand.urlDetail).length,1);
  assert.deepEqual(brand.countries,[market.toUpperCase()]);
@@ -54,6 +64,9 @@ for(const [lang,c] of Object.entries(copy))test('TigerWin8 '+market+' '+lang+': 
  assert.doesNotMatch(html,/data-review-fact-(?:label|value)=/);
  for(const kind of ['pros','cons'])assert.equal(html.match(new RegExp('is-'+kind+'-card">([\\s\\S]*?)</div>'))[1].match(/<span>/g).length,3);
  assert.equal((html.match(/class="brand-new-game-card"/g)||[]).length,6);
+ assert.ok(html.includes('property="og:image" content="'+BRAND_HOMEPAGE_SCREENSHOTS[slug]+'"'));
+ for(const game of BRAND_NEW_GAMES[slug]) assert.ok(html.includes(game.image));
+ if(market==='my') assert.doesNotMatch(html,/\/spincresta\/brands\/tigerwin8\/(?:main-page|new-games)\//);
  const links=[...html.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*\bsponsored\b/g)].map(m=>m[1]);
  assert.deepEqual(links,Array(7).fill(esc(brand.urlCasino)));
  const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];

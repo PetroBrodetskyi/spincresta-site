@@ -68,7 +68,7 @@ for (const [i, lang] of locales.entries()) {
     'Yhteenveto perustuu julkiseen peliaulaan. Harmaa merkintä tarkoittaa, ettei peliryhmää voitu vahvistaa.');
   const h1 = read('.' + route(lang, 'longfu88') + 'index.html').match(/<h1[^>]*>([^<]+)<\/h1>/)[1].replace('Longfu88', brand.name);
   const c = {title, h1, intro: intro + ' ' + trust.split(/(?<=[.!?।])\s+/u).at(-1), bonus, snapshot, welcome, terms, rewards, banking, limits, trust, safer};
-  const screenshotAlt = malaysia ? loc('TigerWin8 promotional artwork','Werbegrafik von TigerWin8','Imagen promocional de TigerWin8','Immagine promozionale di TigerWin8','Grafika promocyjna TigerWin8','Промоілюстрація TigerWin8','Imagem promocional da TigerWin8','Visuel promotionnel de TigerWin8','TigerWin8 का प्रचार चित्र','TigerWin8in mainoskuva') : loc('TigerWin8 casino lobby','Spiellobby von TigerWin8','Catálogo de TigerWin8','Catalogo di TigerWin8','Katalog gier TigerWin8','Каталог ігор TigerWin8','Catálogo do TigerWin8','Catalogue de TigerWin8','TigerWin8 का गेम कैटलॉग','TigerWin8in pelivalikoima');
+  const screenshotAlt = loc('TigerWin8 casino lobby','Spiellobby von TigerWin8','Catálogo de TigerWin8','Catalogo di TigerWin8','Katalog gier TigerWin8','Каталог ігор TigerWin8','Catálogo do TigerWin8','Catalogue de TigerWin8','TigerWin8 का गेम कैटलॉग','TigerWin8in pelivalikoima');
   if ([...description].length < 25 || [...description].length > 160 || !screenshotAlt) {
     throw Error(`Invalid TigerWin8 search metadata: ${lang}`);
   }

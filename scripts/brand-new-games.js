@@ -10,7 +10,16 @@ const tigerwin8Games = [
   }));
 export const BRAND_NEW_GAMES = {
   'tigerwin8-sg': tigerwin8Games,
-  'tigerwin8-my': tigerwin8Games,
+  'tigerwin8-my': [
+    ['Apocalypse Super xNudge', 1798401173, 'apocalypse-super-xnudge'],
+    ['15 Dragon Pearls', 1798401166, '15-dragon-pearls'],
+    ['Very Hot 5 Extreme Booster', 1798401159, 'very-hot-5-extreme-booster'],
+    ['Gem Party', 1798401152, 'gem-party'],
+    ['3 Pumpkin Riches', 1798401145, '3-pumpkin-riches'],
+    ['AFK Airport Security', 1798401138, 'afk-airport-security'],
+  ].map(([name, version, id]) => ({
+    name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/tigerwin8-my/new-games/tigerwin8-my-new-game-${id}.webp`,
+  })),
   norsewin: [
     ['Falcon Crown', 'falcon-crown_fmv0ar'], ['Mourning Glory', 'mourning-glory_q6zf0p'],
     ['Purrfect Copies', 'purrfect-copies_w864ek'], ['Sunveil', 'sunveil_ugz3xx'],
