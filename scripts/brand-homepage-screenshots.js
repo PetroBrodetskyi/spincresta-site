@@ -2,6 +2,7 @@
 // Keys match the review slug used by BRANDS.urlDetail.
 export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
 {
+  "tigerwin8-my": "https://res.cloudinary.com/drj61gmd2/image/upload/c_scale,w_1600/c_crop,g_north_west,x_730,y_94,w_725,h_413/f_webp,q_auto/v1797586235/spincresta/brands/tigerwin8/main-page/tigerwin8-page_n6genh.webp",
   "tigerwin8-sg": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1797586235/spincresta/brands/tigerwin8/main-page/tigerwin8-page_n6genh.webp",
   "norsewin": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1797453584/spincresta/brands/norsewin/main-page/norsewin-page_yzie2t.webp",
   "spinko-2": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1795957570/spincresta/brands/spinko2/main-page/spinko2-page_afusim.webp",

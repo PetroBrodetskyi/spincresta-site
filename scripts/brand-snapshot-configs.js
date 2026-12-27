@@ -749,6 +749,16 @@ const peachesConfig = {
   showTabNotes: false,
 };
 
+const tigerwin8Snapshot = {
+  ...createGamesLiveBettingConfig(
+    ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Live games', 'Poker', 'Crash games', 'Mines'],
+    ['Live shows', 'Live baccarat', 'Live blackjack', 'Live poker', 'Live roulette', 'Other live games'],
+    ['Football', 'Basketball', 'Tennis', 'Table tennis', 'Volleyball', 'Ice hockey', 'Cricket', 'Baseball', 'Handball', 'American football', 'eSports', 'Boxing', 'Martial arts'],
+    { games: [...GAME_CATEGORIES, 'Mines'] },
+  ),
+  labels: casinoSnapshotLabels,
+  showTabNotes: false,
+};
 export const BRAND_SNAPSHOT_CONFIGS = {
   casinopeaches: peachesConfig,
   'casinopeaches-fr': peachesConfig,
@@ -827,16 +837,8 @@ export const BRAND_SNAPSHOT_CONFIGS = {
   highnooncasino: casinoSnapshot([...sharedRtgGames, 'Scratch cards']),
   manhattanslots: casinoSnapshot(sharedRtgGames),
   ripper: casinoSnapshot(['Slots', 'Roulette', 'Scratch cards', 'Crash games']),
-  'tigerwin8-sg': {
-    ...createGamesLiveBettingConfig(
-      ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Live games', 'Poker', 'Crash games', 'Mines'],
-      ['Live shows', 'Live baccarat', 'Live blackjack', 'Live poker', 'Live roulette', 'Other live games'],
-      ['Football', 'Basketball', 'Tennis', 'Table tennis', 'Volleyball', 'Ice hockey', 'Cricket', 'Baseball', 'Handball', 'American football', 'eSports', 'Boxing', 'Martial arts'],
-      { games: [...GAME_CATEGORIES, 'Mines'] },
-    ),
-    labels: casinoSnapshotLabels,
-    showTabNotes: false,
-  },
+  'tigerwin8-sg': tigerwin8Snapshot,
+  'tigerwin8-my': tigerwin8Snapshot,
   norsewin: {
     gamesOnly: true,
     showTabNotes: false,

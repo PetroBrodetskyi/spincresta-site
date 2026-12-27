@@ -11,8 +11,10 @@ const peachesProviders = [
   'fair-game-studio xstudios apparat-gaming qora-gaming popiplay spribe red-tiger ka-gaming voltent bigpot-gaming betsoft-gaming',
   'live-vegas sentient endorphina ct-interactive kalamba-games',
 ].join(' ');
+const tigerwin8Providers = 'hacksaw-gaming pragmatic-play nolimit-city 100hp-gaming barbara-bang inout galaxsys onlyplay habanero booming-games endorphina fugaso ka-gaming onetouch bgaming jili fazi 3-oaks evolution winfinity elcasino pragmatic-live imagine-live sa-gaming live-vegas ezugi';
 const byReview = Object.freeze({
-  'tigerwin8-sg': 'hacksaw-gaming pragmatic-play nolimit-city 100hp-gaming barbara-bang inout galaxsys onlyplay habanero booming-games endorphina fugaso ka-gaming onetouch bgaming jili fazi 3-oaks evolution winfinity elcasino pragmatic-live imagine-live sa-gaming live-vegas ezugi',
+  'tigerwin8-sg': tigerwin8Providers,
+  'tigerwin8-my': tigerwin8Providers,
   norsewin: 'bgaming pragmatic-play pragmatic-live iconic21 ezugi belatra hacksaw-gaming playson evoplay onlyplay novomatic amatic inout 3-oaks peter-and-sons',
   casinopeaches: peachesProviders,
   'casinopeaches-fr': peachesProviders,

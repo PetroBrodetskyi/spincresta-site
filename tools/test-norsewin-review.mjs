@@ -27,9 +27,11 @@ for (const [lang, copy] of Object.entries(norsewinCopy)) test('Norsewin: ' + lan
   const route = prefix + 'brands/norsewin/';
   const canonical = 'https://spincresta.com'+route;
   const html = read('.'+route+'index.html','utf8');
-  assert.match(html, /data-review-market-label="[^"]+"/);
+  assert.doesNotMatch(html, /data-review-market-(?:label|name)=/);
   assert.doesNotMatch(html, /data-review-fact-(?:label|value)=/);
-  assert.ok(html.includes('<h1>'+esc(copy[0])+'</h1>'));
+  const reference=read('.'+prefix+'brands/stonevegas/index.html','utf8').match(/<h1[^>]*>([^<]+)<\/h1>/)[1].replace('StoneVegas','Norsewin');
+  assert.ok(html.includes('<h1>'+esc(reference)+'</h1>'));
+  assert.ok(html.includes('<title>'+esc(copy[0])+'</title>'));
   assert.ok(html.includes('rel="canonical" href="'+canonical+'"'));
   assert.equal(html.match(/name="description"\s+content="([^"]+)"/)?.[1],esc(copy[1]));
   assert.equal((html.match(/<link rel="alternate" hreflang=/g)||[]).length,11);

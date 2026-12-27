@@ -179,5 +179,6 @@ export default {
   "350% and 250 free spins across five deposits": "350 % ja 250 ilmaiskierrosta viidelle talletukselle",
   "Up to €3,000 and 360 free spins across three deposits": "Kolmella talletuksella yhteensä enintään 3 000 € ja 360 ilmaiskierrosta",
   "First deposit: 75% up to €450 + 45 free spins": "Ensitalletus: 75 % enintään 450 € ja 45 ilmaiskierrosta",
-  "Advertised crypto slots bonus: 298% up to SGD 2,988": "Mainostettu kryptobonus kolikkopeleihin: 298 % enintään 2 988 SGD"
+  "Crypto welcome offer: 298% up to SGD 2,988": "Krypto-tervetulobonus: 298 % enintään 2 988 SGD",
+  "Crypto welcome offer: 298% up to MYR 10,458": "Kryptotalletuksen tervetuliaisbonus: 298 % enintään 10 458 MYR"
 };

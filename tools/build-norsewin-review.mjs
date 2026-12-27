@@ -63,7 +63,8 @@ for (const [i, lang] of locales.entries()) {
     'Cet aperçu repose sur le catalogue public. Les catégories en gris sont celles que nous n’avons pas pu confirmer.',
     'यह सूची सार्वजनिक गेम लॉबी पर आधारित है। धूसर रंग का मतलब है कि हम उस श्रेणी की पुष्टि नहीं कर पाए, न कि वह कैसीनो में कभी उपलब्ध नहीं होती।',
     'Yhteenveto perustuu julkiseen peliaulaan. Harmaa merkintä tarkoittaa, ettei peliryhmää voitu vahvistaa.');
-  const c = {title, h1: title, intro: description, bonus, snapshot, welcome, terms, rewards, banking, limits, trust, safer};
+  const h1 = read('.' + route(lang, 'stonevegas') + 'index.html').match(/<h1[^>]*>([^<]+)<\/h1>/)[1].replace('StoneVegas', brand.name);
+  const c = {title, h1, intro: description, bonus, snapshot, welcome, terms, rewards, banking, limits, trust, safer};
   const editorial = norsewinDetails[lang];
   const screenshotAlt = loc('Norsewin casino lobby','Spiellobby von Norsewin','Catálogo de Norsewin','Catalogo di Norsewin','Katalog gier Norsewin','Каталог ігор Norsewin','Catálogo do Norsewin','Catalogue de Norsewin','Norsewin का गेम कैटलॉग','Norsewinin pelivalikoima');
   if ([...description].length < 25 || [...description].length > 160 || !screenshotAlt) {
@@ -123,8 +124,7 @@ for (const [i, lang] of locales.entries()) {
     .replace('data-review-section="countries"', `data-review-section="countries" data-review-tab-label="${esc(guides)}"`);
   const meta = { description, 'og:title': c.title, 'og:description': description, 'og:image': screenshot,
     'twitter:title': c.title, 'twitter:description': description, 'twitter:image': screenshot, 'brand-snapshot-intro': c.snapshot };
-  const marketLabel = loc('Partner markets', 'Partnermärkte', 'Mercados de afiliación', 'Mercati partner', 'Rynki partnerskie', 'Партнерські ринки', 'Mercados de parceria', 'Marchés partenaires', 'पार्टनर बाज़ार', 'Kumppanimarkkinat');
-  const html = source.replace('<body data-brand="Norsewin"', `<body data-brand="Norsewin" data-review-market-label="${esc(marketLabel)}"`).replace(graphPattern, (_, start, data, end) => {
+  const html = source.replace(graphPattern, (_, start, data, end) => {
     const graph = JSON.parse(data)['@graph'];
     const webpage = graph.find(node => node['@type'] === 'WebPage');
     Object.assign(webpage, { name: c.title, description, datePublished: date, dateModified: date, image: screenshot });

@@ -10,9 +10,12 @@ import { siteIconMarkup } from '../scripts/site-icons.js';
 import { escapeReview as esc, reviewCards, reviewCountries, reviewProviderStrip, reviewTable } from './brand-review-template.mjs';
 import { locales } from './jackspay-review-copy.mjs';
 import { tigerwin8Copy } from './tigerwin8-sg-review-copy.mjs';
+import { tigerwin8MyCopy } from './tigerwin8-my-review-copy.mjs';
 import { copy as labels } from './slotsandcasino-review-copy.mjs';
 
-const slug = 'tigerwin8-sg';
+const malaysia = process.argv.includes('--market=my');
+const slug = malaysia ? 'tigerwin8-my' : 'tigerwin8-sg';
+const marketCopy = malaysia ? tigerwin8MyCopy : tigerwin8Copy;
 const templateSlug = 'mafia';
 const origin = 'https://spincresta.com';
 const find = key => BRANDS.find(entry => entry.urlDetail === `brands/${key}.html`);
@@ -43,7 +46,7 @@ function save(path, html) {
   }
 }
 
-if (brand.reviewComingSoon || brand.bonus !== tigerwin8Copy.en[2] || !brand.urlCasino ||
+if (brand.reviewComingSoon || brand.bonus !== marketCopy.en[2] || !brand.urlCasino ||
   !existsSync(brand.image) || !screenshot || games.length !== 6 || providers.length < 6 || !/^\d{4}-\d{2}-\d{2}$/.test(date)) {
   throw Error('Incomplete TigerWin8 review inputs');
 }
@@ -52,7 +55,7 @@ let sitemap = read('sitemap.xml');
 for (const [i, lang] of locales.entries()) {
   const loc = (...values) => values[i];
   const t = key => reviewSectionLabel(key, loc);
-  const [title, description, bonus, intro, trust, welcome, terms, gamesText, live, sports, rewards, banking, limits, safer, fit, suitability, advantages, disadvantages, questions] = tigerwin8Copy[lang];
+  const [title, description, bonus, intro, trust, welcome, terms, gamesText, live, sports, rewards, banking, limits, safer, fit, suitability, advantages, disadvantages, questions] = marketCopy[lang];
   const snapshot = loc('The snapshot covers games identified in the public lobby. A gray label means we did not confirm that category, not that the casino never offers it.',
     'Die Übersicht erfasst Spiele in der öffentlichen Lobby. Grau markierte Kategorien konnten wir dort nicht bestätigen.',
     'El resumen recoge los juegos identificados en el catálogo público. En gris figuran las categorías que no pudimos confirmar.',
@@ -63,8 +66,9 @@ for (const [i, lang] of locales.entries()) {
     'Cet aperçu repose sur le catalogue public. Les catégories en gris sont celles que nous n’avons pas pu confirmer.',
     'यह सूची सार्वजनिक गेम लॉबी पर आधारित है। धूसर रंग का मतलब है कि हम उस श्रेणी की पुष्टि नहीं कर पाए, न कि वह कैसीनो में कभी उपलब्ध नहीं होती।',
     'Yhteenveto perustuu julkiseen peliaulaan. Harmaa merkintä tarkoittaa, ettei peliryhmää voitu vahvistaa.');
-  const c = {title, h1: title, intro: intro + ' ' + trust, bonus, snapshot, welcome, terms, rewards, banking, limits, trust, safer};
-  const screenshotAlt = loc('TigerWin8 casino lobby','Spiellobby von TigerWin8','Catálogo de TigerWin8','Catalogo di TigerWin8','Katalog gier TigerWin8','Каталог ігор TigerWin8','Catálogo do TigerWin8','Catalogue de TigerWin8','TigerWin8 का गेम कैटलॉग','TigerWin8in pelivalikoima');
+  const h1 = read('.' + route(lang, 'longfu88') + 'index.html').match(/<h1[^>]*>([^<]+)<\/h1>/)[1].replace('Longfu88', brand.name);
+  const c = {title, h1, intro: intro + ' ' + trust.split(/(?<=[.!?।])\s+/u).at(-1), bonus, snapshot, welcome, terms, rewards, banking, limits, trust, safer};
+  const screenshotAlt = malaysia ? loc('TigerWin8 promotional artwork','Werbegrafik von TigerWin8','Imagen promocional de TigerWin8','Immagine promozionale di TigerWin8','Grafika promocyjna TigerWin8','Промоілюстрація TigerWin8','Imagem promocional da TigerWin8','Visuel promotionnel de TigerWin8','TigerWin8 का प्रचार चित्र','TigerWin8in mainoskuva') : loc('TigerWin8 casino lobby','Spiellobby von TigerWin8','Catálogo de TigerWin8','Catalogo di TigerWin8','Katalog gier TigerWin8','Каталог ігор TigerWin8','Catálogo do TigerWin8','Catalogue de TigerWin8','TigerWin8 का गेम कैटलॉग','TigerWin8in pelivalikoima');
   if ([...description].length < 25 || [...description].length > 160 || !screenshotAlt) {
     throw Error(`Invalid TigerWin8 search metadata: ${lang}`);
   }
@@ -122,8 +126,7 @@ for (const [i, lang] of locales.entries()) {
     .replace('data-review-section="countries"', `data-review-section="countries" data-review-tab-label="${esc(guides)}"`);
   const meta = { description, 'og:title': c.title, 'og:description': description, 'og:image': screenshot,
     'twitter:title': c.title, 'twitter:description': description, 'twitter:image': screenshot, 'brand-snapshot-intro': c.snapshot };
-  const marketLabel = loc('Market covered', 'Markt im Überblick', 'Mercado analizado', 'Mercato analizzato', 'Omawiany rynek', 'Ринок огляду', 'Mercado analisado', 'Marché analysé', 'समीक्षा का बाज़ार', 'Tarkasteltava markkina');
-  const html = source.replace('<body data-brand="TigerWin8"', `<body data-brand="${slug}" data-review-market-label="${esc(marketLabel)}"`).replace(graphPattern, (_, start, data, end) => {
+  const html = source.replace('<body data-brand="TigerWin8"', `<body data-brand="${slug}"`).replace(graphPattern, (_, start, data, end) => {
     const graph = JSON.parse(data)['@graph'];
     const webpage = graph.find(node => node['@type'] === 'WebPage');
     Object.assign(webpage, { name: c.title, description, datePublished: date, dateModified: date, image: screenshot });

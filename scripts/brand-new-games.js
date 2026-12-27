@@ -1,5 +1,4 @@
-export const BRAND_NEW_GAMES = {
-  'tigerwin8-sg': [
+const tigerwin8Games = [
     ['Duel at Dawn', 1797586236, 'duel-at-dawn_hqbpyf'],
     ['Le Bandit', 1797586235, 'le-bandit_gwg0gw'],
     ['Very Hot 5 Extreme Booster', 1797586235, 'very-hot-5-extreme-booster_qenqin'],
@@ -8,7 +7,10 @@ export const BRAND_NEW_GAMES = {
     ['3 Pumpkin Riches', 1797586235, '3-pumpkin-riches_skzkbm'],
   ].map(([name, version, id]) => ({
     name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/tigerwin8/new-games/tigerwin8-new-game-${id}.webp`,
-  })),
+  }));
+export const BRAND_NEW_GAMES = {
+  'tigerwin8-sg': tigerwin8Games,
+  'tigerwin8-my': tigerwin8Games,
   norsewin: [
     ['Falcon Crown', 'falcon-crown_fmv0ar'], ['Mourning Glory', 'mourning-glory_q6zf0p'],
     ['Purrfect Copies', 'purrfect-copies_w864ek'], ['Sunveil', 'sunveil_ugz3xx'],

@@ -179,5 +179,6 @@ export default {
   "350% and 250 free spins across five deposits": "350 % et 250 tours gratuits sur cinq dépôts",
   "Up to €3,000 and 360 free spins across three deposits": "Jusqu’à 3 000 € et 360 tours gratuits sur trois dépôts",
   "First deposit: 75% up to €450 + 45 free spins": "Premier dépôt : 75 % jusqu’à 450 € et 45 tours gratuits",
-  "Advertised crypto slots bonus: 298% up to SGD 2,988": "Bonus crypto annoncé sur les machines à sous : 298 % jusqu’à 2 988 SGD"
+  "Crypto welcome offer: 298% up to SGD 2,988": "Bonus de bienvenue en crypto : 298 % jusqu’à 2 988 SGD",
+  "Crypto welcome offer: 298% up to MYR 10,458": "Bonus de bienvenue en crypto : 298 % jusqu’à 10 458 MYR"
 };
