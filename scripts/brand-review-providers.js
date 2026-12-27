@@ -12,6 +12,7 @@ const peachesProviders = [
   'live-vegas sentient endorphina ct-interactive kalamba-games',
 ].join(' ');
 const byReview = Object.freeze({
+  'tigerwin8-sg': 'hacksaw-gaming pragmatic-play nolimit-city 100hp-gaming barbara-bang inout galaxsys onlyplay habanero booming-games endorphina fugaso ka-gaming onetouch bgaming jili fazi 3-oaks evolution winfinity elcasino pragmatic-live imagine-live sa-gaming live-vegas ezugi',
   norsewin: 'bgaming pragmatic-play pragmatic-live iconic21 ezugi belatra hacksaw-gaming playson evoplay onlyplay novomatic amatic inout 3-oaks peter-and-sons',
   casinopeaches: peachesProviders,
   'casinopeaches-fr': peachesProviders,

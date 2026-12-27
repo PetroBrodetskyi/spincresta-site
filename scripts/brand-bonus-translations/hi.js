@@ -178,5 +178,6 @@ export default {
   "No welcome bonus for residents of France": "फ़्रांस के निवासियों के लिए वेलकम बोनस उपलब्ध नहीं है",
   "350% and 250 free spins across five deposits": "पाँच बार पैसे जमा करने पर कुल 350% बोनस और 250 फ़्री स्पिन",
   "Up to €3,000 and 360 free spins across three deposits": "तीन बार जमा करने पर कुल €3,000 तक और 360 फ़्री स्पिन",
-  "First deposit: 75% up to €450 + 45 free spins": "पहली जमा पर 75% बोनस, €450 तक, और 45 फ़्री स्पिन"
+  "First deposit: 75% up to €450 + 45 free spins": "पहली जमा पर 75% बोनस, €450 तक, और 45 फ़्री स्पिन",
+  "Advertised crypto slots bonus: 298% up to SGD 2,988": "विज्ञापित क्रिप्टो स्लॉट बोनस: 298%, 2,988 SGD तक"
 };

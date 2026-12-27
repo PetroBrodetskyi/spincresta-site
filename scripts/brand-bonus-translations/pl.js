@@ -178,5 +178,6 @@ export default {
   "No welcome bonus for residents of France": "Brak bonusu powitalnego dla mieszkańców Francji",
   "350% and 250 free spins across five deposits": "350% i 250 darmowych obrotów za pięć wpłat",
   "Up to €3,000 and 360 free spins across three deposits": "Do 3 000 € i 360 darmowych obrotów za trzy wpłaty",
-  "First deposit: 75% up to €450 + 45 free spins": "Pierwsza wpłata: 75% do 450 € i 45 darmowych obrotów"
+  "First deposit: 75% up to €450 + 45 free spins": "Pierwsza wpłata: 75% do 450 € i 45 darmowych obrotów",
+  "Advertised crypto slots bonus: 298% up to SGD 2,988": "Reklamowany bonus krypto na automaty: 298% do 2 988 SGD"
 };
