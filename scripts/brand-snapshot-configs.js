@@ -848,6 +848,16 @@ export const BRAND_SNAPSHOT_CONFIGS = {
         ['Live baccarat', 'Live blackjack', 'Live poker', 'Live roulette']),
     ],
   },
+  wildwinz: {
+    ...createGamesLiveBettingConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Craps and dice', 'Crash games', 'Bonus buy'],
+      ['Live shows', 'Live baccarat', 'Live blackjack', 'Live dice games', 'Other live games', 'Live roulette'],
+      ['Football', 'Basketball', 'Tennis', 'Table tennis', 'Volleyball', 'Ice hockey', 'Cricket', 'Handball', 'American football', 'eSports', 'Darts', 'Futsal', 'Snooker'],
+      { games: [...GAME_CATEGORIES, 'Bonus buy'], betting: [...BETTING_CATEGORIES, 'Darts', 'Futsal', 'Snooker', 'Horse racing', 'Greyhound racing'] },
+    ),
+    labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] }])),
+    showTabNotes: false,
+  },
   'tigerwin8-sg': tigerwin8Snapshot,
   'tigerwin8-my': tigerwin8Snapshot,
   norsewin: {

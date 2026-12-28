@@ -181,5 +181,6 @@ export default {
   "First deposit: 75% up to €450 + 45 free spins": "Pierwsza wpłata: 75% do 450 € i 45 darmowych obrotów",
   "Crypto welcome offer: 298% up to SGD 2,988": "Bonus powitalny za wpłatę krypto: 298% do 2 988 SGD",
   "Crypto welcome offer: 298% up to MYR 10,458": "Bonus powitalny za wpłatę krypto: 298% do 10 458 MYR",
-  "300% up to $6,000 + 55 free spins": "300% do 6 000 USD + 55 darmowych spinów"
+  "300% up to $6,000 + 55 free spins": "300% do 6 000 USD + 55 darmowych spinów",
+  "Advertised: CAD 5,000 + 300 free spins": "Reklamowane: 5 000 CAD + 300 darmowych spinów"
 };

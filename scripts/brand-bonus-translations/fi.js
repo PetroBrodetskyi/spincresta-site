@@ -181,5 +181,6 @@ export default {
   "First deposit: 75% up to €450 + 45 free spins": "Ensitalletus: 75 % enintään 450 € ja 45 ilmaiskierrosta",
   "Crypto welcome offer: 298% up to SGD 2,988": "Krypto-tervetulobonus: 298 % enintään 2 988 SGD",
   "Crypto welcome offer: 298% up to MYR 10,458": "Kryptotalletuksen tervetuliaisbonus: 298 % enintään 10 458 MYR",
-  "300% up to $6,000 + 55 free spins": "300 % enintään 6 000 USD + 55 ilmaiskierrosta"
+  "300% up to $6,000 + 55 free spins": "300 % enintään 6 000 USD + 55 ilmaiskierrosta",
+  "Advertised: CAD 5,000 + 300 free spins": "Mainostettu: 5 000 CAD + 300 ilmaiskierrosta"
 };

@@ -2865,6 +2865,30 @@ export const BRANDS = [
     hasDetailPage: true,
   },
   {
+    name: 'Wildwinz',
+    bonus: 'Advertised: CAD 5,000 + 300 free spins',
+    bonusByCountry: {
+      DE: {
+        en: 'Registration excluded by Wildwinz’s terms', de: 'Registrierung laut Wildwinz ausgeschlossen', es: 'Registro excluido por las condiciones de Wildwinz', it: 'Registrazione esclusa dalle condizioni di Wildwinz', pl: 'Rejestracja wykluczona przez regulamin Wildwinz', uk: 'Правила Wildwinz забороняють реєстрацію', pt: 'Registo excluído pelos termos do Wildwinz', fr: 'Inscription exclue par les conditions de Wildwinz', hi: 'Wildwinz की शर्तों के अनुसार पंजीकरण वर्जित है', fi: 'Wildwinzin ehdot kieltävät rekisteröitymisen',
+      },
+      AT: {
+        en: 'Registration excluded by Wildwinz’s terms', de: 'Registrierung laut Wildwinz ausgeschlossen', es: 'Registro excluido por las condiciones de Wildwinz', it: 'Registrazione esclusa dalle condizioni di Wildwinz', pl: 'Rejestracja wykluczona przez regulamin Wildwinz', uk: 'Правила Wildwinz забороняють реєстрацію', pt: 'Registo excluído pelos termos do Wildwinz', fr: 'Inscription exclue par les conditions de Wildwinz', hi: 'Wildwinz की शर्तों के अनुसार पंजीकरण वर्जित है', fi: 'Wildwinzin ehdot kieltävät rekisteröitymisen',
+      },
+      CH: {
+        en: 'No Swiss casino license verified', de: 'Keine Schweizer Casino-Konzession bestätigt', es: 'No se ha verificado una licencia suiza', it: 'Nessuna licenza svizzera verificata', pl: 'Brak potwierdzonej szwajcarskiej licencji', uk: 'Швейцарську ліцензію казино не підтверджено', pt: 'Não foi confirmada uma licença suíça', fr: 'Aucune licence suisse de casino vérifiée', hi: 'स्विस कैसीनो लाइसेंस की पुष्टि नहीं हुई', fi: 'Sveitsiläistä kasinolisenssiä ei ole vahvistettu',
+      },
+    },
+    cta: 'Play Now',
+    urlDetail: 'brands/wildwinz.html',
+    reviewUpdatedAt: '2026-12-28T19:24:32Z',
+    urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=126452',
+    image: 'images/wildwinz.svg',
+    bgColor: '#05041F',
+    countries: ['DE', 'AT', 'CH'],
+    payments: ['visa', 'mastercard', 'banktransfer', 'bitcoin', 'ethereum', 'tether'],
+    hasDetailPage: true,
+  },
+  {
     name: 'Norsewin',
     bonus: 'First deposit: 75% up to €450 + 45 free spins',
     cta: 'Play Now',
