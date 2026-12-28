@@ -832,7 +832,7 @@ export const BRANDS = [
     urlCasino: 'https://offers-armada.com/click?pid=2&offer_id=259',
     image: 'images/goldenstar.svg',
     bgColor: '#24262B',
-    countries: ['AU', 'CA', 'NZ', 'NO', 'FI', 'DK', 'DE', 'CH', 'AT', 'SI', 'AE', 'QA', 'KW', 'SA', 'BH'],
+    countries: ['AU', 'CA', 'NZ', 'NO', 'FI', 'DK', 'CH', 'AT', 'SI', 'AE', 'QA', 'KW', 'SA', 'BH'],
     payments: [
       'visa',
       'mastercard',
@@ -1499,7 +1499,7 @@ export const BRANDS = [
     urlCasino: 'https://offers-armada.com/click?pid=2&offer_id=261',
     image: 'images/kaasino.svg',
     bgColor: '#1B1C20',
-    countries: ['NL', 'DE', 'BE', 'UK'],
+    countries: ['NL', 'BE', 'UK'],
     payments: [
       'visa',
       'mastercard',
