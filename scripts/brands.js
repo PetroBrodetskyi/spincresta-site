@@ -2867,17 +2867,6 @@ export const BRANDS = [
   {
     name: 'Wildwinz',
     bonus: 'Advertised: CAD 5,000 + 300 free spins',
-    bonusByCountry: {
-      DE: {
-        en: 'Registration excluded by Wildwinz’s terms', de: 'Registrierung laut Wildwinz ausgeschlossen', es: 'Registro excluido por las condiciones de Wildwinz', it: 'Registrazione esclusa dalle condizioni di Wildwinz', pl: 'Rejestracja wykluczona przez regulamin Wildwinz', uk: 'Правила Wildwinz забороняють реєстрацію', pt: 'Registo excluído pelos termos do Wildwinz', fr: 'Inscription exclue par les conditions de Wildwinz', hi: 'Wildwinz की शर्तों के अनुसार पंजीकरण वर्जित है', fi: 'Wildwinzin ehdot kieltävät rekisteröitymisen',
-      },
-      AT: {
-        en: 'Registration excluded by Wildwinz’s terms', de: 'Registrierung laut Wildwinz ausgeschlossen', es: 'Registro excluido por las condiciones de Wildwinz', it: 'Registrazione esclusa dalle condizioni di Wildwinz', pl: 'Rejestracja wykluczona przez regulamin Wildwinz', uk: 'Правила Wildwinz забороняють реєстрацію', pt: 'Registo excluído pelos termos do Wildwinz', fr: 'Inscription exclue par les conditions de Wildwinz', hi: 'Wildwinz की शर्तों के अनुसार पंजीकरण वर्जित है', fi: 'Wildwinzin ehdot kieltävät rekisteröitymisen',
-      },
-      CH: {
-        en: 'No Swiss casino license verified', de: 'Keine Schweizer Casino-Konzession bestätigt', es: 'No se ha verificado una licencia suiza', it: 'Nessuna licenza svizzera verificata', pl: 'Brak potwierdzonej szwajcarskiej licencji', uk: 'Швейцарську ліцензію казино не підтверджено', pt: 'Não foi confirmada uma licença suíça', fr: 'Aucune licence suisse de casino vérifiée', hi: 'स्विस कैसीनो लाइसेंस की पुष्टि नहीं हुई', fi: 'Sveitsiläistä kasinolisenssiä ei ole vahvistettu',
-      },
-    },
     cta: 'Play Now',
     urlDetail: 'brands/wildwinz.html',
     reviewUpdatedAt: '2026-12-28T19:24:32Z',

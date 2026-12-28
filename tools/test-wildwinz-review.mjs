@@ -35,7 +35,7 @@ test('Wildwinz registry has the approved affiliate URL, verified logos and six p
   assert.ok(getReviewProviders('wildwinz').length >= 20);
   assert.deepEqual(BRAND_SNAPSHOT_CONFIGS.wildwinz.tabs.map(t=>t.label), ['Games','Live games','Betting']);
   for (const tab of BRAND_SNAPSHOT_CONFIGS.wildwinz.tabs) assert.ok(tab.unavailable.length && tab.unavailable.every(c=>!tab.available.includes(c)));
-  for (const code of brand.countries) for(const locale of locales) assert.ok(brand.bonusByCountry[code][locale]);
+  assert.equal(brand.bonusByCountry, undefined, 'All Wildwinz cards use the shared localized advertised bonus');
   for (const country of COUNTRIES) assert.equal(getCountryCardBrands(BRANDS,country.code).includes(brand),brand.countries.includes(country.code.toUpperCase()));
 });
 
