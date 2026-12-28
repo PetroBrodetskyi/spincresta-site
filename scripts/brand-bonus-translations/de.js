@@ -180,5 +180,6 @@ export default {
   "Up to €3,000 and 360 free spins across three deposits": "Bis zu 3.000 € und 360 Freispiele für drei Einzahlungen",
   "First deposit: 75% up to €450 + 45 free spins": "Erste Einzahlung: 75 % bis zu 450 € und 45 Freispiele",
   "Crypto welcome offer: 298% up to SGD 2,988": "Krypto-Willkommensbonus: 298 % bis 2.988 SGD",
-  "Crypto welcome offer: 298% up to MYR 10,458": "Krypto-Willkommensbonus: 298 % bis 10.458 MYR"
+  "Crypto welcome offer: 298% up to MYR 10,458": "Krypto-Willkommensbonus: 298 % bis 10.458 MYR",
+  "300% up to $6,000 + 55 free spins": "300 % bis zu 6.000 USD plus 55 Freispiele"
 };

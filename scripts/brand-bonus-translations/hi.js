@@ -180,5 +180,6 @@ export default {
   "Up to €3,000 and 360 free spins across three deposits": "तीन बार जमा करने पर कुल €3,000 तक और 360 फ़्री स्पिन",
   "First deposit: 75% up to €450 + 45 free spins": "पहली जमा पर 75% बोनस, €450 तक, और 45 फ़्री स्पिन",
   "Crypto welcome offer: 298% up to SGD 2,988": "क्रिप्टो वेलकम बोनस: 298%, 2,988 SGD तक",
-  "Crypto welcome offer: 298% up to MYR 10,458": "क्रिप्टो वेलकम बोनस: 298%, अधिकतम 10,458 MYR"
+  "Crypto welcome offer: 298% up to MYR 10,458": "क्रिप्टो वेलकम बोनस: 298%, अधिकतम 10,458 MYR",
+  "300% up to $6,000 + 55 free spins": "300%, अधिकतम 6,000 USD + 55 फ़्री स्पिन"
 };

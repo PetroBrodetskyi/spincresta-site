@@ -9,6 +9,16 @@ const tigerwin8Games = [
     name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/tigerwin8/new-games/tigerwin8-new-game-${id}.webp`,
   }));
 export const BRAND_NEW_GAMES = {
+  'big-dollar': [
+    ['Big Game Christmas', 1797540489, 'big-game-christmas_lkp2bt'],
+    ['Rudolph Rush', 1797540489, 'rudolph-rush_bplfs0'],
+    ['Small Soldiers', 1797540488, 'small-soldiers_oxvimy'],
+    ['Triad Of The Seven Scrolls', 1797540488, 'triad-of-the-seven-scrolls_bpagvd'],
+    ['Dusty Nugget', 1797540488, 'dusty-nugget_tg2get'],
+    ['Big Game', 1797540488, 'big-game_h9w0na'],
+  ].map(([name, version, id]) => ({
+    name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/big-dollar/new-games/big-dollar-new-game-${id}.webp`,
+  })),
   'tigerwin8-sg': tigerwin8Games,
   'tigerwin8-my': [
     ['Apocalypse Super xNudge', 1798401173, 'apocalypse-super-xnudge'],

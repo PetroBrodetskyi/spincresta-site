@@ -837,6 +837,17 @@ export const BRAND_SNAPSHOT_CONFIGS = {
   highnooncasino: casinoSnapshot([...sharedRtgGames, 'Scratch cards']),
   manhattanslots: casinoSnapshot(sharedRtgGames),
   ripper: casinoSnapshot(['Slots', 'Roulette', 'Scratch cards', 'Crash games']),
+  'big-dollar': {
+    gamesOnly: true,
+    showTabNotes: false,
+    labels: casinoSnapshotLabels,
+    tabs: [
+      createCategoryTab('Games', [...GAME_CATEGORIES, 'Plinko'],
+        ['Slots', 'Roulette', 'Blackjack', 'Video poker', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Keno', 'Scratch cards', 'Plinko']),
+      createCategoryTab('Live games', LIVE_GAME_CATEGORIES,
+        ['Live baccarat', 'Live blackjack', 'Live poker', 'Live roulette']),
+    ],
+  },
   'tigerwin8-sg': tigerwin8Snapshot,
   'tigerwin8-my': tigerwin8Snapshot,
   norsewin: {
