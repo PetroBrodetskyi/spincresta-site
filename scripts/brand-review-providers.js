@@ -13,6 +13,7 @@ const peachesProviders = [
 ].join(' ');
 const tigerwin8Providers = 'hacksaw-gaming pragmatic-play nolimit-city 100hp-gaming barbara-bang inout galaxsys onlyplay habanero booming-games endorphina fugaso ka-gaming onetouch bgaming jili fazi 3-oaks evolution winfinity elcasino pragmatic-live imagine-live sa-gaming live-vegas ezugi';
 const byReview = Object.freeze({
+  'bella-vegas': 'betsoft-gaming rival saucify',
   wildwinz: 'pragmatic-play pragmatic-live evolution netgame amusnet egt-digital swintt yggdrasil playson play-n-go fugaso inout voltent belatra spinomenal booming-games tada-gaming amatic avatarux peter-and-sons onlyplay tom-horn apollo-games ct-interactive creedroomz iconic21 xpro-gaming platipus playtech',
   'big-dollar': 'betsoft-gaming rival saucify',
   'tigerwin8-sg': tigerwin8Providers,

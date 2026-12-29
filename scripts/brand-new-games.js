@@ -9,6 +9,16 @@ const tigerwin8Games = [
     name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/tigerwin8/new-games/tigerwin8-new-game-${id}.webp`,
   }));
 export const BRAND_NEW_GAMES = {
+  'bella-vegas': [
+    ['Small Soldiers', 1797540332, 'small-soldiers_br24qq'],
+    ['Triad Of The Seven Scrolls', 1797540331, 'triad-of-the-seven-scrolls_agbnrv'],
+    ["Lizards' Loot", 1797540331, 'lizards-loot_jdwpeq'],
+    ['Big Game', 1797540331, 'big-game_bs98gz'],
+    ['Payload 7x', 1797540331, 'payload-7x_g22gl6'],
+    ['Dusty Nugget', 1797540331, 'dusty-nugget_bohxej'],
+  ].map(([name, version, id]) => ({
+    name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/bella-vegas/new-games/bella-vegas-new-game-${id}.webp`,
+  })),
   wildwinz: [
     ['Sun Totem: Hold and Win', 1791722353, 'sun-totem-hold-and-win_bayzg3'],
     ['Raccoon Raiders', 1791722350, 'raccoon-raiders_yfx6ai'],

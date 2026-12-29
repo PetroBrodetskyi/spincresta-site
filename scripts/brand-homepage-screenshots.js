@@ -2,6 +2,7 @@
 // Keys match the review slug used by BRANDS.urlDetail.
 export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
 {
+  "bella-vegas": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1797540315/spincresta/brands/bella-vegas/main-page/bella-vegas-page_tpcwuh.webp",
   "wildwinz": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1791722312/spincresta/brands/wildwinz/main-page/wildwinz-page_xtc3aq.webp",
   "big-dollar": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1797540480/spincresta/brands/big-dollar/main-page/big-dollar-page_rtkhxz.webp",
   "tigerwin8-my": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1798401089/spincresta/brands/tigerwin8-my/main-page/tigerwin8-my-page.webp",

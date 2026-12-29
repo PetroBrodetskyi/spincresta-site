@@ -182,5 +182,6 @@ export default {
   "Crypto welcome offer: 298% up to SGD 2,988": "Krypto-Willkommensbonus: 298 % bis 2.988 SGD",
   "Crypto welcome offer: 298% up to MYR 10,458": "Krypto-Willkommensbonus: 298 % bis 10.458 MYR",
   "300% up to $6,000 + 55 free spins": "300 % bis zu 6.000 USD plus 55 Freispiele",
-  "Advertised: CAD 5,000 + 300 free spins": "Beworben: 5.000 CAD + 300 Freispiele"
+  "Advertised: CAD 5,000 + 300 free spins": "Beworben: 5.000 CAD + 300 Freispiele",
+  "300% up to $3,000 + 30 free spins": "300 % bis zu 3.000 USD + 30 Freispiele"
 };

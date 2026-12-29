@@ -848,6 +848,16 @@ export const BRAND_SNAPSHOT_CONFIGS = {
         ['Live baccarat', 'Live blackjack', 'Live poker', 'Live roulette']),
     ],
   },
+  'bella-vegas': {
+    gamesOnly: true,
+    showTabNotes: false,
+    labels: casinoSnapshotLabels,
+    tabs: [
+      createCategoryTab('Games', [...GAME_CATEGORIES, 'Plinko'],
+        ['Slots', 'Blackjack', 'Video poker', 'Jackpot games', 'Keno']),
+      createCategoryTab('Live games', LIVE_GAME_CATEGORIES, []),
+    ],
+  },
   wildwinz: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Craps and dice', 'Crash games', 'Bonus buy'],
