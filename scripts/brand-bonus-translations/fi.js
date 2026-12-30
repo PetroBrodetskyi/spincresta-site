@@ -183,5 +183,6 @@ export default {
   "Crypto welcome offer: 298% up to MYR 10,458": "Kryptotalletuksen tervetuliaisbonus: 298 % enintään 10 458 MYR",
   "300% up to $6,000 + 55 free spins": "300 % enintään 6 000 USD + 55 ilmaiskierrosta",
   "Advertised: CAD 5,000 + 300 free spins": "Mainostettu: 5 000 CAD + 300 ilmaiskierrosta",
-  "300% up to $3,000 + 30 free spins": "300 % enintään 3 000 USD + 30 ilmaiskierrosta"
+  "300% up to $3,000 + 30 free spins": "300 % enintään 3 000 USD + 30 ilmaiskierrosta",
+  "Up to €1,500 + 150 Free Spins": "Jopa 1 500 € + 150 ilmaiskierrosta"
 };

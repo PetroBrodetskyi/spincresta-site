@@ -183,5 +183,6 @@ export default {
   "Crypto welcome offer: 298% up to MYR 10,458": "Bonus powitalny za wpłatę krypto: 298% do 10 458 MYR",
   "300% up to $6,000 + 55 free spins": "300% do 6 000 USD + 55 darmowych spinów",
   "Advertised: CAD 5,000 + 300 free spins": "Reklamowane: 5 000 CAD + 300 darmowych spinów",
-  "300% up to $3,000 + 30 free spins": "300% do 3 000 USD + 30 darmowych spinów"
+  "300% up to $3,000 + 30 free spins": "300% do 3 000 USD + 30 darmowych spinów",
+  "Up to €1,500 + 150 Free Spins": "Do 1500 EUR + 150 darmowych spinów"
 };

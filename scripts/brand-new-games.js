@@ -9,6 +9,16 @@ const tigerwin8Games = [
     name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/tigerwin8/new-games/tigerwin8-new-game-${id}.webp`,
   }));
 export const BRAND_NEW_GAMES = {
+  sapphirebet: [
+    ['Chronos - Sands of Eternity', 1798555348, 'chronos-sands-of-eternity'],
+    ['Serengeti Sunrise 2: Magic Wheel', 1798555356, 'serengeti-sunrise-2-magic-wheel'],
+    ['Azteca Legacy', 1798555359, 'azteca-legacy'],
+    ['Super Golden Spins', 1798555363, 'super-golden-spins'],
+    ['Evil Bet: Cursed Spin', 1798555366, 'evil-bet-cursed-spin'],
+    ['Killer Night', 1798555369, 'killer-night'],
+  ].map(([name, version, id]) => ({
+    name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/sapphirebet/new-games/sapphirebet-new-game-${id}.webp`,
+  })),
   'bella-vegas': [
     ['Small Soldiers', 1797540332, 'small-soldiers_br24qq'],
     ['Triad Of The Seven Scrolls', 1797540331, 'triad-of-the-seven-scrolls_agbnrv'],

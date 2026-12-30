@@ -183,5 +183,6 @@ export default {
   "Crypto welcome offer: 298% up to MYR 10,458": "Вітальний криптобонус: 298% до 10 458 MYR",
   "300% up to $6,000 + 55 free spins": "300% до 6 000 USD + 55 фріспінів",
   "Advertised: CAD 5,000 + 300 free spins": "Заявлена пропозиція: 5 000 CAD + 300 фріспінів",
-  "300% up to $3,000 + 30 free spins": "300% до 3 000 USD + 30 фріспінів"
+  "300% up to $3,000 + 30 free spins": "300% до 3 000 USD + 30 фріспінів",
+  "Up to €1,500 + 150 Free Spins": "До 1 500 € + 150 фріспінів"
 };
