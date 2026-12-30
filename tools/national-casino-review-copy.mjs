@@ -1,7 +1,7 @@
 // Locale-specific editorial copy. Internal evidence: tools/research/national-casino-2026-10-04.md.
 export const NATIONAL_COPY = {
   fi: {
-    title: 'National Casino arvostelu 2026: pelit ja kotiutukset',
+    title: 'National Casino arvostelu 2027: pelit ja kotiutukset',
     description: 'National Casino arvostelu: pelit, maksut, kotiutusrajat, KYC ja CGA-lisenssi. Talletusbonukset eivät ole suomalaisten saatavilla.',
     h1: 'National Casino: pelit, maksut ja bonusehdot',
     intro: 'National Casino yhdistää kolikkopelit, live-kasinon ja vedonlyönnin. Kansainvälinen vakiotarjous on 100 % enintään 100 € + 100 ilmaiskierrosta ja bonuskierros, mutta talletusbonukset eivät ole Suomessa asuvien saatavilla. Arvostelu käsittelee pelivalikoimaa, maksuja, kotiutuksia ja tarjousten ehtoja.',
@@ -67,7 +67,7 @@ export const NATIONAL_COPY = {
     ],
   },
   hi: {
-    title: 'National Casino समीक्षा 2026: बोनस, गेम और निकासी',
+    title: 'National Casino समीक्षा 2027: बोनस, गेम और निकासी',
     description: 'National Casino समीक्षा: €100 तक 100% + 100 मुफ़्त स्पिन, क्रिप्टो विकल्प, 40x की शर्त, गेम, निकासी सीमा, KYC और CGA लाइसेंस।',
     h1: 'National Casino: बोनस, गेम और भुगतान की समीक्षा',
     intro: 'National Casino में स्लॉट, लाइव डीलर के साथ टेबल गेम और स्पोर्ट्स बेटिंग हैं। सामान्य वेलकम ऑफ़र €100 तक 100% + 100 मुफ़्त स्पिन और एक बोनस राउंड है। यहाँ ज़रूरी जमा, दाँव की शर्त, वैकल्पिक ऑफ़र, गेम और निकासी के नियम समझें।',
@@ -133,7 +133,7 @@ export const NATIONAL_COPY = {
     ],
   },
   pt: {
-    title: 'National Casino: análise 2026, bónus, jogos e levantamentos',
+    title: 'National Casino: análise 2027, bónus, jogos e levantamentos',
     description: 'Análise National Casino: 100% até 100 € + 100 jogadas grátis, alternativa cripto, requisito 40x, jogos, limites de levantamento, KYC e licença CGA.',
     h1: 'National Casino: bónus, jogos e pagamentos',
     intro: 'O National Casino reúne slots, mesas com dealers ao vivo e apostas desportivas. A oferta de boas-vindas padrão é 100% até 100 € + 100 jogadas grátis e uma ronda de bónus. Explicamos o depósito necessário, os requisitos de aposta, as alternativas e as regras de levantamento.',
@@ -199,7 +199,7 @@ export const NATIONAL_COPY = {
     ],
   },
   fr: {
-    title: 'National Casino : avis 2026, bonus, jeux et retraits',
+    title: 'National Casino : avis 2027, bonus, jeux et retraits',
     description: 'Avis National Casino : 100 % jusqu’à 100 € + 100 tours gratuits, alternative crypto, mise 40x, jeux, plafonds de retrait, KYC et licence CGA.',
     h1: 'National Casino : bonus, jeux et moyens de paiement',
     intro: 'National Casino réunit machines à sous, tables avec croupiers en direct et paris sportifs. L’offre de bienvenue standard est de 100 % jusqu’à 100 € + 100 tours gratuits et une manche bonus. Nous expliquons le dépôt requis, les conditions de mise, les alternatives et les règles de retrait.',
@@ -265,7 +265,7 @@ export const NATIONAL_COPY = {
     ],
   },
   it: {
-    title: 'National Casino recensione 2026: bonus, giochi e prelievi',
+    title: 'National Casino recensione 2027: bonus, giochi e prelievi',
     description: 'Recensione National Casino: 100% fino a 100 € + 100 giri gratis, bonus cripto, requisito 40x, giochi, limiti di prelievo, KYC e licenza CGA.',
     h1: 'National Casino: recensione di bonus, giochi e pagamenti',
     intro: 'National Casino riunisce slot, tavoli con croupier dal vivo e scommesse sportive. L’offerta standard di benvenuto è 100% fino a 100 € + 100 giri gratis e un round bonus. Vediamo deposito richiesto, requisiti di puntata, alternative, giochi e regole dei prelievi.',
@@ -331,7 +331,7 @@ export const NATIONAL_COPY = {
     ],
   },
   pl: {
-    title: 'National Casino: recenzja 2026, bonusy, gry i wypłaty',
+    title: 'National Casino: recenzja 2027, bonusy, gry i wypłaty',
     description: 'Recenzja National Casino: 100% do 100 € + 100 darmowych spinów, bonus krypto, obrót 40x, gry, limity wypłat, KYC i licencja CGA.',
     h1: 'National Casino: bonusy, gry i płatności',
     intro: 'National Casino łączy automaty, stoły z krupierem na żywo i zakłady sportowe. Standardowy bonus powitalny to 100% do 100 € + 100 darmowych spinów i runda bonusowa. Wyjaśniamy wymaganą wpłatę, obrót, alternatywne oferty, wybór gier oraz zasady wypłat.',
@@ -397,7 +397,7 @@ export const NATIONAL_COPY = {
     ],
   },
   de: {
-    title: 'National Casino Test 2026: Bonus, Spiele & Auszahlungen',
+    title: 'National Casino Test 2027: Bonus, Spiele & Auszahlungen',
     description: 'National Casino im Test: 100 % bis 100 € + 100 Freispiele, Krypto-Alternativen, 40x Umsatz, Spiele, Auszahlungslimits, KYC und CGA-Lizenz.',
     h1: 'National Casino: Bonus, Spiele und Zahlungen im Test',
     intro: 'National Casino verbindet Slots, Live-Tische und Sportwetten. Das reguläre Willkommenspaket umfasst 100 % bis 100 € + 100 Freispiele und eine Bonusrunde. Wir erklären die Mindesteinzahlung, Umsatzbedingungen, alternativen Angebote, Spielauswahl und Auszahlungsregeln.',
@@ -463,7 +463,7 @@ export const NATIONAL_COPY = {
     ],
   },
   es: {
-    title: 'National Casino: reseña 2026, bonos, juegos y retiradas',
+    title: 'National Casino: reseña 2027, bonos, juegos y retiradas',
     description: 'Reseña de National Casino: 100% hasta 100 € + 100 giros gratis, alternativas cripto, requisito 40x, juegos, límites de retirada, KYC y licencia CGA.',
     h1: 'National Casino: bonos, juegos y métodos de pago',
     intro: 'National Casino reúne tragamonedas, mesas con crupier en directo y apuestas deportivas. Su bienvenida estándar ofrece 100% hasta 100 € + 100 giros gratis y una ronda de bonificación. Analizamos el depósito necesario, los requisitos de apuesta, las alternativas y las normas de retirada.',
@@ -529,7 +529,7 @@ export const NATIONAL_COPY = {
     ],
   },
   en: {
-    title: 'National Casino Review 2026: Bonus, Games & Withdrawals',
+    title: 'National Casino Review 2027: Bonus, Games & Withdrawals',
     description: 'National Casino review: 100% up to €100 + 100 free spins, crypto alternatives, 40x wagering, games, withdrawal limits, KYC and CGA licence.',
     h1: 'National Casino Review: Bonuses, Games & Payments',
     intro: 'National Casino brings together slots, live-dealer tables and sports betting. Its standard welcome offer is 100% up to €100 + 100 free spins and a bonus game. This review explains the qualifying deposit, wagering, alternative offers, game selection and withdrawal rules before you choose a bonus.',
@@ -595,7 +595,7 @@ export const NATIONAL_COPY = {
     ],
   },
   uk: {
-    title: 'National Casino: огляд 2026, бонуси, ігри та виплати',
+    title: 'National Casino: огляд 2027, бонуси, ігри та виплати',
     description: 'Огляд National Casino: 100% до €100 + 100 фріспінів, криптобонус, відіграш 40x, ігри, ліміти виплат, KYC та ліцензія CGA.',
     h1: 'National Casino: огляд бонусів, ігор і платежів',
     intro: 'National Casino поєднує слоти, ігри з живими дилерами та ставки на спорт. Стандартний вітальний пакет — 100% до €100 + 100 фріспінів і бонусний раунд. В огляді розбираємо мінімальний депозит, відіграш, альтернативні пропозиції, вибір ігор та правила виведення коштів.',

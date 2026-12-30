@@ -37,19 +37,19 @@ const replaceMeta = (html, selector, value) => html.replace(
 );
 
 const serviceTitles = {
-  '/fr/': 'Casinos en ligne recommandés 2026 | SpinCresta',
+  '/fr/': 'Casinos en ligne recommandés 2027 | SpinCresta',
   '/fr/about/': 'À propos de SpinCresta | Méthode éditoriale',
   '/fr/blog/': 'Guides des casinos en ligne | Blog SpinCresta',
   '/fr/casinos-and-betting/': 'Casinos et sites de paris | SpinCresta',
   '/fr/exclusive-offers/': 'Offres exclusives des casinos | SpinCresta',
-  '/fr/new-casinos/': 'Nouveaux casinos en ligne 2026 | SpinCresta',
+  '/fr/new-casinos/': 'Nouveaux casinos en ligne 2027 | SpinCresta',
   '/fr/online-casinos/': 'Casinos en ligne par pays | SpinCresta',
   '/fr/partners/': 'Partenaires de SpinCresta | Collaborations',
-  '/fr/payment-methods/': 'Moyens de paiement des casinos | Guide 2026',
+  '/fr/payment-methods/': 'Moyens de paiement des casinos | Guide 2027',
   '/fr/privacy-policy/': 'Politique de confidentialité | SpinCresta',
   '/fr/responsible-gambling/': 'Jeu responsable | Guide SpinCresta',
-  '/fr/top-casinos/': 'Meilleurs casinos en ligne 2026 | SpinCresta',
-  '/fr/top-rated/': 'Casinos en ligne les mieux notés 2026 | SpinCresta',
+  '/fr/top-casinos/': 'Meilleurs casinos en ligne 2027 | SpinCresta',
+  '/fr/top-rated/': 'Casinos en ligne les mieux notés 2027 | SpinCresta',
 };
 const serviceDescriptions = {
   '/fr/': 'Comparez les casinos en ligne, les bonus, les paiements, les retraits et les guides par pays. Vérifiez les conditions avant de vous inscrire.',
@@ -99,16 +99,16 @@ for (const file of files) {
     const coversSports = /pari|sport|e-sport/i.test(h1);
     const region = brandRegionLabels[slug];
     title = region
-      ? `Avis ${name} en ${region} 2026 | Bonus et paiements`
+      ? `Avis ${name} en ${region} 2027 | Bonus et paiements`
       : coversSports
-        ? `Avis ${name} 2026 | Casino, paris et paiements`
-        : `Avis ${name} 2026 | Bonus, jeux et paiements`;
+        ? `Avis ${name} 2027 | Casino, paris et paiements`
+        : `Avis ${name} 2027 | Bonus, jeux et paiements`;
     description = region
       ? `${name} en ${region} : bonus, jeux, paiements, retraits, vérification KYC et disponibilité. Vérifiez les conditions avant de jouer.`
       : `${name} : bonus, jeux, paiements, retraits, vérification KYC, accès mobile et disponibilité. Vérifiez les conditions avant de jouer.`;
   } else if (countryCode) {
     const country = regionNames.of(regionCode(countryCode)) || countryCode;
-    title = `Meilleurs casinos en ligne en ${country} 2026`;
+    title = `Meilleurs casinos en ligne en ${country} 2027`;
     description = `Comparez les casinos en ligne en ${country} : bonus, paiements, retraits, disponibilité et jeu responsable. Vérifiez les conditions avant de vous inscrire.`;
   }
 

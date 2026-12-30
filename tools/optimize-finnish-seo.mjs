@@ -37,19 +37,19 @@ const replaceMeta = (html, selector, value) => html.replace(
 );
 
 const serviceTitles = {
-  '/fi/': 'Parhaat nettikasinot 2026 | SpinCresta',
+  '/fi/': 'Parhaat nettikasinot 2027 | SpinCresta',
   '/fi/about/': 'Tietoa SpinCrestasta | Toimituksellinen menetelmä',
   '/fi/blog/': 'Nettikasino-oppaat | SpinCresta-blogi',
   '/fi/casinos-and-betting/': 'Kasinot ja vedonlyöntisivustot | SpinCresta',
   '/fi/exclusive-offers/': 'Eksklusiiviset kasinotarjoukset | SpinCresta',
-  '/fi/new-casinos/': 'Uudet nettikasinot 2026 | SpinCresta',
+  '/fi/new-casinos/': 'Uudet nettikasinot 2027 | SpinCresta',
   '/fi/online-casinos/': 'Nettikasinot maittain | SpinCresta',
   '/fi/partners/': 'SpinCrestan kumppanit | Yhteistyö',
-  '/fi/payment-methods/': 'Kasinoiden maksutavat | Opas 2026',
+  '/fi/payment-methods/': 'Kasinoiden maksutavat | Opas 2027',
   '/fi/privacy-policy/': 'Tietosuojakäytäntö | SpinCresta',
   '/fi/responsible-gambling/': 'Vastuullinen pelaaminen | SpinCresta',
-  '/fi/top-casinos/': 'Nettikasinorankingit maittain 2026 | SpinCresta',
-  '/fi/top-rated/': 'Parhaiten arvioidut nettikasinot 2026 | SpinCresta',
+  '/fi/top-casinos/': 'Nettikasinorankingit maittain 2027 | SpinCresta',
+  '/fi/top-rated/': 'Parhaiten arvioidut nettikasinot 2027 | SpinCresta',
   '/fi/authors/odri-chambers/': 'Odri Chambers | SpinCrestan iGaming-asiantuntija',
 };
 const serviceDescriptions = {
@@ -128,16 +128,16 @@ for (const file of files) {
     const coversSports = /vedonlyönt|urheil|e-urheil/i.test(h1);
     const region = brandRegionLabels[slug];
     title = region
-      ? `${name}-arvostelu 2026: ${region} | Bonus ja maksut`
+      ? `${name}-arvostelu 2027: ${region} | Bonus ja maksut`
       : coversSports || /casino|kasino/i.test(name)
-        ? `${name}-arvostelu 2026 | Kasino, vedonlyönti ja maksut`
-        : `${name}-kasinoarvostelu 2026 | Bonus, pelit ja maksut`;
+        ? `${name}-arvostelu 2027 | Kasino, vedonlyönti ja maksut`
+        : `${name}-kasinoarvostelu 2027 | Bonus, pelit ja maksut`;
     description = region
       ? `${name}-arvostelu, markkina ${region}: bonukset, pelit, maksutavat, kotiutukset, KYC ja saatavuus. Tarkista ehdot ennen pelaamista.`
       : `${name}-arvostelu: bonukset, pelit, maksutavat, kotiutukset, KYC, mobiilikäyttö ja saatavuus. Tarkista ehdot ennen pelaamista.`;
   } else if (countryCode) {
     const country = regionNames.of(regionCode(countryCode)) || countryCode;
-    title = `Parhaat nettikasinot: ${country} 2026 | SpinCresta`;
+    title = `Parhaat nettikasinot: ${country} 2027 | SpinCresta`;
     description = `Vertaile nettikasinoita alueella ${country}: bonukset, maksutavat, kotiutukset, saatavuus ja vastuullinen pelaaminen. Tarkista ehdot ennen rekisteröitymistä.`;
   }
 

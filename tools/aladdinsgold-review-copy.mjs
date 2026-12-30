@@ -2,7 +2,7 @@
 // banking, withdrawals, comparison, suitability, and eight FAQ questions.
 export const aladdinsGoldCopy = {
   en: [
-    'Aladdin’s Gold Casino Review|Aladdin’s Gold Casino Review 2026: Bonus, Games & Banking|200% up to $2,000 + $75 Free Chip with Crypto',
+    'Aladdin’s Gold Casino Review|Aladdin’s Gold Casino Review 2027: Bonus, Games & Banking|200% up to $2,000 + $75 Free Chip with Crypto',
     'Aladdin’s Gold offers Realtime Gaming slots, video poker, table games, and progressive jackpots. It has separate welcome coupons for slots and selected table games.',
     'Both match coupons can be redeemed up to seven times in the first seven days after signup. They require a deposit of at least $35 and 50× wagering, with a $10 maximum total bet. The slots coupon covers slots, keno, and scratch cards. The coupon for table games excludes board games, baccarat, craps, crash games, roulette, Sic Bo, and shooting games. Neither coupon covers network progressives or sets its own cash-out cap.',
     'The $75 chip is separate from the match. Request it from support after a qualifying first crypto deposit with a welcome coupon. The chip is available once, with no previous withdrawal or no-deposit bonus. It has 50× wagering, a $10 maximum total bet, and a $750 cash-out cap. It covers slots, keno, and scratch cards, excluding network progressives.',
@@ -15,7 +15,7 @@ export const aladdinsGoldCopy = {
     'What is the Aladdin’s Gold welcome bonus?|How does the $75 crypto chip work?|Which games does Aladdin’s Gold offer?|How does the CRYPTO80 offer work?|What are the Aladdin’s Gold withdrawal limits?|Does Aladdin’s Gold require identity verification?|Is Aladdin’s Gold licensed in the United States?|What responsible gambling tools does the casino offer?',
   ],
   uk: [
-    'Огляд казино Aladdin’s Gold|Aladdin’s Gold 2026: огляд казино, бонуси та виплати|200% до 2 000 доларів США + фішка на 75 доларів за криптодепозит',
+    'Огляд казино Aladdin’s Gold|Aladdin’s Gold 2027: огляд казино, бонуси та виплати|200% до 2 000 доларів США + фішка на 75 доларів за криптодепозит',
     'Aladdin’s Gold пропонує слоти Realtime Gaming, відеопокер, настільні ігри та прогресивні джекпоти. Для слотів і настільних ігор діють окремі вітальні купони.',
     'Кожен купон можна використати до семи разів протягом перших семи днів після реєстрації. Мінімальний депозит — 35 доларів США, відіграш — 50×, максимальна сумарна ставка — 10 доларів. Перший купон діє на слоти, кено й скретч-картки. Другий не поширюється на настільні ігри з дошкою, бакару, крепс, краш-ігри, рулетку, сік-бо та шутери. Мережеві прогресивні джекпоти виключені з обох пропозицій. Окремого ліміту виплат за купонами немає.',
     'Фішку на 75 доларів можна отримати один раз, звернувшись до служби підтримки після першого криптодепозиту з вітальним купоном, якщо до цього не було виплат або бездепозитних бонусів. Відіграш — 50×, максимальна ставка — 10 доларів, ліміт виплати — 750 доларів. Фішка діє на слоти, кено й скретч-картки, крім ігор із мережевим прогресивним джекпотом.',
@@ -28,7 +28,7 @@ export const aladdinsGoldCopy = {
     'Які вітальні бонуси пропонує Aladdin’s Gold?|Як отримати фішку на 75 доларів за криптодепозит?|Які ігри є в Aladdin’s Gold?|Як працює пропозиція CRYPTO80?|Який ліміт виплат в Aladdin’s Gold?|Чи потрібна перевірка особи?|Чи має Aladdin’s Gold ліцензію в США?|Які інструменти відповідальної гри є в казино?',
   ],
   de: [
-    'Aladdin’s Gold Casino im Test|Aladdin’s Gold Casino 2026: Bonus, Spiele und Auszahlungen|200 % bis 2.000 US-Dollar + 75 US-Dollar Spielguthaben bei Krypto-Einzahlung',
+    'Aladdin’s Gold Casino im Test|Aladdin’s Gold Casino 2027: Bonus, Spiele und Auszahlungen|200 % bis 2.000 US-Dollar + 75 US-Dollar Spielguthaben bei Krypto-Einzahlung',
     'Aladdin’s Gold bietet Slots von Realtime Gaming, Videopoker, Tischspiele und progressive Jackpots. Für Slots und ausgewählte Tischspiele gibt es unterschiedliche Willkommenscoupons.',
     'Jeder Coupon lässt sich bis zu siebenmal in den ersten sieben Tagen nach der Registrierung einlösen. Die Mindesteinzahlung beträgt 35 US-Dollar, die Umsatzanforderung 50× und der maximale Gesamteinsatz 10 US-Dollar. Der Slots-Coupon gilt für Slots, Keno und Rubbellose. Der andere schließt Brettspiele, Baccarat, Craps, Crash-Spiele, Roulette, Sic Bo und Schießspiele aus. Netzwerk-Jackpots sind bei beiden ausgeschlossen; eine eigene Auszahlungsgrenze gibt es nicht.',
     'Das Spielguthaben von 75 US-Dollar ist ein separates Angebot. Es lässt sich einmal beim Support beantragen, nach der ersten qualifizierenden Krypto-Einzahlung mit einem Willkommenscoupon und ohne frühere Auszahlung oder Bonus ohne Einzahlung. Es gelten 50× Umsatz, höchstens 10 US-Dollar Gesamteinsatz und ein Auszahlungslimit von 750 US-Dollar. Erlaubt sind Slots, Keno und Rubbellose, ausgenommen Netzwerk-Jackpots.',
@@ -41,7 +41,7 @@ export const aladdinsGoldCopy = {
     'Welchen Willkommensbonus bietet Aladdin’s Gold?|Wie funktioniert das Krypto-Spielguthaben von 75 US-Dollar?|Welche Spiele bietet Aladdin’s Gold?|Wie funktioniert CRYPTO80?|Welche Auszahlungslimits gelten?|Ist eine Identitätsprüfung Pflicht?|Hat Aladdin’s Gold eine Lizenz in den USA?|Welche Spielerschutzmaßnahmen bietet das Casino?',
   ],
   es: [
-    'Reseña de Aladdin’s Gold Casino|Aladdin’s Gold Casino 2026: reseña, bonos y retiros|200 % hasta 2.000 USD + ficha de 75 USD al depositar con cripto',
+    'Reseña de Aladdin’s Gold Casino|Aladdin’s Gold Casino 2027: reseña, bonos y retiros|200 % hasta 2.000 USD + ficha de 75 USD al depositar con cripto',
     'Aladdin’s Gold ofrece tragamonedas de Realtime Gaming, video póker, juegos de mesa y premios progresivos. Tiene un cupón de bienvenida distinto para tragamonedas y para juegos de mesa elegibles.',
     'Cada cupón se puede usar hasta siete veces en los siete días posteriores al registro. El depósito mínimo es de 35 USD, el requisito de apuesta es de 50× y la apuesta total máxima es de 10 USD. El primer cupón cubre tragamonedas, keno y raspaditas. El segundo excluye juegos de tablero, bacará, craps, juegos crash, ruleta, sic bo y juegos de disparos. Ninguno cubre progresivos de red ni tiene su propio límite de retiro.',
     'La ficha de 75 USD se pide a soporte tras el primer depósito elegible en cripto con un cupón de bienvenida. Solo se concede una vez, sin retiros previos ni bonos anteriores sin depósito. Exige apostar 50×, con apuestas totales de hasta 10 USD y un máximo de retiro de 750 USD. Cubre tragamonedas, keno y raspaditas, excepto progresivos de red.',
@@ -54,7 +54,7 @@ export const aladdinsGoldCopy = {
     '¿Qué bono de bienvenida ofrece Aladdin’s Gold?|¿Cómo se obtiene la ficha de 75 USD por depositar en cripto?|¿Qué juegos hay en Aladdin’s Gold?|¿Cómo funciona CRYPTO80?|¿Cuáles son los límites de retiro?|¿Es obligatoria la verificación de identidad?|¿Tiene Aladdin’s Gold licencia en Estados Unidos?|¿Qué herramientas de juego responsable ofrece?',
   ],
   it: [
-    'Recensione di Aladdin’s Gold Casino|Aladdin’s Gold Casino 2026: recensione, bonus e prelievi|200% fino a 2.000 USD + gettone da 75 USD con deposito in criptovaluta',
+    'Recensione di Aladdin’s Gold Casino|Aladdin’s Gold Casino 2027: recensione, bonus e prelievi|200% fino a 2.000 USD + gettone da 75 USD con deposito in criptovaluta',
     'Aladdin’s Gold offre slot di Realtime Gaming, video poker, giochi da tavolo e jackpot progressivi. I coupon di benvenuto sono distinti per le slot e per i giochi da tavolo idonei.',
     'Ogni coupon si può usare fino a sette volte nei primi sette giorni dalla registrazione. Il deposito minimo è di 35 USD, il requisito di puntata è 50× e la puntata totale massima è di 10 USD. Il primo coupon vale su slot, keno e gratta e vinci. Il secondo esclude giochi da tavoliere, baccarat, craps, crash, roulette, sic bo e giochi di tiro. Entrambi escludono i jackpot progressivi di rete e non hanno un limite di prelievo dedicato.',
     'Il gettone da 75 USD va richiesto all’assistenza dopo il primo deposito idoneo in criptovaluta con un coupon di benvenuto. È disponibile una sola volta, senza prelievi o bonus senza deposito precedenti. Richiede puntate per 50×, con un massimo di 10 USD per puntata totale e di 750 USD di prelievo. Vale su slot, keno e gratta e vinci, esclusi i jackpot progressivi di rete.',
@@ -67,7 +67,7 @@ export const aladdinsGoldCopy = {
     'Qual è il bonus di benvenuto di Aladdin’s Gold?|Come funziona il gettone da 75 USD con deposito in cripto?|Quali giochi offre Aladdin’s Gold?|Come funziona CRYPTO80?|Quali sono i limiti di prelievo?|La verifica dell’identità è obbligatoria?|Aladdin’s Gold ha una licenza negli Stati Uniti?|Quali strumenti di gioco responsabile sono disponibili?',
   ],
   pl: [
-    'Recenzja kasyna Aladdin’s Gold|Aladdin’s Gold 2026: recenzja, bonusy i wypłaty|200% do 2 000 USD i żeton o wartości 75 USD za wpłatę krypto',
+    'Recenzja kasyna Aladdin’s Gold|Aladdin’s Gold 2027: recenzja, bonusy i wypłaty|200% do 2 000 USD i żeton o wartości 75 USD za wpłatę krypto',
     'Aladdin’s Gold oferuje automaty Realtime Gaming, wideopokera, gry stołowe i progresywne jackpoty. Na automaty i wybrane gry stołowe obowiązują osobne kupony powitalne.',
     'Każdy kupon można wykorzystać do siedmiu razy w ciągu pierwszych siedmiu dni od rejestracji. Minimalna wpłata to 35 USD, wymóg obrotu to 50×, a maksymalna łączna stawka to 10 USD. Pierwszy kupon obejmuje automaty, keno i zdrapki. Drugi wyklucza gry planszowe, bakarata, craps, gry typu crash, ruletkę, sic bo i gry strzeleckie. Oba wyłączają progresywne jackpoty sieciowe i nie mają własnego limitu wypłaty.',
     'Żeton o wartości 75 USD można otrzymać raz na prośbę do obsługi po pierwszej kwalifikującej się wpłacie krypto z kuponem powitalnym. Oferta nie obejmuje osób, które już dokonały wypłaty lub odebrały bonus bez depozytu. Obowiązuje obrót 50×, maksymalna łączna stawka 10 USD i limit wypłaty 750 USD. Żeton działa w automatach, keno i zdrapkach, poza progresywnymi jackpotami sieciowymi.',
@@ -80,7 +80,7 @@ export const aladdinsGoldCopy = {
     'Jaki bonus powitalny oferuje Aladdin’s Gold?|Jak działa żeton 75 USD za wpłatę krypto?|Jakie gry oferuje Aladdin’s Gold?|Jak działa CRYPTO80?|Jakie są limity wypłat?|Czy trzeba zweryfikować tożsamość?|Czy Aladdin’s Gold ma licencję w USA?|Jakie narzędzia odpowiedzialnej gry oferuje kasyno?',
   ],
   pt: [
-    'Análise do casino Aladdin’s Gold|Aladdin’s Gold 2026: análise, bónus e levantamentos|200% até 2 000 USD + ficha de 75 USD com depósito em cripto',
+    'Análise do casino Aladdin’s Gold|Aladdin’s Gold 2027: análise, bónus e levantamentos|200% até 2 000 USD + ficha de 75 USD com depósito em cripto',
     'O Aladdin’s Gold oferece slots da Realtime Gaming, vídeo póquer, jogos de mesa e jackpots progressivos. Há cupões de boas-vindas distintos para slots e para jogos de mesa elegíveis.',
     'Cada cupão pode ser usado até sete vezes nos primeiros sete dias após o registo. O depósito mínimo é de 35 USD, com um requisito de aposta de 50× e uma aposta total máxima de 10 USD. O primeiro cupão abrange slots, keno e raspadinhas. O segundo exclui jogos de tabuleiro, bacará, craps, jogos crash, roleta, sic bo e jogos de tiro. Nenhum abrange jackpots progressivos de rede ou tem limite de levantamento próprio.',
     'A ficha de 75 USD pede-se ao apoio após o primeiro depósito elegível em cripto com um cupão de boas-vindas. Está disponível uma vez, sem levantamentos ou bónus sem depósito anteriores. O requisito de aposta é de 50×, a aposta total máxima é de 10 USD e o limite de levantamento é de 750 USD. É válida em slots, keno e raspadinhas, exceto jackpots progressivos de rede.',
@@ -93,7 +93,7 @@ export const aladdinsGoldCopy = {
     'Qual é o bónus de boas-vindas do Aladdin’s Gold?|Como funciona a ficha de 75 USD com depósito em cripto?|Que jogos oferece o Aladdin’s Gold?|Como funciona o CRYPTO80?|Quais são os limites de levantamento?|É obrigatório verificar a identidade?|O Aladdin’s Gold tem licença nos Estados Unidos?|Que ferramentas de jogo responsável estão disponíveis?',
   ],
   fr: [
-    'Avis sur le casino Aladdin’s Gold|Aladdin’s Gold 2026 : avis, bonus et retraits|200 % jusqu’à 2 000 USD + jeton de 75 USD avec un dépôt en crypto',
+    'Avis sur le casino Aladdin’s Gold|Aladdin’s Gold 2027 : avis, bonus et retraits|200 % jusqu’à 2 000 USD + jeton de 75 USD avec un dépôt en crypto',
     'Aladdin’s Gold propose des machines à sous de Realtime Gaming, du vidéo poker, des jeux de table et des jackpots progressifs. Deux codes de bienvenue distincts s’appliquent aux machines à sous et aux jeux de table éligibles.',
     'Chaque code est utilisable jusqu’à sept fois dans les sept jours suivant l’inscription. Le dépôt minimum est de 35 USD, le volume de mises exigé est de 50× et la mise totale maximale est de 10 USD. Le premier code couvre les machines à sous, le keno et les jeux de grattage. Le second exclut les jeux de plateau, le baccarat, le craps, les jeux crash, la roulette, le sic bo et les jeux de tir. Les jackpots progressifs en réseau sont exclus des deux offres, qui n’imposent pas de plafond de retrait propre.',
     'Le jeton de 75 USD se demande à l’assistance après le premier dépôt en crypto éligible avec un code de bienvenue. Il est accordé une seule fois, en l’absence de retrait ou de bonus sans dépôt antérieur. Volume de mises : 50×, mise totale maximale : 10 USD, retrait maximal : 750 USD. Il couvre les machines à sous, le keno et le grattage, hors jackpots progressifs en réseau.',
@@ -106,7 +106,7 @@ export const aladdinsGoldCopy = {
     'Quel est le bonus de bienvenue d’Aladdin’s Gold ?|Comment obtenir le jeton de 75 USD avec un dépôt en crypto ?|Quels jeux propose Aladdin’s Gold ?|Comment fonctionne CRYPTO80 ?|Quels sont les plafonds de retrait ?|La vérification d’identité est-elle obligatoire ?|Aladdin’s Gold détient-il une licence aux États-Unis ?|Quels outils de jeu responsable sont proposés ?',
   ],
   hi: [
-    'Aladdin’s Gold कैसीनो की समीक्षा|Aladdin’s Gold कैसीनो 2026: समीक्षा, बोनस और निकासी|2,000 USD तक 200% बोनस और क्रिप्टो जमा पर 75 USD की चिप',
+    'Aladdin’s Gold कैसीनो की समीक्षा|Aladdin’s Gold कैसीनो 2027: समीक्षा, बोनस और निकासी|2,000 USD तक 200% बोनस और क्रिप्टो जमा पर 75 USD की चिप',
     'Aladdin’s Gold में Realtime Gaming के स्लॉट, वीडियो पोकर, टेबल गेम और प्रोग्रेसिव जैकपॉट हैं। स्लॉट और चुनिंदा टेबल गेम के लिए अलग-अलग स्वागत कूपन हैं।',
     'हर कूपन पंजीकरण के बाद पहले सात दिनों में अधिकतम सात बार इस्तेमाल किया जा सकता है। न्यूनतम जमा 35 USD, दाँव की शर्त 50× और अधिकतम कुल दाँव 10 USD है। पहला कूपन स्लॉट, केनो और स्क्रैच कार्ड के लिए है। दूसरा बोर्ड गेम, बैकारा, क्रैप्स, क्रैश गेम, रूलेट, सिक बो और शूटिंग गेम पर लागू नहीं होता। दोनों में नेटवर्क प्रोग्रेसिव जैकपॉट नहीं आते और दोनों की अलग निकासी सीमा नहीं है।',
     '75 USD की चिप के लिए स्वागत कूपन के साथ क्रिप्टो में पहली बार शर्तें पूरी करने वाली रकम जमा करने के बाद सहायता टीम से अनुरोध करें। यह एक बार मिलती है, बशर्ते पहले निकासी न की हो और बिना जमा वाला बोनस न लिया हो। दाँव की शर्त 50×, अधिकतम कुल दाँव 10 USD और निकासी सीमा 750 USD है। नेटवर्क प्रोग्रेसिव जैकपॉट छोड़कर स्लॉट, केनो और स्क्रैच कार्ड इसके दायरे में हैं।',
@@ -116,10 +116,10 @@ export const aladdinsGoldCopy = {
     'सामान्य साप्ताहिक निकासी सीमा 5,001 USD है; नेटवर्क प्रोग्रेसिव जैकपॉट इस सीमा से बाहर हैं। तालिका में दिए समय ऑपरेटर के अनुमान हैं। पहचान की जाँच से निकासी में देर हो सकती है।',
     'स्लॉट और टेबल गेम के लिए अलग कूपन|RTG स्लॉट और नेटवर्क प्रोग्रेसिव जैकपॉट|तरीके के हिसाब से प्रकाशित न्यूनतम निकासी|जमा की सीमा, ब्रेक और स्व-बहिष्करण|दोनों स्वागत कूपन पर 50× की शर्त|टेबल कूपन में रूलेट और बैकारा नहीं|स्वागत चिप पर 750 USD की निकासी सीमा|किसी अमेरिकी राज्य का लाइसेंस सत्यापित नहीं है',
     'RTG स्लॉट, वीडियो पोकर, प्रोग्रेसिव जैकपॉट और कार्ड या क्रिप्टो जमा की तुलना के लिए।|पहले अपने राज्य में उपलब्धता और खाते की निकासी के तरीके जाँचें। टेबल कूपन रूलेट और बैकारा के लिए नहीं है।',
-    'Aladdin’s Gold का स्वागत बोनस क्या है?|क्रिप्टो जमा पर 75 USD की चिप कैसे मिलती है?|Aladdin’s Gold में कौन-से गेम हैं?|CRYPTO80 कैसे काम करता है?|निकासी की सीमा क्या है?|क्या पहचान सत्यापन ज़रूरी है?|क्या Aladdin’s Gold के पास अमेरिका में लाइसेंस है?|ज़िम्मेदार खेल के लिए कौन-से विकल्प हैं?',
+    'Aladdin’s Gold का स्वाग��� बोनस क्या है?|क्रिप्टो जमा पर 75 USD की चिप कैसे मिलती है?|Aladdin’s Gold में कौन-से गेम हैं?|CRYPTO80 कैसे काम करता है?|निकासी की सीमा क्या है?|क्या पहचान सत्यापन ज़रूरी है?|क्या Aladdin’s Gold के पास अमेरिका में लाइसेंस है?|ज़िम्मेदार खेल के लिए कौन-से विकल्प हैं?',
   ],
   fi: [
-    'Aladdin’s Gold -kasinoarvostelu|Aladdin’s Gold 2026: kasinoarvostelu, bonukset ja kotiutukset|200 % enintään 2 000 USD ja 75 USD:n pelimerkki kryptotalletuksella',
+    'Aladdin’s Gold -kasinoarvostelu|Aladdin’s Gold 2027: kasinoarvostelu, bonukset ja kotiutukset|200 % enintään 2 000 USD ja 75 USD:n pelimerkki kryptotalletuksella',
     'Aladdin’s Gold tarjoaa Realtime Gamingin kolikkopelejä, videopokeria, pöytäpelejä ja progressiivisia jättipotteja. Kolikkopeleille ja tietyille pöytäpeleille on erilliset tervetuliaiskoodit.',
     'Kummankin koodin voi käyttää enintään seitsemän kertaa seitsemän päivän kuluessa rekisteröitymisestä. Minimitalletus on 35 USD, kierrätysvaatimus 50× ja enimmäiskokonaispanos 10 USD. Ensimmäinen koodi kattaa kolikkopelit, kenon ja raaputusarvat. Toinen ei käy lautapeleihin, baccaratiin, crapsiin, crash-peleihin, rulettiin, sic bohon eikä ammuntapeleihin. Kumpikaan ei kata verkon progressiivisia jättipotteja, eikä niillä ole omaa kotiutuskattoa.',
     '75 USD:n pelimerkkiä voi pyytää asiakaspalvelusta ensimmäisen ehdot täyttävän kryptotalletuksen jälkeen, kun käytössä on tervetuliaiskoodi. Sen saa kerran, jos aiempia kotiutuksia tai talletuksettomia bonuksia ei ole. Kierrätysvaatimus on 50×, enimmäiskokonaispanos 10 USD ja kotiutusraja 750 USD. Merkki käy kolikkopeleihin, kenoon ja raaputusarpoihin, ei verkon progressiivisiin jättipotteihin.',

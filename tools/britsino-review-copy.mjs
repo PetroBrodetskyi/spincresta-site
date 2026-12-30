@@ -53,7 +53,7 @@ export const verdict = {
 
 export const copy = {
   fr: [
-    'Avis Britsino Casino 2026 : bonus, retraits et licence',
+    'Avis Britsino Casino 2027 : bonus, retraits et licence',
     'Avis Britsino : quatre offres en GBP, mise de 35×, retrait minimum de 20 £, cashback et autorisation britannique non confirmée.',
     'Britsino propose des machines à sous, des jeux instantanés et des tables en direct. Son offre en livres couvre quatre dépôts. Nous n’avons pas pu confirmer une licence de la Gambling Commission.',
     'Le Royaume-Uni est un marché partenaire de SpinCresta pour cette marque. Une offre en livres ne prouve pas que Britsino est autorisé à servir les joueurs en Grande-Bretagne.',
@@ -69,7 +69,7 @@ export const copy = {
     'Britsino décrit des limites de dépôt, de perte, de mise et de durée de session ainsi que des pauses et l’auto-exclusion. Le service client traite les réclamations. Chaque partie dispose de 96 heures pour répondre avant une éventuelle clôture du dossier.',
   ],
   hi: [
-    'Britsino कैसीनो रिव्यू 2026: बोनस, निकासी और लाइसेंस',
+    'Britsino कैसीनो रिव्यू 2027: बोनस, निकासी और लाइसेंस',
     'Britsino की समीक्षा: चार GBP ऑफ़र, 35× वेजरिंग, £20 की न्यूनतम निकासी, कैशबैक और ब्रिटिश लाइसेंस की स्थिति।',
     'Britsino में स्लॉट, इंस्टेंट गेम और लाइव डीलर टेबल हैं। पाउंड में वेलकम पैकेज चार जमाओं पर मिलता है। हम Gambling Commission के लाइसेंस की पुष्टि नहीं कर सके।',
     'यूनाइटेड किंगडम इस ब्रांड के लिए SpinCresta का पार्टनर बाज़ार है। पाउंड में ऑफ़र ग्रेट ब्रिटेन के खिलाड़ियों को सेवा देने की अनुमति का प्रमाण नहीं है।',
@@ -85,7 +85,7 @@ export const copy = {
     'Britsino जमा, नुकसान, दाँव और सत्र की सीमाएँ, विराम और स्व-बहिष्करण बताता है। सहायता टीम शिकायतें लेती है। हर पक्ष को जवाब देने के लिए 96 घंटे मिलते हैं; उसके बाद शिकायत बंद हो सकती है।',
   ],
   fi: [
-    'Britsino Casino -arvostelu 2026: bonus, kotiutukset ja lisenssi',
+    'Britsino Casino -arvostelu 2027: bonus, kotiutukset ja lisenssi',
     'Britsino-arvostelu: neljä GBP-tarjousta, 35× kierrätys, kotiutus alkaen 20 £, cashback ja vahvistamaton Britannian pelilupa.',
     'Britsino tarjoaa kolikkopelejä, pikapelejä ja livepöytiä. Puntamääräinen tervetulopaketti kattaa neljä talletusta. Emme voineet vahvistaa Gambling Commissionin lisenssiä.',
     'Yhdistynyt kuningaskunta on SpinCrestan kumppanimarkkina tälle brändille. Puntamääräinen tarjous ei osoita, että Britsino saisi palvella pelaajia Isossa-Britanniassa.',
@@ -101,7 +101,7 @@ export const copy = {
     'Britsino kuvaa talletus-, tappio-, panos- ja istuntorajoja, pelitaukoa ja omaehtoista pelikieltoa. Asiakastuki käsittelee valituksia. Kummallakin osapuolella on 96 tuntia aikaa vastata, minkä jälkeen valitus voidaan sulkea.',
   ],
   en: [
-    'Britsino Casino Review 2026: Bonus, Withdrawals & License',
+    'Britsino Casino Review 2027: Bonus, Withdrawals & License',
     'Britsino review: four GBP deposit offers, 35× bonus wagering, £20 minimum withdrawal, cashback rules, and why UK authorization remains unconfirmed.',
     'Britsino offers slots, instant games, and live dealer tables. The GBP welcome package covers four deposits. We could not verify a Gambling Commission license for Britsino.',
     'The United Kingdom is SpinCresta’s partner market for this brand. A GBP offer does not establish that Britsino may serve players in Great Britain.',
@@ -117,7 +117,7 @@ export const copy = {
     'Britsino publishes deposit, loss, wager, and session limits, plus cooling-off and self-exclusion. Support handles complaints; the published policy gives each party 96 hours to reply before a complaint can be closed.',
   ],
   uk: [
-    'Britsino — огляд казино 2026: бонус, виплати й ліцензія',
+    'Britsino — огляд казино 2027: бонус, виплати й ліцензія',
     'Огляд Britsino: чотири бонуси в фунтах, відіграш 35×, виплати від £20, умови кешбеку й непідтверджена британська ліцензія.',
     'Britsino пропонує слоти, миттєві ігри та столи з дилерами наживо. Вітальний пакет у фунтах охоплює чотири депозити. Ми не підтвердили наявність ліцензії Gambling Commission.',
     'Велика Британія — партнерський ринок Britsino у каталозі SpinCresta. Пропозиція у фунтах не підтверджує дозволу обслуговувати гравців у Великій Британії.',
@@ -133,7 +133,7 @@ export const copy = {
     'Britsino описує ліміти депозитів, програшів, ставок і тривалості сесії, а також паузу й самовиключення. Скарги приймає підтримка; за правилами кожна сторона має 96 годин на відповідь, інакше скаргу можуть закрити.',
   ],
   de: [
-    'Britsino Casino 2026: Bonus, Auszahlungen und Lizenz',
+    'Britsino Casino 2027: Bonus, Auszahlungen und Lizenz',
     'Britsino im Überblick: vier GBP-Angebote, 35-facher Bonusumsatz, Auszahlungen ab 20 £, Cashback und die nicht bestätigte britische Zulassung.',
     'Britsino bietet Spielautomaten, Sofortspiele und Live-Tische. Das Willkommenspaket in Pfund umfasst vier Einzahlungen. Eine Lizenz der Gambling Commission konnten wir nicht bestätigen.',
     'Das Vereinigte Königreich ist ein Partnermarkt von SpinCresta für diese Marke. Ein Angebot in Pfund weist keine Zulassung für Spieler in Großbritannien nach.',
@@ -149,7 +149,7 @@ export const copy = {
     'Britsino beschreibt Einzahlungs-, Verlust-, Einsatz- und Sitzungslimits, Pausen und Selbstsperre. Der Support bearbeitet Beschwerden. Laut Richtlinie hat jede Partei 96 Stunden für eine Antwort, bevor eine Beschwerde geschlossen werden kann.',
   ],
   es: [
-    'Britsino: reseña del casino 2026, bonos, retiros y licencia',
+    'Britsino: reseña del casino 2027, bonos, retiros y licencia',
     'Reseña de Britsino: cuatro ofertas en GBP, requisito de apuesta de 35×, retiro mínimo de £20, reembolsos y autorización británica no confirmada.',
     'Britsino ofrece tragamonedas, premios instantáneos y mesas en vivo. El paquete en libras cubre cuatro depósitos. No confirmamos una licencia de la Gambling Commission.',
     'El Reino Unido es un mercado de afiliación de SpinCresta para la marca. Una promoción en libras no demuestra que Britsino pueda atender a jugadores de Gran Bretaña.',
@@ -165,7 +165,7 @@ export const copy = {
     'Britsino publica límites de depósitos, pérdidas, apuestas y sesiones, además de pausas y autoexclusión. Soporte tramita reclamaciones; las reglas dan a cada parte 96 horas para responder antes de que puedan cerrar el caso.',
   ],
   it: [
-    'Britsino: recensione del casinò 2026, bonus, prelievi e licenza',
+    'Britsino: recensione del casinò 2027, bonus, prelievi e licenza',
     'Recensione Britsino: quattro offerte in GBP, requisito 35×, prelievi da 20 £, cashback e autorizzazione britannica non confermata.',
     'Britsino offre slot, giochi istantanei e tavoli dal vivo. Il pacchetto in sterline copre quattro depositi. Non abbiamo confermato una licenza della Gambling Commission.',
     'Il Regno Unito è un mercato partner di SpinCresta per questo marchio. Un’offerta in sterline non prova che Britsino possa servire i giocatori in Gran Bretagna.',
@@ -181,7 +181,7 @@ export const copy = {
     'Britsino descrive limiti di deposito, perdita, puntata e sessione, oltre a pausa e autoesclusione. L’assistenza gestisce i reclami. Le regole danno a ogni parte 96 ore per rispondere prima di poter chiudere il reclamo.',
   ],
   pl: [
-    'Britsino – recenzja kasyna 2026: bonus, wypłaty i licencja',
+    'Britsino – recenzja kasyna 2027: bonus, wypłaty i licencja',
     'Recenzja Britsino: cztery oferty w GBP, obrót 35×, wypłata od 20 £, cashback i niepotwierdzona brytyjska licencja.',
     'Britsino oferuje automaty, gry natychmiastowe i stoły na żywo. Pakiet w funtach obejmuje cztery wpłaty. Nie potwierdziliśmy licencji Gambling Commission.',
     'Zjednoczone Królestwo jest rynkiem partnerskim SpinCresta dla tej marki. Oferta w funtach nie potwierdza, że Britsino może obsługiwać graczy w Wielkiej Brytanii.',
@@ -197,7 +197,7 @@ export const copy = {
     'Britsino opisuje limity wpłat, strat, stawek i sesji, przerwę w grze i samowykluczenie. Reklamacje rozpatruje obsługa. Każda strona ma 96 godzin na odpowiedź, zanim sprawa może zostać zamknięta.',
   ],
   pt: [
-    'Britsino: análise do casino 2026, bónus, levantamentos e licença',
+    'Britsino: análise do casino 2027, bónus, levantamentos e licença',
     'Análise da Britsino: quatro ofertas em GBP, requisito de aposta de 35×, levantamento mínimo de 20 £, cashback e licença britânica não confirmada.',
     'A Britsino oferece slots, jogos instantâneos e mesas ao vivo. O pacote em libras abrange quatro depósitos. Não confirmámos uma licença da Gambling Commission.',
     'O Reino Unido é um mercado de parceria da SpinCresta para esta marca. Uma oferta em libras não prova que a Britsino possa servir jogadores na Grã-Bretanha.',

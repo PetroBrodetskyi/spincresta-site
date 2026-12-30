@@ -36,18 +36,18 @@ const replaceMeta = (html, selector, value) => html.replace(
 );
 
 const serviceTitles = {
-  '/pt/': 'Casinos online recomendados 2026 | SpinCresta',
+  '/pt/': 'Casinos online recomendados 2027 | SpinCresta',
   '/pt/about/': 'Sobre o SpinCresta | Método editorial',
   '/pt/blog/': 'Guias de casinos online | Blog SpinCresta',
   '/pt/casinos-and-betting/': 'Casinos e sites de apostas | SpinCresta',
   '/pt/exclusive-offers/': 'Ofertas exclusivas de casinos | SpinCresta',
-  '/pt/new-casinos/': 'Novos casinos online 2026 | SpinCresta',
+  '/pt/new-casinos/': 'Novos casinos online 2027 | SpinCresta',
   '/pt/online-casinos/': 'Casinos online por país | SpinCresta',
-  '/pt/payment-methods/': 'Métodos de pagamento em casinos | Guia 2026',
+  '/pt/payment-methods/': 'Métodos de pagamento em casinos | Guia 2027',
   '/pt/privacy-policy/': 'Política de Privacidade | SpinCresta',
   '/pt/responsible-gambling/': 'Jogo responsável | Guia SpinCresta',
-  '/pt/top-casinos/': 'Melhores casinos online 2026 | SpinCresta',
-  '/pt/top-rated/': 'Casinos online melhor avaliados 2026 | SpinCresta',
+  '/pt/top-casinos/': 'Melhores casinos online 2027 | SpinCresta',
+  '/pt/top-rated/': 'Casinos online melhor avaliados 2027 | SpinCresta',
 };
 const serviceDescriptions = {
   '/pt/': 'Compare casinos online, bónus, pagamentos, levantamentos e guias por país. Confirme a disponibilidade e as condições atuais antes de se registar.',
@@ -92,10 +92,10 @@ for (const file of files) {
     const name = brandNames.get(brandSlug) || plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || brandSlug);
     const casinoName = /\bcasino\b/i.test(name) ? name : `${name} Casino`;
     title = brandRegion
-      ? `${name} ${brandRegion}: análise do casino 2026`
-      : `${casinoName} 2026 | Bónus, jogos e pagamentos`;
-    if (title.length > 65) title = `${casinoName} 2026 | Bónus e pagamentos`;
-    if (title.length > 65) title = `${name}: análise do casino 2026`;
+      ? `${name} ${brandRegion}: análise do casino 2027`
+      : `${casinoName} 2027 | Bónus, jogos e pagamentos`;
+    if (title.length > 65) title = `${casinoName} 2027 | Bónus e pagamentos`;
+    if (title.length > 65) title = `${name}: análise do casino 2027`;
     if (brandRegion) {
       description = `${name} em ${brandRegion}: análise de bónus, jogos, pagamentos, levantamentos, acesso móvel e disponibilidade. Confirme as condições atuais antes de jogar.`;
     } else if (currentDescription.length > 170) {
@@ -103,7 +103,7 @@ for (const file of files) {
     }
   } else if (countryCode) {
     const country = regionNames.of(regionCode(countryCode)) || countryCode;
-    title = `${country}: melhores casinos online 2026`;
+    title = `${country}: melhores casinos online 2027`;
     if (currentDescription.length > 170) {
       description = `Compare casinos online em ${country}: bónus, pagamentos, levantamentos, disponibilidade e jogo responsável. Confirme as condições antes de se registar.`;
     }

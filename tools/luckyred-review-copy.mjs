@@ -2,7 +2,7 @@
 // Copy is authored here; offer amounts, codes, and operator data live in the builder.
 export const localeCopy = {
   pt: [
-    'Análise do Lucky Red Casino|Lucky Red Casino 2026: análise, bónus e levantamentos|400% até 4 000 USD e ficha de 75 USD com depósito em cripto',
+    'Análise do Lucky Red Casino|Lucky Red Casino 2027: análise, bónus e levantamentos|400% até 4 000 USD e ficha de 75 USD com depósito em cripto',
     'O Lucky Red usa a plataforma Realtime Gaming (RTG) para slots, vídeo póquer e jackpots progressivos. As duas ofertas de primeiro depósito têm limites e jogos diferentes. Ambas exigem um volume de apostas de 50×.',
     'Bónus para slots, keno e raspadinhas|Bónus para mais jogos|Ficha com depósito em cripto|Jogos elegíveis|Aposta total máxima|Sem limite de levantamento próprio do cupão|10× o valor da ficha|Mínimo|Exclui jackpots progressivos de rede|Jackpots progressivos',
     'Os dois bónus exigem um primeiro depósito de pelo menos 35 USD. A aposta total não pode exceder 10 USD durante a utilização do bónus. A oferta de 100% exclui jogos de tabuleiro, bacará, craps, roleta, sic bo e progressivos de rede. O saldo de bónus não pode ser usado em jogos com crupiê ao vivo.',
@@ -19,7 +19,7 @@ export const localeCopy = {
     'Qual é o bónus de boas-vindas do Lucky Red?|Como funciona a ficha de 75 USD?|Que requisitos de aposta se aplicam?|Que jogos oferece o Lucky Red?|Quais são os métodos e limites de levantamento?|O Lucky Red exige comprovativo de identidade?|O Lucky Red tem licença nos EUA?|Que ferramentas de jogo responsável existem?',
   ],
   fr: [
-    'Avis sur Lucky Red Casino|Lucky Red Casino 2026 : avis, bonus et retraits|400 % jusqu’à 4 000 USD et un jeton de 75 USD avec un dépôt en crypto',
+    'Avis sur Lucky Red Casino|Lucky Red Casino 2027 : avis, bonus et retraits|400 % jusqu’à 4 000 USD et un jeton de 75 USD avec un dépôt en crypto',
     'Lucky Red utilise Realtime Gaming (RTG) pour ses machines à sous, son vidéo poker et ses jackpots progressifs. Les deux offres de premier dépôt s’appliquent à des jeux différents et n’ont pas le même plafond. Toutes deux imposent un volume de mises de 50×.',
     'Bonus pour les machines à sous, le keno et les jeux à gratter|Bonus pour plus de jeux|Jeton avec dépôt en crypto|Jeux admissibles|Mise totale maximale|Aucun plafond de retrait propre au coupon|10× la valeur du jeton|Minimum|Progressifs de réseau exclus|Jackpots progressifs',
     'Chaque bonus exige un premier dépôt de 35 USD minimum. La mise totale ne peut dépasser 10 USD pendant le déblocage du bonus. Le bonus de 100 % exclut les jeux de plateau, le baccarat, le craps, la roulette, le sic bo et les jackpots progressifs de réseau. Le solde bonus ne peut pas servir dans les jeux avec croupier en direct.',
@@ -36,7 +36,7 @@ export const localeCopy = {
     'Quel est le bonus de bienvenue de Lucky Red ?|Comment fonctionne le jeton de 75 USD ?|Quelles sont les conditions de mise ?|Quels jeux trouve-t-on chez Lucky Red ?|Quels sont les moyens et plafonds de retrait ?|Lucky Red exige-t-il une pièce d’identité ?|Lucky Red a-t-il une licence aux États-Unis ?|Quels outils de jeu responsable sont proposés ?',
   ],
   hi: [
-    'Lucky Red कैसीनो की समीक्षा|Lucky Red कैसीनो 2026: समीक्षा, बोनस और निकासी|क्रिप्टो जमा पर 4,000 USD तक 400% और 75 USD की चिप',
+    'Lucky Red कैसीनो की समीक्षा|Lucky Red कैसीनो 2027: समीक्षा, बोनस और निकासी|क्रिप्टो जमा पर 4,000 USD तक 400% और 75 USD की चिप',
     'Lucky Red पर Realtime Gaming (RTG) के स्लॉट, वीडियो पोकर और प्रोग्रेसिव जैकपॉट हैं। पहली जमा के दोनों बोनस की रकम और शामिल गेम अलग हैं। दोनों पर दाँव की शर्त 50× है।',
     'स्लॉट, कीनो और स्क्रैच कार्ड का बोनस|अधिक गेम के लिए बोनस|क्रिप्टो जमा पर चिप|शामिल गेम|अधिकतम कुल दाँव|कूपन की अलग निकासी सीमा नहीं|चिप के मूल्य का 10 गुना|न्यूनतम|नेटवर्क प्रोग्रेसिव जैकपॉट शामिल नहीं|प्रोग्रेसिव जैकपॉट',
     'दोनों बोनस के लिए पहली जमा कम से कम 35 USD होनी चाहिए। बोनस खेलते समय कुल दाँव 10 USD से ज़्यादा नहीं हो सकता। 100% बोनस में बोर्ड गेम, बैकारा, क्रैप्स, रूलेट, सिक बो और नेटवर्क प्रोग्रेसिव शामिल नहीं हैं। लाइव डीलर गेम में बोनस की रकम इस्तेमाल नहीं हो सकती।',
@@ -53,7 +53,7 @@ export const localeCopy = {
     'Lucky Red का स्वागत बोनस क्या है?|75 USD की चिप कैसे मिलती है?|Lucky Red पर दाँव की क्या शर्तें हैं?|Lucky Red में कौन-से गेम हैं?|निकासी के तरीके और सीमाएँ क्या हैं?|क्या Lucky Red पहचान की जाँच करता है?|क्या Lucky Red के पास अमेरिकी लाइसेंस है?|ज़िम्मेदार खेल के लिए क्या सुविधाएँ हैं?',
   ],
   fi: [
-    'Lucky Red -kasinoarvostelu|Lucky Red -arvostelu 2026: bonukset ja kotiutukset|400 % jopa 4 000 dollariin ja 75 dollarin pelimerkki kryptotalletuksella',
+    'Lucky Red -kasinoarvostelu|Lucky Red -arvostelu 2027: bonukset ja kotiutukset|400 % jopa 4 000 dollariin ja 75 dollarin pelimerkki kryptotalletuksella',
     'Lucky Red käyttää Realtime Gamingin (RTG) alustaa. Valikoimassa on kolikkopelejä, videopokeria ja progressiivisia jättipotteja. Kaksi ensitalletusbonusta eroavat enimmäismäärältään ja pelivalikoimaltaan. Molemmissa kierrätysvaatimus on 50×.',
     'Bonus kolikkopeleihin, kenoon ja raaputuspeleihin|Bonus laajempaan pelivalikoimaan|Pelimerkki kryptotalletuksesta|Tarjouksen piiriin kuuluvat pelit|Suurin kokonaispanos|Ei kuponkikohtaista kotiutusrajaa|10× pelimerkin arvo|Vähimmäismäärä|Verkon progressiiviset jättipotit eivät kuulu tarjoukseen|Progressiiviset jättipotit',
     'Molemmat bonukset edellyttävät vähintään 35 dollarin ensitalletusta. Kierrätyksen aikana kokonaispanos saa olla enintään 10 dollaria. Sadan prosentin bonus ei kata lautapelejä, baccaratia, crapsia, rulettia, sic bota eikä verkon progressiivisia jättipotteja. Bonusrahaa ei voi käyttää livejakajapeleissä.',
@@ -70,7 +70,7 @@ export const localeCopy = {
     'Mikä on Lucky Redin tervetulobonus?|Miten 75 dollarin pelimerkki toimii?|Mitkä ovat Lucky Redin kierrätysvaatimukset?|Mitä pelejä Lucky Red tarjoaa?|Mitkä ovat kotiutustavat ja kotiutusrajat?|Vaatiiko Lucky Red henkilöllisyystodistuksen?|Onko Lucky Redillä lupa Yhdysvalloissa?|Mitä vastuullisen pelaamisen työkaluja on tarjolla?',
   ],
   de: [
-    'Lucky Red Casino im Test|Lucky Red Casino im Test 2026: Bonus und Auszahlungen|400 % bis 4.000 USD + 75 USD Gratisguthaben bei Krypto-Einzahlung',
+    'Lucky Red Casino im Test|Lucky Red Casino im Test 2027: Bonus und Auszahlungen|400 % bis 4.000 USD + 75 USD Gratisguthaben bei Krypto-Einzahlung',
     'Lucky Red setzt auf Realtime Gaming (RTG): Das Angebot umfasst Slots, Videopoker und progressive Jackpots. Die zwei Boni zur ersten Einzahlung unterscheiden sich bei der Höhe und den zugelassenen Spielen. Für beide gilt ein 50-facher Umsatz.',
     'Bonus für Slots, Keno und Rubbellose|Bonus für mehr Spiele|Gratisguthaben bei Krypto-Einzahlung|Zugelassene Spiele|Maximaler Gesamteinsatz|Kein Auszahlungsmaximum für den Bonus|10× das Gratisguthaben|Mindestbetrag|Vernetzte progressive Jackpots ausgeschlossen|Progressive Jackpots',
     'Beide Einzahlungsboni setzen mindestens 35 USD voraus. Beim Umsetzen sind höchstens 10 USD Gesamteinsatz erlaubt. Der 100-%-Bonus schließt Brettspiele, Baccarat, Craps, Roulette, Sic Bo und vernetzte progressive Jackpots aus. Für Live-Spiele ist Bonusguthaben nicht nutzbar.',
@@ -87,7 +87,7 @@ export const localeCopy = {
     'Welchen Willkommensbonus bietet Lucky Red?|Wie erhalte ich die 75 USD Gratisguthaben?|Welche Umsatzbedingungen gelten?|Welche Spiele bietet Lucky Red?|Welche Auszahlungsmethoden und Limits gibt es?|Verlangt Lucky Red einen Identitätsnachweis?|Hat Lucky Red eine Lizenz in den USA?|Welche Spielerschutzfunktionen gibt es?',
   ],
   es: [
-    'Reseña de Lucky Red Casino|Lucky Red Casino 2026: reseña, bonos y retiros|400 % hasta 4.000 USD y 75 USD en ficha con criptomonedas',
+    'Reseña de Lucky Red Casino|Lucky Red Casino 2027: reseña, bonos y retiros|400 % hasta 4.000 USD y 75 USD en ficha con criptomonedas',
     'Lucky Red usa la plataforma Realtime Gaming (RTG) y ofrece tragamonedas, video póker y jackpots progresivos. Los dos bonos de primer depósito tienen límites y juegos distintos. En ambos casos, hay un requisito de apuesta de 50×.',
     'Bono para tragamonedas, keno y raspaditas|Bono para más juegos|Ficha con criptomonedas|Juegos válidos|Apuesta total máxima|Sin tope de retiro propio del cupón|10× el valor de la ficha|Mínimo|No incluye progresivos de red|Jackpots progresivos',
     'Cada bono requiere un primer depósito de al menos 35 USD y admite una apuesta total máxima de 10 USD durante la liberación. El bono del 100 % excluye juegos de tablero, baccarat, dados, ruleta, sic bo y progresivos de red. El saldo de bono no se admite en juegos con crupier.',
@@ -104,7 +104,7 @@ export const localeCopy = {
     '¿Cuál es el bono de bienvenida de Lucky Red?|¿Cómo funciona la ficha de 75 USD?|¿Qué requisito de apuesta tiene Lucky Red?|¿Qué juegos ofrece Lucky Red?|¿Cuáles son los métodos y límites de retiro?|¿Lucky Red exige verificar la identidad?|¿Lucky Red tiene licencia en Estados Unidos?|¿Qué herramientas de juego responsable ofrece?',
   ],
   it: [
-    'Recensione di Lucky Red Casino|Lucky Red Casino 2026: recensione, bonus e prelievi|400% fino a 4.000 USD e 75 USD in fiches con deposito in criptovaluta',
+    'Recensione di Lucky Red Casino|Lucky Red Casino 2027: recensione, bonus e prelievi|400% fino a 4.000 USD e 75 USD in fiches con deposito in criptovaluta',
     'Lucky Red usa la piattaforma Realtime Gaming (RTG) per slot, video poker e jackpot progressivi. Le due offerte sul primo deposito coprono giochi diversi e prevedono importi massimi distinti. Entrambe prevedono un requisito di puntata di 50×.',
     'Bonus per slot, keno e gratta e vinci|Bonus per più giochi|Fiche con deposito in criptovaluta|Giochi ammessi|Puntata totale massima|Nessun tetto di prelievo del coupon|10× il valore della fiche|Minimo|Jackpot progressivi di rete esclusi|Jackpot progressivi',
     'Per entrambi i bonus serve un primo deposito di almeno 35 USD. Durante il completamento dei requisiti, la puntata complessiva non può superare 10 USD. Il bonus del 100% esclude giochi da tavolo della categoria Board Games, baccarat, craps, roulette, sic bo e progressivi di rete. Il saldo bonus non è utilizzabile con croupier dal vivo.',
@@ -121,7 +121,7 @@ export const localeCopy = {
     'Qual è il bonus di benvenuto di Lucky Red?|Come funziona la fiche da 75 USD?|Quali requisiti di gioco si applicano?|Quali giochi offre Lucky Red?|Quali sono i metodi e i limiti di prelievo?|Lucky Red richiede un documento di identità?|Lucky Red ha una licenza negli Stati Uniti?|Quali strumenti di gioco responsabile offre?',
   ],
   pl: [
-    'Recenzja kasyna Lucky Red|Recenzja Lucky Red 2026: bonusy, gry i wypłaty|400% do 4 000 USD i żeton 75 USD przy wpłacie kryptowalutą',
+    'Recenzja kasyna Lucky Red|Recenzja Lucky Red 2027: bonusy, gry i wypłaty|400% do 4 000 USD i żeton 75 USD przy wpłacie kryptowalutą',
     'Lucky Red korzysta z oprogramowania Realtime Gaming (RTG) i oferuje automaty, wideopokera oraz progresywne jackpoty. Dwa bonusy na pierwszą wpłatę różnią się kwotą i listą gier. Każdy ma wymóg obrotu 50×.',
     'Bonus na automaty, keno i zdrapki|Bonus na szerszy wybór gier|Żeton przy wpłacie kryptowalutą|Gry objęte ofertą|Maksymalna łączna stawka|Brak limitu wypłaty dla kuponu|10× wartość żetonu|Minimum|Bez sieciowych jackpotów progresywnych|Jackpoty progresywne',
     'Oba bonusy wymagają pierwszej wpłaty od 35 USD, a łączna stawka przy obrocie nie może przekroczyć 10 USD. Oferta 100% nie obejmuje gier planszowych, bakarata, kości, ruletki, sic bo ani progresywnych jackpotów sieciowych. Bonusu nie można używać w grach na żywo.',
@@ -138,7 +138,7 @@ export const localeCopy = {
     'Jaki bonus powitalny oferuje Lucky Red?|Jak działa żeton 75 USD?|Jakie wymogi obrotu obowiązują?|Jakie gry oferuje Lucky Red?|Jakie metody i limity wypłat podaje Lucky Red?|Czy Lucky Red wymaga dokumentu tożsamości?|Czy Lucky Red ma licencję w USA?|Jakie narzędzia odpowiedzialnej gry udostępnia?',
   ],
   en: [
-    'Lucky Red Casino Review|Lucky Red Casino Review 2026: Bonus & Payouts|400% up to $4,000 + $75 Free Chip with Crypto',
+    'Lucky Red Casino Review|Lucky Red Casino Review 2027: Bonus & Payouts|400% up to $4,000 + $75 Free Chip with Crypto',
     'Lucky Red uses Realtime Gaming (RTG) for slots, video poker and progressive jackpots. Its two first-deposit offers have different caps and eligible games. Both require 50× wagering, and every withdrawal requires identity verification.',
     'Match for slots, keno and scratch cards|Match for a wider selection|Crypto free chip|Eligible games|Maximum total bet|No coupon cashout cap|10× the chip|Minimum|Network progressives excluded|Progressive jackpots',
     'Both match offers require a first deposit of at least $35 and cap the total bet at $10 during playthrough. The 100% offer excludes board games, baccarat, craps, roulette, sic bo and network progressives. Live-dealer games do not accept bonus funds.',
@@ -155,7 +155,7 @@ export const localeCopy = {
     'What is the Lucky Red welcome bonus?|How does the $75 crypto chip work?|What are the wagering requirements at Lucky Red?|What games does Lucky Red offer?|What are the Lucky Red withdrawal methods and limits?|Does Lucky Red require identity verification?|Does Lucky Red have a U.S. gambling license?|What responsible gambling tools does Lucky Red offer?',
   ],
   uk: [
-    'Огляд казино Lucky Red|Огляд Lucky Red 2026: бонуси, ігри та виплати|400% до 4 000 $ і фішка 75 $ за криптодепозит',
+    'Огляд казино Lucky Red|Огляд Lucky Red 2027: бонуси, ігри та виплати|400% до 4 000 $ і фішка 75 $ за криптодепозит',
     'Lucky Red працює на платформі Realtime Gaming (RTG): у каталозі є слоти, відеопокер і прогресивні джекпоти. Два бонуси за перший депозит відрізняються сумою та переліком ігор. Обидва мають відіграш 50×, а перевірка документів може подовжити строк виплати.',
     'Бонус для слотів, кено й скретч-карток|Бонус для ширшого переліку ігор|Фішка за криптодепозит|Дозволені ігри|Максимальна загальна ставка|Без окремого ліміту виплати|10× від номіналу фішки|Мінімум|Мережеві прогресивні джекпоти виключено|Прогресивні джекпоти',
     'Обидва бонуси потребують першого депозиту від 35 $. Під час відіграшу загальна ставка не може перевищувати 10 $. Бонус 100% не діє на настільні ігри категорії Board Games, бакару, крепс, рулетку, сік бо й мережеві джекпоти. Бонусні кошти не можна використати в іграх із дилерами.',

@@ -3,7 +3,7 @@
 // sports rollover, VIP, cashier, processing, verification, license, safer play.
 export const kingmakerCopy = {
   en: {
-    title: 'Kingmaker Casino & Sportsbook Review 2026',
+    title: 'Kingmaker Casino & Sportsbook Review 2027',
     description: 'Kingmaker review: casino bonus up to €500, Royal Fortune Wheel, slots, sports betting, withdrawal limits, verification, and licensing.',
     headline: '100% Casino Welcome Bonus up to €500',
     labels: ['Editorial review', 'Casino welcome bonus', 'Wagering', 'Casino reload & cashback', 'Slots & instant games', 'Live casino', 'Sports welcome offer', 'VIP levels', 'Withdrawal limits', 'Verification', 'License status', 'Safer gambling', 'Pros', 'Cons', 'Topic', 'Kingmaker terms', 'Daily', 'Monthly'],
@@ -38,7 +38,7 @@ export const kingmakerCopy = {
     ],
   },
   uk: {
-    title: 'Огляд Kingmaker 2026: казино та ставки на спорт',
+    title: 'Огляд Kingmaker 2027: казино та ставки на спорт',
     description: 'Огляд Kingmaker: бонус казино до 500 €, Royal Fortune Wheel, слоти, ставки на спорт, ліміти виплат і перевірка особи.',
     headline: '100% на перший депозит у казино до 500 €',
     labels: ['Редакційний огляд', 'Вітальний бонус казино', 'Умови відіграшу', 'Повторні депозити й кешбек', 'Слоти та миттєві ігри', 'Казино з дилерами', 'Вітальний бонус на спорт', 'VIP-рівні', 'Ліміти виплат', 'Перевірка особи', 'Статус ліцензії', 'Відповідальна гра', 'Переваги', 'Недоліки', 'Параметр', 'Умови Kingmaker', 'На день', 'На місяць'],
@@ -80,7 +80,7 @@ function locale([title, description, headline, labels, body, pros, cons, questio
 }
 
 kingmakerCopy.de = locale([
-  'Kingmaker Bewertung 2026: Casino und Sportwetten',
+  'Kingmaker Bewertung 2027: Casino und Sportwetten',
   'Kingmaker im Test: bis zu 500 € Casinobonus, Royal Fortune Wheel, Automatenspiele, Sportwetten, Auszahlungslimits und Identitätsprüfung.',
   '100 % Casinobonus auf die erste Einzahlung bis zu 500 €',
   'Redaktionelle Bewertung|Casinobonus für Neukunden|Umsatzbedingungen|Weitere Casinoaktionen|Slots und Sofortspiele|Live-Casino|Willkommensbonus für Sportwetten|VIP-Stufen|Auszahlungslimits|Identitätsprüfung|Lizenzstatus|Verantwortungsvolles Spielen|Vorteile|Nachteile|Thema|Kingmaker-Konditionen|Pro Tag|Pro Monat',
@@ -117,7 +117,7 @@ kingmakerCopy.de = locale([
 ]);
 
 kingmakerCopy.es = locale([
-  'Reseña de Kingmaker 2026: casino y apuestas deportivas',
+  'Reseña de Kingmaker 2027: casino y apuestas deportivas',
   'Reseña de Kingmaker: bono de casino hasta 500 €, Royal Fortune Wheel, tragamonedas, apuestas, límites de retiro y verificación.',
   'Bono de casino del 100 % en el primer depósito hasta 500 €',
   'Revisión editorial|Bono de bienvenida del casino|Requisitos de apuesta|Recargas y reembolsos|Tragamonedas y juegos instantáneos|Casino en vivo|Bono de bienvenida deportivo|Niveles VIP|Límites de retiro|Verificación de identidad|Estado de la licencia|Juego responsable|Ventajas|Desventajas|Tema|Condiciones de Kingmaker|Por día|Por mes',
@@ -154,7 +154,7 @@ kingmakerCopy.es = locale([
 ]);
 
 kingmakerCopy.it = locale([
-  'Recensione Kingmaker 2026: casinò e scommesse sportive',
+  'Recensione Kingmaker 2027: casinò e scommesse sportive',
   'Recensione Kingmaker: bonus casinò fino a 500 €, Royal Fortune Wheel, slot, scommesse, limiti di prelievo e verifica del conto.',
   'Bonus casinò del 100% sul primo deposito fino a 500 €',
   'Recensione della redazione|Bonus di benvenuto del casinò|Requisiti di puntata|Ricariche e cashback|Slot e giochi istantanei|Casinò dal vivo|Bonus di benvenuto sportivo|Livelli VIP|Limiti di prelievo|Verifica dell’identità|Stato della licenza|Gioco responsabile|Pro|Contro|Voce|Condizioni di Kingmaker|Al giorno|Al mese',
@@ -189,7 +189,7 @@ kingmakerCopy.it = locale([
 ]);
 
 kingmakerCopy.pl = locale([
-  'Kingmaker 2026: recenzja kasyna i zakładów sportowych',
+  'Kingmaker 2027: recenzja kasyna i zakładów sportowych',
   'Kingmaker: bonus kasynowy do 500 €, Royal Fortune Wheel, automaty, zakłady sportowe, limity wypłat i weryfikacja konta.',
   '100% bonusu kasynowego do 500 € od pierwszej wpłaty',
   'Recenzja redakcji|Bonus powitalny w kasynie|Warunki obrotu|Doładowania i zwroty|Automaty i gry natychmiastowe|Kasyno na żywo|Bonus powitalny na zakłady|Poziomy VIP|Limity wypłat|Weryfikacja tożsamości|Status licencji|Odpowiedzialna gra|Zalety|Wady|Temat|Warunki Kingmaker|Dziennie|Miesięcznie',
@@ -224,7 +224,7 @@ kingmakerCopy.pl = locale([
 ]);
 
 kingmakerCopy.pt = locale([
-  'Análise do Kingmaker 2026: casino e apostas desportivas',
+  'Análise do Kingmaker 2027: casino e apostas desportivas',
   'Kingmaker em análise: bónus de casino até 500 €, Royal Fortune Wheel, slots, apostas, limites de levantamento e verificação.',
   'Bónus de casino de 100% no primeiro depósito até 500 €',
   'Análise editorial|Bónus de boas-vindas de casino|Requisitos de aposta|Recargas e reembolsos|Slots e jogos instantâneos|Casino ao vivo|Bónus de boas-vindas desportivo|Níveis VIP|Limites de levantamento|Verificação de identidade|Situação da licença|Jogo responsável|Prós|Contras|Tema|Condições do Kingmaker|Por dia|Por mês',
@@ -259,7 +259,7 @@ kingmakerCopy.pt = locale([
 ]);
 
 kingmakerCopy.fr = locale([
-  'Avis Kingmaker 2026 : casino et paris sportifs',
+  'Avis Kingmaker 2027 : casino et paris sportifs',
   'Avis sur Kingmaker : bonus casino jusqu’à 500 €, Royal Fortune Wheel, machines à sous, paris, plafonds de retrait et vérification.',
   'Bonus casino de 100 % jusqu’à 500 € sur le premier dépôt',
   'Analyse de la rédaction|Bonus de bienvenue casino|Conditions de mise|Recharges et remboursements|Machines à sous et jeux instantanés|Casino en direct|Bonus de bienvenue sportif|Niveaux VIP|Plafonds de retrait|Vérification d’identité|Statut de la licence|Jeu responsable|Avantages|Inconvénients|Sujet|Conditions de Kingmaker|Par jour|Par mois',
@@ -294,7 +294,7 @@ kingmakerCopy.fr = locale([
 ]);
 
 kingmakerCopy.hi = locale([
-  'Kingmaker समीक्षा 2026: कैसीनो और खेल सट्टेबाज़ी',
+  'Kingmaker समीक्षा 2027: कैसीनो और खेल सट्टेबाज़ी',
   'Kingmaker की समीक्षा: €500 तक कैसीनो बोनस, Royal Fortune Wheel, स्लॉट, खेल सट्टेबाज़ी, निकासी की सीमा और पहचान की जाँच।',
   'पहले कैसीनो जमा पर €500 तक 100% बोनस',
   'संपादकीय समीक्षा|कैसीनो का स्वागत बोनस|दाँव लगाने की शर्तें|रीलोड और कैशबैक|स्लॉट और इंस्टेंट गेम|लाइव कैसीनो|खेल सट्टेबाज़ी का स्वागत बोनस|VIP स्तर|निकासी की सीमाएँ|पहचान की जाँच|लाइसेंस की स्थिति|ज़िम्मेदारी से खेलना|फ़ायदे|नुकसान|विषय|Kingmaker की शर्तें|प्रति दिन|प्रति माह',
@@ -329,7 +329,7 @@ kingmakerCopy.hi = locale([
 ]);
 
 kingmakerCopy.fi = locale([
-  'Kingmaker-arvostelu 2026: kasino ja vedonlyönti',
+  'Kingmaker-arvostelu 2027: kasino ja vedonlyönti',
   'Kingmaker-arvostelu: jopa 500 € kasinobonusta, Royal Fortune Wheel, kolikkopelit, urheiluvedot, kotiutusrajat ja tunnistautuminen.',
   '100 % kasinobonus ensitalletukseen, enintään 500 €',
   'Toimituksen arvio|Kasinon tervetuliaisbonus|Kierrätysvaatimukset|Uusintatalletukset ja pelihyvitykset|Kolikkopelit ja pikapelit|Livekasino|Vedonlyönnin tervetuliaisbonus|VIP-tasot|Kotiutusrajat|Henkilöllisyyden vahvistus|Lisenssin tila|Vastuullinen pelaaminen|Plussat|Miinukset|Aihe|Kingmakerin ehdot|Päivässä|Kuukaudessa',

@@ -10,7 +10,7 @@ const screenshot = 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_a
 const games = "Spooktacular Bonanza, Nectar of Power, Fruit Mashin’, Frosty Bonanza, Big Catch Rush, 3 Crown Coins Deluxe";
 const copy = {
   en: {
-    title: 'Casinado Review 2026: €500 Bonus, Games & Withdrawal Rules',
+    title: 'Casinado Review 2027: €500 Bonus, Games & Withdrawal Rules',
     description: 'Casinado review: 100% up to €500 + 200 free spins, 35x wagering, sports bonus, Collections, Interac, VIP withdrawal limits and KYC checks.',
     intro: 'Casinado combines a casino, live tables and a sportsbook with horse racing, card Collections and Champions Cup rewards. Its casino welcome offer is 100% up to €500 plus 200 free spins. This review explains the bonus schedule, wagering, separate sports offer, games and withdrawal rules, including the limits and unclear terms worth checking before a deposit.',
     verdict: 'Casinado is built around casino games and sports betting in one account, with additional card-collection and Cup rewards. Its headline bonus needs closer attention: the 200 spins arrive over ten days, and 35x wagering applies to both the deposit and bonus. Five VIP tiers determine withdrawal allowances. The welcome page and general rules publish different maximum-bet figures, while a named operator and current licence were not independently verified.',
@@ -28,7 +28,7 @@ const copy = {
     betNote: 'The welcome page publishes a €100 maximum bet, but general rule 7.19 flags bets above €5 before wagering is complete. Although specific promotion terms take precedence, obtain written clarification before relying on the higher figure. Bonus winnings are capped at 10x the initial bonus.',
   },
   de: {
-    title: 'Casinado Test 2026: 500 € Bonus, Spiele und Auszahlung',
+    title: 'Casinado Test 2027: 500 € Bonus, Spiele und Auszahlung',
     description: 'Casinado im Überblick: 100 % bis 500 € + 200 Freispiele, 35x Umsatz, Sportbonus, Collections, Interac, VIP-Auszahlungslimits und KYC.',
     intro: 'Casinado verbindet Casino, Live-Tische und Sportwetten mit Pferderennen, Sammelkarten und dem Champions Cup. Der Casinobonus beträgt 100 % bis 500 € plus 200 Freispiele. Wir erklären die Freispielausgabe, Umsatzbedingungen, den separaten Sportbonus, die Spielauswahl und Auszahlungsregeln – einschließlich der Grenzen und unklaren Angaben, die vor einer Einzahlung wichtig sind.',
     verdict: 'Bei Casinado lassen sich Casino und Sportwetten über ein Konto nutzen; Sammelkarten und Cup-Prämien ergänzen das Angebot. Der Willkommensbonus hat klare Hürden: Die 200 Freispiele werden über zehn Tage verteilt, und der 35-fache Umsatz gilt für Einzahlung plus Bonus. Fünf VIP-Stufen bestimmen die Auszahlungslimits. Beim Höchsteinsatz widersprechen sich Bonusseite und allgemeine Regeln. Betreiber und aktuelle Lizenz konnten wir nicht unabhängig bestätigen.',
@@ -46,7 +46,7 @@ const copy = {
     betNote: 'Die Bonusseite nennt 100 € als Höchsteinsatz, während Regel 7.19 Einsätze über 5 € vor Abschluss des Umsatzes beanstandet. Spezifische Aktionsbedingungen haben Vorrang; lassen Sie den höheren Betrag dennoch schriftlich bestätigen. Die Bonusgewinne sind auf das Zehnfache des ursprünglichen Bonus begrenzt.',
   },
   es: {
-    title: 'Casinado: reseña 2026, bono de 500 €, juegos y retiros',
+    title: 'Casinado: reseña 2027, bono de 500 €, juegos y retiros',
     description: 'Reseña de Casinado: 100 % hasta 500 € + 200 giros gratis, requisito 35x, bono deportivo, Collections, Interac, límites VIP y KYC.',
     intro: 'Casinado reúne casino, mesas en vivo y apuestas deportivas, con carreras de caballos, colecciones de cartas y premios del Champions Cup. El bono de casino es del 100 % hasta 500 € más 200 giros gratis. Explicamos cómo se entregan los giros, los requisitos de apuesta, la oferta deportiva separada, los juegos y las reglas de retiro, con los límites y dudas que conviene resolver antes de depositar.',
     verdict: 'Casinado permite usar el casino y las apuestas deportivas desde una cuenta, con cartas coleccionables y premios del Cup como complemento. El bono de bienvenida exige atención: los 200 giros se reparten durante diez días y el requisito de 35x se aplica al depósito más el bono. Hay cinco niveles de retiro VIP. La página del bono y los términos generales publican máximos de apuesta distintos; no pudimos confirmar de forma independiente el operador ni la licencia vigente.',
@@ -64,7 +64,7 @@ const copy = {
     betNote: 'La página de bienvenida publica una apuesta máxima de 100 €, pero la regla 7.19 considera indebidas las apuestas superiores a 5 € antes de completar el requisito. Las condiciones específicas tienen prioridad, aunque conviene pedir aclaración escrita antes de usar el máximo mayor. Las ganancias del bono están limitadas a diez veces el bono inicial.',
   },
   it: {
-    title: 'Casinado recensione 2026: bonus 500 €, giochi e prelievi',
+    title: 'Casinado recensione 2027: bonus 500 €, giochi e prelievi',
     description: 'Recensione Casinado: 100% fino a 500 € + 200 giri gratis, rigioco 35x, bonus sport, Collections, Interac, limiti VIP e verifica KYC.',
     intro: 'Casinado unisce casinò, tavoli live e scommesse sportive, con corse ippiche, carte da collezione e premi Champions Cup. Il bonus casinò è del 100% fino a 500 € più 200 giri gratis. Esaminiamo la distribuzione dei giri, il rigioco, il bonus sportivo separato, i giochi e i prelievi, comprese le regole da chiarire prima di depositare.',
     verdict: 'Casinado consente di usare casinò e scommesse con un solo conto, affiancando carte da collezione e premi del Cup. Il benvenuto richiede attenzione: i 200 giri sono distribuiti su dieci giorni e il rigioco 35x si applica a deposito e bonus insieme. Cinque livelli VIP determinano i limiti di prelievo. La pagina del bonus e i termini generali indicano puntate massime diverse; operatore e licenza attuale non sono stati confermati in modo indipendente.',
@@ -82,7 +82,7 @@ const copy = {
     betNote: 'La pagina del benvenuto indica una puntata massima di 100 €, ma la regola 7.19 contesta puntate oltre 5 € prima del completamento del rigioco. Le condizioni specifiche prevalgono; chiedi comunque un chiarimento scritto prima di applicare il limite più alto. Le vincite da bonus sono limitate a dieci volte il bonus iniziale.',
   },
   pl: {
-    title: 'Casinado opinia 2026: bonus 500 €, gry i zasady wypłat',
+    title: 'Casinado opinia 2027: bonus 500 €, gry i zasady wypłat',
     description: 'Casinado: 100% do 500 € + 200 darmowych spinów, obrót 35x, bonus sportowy, Collections, Interac, limity wypłat VIP i weryfikacja KYC.',
     intro: 'Casinado łączy kasyno, stoły na żywo i zakłady sportowe z wyścigami konnymi, kolekcjami kart oraz nagrodami Champions Cup. Bonus kasynowy wynosi 100% do 500 € plus 200 darmowych spinów. Wyjaśniamy sposób przyznawania spinów, wymagany obrót, osobny bonus sportowy, gry i zasady wypłat, w tym kwestie wymagające wyjaśnienia przed wpłatą.',
     verdict: 'Casinado oferuje kasyno i zakłady na jednym koncie, uzupełnione kartami kolekcjonerskimi i nagrodami Cup. Oferta powitalna ma istotne warunki: 200 spinów jest rozłożonych na dziesięć dni, a obrót 35x obejmuje wpłatę i bonus razem. Limity wypłat zależą od pięciu poziomów VIP. Strona bonusu i regulamin podają różne maksymalne stawki; nie udało się niezależnie potwierdzić operatora i aktualnej licencji.',
@@ -100,7 +100,7 @@ const copy = {
     betNote: 'Strona powitalna podaje maksymalną stawkę 100 €, ale zasada 7.19 kwestionuje stawki ponad 5 € przed ukończeniem obrotu. Warunki konkretnej promocji mają pierwszeństwo; mimo to poproś o pisemne wyjaśnienie przed zastosowaniem wyższego limitu. Wygrane z bonusu są ograniczone do dziesięciokrotności początkowego bonusu.',
   },
   uk: {
-    title: 'Casinado: огляд 2026, бонус 500 €, ігри та виплати',
+    title: 'Casinado: огляд 2027, бонус 500 €, ігри та виплати',
     description: 'Огляд Casinado: 100% до 500 € + 200 фріспінів, відіграш 35×, спортивний бонус, Collections, Interac, VIP-ліміти виплат і перевірка KYC.',
     intro: 'Casinado поєднує казино, live-столи та ставки на спорт із кінними перегонами, колекціями карток і нагородами Champions Cup. Вітальна пропозиція казино — 100% до 500 € та 200 фріспінів. В огляді пояснюємо графік нарахування спінів, відіграш, окремий спортивний бонус, вибір ігор і правила виплат, зокрема ліміти та неоднозначні умови, які варто уточнити до депозиту.',
     verdict: 'Casinado дозволяє користуватися казино та спортивними ставками з одного рахунку, а колекції карток і Champions Cup доповнюють основну пропозицію. Вітальний бонус має суттєві умови: 200 фріспінів розподілені на десять днів, а відіграш 35× стосується суми депозиту й бонусу. Ліміти виплат залежать від п’яти VIP-рівнів. Сторінка бонусу й загальні правила містять різні максимальні ставки; оператора та чинну ліцензію незалежно підтвердити не вдалося.',
@@ -118,7 +118,7 @@ const copy = {
     betNote: 'Сторінка вітального бонусу вказує максимальну ставку 100 €, але пункт 7.19 відносить ставки понад 5 € до порушень до завершення відіграшу. Спеціальні умови акції мають пріоритет, проте перед використанням вищого ліміту варто отримати письмове уточнення. Виграші з бонусу обмежені десятикратною сумою початкового бонусу.',
   },
   pt: {
-    title: 'Casinado análise 2026: bónus 500 €, jogos e levantamentos',
+    title: 'Casinado análise 2027: bónus 500 €, jogos e levantamentos',
     description: 'Casinado: 100% até 500 € + 200 jogadas grátis, requisito 35x, bónus desportivo, Collections, Interac, limites VIP e verificação KYC.',
     intro: 'A Casinado reúne casino, mesas ao vivo e apostas desportivas, com corridas de cavalos, coleções de cartas e prémios Champions Cup. O bónus de casino é de 100% até 500 € mais 200 jogadas grátis. Explicamos a entrega das jogadas, os requisitos de aposta, a oferta desportiva separada, os jogos e as regras de levantamento, incluindo as questões a esclarecer antes de depositar.',
     verdict: 'A Casinado permite usar casino e apostas na mesma conta, com cartas colecionáveis e prémios Cup como complemento. O bónus exige atenção: as 200 jogadas são distribuídas por dez dias e o requisito de 35x incide sobre depósito mais bónus. Cinco níveis VIP determinam os limites de levantamento. A página da oferta e os termos gerais publicam limites de aposta diferentes; não foi possível confirmar independentemente o operador e a licença atual.',
@@ -136,7 +136,7 @@ const copy = {
     betNote: 'A página de boas-vindas publica uma aposta máxima de 100 €, mas a regra 7.19 contesta apostas acima de 5 € antes de completar o requisito. As condições específicas têm prioridade; ainda assim, peça esclarecimento por escrito antes de usar o limite maior. Os ganhos do bónus estão limitados a dez vezes o bónus inicial.',
   },
   fr: {
-    title: 'Casinado avis 2026 : bonus 500 €, jeux et règles de retrait',
+    title: 'Casinado avis 2027 : bonus 500 €, jeux et règles de retrait',
     description: 'Avis Casinado : 100 % jusqu’à 500 € + 200 tours gratuits, mises 35x, bonus sportif, Collections, Interac, plafonds VIP et vérification KYC.',
     intro: 'Casinado associe casino, tables en direct et paris sportifs, avec courses hippiques, cartes à collectionner et récompenses Champions Cup. Le bonus casino est de 100 % jusqu’à 500 € plus 200 tours gratuits. Nous expliquons la distribution des tours, les mises requises, l’offre sportive distincte, les jeux et les retraits, y compris les points à clarifier avant tout dépôt.',
     verdict: 'Casinado réunit casino et paris sur un même compte, complétés par des cartes à collectionner et des récompenses Cup. Le bonus mérite attention : les 200 tours sont répartis sur dix jours et les mises requises de 35x portent sur le dépôt et le bonus réunis. Cinq niveaux VIP déterminent les plafonds de retrait. La page du bonus et les conditions générales indiquent des mises maximales différentes ; l’opérateur et la licence actuelle n’ont pas été confirmés indépendamment.',
@@ -154,7 +154,7 @@ const copy = {
     betNote: 'La page de bienvenue publie une mise maximale de 100 €, mais la règle 7.19 considère les mises supérieures à 5 € comme abusives avant la fin des mises requises. Les conditions spécifiques priment ; demandez néanmoins une clarification écrite avant d’utiliser le plafond supérieur. Les gains du bonus sont limités à dix fois le bonus initial.',
   },
   hi: {
-    title: 'Casinado समीक्षा 2026: €500 बोनस, गेम और निकासी नियम',
+    title: 'Casinado समीक्षा 2027: €500 बोनस, गेम और निकासी नियम',
     description: 'Casinado समीक्षा: €500 तक 100% + 200 मुफ़्त स्पिन, 35x दाँव की शर्त, स्पोर्ट्स बोनस, Collections, Interac, VIP निकासी सीमा और KYC।',
     intro: 'Casinado पर कैसीनो, लाइव टेबल और स्पोर्ट्स बेटिंग के साथ घुड़दौड़, कार्ड कलेक्शन और Champions Cup पुरस्कार हैं। कैसीनो वेलकम ऑफर में €500 तक 100% बोनस और 200 मुफ़्त स्पिन मिलते हैं। इस समीक्षा में स्पिन मिलने का समय, दाँव की शर्तें, अलग स्पोर्ट्स बोनस, गेम और निकासी के नियम समझाए गए हैं, ताकि जमा से पहले ज़रूरी सीमाएँ और अस्पष्ट बातें जाँची जा सकें।',
     verdict: 'Casinado में एक खाते से कैसीनो और स्पोर्ट्स बेटिंग इस्तेमाल कर सकते हैं; कार्ड कलेक्शन और Cup पुरस्कार अतिरिक्त सुविधाएँ हैं। वेलकम बोनस की शर्तें ध्यान देने योग्य हैं: 200 स्पिन दस दिनों में मिलते हैं और जमा व बोनस की कुल राशि पर 35x दाँव लगाना होता है। पाँच VIP स्तर निकासी सीमा तय करते हैं। बोनस पन्ने और सामान्य नियम में अधिकतम बेट की अलग रकम है; संचालक और मौजूदा लाइसेंस की स्वतंत्र पुष्टि नहीं हुई।',
@@ -172,7 +172,7 @@ const copy = {
     betNote: 'वेलकम पन्ने पर अधिकतम बेट €100 है, लेकिन नियम 7.19 दाँव की शर्त पूरी होने से पहले €5 से अधिक की बेट पर आपत्ति करता है। विशेष ऑफर के नियम प्राथमिक हैं, फिर भी ऊँची सीमा इस्तेमाल करने से पहले लिखित स्पष्टीकरण लें। बोनस से हुई जीत शुरुआती बोनस के दस गुने तक सीमित है।',
   },
   fi: {
-    title: 'Casinado-arvostelu 2026: 500 € bonus, pelit ja nostot',
+    title: 'Casinado-arvostelu 2027: 500 € bonus, pelit ja nostot',
     description: 'Casinado: 100 % enintään 500 € + 200 ilmaiskierrosta, kierrätys 35x, vedonlyöntibonus, Collections, Interac, VIP-nostorajat ja KYC.',
     intro: 'Casinado yhdistää kasinon, livepöydät ja vedonlyönnin hevosurheiluun, keräilykortteihin ja Champions Cup -palkintoihin. Kasinon tervetulotarjous on 100 % enintään 500 euroon sekä 200 ilmaiskierrosta. Selvitämme kierrosten jaon, kierrätyksen, erillisen vedonlyöntibonuksen, pelit ja nostoehdot sekä asiat, jotka kannattaa tarkistaa ennen talletusta.',
     verdict: 'Casinadossa kasino ja vedonlyönti toimivat samalla tilillä; keräilykortit ja Cup-palkinnot täydentävät tarjontaa. Tervetulobonus vaatii huomiota: 200 kierrosta jaetaan kymmenelle päivälle, ja 35x kierrätys koskee talletuksen ja bonuksen yhteissummaa. Viisi VIP-tasoa määräävät nostorajat. Bonussivun ja yleisten ehtojen enimmäispanokset poikkeavat toisistaan. Operaattoria ja voimassa olevaa lisenssiä ei voitu vahvistaa riippumattomasti.',

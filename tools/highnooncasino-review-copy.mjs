@@ -1,7 +1,7 @@
 // Localized editorial copy. The two coupons are alternatives; the chip has separate rules.
 export const highNoonCopy = {
   en: [
-    ['High Noon Casino Review 2026: Bonuses, Games & Payments', 'High Noon Casino Review', 'Compare High Noon Casino’s slots and table bonuses, games, $35 minimum deposit, withdrawal options, and account verification.', '200% up to $2,000 + $75 Chip on Eligible Crypto Deposits'],
+    ['High Noon Casino Review 2027: Bonuses, Games & Payments', 'High Noon Casino Review', 'Compare High Noon Casino’s slots and table bonuses, games, $35 minimum deposit, withdrawal options, and account verification.', '200% up to $2,000 + $75 Chip on Eligible Crypto Deposits'],
     'High Noon Casino offers slots, table games, video poker, keno, and scratch cards. It has separate welcome bonuses for slots and eligible table games. The minimum deposit is $35.',
     'HIGHNOON200 covers slots, keno, and scratch cards, but not network progressive jackpots. Both deposit bonuses and the separate $75 chip require 50× wagering, with a $10 maximum total bet. The chip is for eligible crypto deposits using either welcome code. Request it from support; prior withdrawals or claims of other no-deposit bonuses disqualify you. The chip itself cannot be withdrawn.',
     'The FAQ identifies Real Time Gaming (RTG) software. The lobby includes slots, blackjack, roulette, baccarat, video poker, scratch cards, and jackpots. SpinLogic Gaming lists Crimson Castle, Fu Long Treasures, and Shadow Gods among its titles.',
@@ -16,7 +16,7 @@ export const highNoonCopy = {
     'HIGHNOON100 is a one-time 100% match up to $500. It covers games such as blackjack, video poker, and casino poker, but excludes board games, baccarat, craps, crash games, roulette, sic bo, shooting games, and network progressives.',
   ],
   de: [
-    ['High Noon Casino 2026: Boni, Spiele und Zahlungen', 'High Noon Casino im Überblick', 'High Noon Casino: Willkommensboni für Slots und Tischspiele, Einzahlungen ab 35 USD, Auszahlungen und Identitätsprüfung.', '200 % bis zu 2.000 USD und 75 USD extra bei Krypto-Einzahlung nach Angebotsbedingungen'],
+    ['High Noon Casino 2027: Boni, Spiele und Zahlungen', 'High Noon Casino im Überblick', 'High Noon Casino: Willkommensboni für Slots und Tischspiele, Einzahlungen ab 35 USD, Auszahlungen und Identitätsprüfung.', '200 % bis zu 2.000 USD und 75 USD extra bei Krypto-Einzahlung nach Angebotsbedingungen'],
     'High Noon Casino bietet Slots, Tischspiele, Videopoker, Keno und Rubbellose. Für Slots und ausgewählte Tischspiele gibt es unterschiedliche Willkommensboni. Die Mindesteinzahlung beträgt 35 USD.',
     'HIGHNOON200 gilt für Slots, Keno und Rubbellose, jedoch nicht für progressive Netzwerk-Jackpots. Beide Einzahlungsboni und das separate Kryptoguthaben erfordern 50-fachen Umsatz bei höchstens 10 USD Gesamteinsatz. Die 75 USD kannst du beim Support beantragen, wenn du mit einem der beiden Codes in Krypto eingezahlt hast. Wer bereits ausgezahlt oder einen anderen Bonus ohne Einzahlung beansprucht hat, erhält das Guthaben nicht. Das Guthaben selbst ist nicht auszahlbar.',
     'Laut FAQ nutzt High Noon Software von Real Time Gaming (RTG). Die Lobby umfasst unter anderem Slots, Blackjack, Roulette, Baccarat, Videopoker und Rubbellose. Crimson Castle, Fu Long Treasures und Shadow Gods stehen im Katalog von SpinLogic Gaming.',
@@ -31,7 +31,7 @@ export const highNoonCopy = {
     'HIGHNOON100 bringt einmalig 100 % bis zu 500 USD. Blackjack, Videopoker und Casinopoker zählen dazu. Ausgeschlossen sind Brettspiele, Baccarat, Craps, Crashspiele, Roulette, Sic Bo, Schießspiele und progressive Netzwerk-Jackpots.',
   ],
   es: [
-    ['High Noon Casino 2026: reseña, bonos y pagos', 'Reseña de High Noon Casino', 'High Noon Casino: bonos de tragamonedas y juegos de mesa, depósitos desde 35 USD, medios de retiro y verificación.', '200% hasta 2.000 USD y ficha de 75 USD si el depósito en cripto cumple las condiciones'],
+    ['High Noon Casino 2027: reseña, bonos y pagos', 'Reseña de High Noon Casino', 'High Noon Casino: bonos de tragamonedas y juegos de mesa, depósitos desde 35 USD, medios de retiro y verificación.', '200% hasta 2.000 USD y ficha de 75 USD si el depósito en cripto cumple las condiciones'],
     'High Noon Casino ofrece tragamonedas, juegos de mesa, video póker, keno y tarjetas rasca y gana. Publica bonos de bienvenida distintos para tragamonedas y juegos de mesa admitidos. El depósito mínimo es de 35 USD.',
     'HIGHNOON200 cubre tragamonedas, keno y rasca y gana, pero no los jackpots progresivos de red. Ambos bonos y la ficha adicional exigen apostar 50 veces y limitan la apuesta total a 10 USD. Se puede solicitar la ficha de 75 USD al equipo de atención tras usar uno de los códigos con un depósito en cripto. No se concede si ya se retiró dinero o se solicitó otro bono sin depósito. La ficha no se puede retirar.',
     'La ayuda identifica el software de Real Time Gaming (RTG). Hay tragamonedas, blackjack, ruleta, bacará, video póker, rasca y gana y jackpots. SpinLogic Gaming incluye Crimson Castle, Fu Long Treasures y Shadow Gods en su catálogo.',
@@ -46,7 +46,7 @@ export const highNoonCopy = {
     'HIGHNOON100 da un 100% hasta 500 USD y se usa una sola vez. Admite blackjack, video póker y póker de casino, entre otros. Excluye juegos de tablero, bacará, dados, juegos crash, ruleta, sic bo, juegos de disparos y jackpots progresivos de red.',
   ],
   it: [
-    ['High Noon Casino 2026: recensione, bonus e prelievi', 'Recensione di High Noon Casino', 'High Noon Casino: bonus per slot e giochi da tavolo, depositi da 35 USD, metodi di prelievo e verifica del conto.', '200% fino a 2.000 USD e fiche da 75 USD se il deposito in cripto rispetta le condizioni'],
+    ['High Noon Casino 2027: recensione, bonus e prelievi', 'Recensione di High Noon Casino', 'High Noon Casino: bonus per slot e giochi da tavolo, depositi da 35 USD, metodi di prelievo e verifica del conto.', '200% fino a 2.000 USD e fiche da 75 USD se il deposito in cripto rispetta le condizioni'],
     'High Noon Casino offre slot, giochi da tavolo, video poker, keno e gratta e vinci. Ci sono bonus di benvenuto distinti per le slot e per i giochi da tavolo ammessi. Il deposito minimo è di 35 USD.',
     'HIGHNOON200 vale per slot, keno e gratta e vinci, ma non per i jackpot progressivi di rete. Entrambi i bonus e la fiche prevedono un requisito di puntata di 50× e una puntata totale massima di 10 USD. La fiche da 75 USD va richiesta all’assistenza dopo un deposito in cripto con uno dei due codici. Non spetta a chi ha già prelevato o richiesto un altro bonus senza deposito. La fiche in sé non si può prelevare.',
     'Le FAQ indicano il software di Real Time Gaming (RTG). Il catalogo comprende slot, blackjack, roulette, baccarat, video poker, gratta e vinci e jackpot. Crimson Castle, Fu Long Treasures e Shadow Gods figurano nel catalogo di SpinLogic Gaming.',
@@ -61,7 +61,7 @@ export const highNoonCopy = {
     'HIGHNOON100 offre il 100% fino a 500 USD e si usa una volta sola. Si applica, tra gli altri, a blackjack, video poker e poker da casinò. Esclude giochi da scacchiera, baccarat, craps, giochi crash, roulette, sic bo, giochi di tiro e jackpot progressivi di rete.',
   ],
   pl: [
-    ['High Noon Casino 2026: recenzja, bonusy i wypłaty', 'Recenzja High Noon Casino', 'High Noon Casino: bonusy na automaty i gry stołowe, wpłaty od 35 USD, metody wypłat i weryfikacja konta.', '200% do 2 000 USD i dodatkowe 75 USD za wpłatę kryptowalutą zgodną z warunkami'],
+    ['High Noon Casino 2027: recenzja, bonusy i wypłaty', 'Recenzja High Noon Casino', 'High Noon Casino: bonusy na automaty i gry stołowe, wpłaty od 35 USD, metody wypłat i weryfikacja konta.', '200% do 2 000 USD i dodatkowe 75 USD za wpłatę kryptowalutą zgodną z warunkami'],
     'High Noon Casino oferuje automaty, gry stołowe, wideopoker, keno i zdrapki. Ma osobne bonusy powitalne na automaty oraz wybrane gry stołowe. Minimalna wpłata wynosi 35 USD.',
     'HIGHNOON200 obejmuje automaty, keno i zdrapki, z wyjątkiem progresywnych jackpotów sieciowych. Oba bonusy za wpłatę i dodatkowe 75 USD mają obrót 50× oraz limit łącznej stawki 10 USD. O dodatkowy bonus można poprosić obsługę po wpłacie kryptowalutą z jednym z kodów. Nie przysługuje po wcześniejszej wypłacie ani odebraniu innego bonusu bez wpłaty. Samego bonusu nie można wypłacić.',
     'W FAQ High Noon wskazuje oprogramowanie Real Time Gaming (RTG). W katalogu są automaty, blackjack, ruletka, bakarat, wideopoker, zdrapki i jackpoty. Crimson Castle, Fu Long Treasures i Shadow Gods należą do katalogu SpinLogic Gaming.',
@@ -76,7 +76,7 @@ export const highNoonCopy = {
     'HIGHNOON100 daje 100% do 500 USD i można go użyć raz. Obejmuje między innymi blackjacka, wideopokera i pokera kasynowego. Wyklucza gry planszowe, bakarata, kości, gry crash, ruletkę, sic bo, gry strzeleckie i progresywne jackpoty sieciowe.',
   ],
   uk: [
-    ['High Noon Casino 2026: огляд, бонуси, ігри та виплати', 'Огляд High Noon Casino', 'High Noon Casino: окремі бонуси на слоти й настільні ігри, депозити від 35 USD, способи виплати та перевірка особи.', '200% до 2 000 USD і фішка на 75 USD за криптодепозит, якщо виконано умови'],
+    ['High Noon Casino 2027: огляд, бонуси, ігри та виплати', 'Огляд High Noon Casino', 'High Noon Casino: окремі бонуси на слоти й настільні ігри, депозити від 35 USD, способи виплати та перевірка особи.', '200% до 2 000 USD і фішка на 75 USD за криптодепозит, якщо виконано умови'],
     'High Noon Casino пропонує слоти, настільні ігри, відеопокер, кено та скретч-картки. Вітальні бонуси для слотів і визначених настільних ігор мають різні умови. Мінімальний депозит — 35 USD.',
     'HIGHNOON200 діє на слоти, кено та скретч-картки, крім мережевих прогресивних джекпотів. Для обох бонусів і додаткової фішки діє відіграш 50× та ліміт загальної ставки 10 USD. Фішку на 75 USD можна запросити в підтримки після криптодепозиту з одним із вітальних кодів. Її не надають тим, хто вже виводив кошти або отримав інший бездепозитний бонус. Саму фішку вивести не можна.',
     'У FAQ High Noon вказує програмне забезпечення Real Time Gaming (RTG). У лобі є слоти, блекджек, рулетка, баккара, відеопокер, скретч-картки та джекпоти. Crimson Castle, Fu Long Treasures і Shadow Gods входять до каталогу SpinLogic Gaming.',
@@ -91,7 +91,7 @@ export const highNoonCopy = {
     'HIGHNOON100 дає одноразовий бонус 100% до 500 USD. Серед доступних ігор — блекджек, відеопокер і казино-покер. Винятки: ігри на дошці, баккара, крепс, краш-ігри, рулетка, сік-бо, ігри зі стрільбою та мережеві прогресивні джекпоти.',
   ],
   pt: [
-    ['High Noon Casino 2026: análise, bónus e levantamentos', 'Análise do High Noon Casino', 'High Noon Casino: bónus para slots e jogos de mesa, depósitos desde 35 USD, meios de levantamento e verificação.', '200% até 2 000 USD e ficha de 75 USD se o depósito em cripto cumprir as condições'],
+    ['High Noon Casino 2027: análise, bónus e levantamentos', 'Análise do High Noon Casino', 'High Noon Casino: bónus para slots e jogos de mesa, depósitos desde 35 USD, meios de levantamento e verificação.', '200% até 2 000 USD e ficha de 75 USD se o depósito em cripto cumprir as condições'],
     'O High Noon Casino tem slots, jogos de mesa, vídeo póquer, keno e raspadinhas. Os bónus de boas-vindas para slots e jogos de mesa têm condições distintas. O depósito mínimo é de 35 USD.',
     'HIGHNOON200 abrange slots, keno e raspadinhas, mas não os jackpots progressivos de rede. Os dois bónus e a ficha adicional têm um requisito de aposta de 50× e um limite total de 10 USD por aposta. A ficha de 75 USD pode ser pedida ao apoio após um depósito em criptomoeda com um dos códigos. Não está disponível para quem já levantou dinheiro ou pediu outro bónus sem depósito. A ficha não pode ser levantada.',
     'A ajuda indica o software da Real Time Gaming (RTG). A seleção inclui slots, blackjack, roleta, bacará, vídeo póquer, raspadinhas e jackpots. Crimson Castle, Fu Long Treasures e Shadow Gods fazem parte do catálogo da SpinLogic Gaming.',
@@ -106,7 +106,7 @@ export const highNoonCopy = {
     'O HIGHNOON100 atribui 100% até 500 USD e só pode ser usado uma vez. Abrange blackjack, vídeo póquer e póquer de casino, entre outros. Exclui jogos de tabuleiro, bacará, craps, jogos crash, roleta, sic bo, jogos de tiro e jackpots progressivos de rede.',
   ],
   fr: [
-    ['High Noon Casino 2026 : avis, bonus et retraits', 'Avis sur High Noon Casino', 'High Noon Casino : bonus pour les machines à sous et les tables, dépôt dès 35 USD, moyens de retrait et vérification.', '200 % jusqu’à 2 000 USD et un crédit de 75 USD si le dépôt crypto remplit les conditions'],
+    ['High Noon Casino 2027 : avis, bonus et retraits', 'Avis sur High Noon Casino', 'High Noon Casino : bonus pour les machines à sous et les tables, dépôt dès 35 USD, moyens de retrait et vérification.', '200 % jusqu’à 2 000 USD et un crédit de 75 USD si le dépôt crypto remplit les conditions'],
     'High Noon Casino propose des machines à sous, des jeux de table, du vidéo poker, du keno et des jeux à gratter. Les offres de bienvenue pour les machines à sous et certains jeux de table sont distinctes. Le dépôt minimum est de 35 USD.',
     'HIGHNOON200 s’applique aux machines à sous, au keno et aux jeux à gratter, hors jackpots progressifs de réseau. Les deux bonus et le crédit supplémentaire imposent une obligation de mise de 50× et une mise totale plafonnée à 10 USD. Le crédit de 75 USD se demande au service client après un dépôt en cryptomonnaie avec l’un des codes. Il est exclu si vous avez déjà effectué un retrait ou demandé un autre bonus sans dépôt. Le crédit lui-même ne peut pas être retiré.',
     'La FAQ indique que le casino utilise le logiciel de Real Time Gaming (RTG). Le catalogue comprend des machines à sous, du blackjack, de la roulette, du baccarat, du vidéo poker, des jeux à gratter et des jackpots. Crimson Castle, Fu Long Treasures et Shadow Gods figurent au catalogue de SpinLogic Gaming.',
@@ -121,7 +121,7 @@ export const highNoonCopy = {
     'HIGHNOON100 offre 100 % jusqu’à 500 USD et ne s’utilise qu’une fois. Il couvre notamment le blackjack, le vidéo poker et le poker de casino. Il exclut les jeux de plateau, le baccarat, le craps, les jeux crash, la roulette, le sic bo, les jeux de tir et les jackpots progressifs de réseau.',
   ],
   hi: [
-    ['High Noon Casino की समीक्षा 2026: बोनस, गेम और निकासी', 'High Noon Casino की समीक्षा', 'High Noon Casino के स्लॉट और टेबल गेम बोनस, 35 USD से जमा, निकासी के तरीके और पहचान की जाँच।', '2,000 USD तक 200% बोनस और शर्तें पूरी करने पर क्रिप्टो जमा के साथ 75 USD की बोनस चिप'],
+    ['High Noon Casino की समीक्षा 2027: बोनस, गेम और निकासी', 'High Noon Casino की समीक्षा', 'High Noon Casino के स्लॉट और टेबल गेम बोनस, 35 USD से जमा, निकासी के तरीके और पहचान की जाँच।', '2,000 USD तक 200% बोनस और शर्तें पूरी करने पर क्रिप्टो जमा के साथ 75 USD की बोनस चिप'],
     'High Noon Casino में स्लॉट, टेबल गेम, वीडियो पोकर, केनो और स्क्रैच कार्ड हैं। स्लॉट और चुनिंदा टेबल गेम के लिए अलग स्वागत बोनस हैं। न्यूनतम जमा राशि 35 USD है।',
     'HIGHNOON200 स्लॉट, केनो और स्क्रैच कार्ड पर लागू है, लेकिन नेटवर्क प्रोग्रेसिव जैकपॉट पर नहीं। दोनों बोनस और अलग चिप के लिए 50 गुना दाँव की शर्त है। कुल दाँव की सीमा 10 USD है। दोनों स्वागत कोड में से किसी एक के साथ क्रिप्टो जमा करने के बाद सहायता टीम से 75 USD की चिप माँगी जा सकती है। पहले निकासी करने या दूसरा बिना जमा वाला बोनस लेने पर चिप नहीं मिलती। चिप की रकम सीधे नहीं निकाली जा सकती।',
     'FAQ के अनुसार, कैसीनो Real Time Gaming (RTG) का सॉफ़्टवेयर इस्तेमाल करता है। कैटलॉग में स्लॉट, ब्लैकजैक, रूलेट, बैकरैट, वीडियो पोकर, स्क्रैच कार्ड और जैकपॉट हैं। Crimson Castle, Fu Long Treasures और Shadow Gods को SpinLogic Gaming अपने कैटलॉग में शामिल करता है।',
@@ -136,7 +136,7 @@ export const highNoonCopy = {
     'HIGHNOON100 से एक बार 500 USD तक 100% बोनस मिलता है। इसमें ब्लैकजैक, वीडियो पोकर और कैसीनो पोकर जैसे गेम शामिल हैं। बोर्ड गेम, बैकरैट, क्रैप्स, क्रैश गेम, रूलेट, सिक बो, शूटिंग गेम और नेटवर्क प्रोग्रेसिव जैकपॉट शामिल नहीं हैं।',
   ],
   fi: [
-    ['High Noon Casino -arvostelu 2026: bonukset ja kotiutukset', 'High Noon Casino -arvostelu', 'High Noon Casino: kolikko- ja pöytäpelibonukset, talletukset alkaen 35 USD, kotiutustavat ja tunnistautuminen.', '200 % enintään 2 000 USD ja 75 USD:n peliraha ehdot täyttävällä kryptotalletuksella'],
+    ['High Noon Casino -arvostelu 2027: bonukset ja kotiutukset', 'High Noon Casino -arvostelu', 'High Noon Casino: kolikko- ja pöytäpelibonukset, talletukset alkaen 35 USD, kotiutustavat ja tunnistautuminen.', '200 % enintään 2 000 USD ja 75 USD:n peliraha ehdot täyttävällä kryptotalletuksella'],
     'High Noon Casinolla on kolikkopelejä, pöytäpelejä, videopokeria, kenoa ja raaputusarpoja. Kolikkopeleille ja valituille pöytäpeleille on omat tervetulobonuksensa. Pienin talletus on 35 USD.',
     'HIGHNOON200 koskee kolikkopelejä, kenoa ja raaputusarpoja, mutta ei verkon progressiivisia jättipotteja. Molemmissa bonuksissa ja erillisessä pelirahassa on 50-kertainen kierrätys ja 10 USD:n enimmäiskokonaispanos. Asiakastuesta voi pyytää 75 USD:n pelirahaa, jos kryptotalletuksessa on käyttänyt jompaakumpaa tervetulokoodia. Aiempia kotiutuksia tehneet tai muuta talletuksetonta bonusta käyttäneet eivät saa pelirahaa. Itse pelirahaa ei voi kotiuttaa.',
     'Ohjeen mukaan kasinon ohjelmisto on Real Time Gamingilta (RTG). Kasinolla on kolikkopelejä, blackjackia, rulettia, baccaratia, videopokeria, raaputusarpoja ja jättipotteja. Crimson Castle, Fu Long Treasures ja Shadow Gods kuuluvat SpinLogic Gamingin valikoimaan.',

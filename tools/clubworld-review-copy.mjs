@@ -1,7 +1,7 @@
 // Reviewed editorial copy. Shared terms are reused only where Club World publishes the same conditions.
 export const clubWorldCopy = {
   en: [
-    'Club World Casino Review|Club World Casino Review 2026: Bonuses, Games & Banking|300% up to $3,000 + $75 Free Chip with Crypto',
+    'Club World Casino Review|Club World Casino Review 2027: Bonuses, Games & Banking|300% up to $3,000 + $75 Free Chip with Crypto',
     'Club World offers RealTime Gaming (RTG) slots, video poker, table games, and progressive jackpots. The casino lists separate welcome coupons for slots and other eligible games, plus a $75 chip for qualifying first crypto deposits.',
     'Club World lists 300% up to $3,000 with BIGSLOT and 100% up to $1,000 with NEW100. Each coupon is redeemable once, requires a deposit of at least $35 and 50× wagering, and caps the total bet at $10. Neither match has its own cash-out cap. BIGSLOT covers slots, keno, and scratch cards. NEW100 excludes board games, baccarat, craps, crash games, roulette, Sic Bo, and shooting games. Neither coupon covers network progressive jackpots.',
     'The public RTG catalog includes classic and video slots, blackjack, roulette, baccarat, video poker, keno, scratch cards, and progressive jackpots. Club World lists instant play, mobile, and downloadable versions; availability varies by game. The public catalog does not list a separate live-dealer lobby or a sportsbook.',
@@ -12,7 +12,7 @@ export const clubWorldCopy = {
     'Club World review: compare BIGSLOT and NEW100, check the $75 crypto chip terms, and see the $35 banking minimum and $5,001 weekly withdrawal limit.',
   ],
   de: [
-    'Club World Casino im Test|Club World Casino 2026: Bonus, Spiele und Auszahlungen|300 % bis 3.000 USD + 75 USD Spielguthaben bei Krypto-Einzahlung',
+    'Club World Casino im Test|Club World Casino 2027: Bonus, Spiele und Auszahlungen|300 % bis 3.000 USD + 75 USD Spielguthaben bei Krypto-Einzahlung',
     'Bei Club World gibt es Slots, Videopoker, Tischspiele und progressive Jackpots von RealTime Gaming (RTG). Das Casino bietet separate Willkommenscoupons für Slots und andere teilnahmeberechtigte Spiele sowie 75 USD Spielguthaben bei einer qualifizierenden ersten Krypto-Einzahlung.',
     'BIGSLOT bietet 300 % bis 3.000 USD, NEW100 bietet 100 % bis 1.000 USD. Jeder Coupon ist einmal einlösbar und verlangt mindestens 35 USD Einzahlung sowie 50-fachen Umsatz. Pro Spielrunde sind insgesamt höchstens 10 USD Einsatz erlaubt. Für die Einzahlungsboni gilt keine gesonderte Auszahlungsgrenze. BIGSLOT gilt für Slots, Keno und Rubbellose. NEW100 schließt Brett-, Crash- und Schießspiele, Baccarat, Craps, Roulette und Sic Bo aus. Progressive Netzwerk-Jackpots sind bei beiden Coupons ausgeschlossen.',
     'Im öffentlichen RTG-Katalog stehen klassische Slots, Video-Slots, Blackjack, Roulette, Baccarat, Videopoker, Keno, Rubbellose und progressive Jackpots. Club World nennt Browser- und Mobilversionen sowie Downloads; die Auswahl hängt vom Spiel ab. Ein separater Live-Casino-Bereich und Sportwetten sind im öffentlichen Katalog nicht aufgeführt.',
@@ -23,7 +23,7 @@ export const clubWorldCopy = {
     'Club World im Test: BIGSLOT, NEW100 und 75 USD Krypto-Spielguthaben im Vergleich. Mindesteinzahlung und -auszahlung: 35 USD.',
   ],
   es: [
-    'Reseña de Club World Casino|Club World Casino 2026: reseña, bonos y retiros|300 % hasta 3.000 USD + ficha de 75 USD al depositar con cripto',
+    'Reseña de Club World Casino|Club World Casino 2027: reseña, bonos y retiros|300 % hasta 3.000 USD + ficha de 75 USD al depositar con cripto',
     'Club World ofrece tragamonedas, video póker, juegos de mesa y premios progresivos de RealTime Gaming (RTG). Tiene cupones de bienvenida separados para tragamonedas y otros juegos elegibles, además de una ficha de 75 USD para el primer depósito válido en cripto.',
     'BIGSLOT ofrece un 300 % hasta 3.000 USD y NEW100, un 100 % hasta 1.000 USD. Cada cupón se canjea una vez, exige un depósito de al menos 35 USD y un requisito de apuesta de 50×, con una apuesta total máxima de 10 USD. Los bonos de depósito no tienen un límite de retiro propio. BIGSLOT se aplica a tragamonedas, keno y tarjetas rasca y gana. NEW100 excluye juegos de tablero, bacará, dados craps, juegos crash, ruleta, sic bo y juegos de disparos. Ninguno admite premios progresivos de red.',
     'El catálogo público de RTG incluye tragamonedas clásicas y de video, blackjack, ruleta, bacará, video póker, keno, tarjetas rasca y gana y premios progresivos. Hay versiones para navegador, celular y descarga, según el juego. El catálogo público no muestra una sala independiente con crupieres en vivo ni apuestas deportivas.',
@@ -34,7 +34,7 @@ export const clubWorldCopy = {
     'Club World: compara BIGSLOT, NEW100 y la ficha de 75 USD por depósito en cripto. Consulta el mínimo de 35 USD y los límites de retiro.',
   ],
   it: [
-    'Recensione di Club World Casino|Club World Casino 2026: recensione, bonus e prelievi|300% fino a 3.000 USD + gettone da 75 USD con deposito in cripto',
+    'Recensione di Club World Casino|Club World Casino 2027: recensione, bonus e prelievi|300% fino a 3.000 USD + gettone da 75 USD con deposito in cripto',
     'Club World propone slot, video poker, giochi da tavolo e jackpot progressivi di RealTime Gaming (RTG). Offre coupon separati per le slot e per gli altri giochi idonei, oltre a un gettone da 75 USD con il primo deposito in cripto che soddisfa le condizioni.',
     'BIGSLOT offre il 300% fino a 3.000 USD e NEW100 il 100% fino a 1.000 USD. Ogni codice si usa una volta, con deposito minimo di 35 USD, requisito di puntata di 50× e puntata complessiva massima di 10 USD. I due bonus di deposito non hanno un tetto di prelievo specifico. BIGSLOT vale per slot, keno e gratta e vinci. NEW100 esclude giochi da tavoliere, baccarat, craps, giochi crash, roulette, sic bo e giochi di tiro. Entrambi escludono i jackpot progressivi di rete.',
     'Il catalogo pubblico di RTG comprende slot classiche e video slot, blackjack, roulette, baccarat, video poker, keno, gratta e vinci e jackpot progressivi. Sono previste versioni per browser, dispositivi mobili e download, a seconda del titolo. Il catalogo pubblico non presenta una sezione di giochi con croupier dal vivo né scommesse sportive.',
@@ -45,7 +45,7 @@ export const clubWorldCopy = {
     'Club World: confronta BIGSLOT, NEW100 e il gettone da 75 USD con deposito in cripto. Scopri il minimo di 35 USD e i limiti di prelievo.',
   ],
   pl: [
-    'Recenzja kasyna Club World|Club World Casino 2026: recenzja, bonusy i wypłaty|300% do 3 000 USD + żeton 75 USD za wpłatę krypto',
+    'Recenzja kasyna Club World|Club World Casino 2027: recenzja, bonusy i wypłaty|300% do 3 000 USD + żeton 75 USD za wpłatę krypto',
     'Club World oferuje automaty, wideopokera, gry stołowe i jackpoty progresywne RealTime Gaming (RTG). Osobne kupony powitalne obowiązują na automaty i inne gry objęte promocją. Do pierwszej kwalifikującej się wpłaty w kryptowalucie przysługuje żeton o wartości 75 USD.',
     'BIGSLOT daje 300% do 3 000 USD, a NEW100 — 100% do 1 000 USD. Każdy kod można wykorzystać raz. Obowiązuje minimalna wpłata 35 USD, wymóg obrotu 50× i maksymalna łączna stawka 10 USD. Bonusy od wpłaty nie mają własnego limitu wypłaty. BIGSLOT obejmuje automaty, keno i zdrapki. NEW100 nie obejmuje gier planszowych, bakarata, crapsa, gier typu crash, ruletki, sic bo ani strzelanek. Oba kupony wykluczają sieciowe jackpoty progresywne.',
     'W publicznym katalogu RTG są klasyczne automaty i automaty wideo, blackjack, ruletka, bakarat, wideopoker, keno, zdrapki i jackpoty progresywne. Zależnie od gry dostępne są wersje przeglądarkowe, mobilne lub do pobrania. W katalogu publicznym nie ma osobnej sekcji z krupierami na żywo ani zakładów sportowych.',
@@ -56,7 +56,7 @@ export const clubWorldCopy = {
     'Club World: porównaj BIGSLOT, NEW100 i żeton 75 USD za wpłatę krypto. Sprawdź minimum 35 USD i limity wypłat.',
   ],
   uk: [
-    'Огляд казино Club World|Club World 2026: огляд казино, бонуси, ігри та виплати|300% до 3 000 доларів США + фішка на 75 доларів за криптодепозит',
+    'Огляд казино Club World|Club World 2027: огляд казино, бонуси, ігри та виплати|300% до 3 000 доларів США + фішка на 75 доларів за криптодепозит',
     'Club World пропонує слоти, відеопокер, настільні ігри та прогресивні джекпоти від RealTime Gaming (RTG). Є окремі вітальні купони для слотів та інших ігор, а за перший криптодепозит, що відповідає умовам, можна отримати фішку на 75 доларів.',
     'BIGSLOT дає 300% до 3 000 доларів США, а NEW100 — 100% до 1 000 доларів. Кожен купон можна використати один раз. Мінімальний депозит — 35 доларів, відіграш — 50×, максимальна сумарна ставка — 10 доларів. Окремого ліміту виплат за депозитними бонусами немає. BIGSLOT діє на слоти, кено й скретч-картки. NEW100 не поширюється на ігри з дошкою, бакару, крепс, краш-ігри, рулетку, сік-бо та ігри зі стрільбою. Обидва купони виключають мережеві прогресивні джекпоти.',
     'У відкритому каталозі RTG є класичні слоти й відеослоти, блекджек, рулетка, бакара, відеопокер, кено, скретч-картки та прогресивні джекпоти. Залежно від гри доступні браузерна, мобільна або завантажувана версії. Окремої зали з живими дилерами чи спортивних ставок у відкритому каталозі немає.',
@@ -67,7 +67,7 @@ export const clubWorldCopy = {
     'Club World: умови купонів BIGSLOT і NEW100, фішки на 75 доларів за криптодепозит, мінімум 35 доларів і тижневі ліміти виплат.',
   ],
   pt: [
-    'Análise do Club World Casino|Club World Casino 2026: análise, bónus e levantamentos|300% até 3 000 USD + ficha de 75 USD com depósito em cripto',
+    'Análise do Club World Casino|Club World Casino 2027: análise, bónus e levantamentos|300% até 3 000 USD + ficha de 75 USD com depósito em cripto',
     'O Club World disponibiliza slots, vídeo póquer, jogos de mesa e jackpots progressivos da RealTime Gaming (RTG). Há cupões de boas-vindas distintos para slots e outros jogos elegíveis, além de uma ficha de 75 USD para um primeiro depósito em cripto que cumpra as condições.',
     'O BIGSLOT dá 300% até 3 000 USD e o NEW100 dá 100% até 1 000 USD. Cada cupão só pode ser usado uma vez e exige um depósito mínimo de 35 USD, apostas de 50× e uma aposta total máxima de 10 USD. Nenhum bónus de depósito tem um teto de levantamento próprio. O BIGSLOT abrange slots, keno e raspadinhas. O NEW100 exclui jogos de tabuleiro, bacará, craps, crash, roleta, sic bo e jogos de tiro. Ambos excluem jackpots progressivos de rede.',
     'O catálogo público da RTG inclui slots clássicas e de vídeo, blackjack, roleta, bacará, vídeo póquer, keno, raspadinhas e jackpots progressivos. Conforme o jogo, há versões para navegador, telemóvel ou instalação. O catálogo público não inclui uma sala autónoma com croupiers ao vivo nem apostas desportivas.',
@@ -78,7 +78,7 @@ export const clubWorldCopy = {
     'Club World: compara BIGSLOT, NEW100 e a ficha de 75 USD com depósito em cripto. Consulta o mínimo de 35 USD e os limites de levantamento.',
   ],
   fr: [
-    'Avis sur le casino Club World|Club World Casino 2026 : avis, bonus et retraits|300 % jusqu’à 3 000 USD + jeton de 75 USD avec un dépôt en crypto',
+    'Avis sur le casino Club World|Club World Casino 2027 : avis, bonus et retraits|300 % jusqu’à 3 000 USD + jeton de 75 USD avec un dépôt en crypto',
     'Club World propose des machines à sous, du vidéo poker, des jeux de table et des jackpots progressifs de RealTime Gaming (RTG). Deux codes de bienvenue distinguent les machines à sous des autres jeux admissibles. Un premier dépôt en crypto éligible peut donner droit à un jeton de 75 USD.',
     'BIGSLOT offre 300 % jusqu’à 3 000 USD et NEW100, 100 % jusqu’à 1 000 USD. Chaque code est utilisable une seule fois, avec un dépôt minimum de 35 USD, un volume de mises de 50× et une mise totale maximale de 10 USD. Les deux bonus de dépôt n’ont pas de plafond de retrait propre. BIGSLOT couvre les machines à sous, le keno et les cartes à gratter. NEW100 exclut les jeux de plateau, le baccarat, le craps, les jeux crash, la roulette, le sic bo et les jeux de tir. Les jackpots progressifs en réseau sont exclus des deux offres.',
     'Le catalogue public de RTG comprend des machines à sous classiques et vidéo, du blackjack, de la roulette, du baccarat, du vidéo poker, du keno, des cartes à gratter et des jackpots progressifs. Selon le jeu, une version sur navigateur, sur mobile ou téléchargeable est proposée. Le catalogue public n’affiche ni salle de jeux avec croupiers en direct ni paris sportifs.',
@@ -89,7 +89,7 @@ export const clubWorldCopy = {
     'Club World : comparez BIGSLOT, NEW100 et le jeton de 75 USD avec un dépôt en crypto. Consultez le minimum de 35 USD et les plafonds de retrait.',
   ],
   hi: [
-    'Club World कैसीनो की समीक्षा|Club World कैसीनो 2026: समीक्षा, बोनस और निकासी|3,000 USD तक 300% + क्रिप्टो जमा पर 75 USD की चिप',
+    'Club World कैसीनो की समीक्षा|Club World कैसीनो 2027: समीक्षा, बोनस और निकासी|3,000 USD तक 300% + क्रिप्टो जमा पर 75 USD की चिप',
     'Club World में RealTime Gaming (RTG) के स्लॉट, वीडियो पोकर, टेबल गेम और प्रोग्रेसिव जैकपॉट हैं। स्लॉट और दूसरे पात्र गेम के लिए अलग-अलग स्वागत कूपन हैं। शर्तें पूरी करने वाले पहले क्रिप्टो जमा पर 75 USD की चिप भी मिल सकती है।',
     'BIGSLOT में 3,000 USD तक 300% और NEW100 में 1,000 USD तक 100% मिलता है। हर कूपन एक बार इस्तेमाल किया जा सकता है। न्यूनतम जमा 35 USD, दाँव की शर्त 50× और अधिकतम कुल दाँव 10 USD है। दोनों जमा बोनस की अपनी अलग निकासी सीमा नहीं है। BIGSLOT स्लॉट, कीनो और स्क्रैच कार्ड पर लागू है। NEW100 में बोर्ड गेम, बैकरा, क्रैप्स, क्रैश गेम, रूलेट, सिक बो और शूटिंग गेम शामिल नहीं हैं। दोनों ऑफ़र में नेटवर्क प्रोग्रेसिव जैकपॉट शामिल नहीं हैं।',
     'RTG के सार्वजनिक कैटलॉग में क्लासिक स्लॉट, वीडियो स्लॉट, ब्लैकजैक, रूलेट, बैकरा, वीडियो पोकर, कीनो, स्क्रैच कार्ड और प्रोग्रेसिव जैकपॉट हैं। गेम के अनुसार ब्राउज़र, मोबाइल और डाउनलोड वाले संस्करण मिलते हैं। सार्वजनिक कैटलॉग में अलग लाइव डीलर लॉबी या खेल सट्टेबाज़ी नहीं है।',
@@ -100,7 +100,7 @@ export const clubWorldCopy = {
     'Club World के BIGSLOT, NEW100 और क्रिप्टो जमा पर 75 USD की चिप की शर्तें देखें। बैंकिंग न्यूनतम 35 USD और निकासी की सीमाएँ जानें।',
   ],
   fi: [
-    'Club World -kasinoarvostelu|Club World Casino 2026: arvostelu, bonukset ja kotiutukset|300 % jopa 3 000 dollariin asti + 75 dollarin pelimerkki kryptotalletuksella',
+    'Club World -kasinoarvostelu|Club World Casino 2027: arvostelu, bonukset ja kotiutukset|300 % jopa 3 000 dollariin asti + 75 dollarin pelimerkki kryptotalletuksella',
     'Club World tarjoaa RealTime Gamingin (RTG) kolikkopelejä, videopokeria, pöytäpelejä ja progressiivisia jättipotteja. Kolikkopeleille ja muille kampanjaan kuuluville peleille on omat tervetulokoodit. Ehdot täyttävällä ensimmäisellä kryptotalletuksella voi saada 75 dollarin pelimerkin.',
     'BIGSLOT antaa 300 % enintään 3 000 dollariin asti ja NEW100 antaa 100 % enintään 1 000 dollariin asti. Kumpikin koodi on kertakäyttöinen. Talletuksen on oltava vähintään 35 USD, kierrätysvaatimus on 50× ja kokonaispanos enintään 10 USD. Talletusbonuksilla ei ole erillistä kotiutuskattoa. BIGSLOT koskee kolikkopelejä, kenoa ja raaputusarpoja. NEW100 ei koske lautapelejä, baccaratia, crapsia, crash-pelejä, rulettia, sic bota eikä ammuntapelejä. Verkon progressiiviset jättipotit eivät kuulu kumpaankaan tarjoukseen.',
     'Julkisessa RTG-peliluettelossa on perinteisiä ja videokolikkopelejä, blackjackia, rulettia, baccaratia, videopokeria, kenoa, raaputusarpoja ja progressiivisia jättipotteja. Selain-, mobiili- ja latausversioiden saatavuus vaihtelee peleittäin. Julkisessa luettelossa ei ole erillistä livekasinoa eikä vedonlyöntiä.',

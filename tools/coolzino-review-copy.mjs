@@ -25,7 +25,7 @@ export const comparisons = {
 
 export const copy = {
   en: [
-    'Coolzino Casino & Sportsbook Review 2026',
+    'Coolzino Casino & Sportsbook Review 2027',
     'Coolzino review: compare the three EUR casino and sports bonuses, live games, cashback, payment methods, the €50 withdrawal minimum, and regional restrictions.',
     'Coolzino offers slots, live dealer games, and a separate sportsbook. The EUR casino and sports welcome offers have different wagering rules. Withdrawals start at €50 under the published terms.',
     'These are SpinCresta’s partner markets, not a list of countries where you can play. The operator’s published terms differ across domains. The main site lists Australia, Austria, Belgium, Ireland, Poland, Switzerland, and Ontario (Canada) among its restricted markets. Do not register or deposit where access is restricted.',
@@ -47,7 +47,7 @@ export const copy = {
     'Look elsewhere if you need confirmed local authorization or a lower withdrawal threshold. A visible welcome offer or an accepted deposit does not establish eligibility.',
   ],
   uk: [
-    'Coolzino — огляд казино та ставок на спорт 2026',
+    'Coolzino — огляд казино та ставок на спорт 2027',
     'Огляд Coolzino: три депозитні бонуси казино й окрема пропозиція на спорт, ігри наживо, кешбек, виплати від €50 та регіональні обмеження.',
     'Coolzino пропонує слоти, ігри з дилерами наживо й окремий розділ ставок на спорт. Вітальні пакети казино та спорту в євро мають різні умови відіграшу. За опублікованими правилами мінімальна виплата становить €50.',
     'Це партнерські ринки SpinCresta, а не перелік країн, де можна грати. Правила оператора різняться залежно від домену. Головний сайт відносить Австралію, Австрію, Бельгію, Ірландію, Польщу, Швейцарію та Онтаріо (Канада) до обмежених ринків. Не реєструйтеся й не поповнюйте рахунок там, де доступ обмежено.',
@@ -69,7 +69,7 @@ export const copy = {
     'Якщо вам потрібні підтверджена місцева ліцензія або нижчий мінімум виплати, порівняйте інші сайти. Наявність бонусу або прийнятий депозит не підтверджують право грати.',
   ],
   de: [
-    'Coolzino Casino und Sportwetten im Test 2026',
+    'Coolzino Casino und Sportwetten im Test 2027',
     'Coolzino im Überblick: Casino- und Sportwettenboni in Euro, Live-Casino, Cashback, Auszahlung ab 50 € und regionale Einschränkungen.',
     'Coolzino bietet Spielautomaten, Live-Tische und einen separaten Sportwettenbereich. Für die Willkommenspakete gelten unterschiedliche Umsatzbedingungen. Laut veröffentlichten Bedingungen beginnen Auszahlungen bei 50 €.',
     'Die Länderübersicht zeigt die Partnermärkte von SpinCresta, keine Spielberechtigung. Die veröffentlichten Bedingungen unterscheiden sich je nach Domain. Die Hauptseite nennt unter anderem Australien, Österreich, Belgien, Irland, Polen, die Schweiz und Ontario (Kanada) als gesperrte Märkte. Registrieren Sie sich dort nicht und zahlen Sie kein Geld ein.',
@@ -91,7 +91,7 @@ export const copy = {
     'Wer eine bestätigte lokale Zulassung oder eine niedrigere Auszahlungsschwelle braucht, sollte andere Anbieter vergleichen. Ein sichtbarer Bonus oder eine akzeptierte Einzahlung belegt keine Spielberechtigung.',
   ],
   es: [
-    'Coolzino: reseña del casino y las apuestas deportivas 2026',
+    'Coolzino: reseña del casino y las apuestas deportivas 2027',
     'Reseña de Coolzino: bonos en euros del casino y de deportes, juegos en vivo, reembolsos, retiros desde 50 € y restricciones regionales.',
     'Coolzino ofrece tragamonedas, mesas con crupier en vivo y una sección separada de apuestas deportivas. Los dos paquetes de bienvenida en euros tienen requisitos distintos. El retiro mínimo publicado es de 50 €.',
     'Son mercados de afiliación de SpinCresta, no una lista de países autorizados. Las condiciones del operador varían según el dominio. El sitio principal incluye a Australia, Austria, Bélgica, Irlanda, Polonia, Suiza y Ontario (Canadá) entre sus mercados restringidos. No abras una cuenta ni deposites donde el acceso esté restringido.',
@@ -113,7 +113,7 @@ export const copy = {
     'Compara otras opciones si buscas autorización local confirmada o un retiro mínimo más bajo. Un bono visible o un depósito aceptado no acreditan que puedas jugar.',
   ],
   it: [
-    'Coolzino: recensione di casinò e scommesse sportive 2026',
+    'Coolzino: recensione di casinò e scommesse sportive 2027',
     'Recensione Coolzino: bonus casinò e sport in euro, giochi dal vivo, cashback, prelievo minimo di 50 € e restrizioni territoriali.',
     'Coolzino offre slot, tavoli dal vivo e una sezione separata per le scommesse sportive. I pacchetti di benvenuto in euro hanno requisiti di puntata diversi. Il prelievo minimo pubblicato è di 50 €.',
     'L’elenco mostra i mercati partner di SpinCresta, non quelli in cui è consentito giocare. Le condizioni pubblicate variano a seconda del dominio. Il sito principale include Australia, Austria, Belgio, Irlanda, Polonia, Svizzera e Ontario (Canada) tra i mercati soggetti a restrizioni. Non registrarti né depositare se l’accesso è vietato.',
@@ -135,7 +135,7 @@ export const copy = {
     'Confronta altre opzioni se ti serve un’autorizzazione locale verificata o un importo minimo di prelievo più basso. Un bonus visibile o un deposito accettato non confermano il diritto di giocare.',
   ],
   pl: [
-    'Coolzino – recenzja kasyna i zakładów sportowych 2026',
+    'Coolzino – recenzja kasyna i zakładów sportowych 2027',
     'Recenzja Coolzino: bonusy kasynowe i sportowe w euro, gry na żywo, cashback, wypłata od 50 € i ograniczenia terytorialne.',
     'Coolzino oferuje automaty, stoły z krupierami na żywo oraz osobną sekcję zakładów sportowych. Pakiety powitalne w euro mają różne wymagania obrotu. Zgodnie z regulaminem wypłaty zaczynają się od 50 €.',
     'Lista pokazuje rynki partnerskie SpinCresta, a nie kraje, w których wolno grać. Regulaminy operatora różnią się w zależności od domeny. Główna witryna wymienia m.in. Australię, Austrię, Belgię, Irlandię, Polskę, Szwajcarię i Ontario (Kanada) jako rynki objęte ograniczeniami. Nie rejestruj się ani nie wpłacaj pieniędzy tam, gdzie dostęp jest ograniczony.',
@@ -157,7 +157,7 @@ export const copy = {
     'Jeśli potrzebujesz potwierdzonego zezwolenia lokalnego lub niższego progu wypłaty, porównaj inne serwisy. Widoczny bonus ani przyjęta wpłata nie potwierdzają prawa do gry.',
   ],
   pt: [
-    'Coolzino: análise do casino e das apostas desportivas 2026',
+    'Coolzino: análise do casino e das apostas desportivas 2027',
     'Análise da Coolzino: bónus de casino e de desporto em euros, jogos ao vivo, cashback, levantamentos a partir de 50 € e restrições regionais.',
     'A Coolzino oferece slots, mesas ao vivo e uma secção separada de apostas desportivas. Os dois pacotes de boas-vindas em euros têm requisitos de aposta diferentes. O levantamento mínimo nas condições publicadas é de 50 €.',
     'Estes são mercados de parceria da SpinCresta, não países onde o jogo está autorizado. As condições do operador variam entre domínios. O sítio principal inclui Austrália, Áustria, Bélgica, Irlanda, Polónia, Suíça e Ontário (Canadá) entre os mercados restritos. Não te registes nem deposites onde o acesso está restringido.',
@@ -179,7 +179,7 @@ export const copy = {
     'Compara outras opções se precisas de autorização local confirmada ou de um mínimo de levantamento mais baixo. Um bónus visível ou um depósito aceite não comprovam elegibilidade.',
   ],
   fr: [
-    'Coolzino : avis sur le casino et les paris sportifs 2026',
+    'Coolzino : avis sur le casino et les paris sportifs 2027',
     'Avis Coolzino : bonus casino et sport en euros, jeux en direct, cashback, retraits à partir de 50 € et restrictions géographiques.',
     'Coolzino propose des machines à sous, des tables en direct et une rubrique de paris sportifs distincte. Les deux offres de bienvenue en euros ont des conditions de mise différentes. Le retrait minimum annoncé dans les conditions est de 50 €.',
     'La liste indique les marchés partenaires de SpinCresta, et non les pays où le jeu est autorisé. Les conditions de l’opérateur diffèrent selon le domaine. Le site principal cite notamment l’Australie, l’Autriche, la Belgique, l’Irlande, la Pologne, la Suisse et l’Ontario (Canada) parmi les marchés restreints. Ne vous inscrivez pas et ne déposez pas d’argent là où l’accès est restreint.',
@@ -201,7 +201,7 @@ export const copy = {
     'Comparez d’autres sites si vous avez besoin d’une autorisation locale confirmée ou d’un seuil de retrait inférieur. Un bonus affiché ou un dépôt accepté ne donne pas le droit de jouer.',
   ],
   hi: [
-    'Coolzino कैसीनो और स्पोर्ट्सबुक की समीक्षा 2026',
+    'Coolzino कैसीनो और स्पोर्ट्सबुक की समीक्षा 2027',
     'Coolzino की समीक्षा: यूरो में कैसीनो और खेल बोनस, लाइव गेम, कैशबैक, €50 की न्यूनतम निकासी और क्षेत्रीय प्रतिबंध।',
     'Coolzino में स्लॉट, लाइव डीलर गेम और खेल सट्टेबाज़ी का अलग सेक्शन है। यूरो में कैसीनो और खेल के वेलकम पैकेज की वेजरिंग शर्तें अलग हैं। प्रकाशित नियमों में न्यूनतम निकासी €50 है।',
     'यह SpinCresta के पार्टनर बाज़ारों की सूची है, खेलने की अनुमति वाले देशों की नहीं। ऑपरेटर की प्रकाशित शर्तें डोमेन के अनुसार अलग हैं। मुख्य साइट ऑस्ट्रेलिया, ऑस्ट्रिया, बेल्जियम, आयरलैंड, पोलैंड, स्विट्ज़रलैंड और ओंटारियो (कनाडा) को प्रतिबंधित क्षेत्रों में गिनती है। जहाँ पहुँच प्रतिबंधित है, वहाँ खाता न खोलें और पैसे जमा न करें।',
@@ -223,7 +223,7 @@ export const copy = {
     'अगर स्थानीय अनुमति की पुष्टि या कम न्यूनतम निकासी चाहिए, तो दूसरी साइटें देखें। स्क्रीन पर दिख रहा बोनस या स्वीकार की गई जमा, खेलने की पात्रता का प्रमाण नहीं है।',
   ],
   fi: [
-    'Coolzino: kasino- ja vedonlyöntiarvostelu 2026',
+    'Coolzino: kasino- ja vedonlyöntiarvostelu 2027',
     'Coolzino-arvostelu: kasino- ja vedonlyöntibonukset euroissa, livepelit, tappiohyvitys, 50 euron vähimmäiskotiutus ja maarajoitukset.',
     'Coolzino tarjoaa kolikkopelejä, livepöytiä ja erillisen vedonlyöntiosion. Euromääräisten kasino- ja vedonlyöntibonusten kierrätysehdot eroavat toisistaan. Julkaistu vähimmäiskotiutus on 50 €.',
     'Maaluettelo kertoo SpinCrestan kumppanimarkkinoista, ei pelioikeudesta. Operaattorin julkaisemat ehdot vaihtelevat verkkotunnuksen mukaan. Pääsivusto nimeää muun muassa Australian, Itävallan, Belgian, Irlannin, Puolan, Sveitsin ja Ontarion (Kanada) rajoitetuiksi markkinoiksi. Älä rekisteröidy tai talleta, jos käyttöä on rajoitettu.',

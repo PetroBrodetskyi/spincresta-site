@@ -13,7 +13,7 @@ const locale = (text, questions) => {
 
 export const rollettoCopy = {
   en: locale(`
-Rolletto Review 2026: Casino Bonus, Sports & Withdrawals
+Rolletto Review 2027: Casino Bonus, Sports & Withdrawals
 Rolletto offers slots, live dealer games, and a separate sportsbook. Its casino and sports bonuses have different wagering rules, deadlines, and eligible bets.
 Sports welcome bonus: 150% up to £/€/$1,500 plus a free bet worth up to £/€/$200
 The casino welcome package covers the first three deposits and totals up to £/€/$5,500. Activate each bonus before playing. Only eligible slots count, and only one promotion can be active at a time.
@@ -34,7 +34,7 @@ Rolletto may suit players who want slots, live tables, and sports betting in one
 General terms list €20 or equivalent as the minimum deposit and withdrawal. Withdrawal caps are €/$7,500 per seven days and €/$15,000 per 30 days, subject to method and promotion rules.
 `, 'How does the casino welcome package work?|Which slots count toward the bonus?|How does the sports welcome bonus work?|Is the offer for 200 free bets?|What are the deposit and withdrawal limits?|What can Rolletto ask for before a withdrawal?|Who operates Rolletto and what is its license status?|How can I request self-exclusion?'),
   de: locale(`
-Rolletto Test 2026: Casino, Sportwetten und Auszahlungen
+Rolletto Test 2027: Casino, Sportwetten und Auszahlungen
 Rolletto bietet Spielautomaten, ein Live-Casino und einen eigenen Sportwettenbereich. Casino- und Sportbonus unterscheiden sich bei Umsatzbedingungen, Fristen und anrechenbaren Einsätzen.
 Sport-Willkommensbonus: 150 % bis 1.500 £/€/$ plus eine Gratiswette im Wert von bis zu 200 £/€/$
 Das Casino-Paket gilt für die ersten drei Einzahlungen und umfasst bis zu 5.500 £/€/$. Jeder Bonus muss vor dem Spielen aktiviert werden. Es zählen nur teilnehmende Slots; mehrere Aktionen lassen sich nicht kombinieren.
@@ -55,7 +55,7 @@ Rolletto kommt für Spieler infrage, die Slots, Live-Tische und Sportwetten unte
 Die allgemeinen Regeln nennen 20 € oder den Gegenwert als Mindestbetrag für Ein- und Auszahlungen. Die Auszahlungsgrenzen liegen bei 7.500 €/$ in sieben Tagen und 15.000 €/$ in 30 Tagen; Zahlungsart und Aktion können abweichen.
 `, 'Wie funktioniert das Casino-Willkommenspaket?|Welche Slots zählen für den Bonus?|Wie funktioniert der Sport-Willkommensbonus?|Sind es 200 einzelne Gratiswetten?|Welche Ein- und Auszahlungslimits gelten?|Welche Unterlagen kann Rolletto verlangen?|Wer betreibt Rolletto und wie lautet der Lizenzstatus?|Wie beantrage ich eine Selbstsperre?'),
   es: locale(`
-Reseña de Rolletto 2026: casino, apuestas y retiros
+Reseña de Rolletto 2027: casino, apuestas y retiros
 Rolletto reúne tragamonedas, mesas con crupier y una sección de apuestas deportivas. Los bonos de casino y de deportes tienen distintos requisitos de apuesta, plazos y juegos admitidos.
 Bono deportivo: 150 % hasta 1.500 £/€/$ más una apuesta gratis de hasta 200 £/€/$
 El paquete de bienvenida del casino cubre los tres primeros depósitos, hasta un total de 5.500 £/€/$. Hay que activar cada bono antes de jugar. Solo cuentan las tragamonedas incluidas en la oferta y no se pueden combinar promociones.
@@ -76,7 +76,7 @@ Rolletto puede interesarte si quieres tragamonedas, mesas en vivo y apuestas dep
 Las condiciones generales fijan en 20 € o su equivalente el mínimo de depósito y retiro. Los topes de retiro son 7.500 €/$ en siete días y 15.000 €/$ en 30 días, sujetos al método y la promoción.
 `, '¿Cómo funciona el paquete de bienvenida de casino?|¿Qué juegos cuentan para el bono?|¿Cómo funciona el bono deportivo de bienvenida?|¿La oferta da 200 apuestas gratis?|¿Cuáles son los límites de depósito y retiro?|¿Qué documentos puede pedir Rolletto antes de un retiro?|¿Quién opera Rolletto y cuál es el estado de su licencia?|¿Cómo se solicita la autoexclusión?'),
   it: locale(`
-Recensione Rolletto 2026: casinò, scommesse e prelievi
+Recensione Rolletto 2027: casinò, scommesse e prelievi
 Rolletto offre slot, tavoli con croupier e una sezione dedicata alle scommesse sportive. I bonus del casinò e quelli sportivi prevedono requisiti di puntata e scadenze diversi.
 Bonus sport di benvenuto: 150% fino a 1.500 £/€/$ più una scommessa gratuita fino a 200 £/€/$
 Il pacchetto casinò riguarda i primi tre depositi, per un massimo complessivo di 5.500 £/€/$. Ogni bonus va attivato prima di giocare. Contano solo le slot ammesse e le promozioni non sono cumulabili.
@@ -97,7 +97,7 @@ Può essere adatto a chi cerca slot, tavoli live e scommesse in un solo conto. �
 Le condizioni generali indicano 20 € o l’equivalente per il deposito e il prelievo minimo. I massimali di prelievo sono 7.500 €/$ in sette giorni e 15.000 €/$ in 30 giorni, salvo regole del metodo o della promozione.
 `, 'Come funziona il pacchetto di benvenuto del casinò?|Quali giochi contribuiscono al bonus?|Come funziona il bonus di benvenuto sportivo?|L’offerta prevede 200 scommesse gratuite?|Quali sono i limiti di deposito e prelievo?|Quali documenti può chiedere Rolletto prima del prelievo?|Chi gestisce Rolletto e qual è lo stato della licenza?|Come si richiede l’autoesclusione?'),
   pl: locale(`
-Recenzja Rolletto 2026: kasyno, zakłady i wypłaty
+Recenzja Rolletto 2027: kasyno, zakłady i wypłaty
 Rolletto łączy automaty, stoły z krupierem i osobny dział zakładów. Sprawdzamy warunki bonusów, limity wypłat i status licencji Curaçao.
 Bonus sportowy: 150% do 1500 £/€/$ i darmowy zakład o wartości do 200 £/€/$
 Pakiet kasynowy obejmuje trzy pierwsze wpłaty i wynosi łącznie do 5500 £/€/$. Każdy bonus trzeba włączyć przed grą. Liczą się tylko automaty objęte akcją. Promocji nie można łączyć.
@@ -118,7 +118,7 @@ To opcja dla osób porównujących automaty, stoły na żywo i zakłady w ramach
 Regulamin podaje 20 € lub równowartość jako minimum wpłaty i wypłaty. Limity wypłat to 7500 €/$ w siedem dni i 15 000 €/$ w 30 dni, z uwzględnieniem zasad metody i promocji.
 `, 'Jak działa pakiet powitalny kasyna?|Które gry liczą się do obrotu?|Jak działa powitalny bonus sportowy?|Czy oferta obejmuje 200 darmowych zakładów?|Jakie są limity wpłat i wypłat?|Jakich dokumentów może zażądać Rolletto przed wypłatą?|Kto prowadzi Rolletto i jaki jest status licencji?|Jak złożyć wniosek o samowykluczenie?'),
   uk: locale(`
-Огляд Rolletto 2026: казино, ставки й виплати
+Огляд Rolletto 2027: казино, ставки й виплати
 Rolletto пропонує слоти, ігри з дилерами й окремий розділ ставок на спорт. У бонусів казино та ставок різні правила відіграшу, строки дії й умови участі.
 Вітальний бонус на спорт: 150% до 1 500 £/€/$ і фрібет номіналом до 200 £/€/$
 Вітальний пакет казино діє на перші три депозити, а загальна сума бонусів сягає 5 500 £/€/$. Кожен бонус потрібно активувати до гри. До відіграшу зараховуються лише слоти з переліку акції. Поєднувати бонуси не можна.
@@ -139,7 +139,7 @@ Rolletto може підійти тим, хто шукає слоти, ігри 
 Загальні правила встановлюють мінімум 20 € або еквівалент для депозиту й виплати. Ліміти виплат становлять 7 500 €/$ за сім днів і 15 000 €/$ за 30 днів з урахуванням правил методу й акції.
 `, 'Як діє вітальний пакет казино?|Які ігри зараховуються до відіграшу?|Як працює спортивний вітальний бонус?|Чи дає акція 200 фрібетів?|Які мінімальні суми й ліміти виплат?|Які документи Rolletto може попросити перед виплатою?|Хто керує Rolletto та який статус ліцензії?|Як оформити самовиключення?'),
   pt: locale(`
-Análise da Rolletto 2026: casino, apostas e levantamentos
+Análise da Rolletto 2027: casino, apostas e levantamentos
 A Rolletto tem slots, mesas com croupier e uma secção de apostas à parte. A análise compara os bónus, os limites de levantamento e o estado da licença de Curaçau.
 Bónus desportivo: 150% até 1 500 £/€/$ e uma aposta grátis de até 200 £/€/$
 O pacote de casino abrange os três primeiros depósitos, até 5 500 £/€/$ no total. Cada bónus tem de ser ativado antes de jogar. Só contam as slots elegíveis e não é possível combinar promoções.
@@ -160,7 +160,7 @@ Pode interessar a quem procura slots, mesas ao vivo e apostas na mesma conta. É
 O regulamento geral indica 20 € ou o equivalente como mínimo de depósito e levantamento. Os limites de levantamento são 7 500 €/$ em sete dias e 15 000 €/$ em 30 dias, sujeitos às regras do método e da promoção.
 `, 'Como funciona o pacote de boas-vindas de casino?|Quais são os jogos elegíveis para o bónus?|Como funciona o bónus desportivo de boas-vindas?|A oferta dá 200 apostas grátis?|Quais são os limites de depósito e levantamento?|Que documentos pode a Rolletto pedir antes de um levantamento?|Quem opera a Rolletto e qual é o estado da licença?|Como pedir a autoexclusão?'),
   fr: locale(`
-Avis Rolletto 2026 : casino, paris sportifs et retraits
+Avis Rolletto 2027 : casino, paris sportifs et retraits
 Rolletto propose des machines à sous, des tables avec croupier et un espace de paris distinct. Cet avis compare les bonus, les plafonds de retrait et le statut de la licence de Curaçao.
 Bonus sportif : 150 % jusqu’à 1 500 £/€/$ plus un pari gratuit d’une valeur maximale de 200 £/€/$
 L’offre casino couvre les trois premiers dépôts, jusqu’à 5 500 £/€/$ au total. Il faut activer chaque bonus avant de jouer. Seules les machines à sous éligibles comptent et les offres ne peuvent pas se cumuler.
@@ -181,7 +181,7 @@ Rolletto peut convenir si vous cherchez des machines à sous, des tables en dire
 Selon les conditions générales, le dépôt et le retrait minimum sont de 20 € ou l’équivalent. Les plafonds de retrait sont de 7 500 €/$ sur sept jours et de 15 000 €/$ sur 30 jours, sous réserve du moyen et de la promotion.
 `, 'Comment fonctionne l’offre de bienvenue du casino ?|Quels jeux comptent pour le bonus ?|Comment fonctionne le bonus sportif de bienvenue ?|L’offre donne-t-elle 200 paris gratuits ?|Quelles sont les limites de dépôt et de retrait ?|Quels justificatifs Rolletto peut-il demander avant un retrait ?|Qui exploite Rolletto et quel est le statut de sa licence ?|Comment demander une auto-exclusion ?'),
   hi: locale(`
-Rolletto समीक्षा 2026: कैसीनो, खेल सट्टेबाज़ी और निकासी
+Rolletto समीक्षा 2027: कैसीनो, खेल सट्टेबाज़ी और निकासी
 Rolletto में स्लॉट, लाइव डीलर टेबल और खेल सट्टेबाज़ी के लिए अलग सेक्शन है। इस समीक्षा में बोनस की शर्तें, निकासी की सीमाएँ और कुरासाओ लाइसेंस की स्थिति दी गई है।
 खेल सट्टेबाज़ी का स्वागत बोनस: 150% (1,500 £/€/$ तक) और 200 £/€/$ तक का एक मुफ़्त दाँव
 कैसीनो का स्वागत पैकेज पहली तीन बार पैसे जमा करने पर लागू होता है। तीनों बोनस मिलाकर कुल 5,500 £/€/$ तक मिल सकते हैं। खेलने से पहले हर बोनस चालू करना होता है। शर्त पूरी करने के लिए केवल ऑफ़र में शामिल स्लॉट के दाँव गिने जाते हैं। एक बार में एक ही ऑफ़र लिया जा सकता है।
@@ -202,7 +202,7 @@ Rolletto खाते की सीमाएँ बताता है। छह
 सामान्य नियम जमा और निकासी का न्यूनतम 20 € या उसके बराबर बताते हैं। निकासी की सीमा सात दिन में 7,500 €/$ और 30 दिन में 15,000 €/$ है। भुगतान के तरीके और ऑफ़र की शर्तें अलग हो सकती हैं।
 `, 'कैसीनो का स्वागत पैकेज कैसे काम करता है?|बोनस की शर्त में कौन-से गेम गिने जाते हैं?|खेल का स्वागत बोनस कैसे काम करता है?|क्या ऑफ़र में 200 मुफ़्त दाँव मिलते हैं?|जमा और निकासी की सीमाएँ क्या हैं?|निकासी से पहले Rolletto कौन-से दस्तावेज़ माँग सकता है?|Rolletto कौन चलाता है और लाइसेंस की स्थिति क्या है?|खुद को खेलने से रोकने का अनुरोध कैसे करें?'),
   fi: locale(`
-Rolletto-arvostelu 2026: kasino, vedonlyönti ja kotiutukset
+Rolletto-arvostelu 2027: kasino, vedonlyönti ja kotiutukset
 Rollettolla on kolikkopelejä, livepöytiä ja erillinen vedonlyöntiosio. Arvostelu vertailee bonusehtoja ja kotiutusrajoja sekä kertoo Curaçaon lisenssin tilanteesta.
 Vedonlyönnin tervetuliaisbonus: 150 % enintään 1 500 £/€/$ ja enintään 200 £/€/$ arvoinen ilmaisveto
 Kasinon tervetuliaispaketti koskee kolmea ensimmäistä talletusta, ja sen yhteisarvo on enintään 5 500 £/€/$. Jokainen bonus pitää aktivoida ennen peliä. Vain ehdot täyttävät kolikkopelit käyvät, eikä tarjouksia voi yhdistää.

@@ -3,7 +3,7 @@
 const fields = ['reviewTitle', 'title', 'chip', 'overview', 'games', 'chipTerms', 'bonusTerms', 'vip', 'cashback', 'license', 'account', 'support', 'safety', 'compare', 'questions'];
 const rows = {
   en: [
-    'Jacks Pay Review', 'Jacks Pay Review 2026: Bonuses, Games & Withdrawals', 'in Free Chips',
+    'Jacks Pay Review', 'Jacks Pay Review 2027: Bonuses, Games & Withdrawals', 'in Free Chips',
     'Jacks Pay offers slots, jackpots, crash games, video poker, and a separate Fresh Deck live lobby. Each welcome package covers three deposits. The crypto match is larger but has a higher wagering requirement. Both offers cap withdrawals from bonus play at 10 times the deposit.',
     'The catalog groups slots, jackpots, crash games, table games, video poker, specialty games, and JacksPay Originals. The slot selection includes Eclipse of Ra and Mythic Wolf. Fresh Deck opens in a separate tab after sign-in and lists live blackjack, poker, and roulette.',
     'The welcome packages award $100 in promotional chips across the first three qualifying deposits: $25, $25, and $50. The chips are not cash. The public offer does not specify a separate wagering requirement or withdrawal cap for them.',
@@ -18,7 +18,7 @@ const rows = {
     'What is the Jacks Pay welcome bonus?|How are the $100 in Free Chips credited?|What are the wagering requirements and withdrawal caps?|What live dealer games does Jacks Pay offer?|Which withdrawal methods and limits does Jacks Pay list?|Can Jacks Pay ask for ID?|How does the weekly cashback work?|Is Jacks Pay licensed?',
   ],
   uk: [
-    'Огляд Jacks Pay', 'Огляд Jacks Pay 2026: бонуси, ігри та виплати', 'бонусними фішками',
+    'Огляд Jacks Pay', 'Огляд Jacks Pay 2027: бонуси, ігри та виплати', 'бонусними фішками',
     'У Jacks Pay є слоти, джекпоти, краш-ігри, відеопокер та окреме лобі Fresh Deck. Кожен вітальний пакет розрахований на три депозити. Криптобонус більший, але потребує більшого відіграшу. В обох випадках максимальна виплата за бонусом — десятикратна сума депозиту.',
     'Каталог поділено на слоти, джекпоти, краш-ігри, настільні й спеціальні ігри, відеопокер та JacksPay Originals. Серед слотів — Eclipse of Ra та Mythic Wolf. Після входу окреме лобі Fresh Deck відкривається в новій вкладці й містить блекджек, покер та рулетку з дилерами.',
     'За перші три депозити, що відповідають умовам, нараховують бонусні фішки: 25 $, 25 $ і 50 $. Разом це 100 $ у фішках, а не готівкою. Окремий відіграш і ліміт виплати для цих фішок у відкритій пропозиції не вказані.',
@@ -33,7 +33,7 @@ const rows = {
     'Який вітальний бонус у Jacks Pay?|Як нараховують бонусні фішки на 100 $?|Які вимоги до відіграшу й ліміти виплат?|Які ігри з дилерами є у Jacks Pay?|Які способи й ліміти виплат вказує Jacks Pay?|Чи може Jacks Pay попросити документи?|Як працює щотижневий кешбек?|Чи є у Jacks Pay гральна ліцензія?',
   ],
   de: [
-    'Jacks Pay im Test', 'Jacks Pay im Test 2026: Bonus, Spiele und Auszahlungen', 'in Bonuschips',
+    'Jacks Pay im Test', 'Jacks Pay im Test 2027: Bonus, Spiele und Auszahlungen', 'in Bonuschips',
     'Jacks Pay bietet Spielautomaten, Jackpots, Crash-Spiele, Videopoker und eine eigene Fresh-Deck-Live-Lobby. Beide Willkommenspakete gelten für drei Einzahlungen. Der Kryptobonus ist höher, hat aber strengere Umsatzanforderungen. Bei beiden liegt das Auszahlungslimit bei 10× der Einzahlung.',
     'Der Katalog enthält Slots, Jackpots, Crash-Spiele, Tischspiele, Videopoker, Spezialspiele und JacksPay Originals. Zu den Slots zählen Eclipse of Ra und Mythic Wolf. Die Fresh-Deck-Live-Lobby öffnet sich nach dem Login in einem eigenen Tab und bietet Blackjack, Poker und Roulette.',
     'Für die ersten drei Einzahlungen, die die Angebotsbedingungen erfüllen, gibt es Bonuschips im Wert von 25, 25 und 50 USD. Das sind insgesamt 100 USD in Chips, kein Bargeld. Die Angebotsseite nennt für die Chips keine eigenen Umsatzbedingungen oder Auszahlungslimits.',
@@ -48,7 +48,7 @@ const rows = {
     'Wie hoch ist der Jacks-Pay-Willkommensbonus?|Wie werden die Bonuschips im Wert von 100 USD gutgeschrieben?|Welche Umsatzanforderungen und Auszahlungslimits gelten?|Welche Live-Spiele bietet Jacks Pay?|Welche Auszahlungsmethoden und Limits gibt es?|Darf Jacks Pay einen Ausweis verlangen?|Wie funktioniert das wöchentliche Cashback?|Hat Jacks Pay eine Glücksspiellizenz?',
   ],
   es: [
-    'Reseña de Jacks Pay', 'Reseña de Jacks Pay 2026: bonos, juegos y retiros', 'en fichas promocionales',
+    'Reseña de Jacks Pay', 'Reseña de Jacks Pay 2027: bonos, juegos y retiros', 'en fichas promocionales',
     'Jacks Pay ofrece tragamonedas, botes, juegos crash, video póquer y una sala en vivo de Fresh Deck. Los dos paquetes de bienvenida cubren tres depósitos. El de criptomonedas es mayor, pero exige apostar más. Ambos limitan el retiro del bono a 10× el depósito.',
     'El catálogo incluye tragamonedas, botes, juegos crash, juegos de mesa, video póquer, juegos especiales y JacksPay Originals. Eclipse of Ra y Mythic Wolf son dos ejemplos. La sala de Fresh Deck abre en otra pestaña al iniciar sesión y ofrece blackjack, póquer y ruleta en vivo.',
     'Los paquetes anuncian 100 USD en fichas promocionales tras los tres primeros depósitos válidos: 25, 25 y 50 USD. No son dinero en efectivo. La oferta pública no indica un requisito de apuesta ni un límite de retiro separado para las fichas.',
@@ -63,7 +63,7 @@ const rows = {
     '¿Cuál es el bono de bienvenida de Jacks Pay?|¿Cómo se entregan los 100 USD en fichas?|¿Cuáles son los requisitos de apuesta y los límites de retiro?|¿Qué juegos con crupier en vivo ofrece Jacks Pay?|¿Qué métodos y límites de retiro indica Jacks Pay?|¿Puede Jacks Pay pedir identificación?|¿Cómo funciona el cashback semanal?|¿Tiene Jacks Pay licencia de juego?',
   ],
   it: [
-    'Recensione Jacks Pay', 'Recensione Jacks Pay 2026: bonus, giochi e prelievi', 'in gettoni promozionali',
+    'Recensione Jacks Pay', 'Recensione Jacks Pay 2027: bonus, giochi e prelievi', 'in gettoni promozionali',
     'Jacks Pay offre slot, jackpot, giochi crash, video poker e una sezione dedicata al casinò dal vivo di Fresh Deck. Ogni pacchetto copre tre depositi. Il bonus in criptovalute è più alto, ma richiede un volume di puntate maggiore. Entrambi prevedono un limite di prelievo pari a dieci volte il deposito.',
     'Il catalogo comprende slot, jackpot, giochi crash, giochi da tavolo, video poker, titoli speciali e JacksPay Originals. Eclipse of Ra e Mythic Wolf sono esempi di slot. Dopo l’accesso, la lobby Fresh Deck si apre in una nuova scheda e offre blackjack, poker e roulette dal vivo.',
     'I pacchetti annunciano 100 USD in gettoni promozionali dopo i primi tre depositi idonei: 25, 25 e 50 USD. Non sono denaro contante. L’offerta pubblica non indica requisiti di puntata o limiti di prelievo separati per i gettoni.',
@@ -78,7 +78,7 @@ const rows = {
     'Qual è il bonus di benvenuto di Jacks Pay?|Come vengono erogati i 100 USD in gettoni?|Quali sono i requisiti di puntata e i limiti di prelievo?|Quali giochi dal vivo offre Jacks Pay?|Quali metodi e limiti di prelievo indica Jacks Pay?|Jacks Pay può chiedere un documento?|Come funziona il cashback settimanale?|Jacks Pay ha una licenza di gioco?',
   ],
   pl: [
-    'Recenzja Jacks Pay', 'Recenzja Jacks Pay 2026: bonusy, gry i wypłaty', 'w żetonach promocyjnych',
+    'Recenzja Jacks Pay', 'Recenzja Jacks Pay 2027: bonusy, gry i wypłaty', 'w żetonach promocyjnych',
     'W Jacks Pay są automaty, jackpoty, gry crash, wideopoker i osobna sekcja gier na żywo od Fresh Deck. Każdy z dwóch pakietów powitalnych obejmuje trzy wpłaty. Bonus za wpłatę w kryptowalucie jest wyższy, ale ma wyższy wymóg obrotu. W obu przypadkach limit wypłaty z bonusu to dziesięciokrotność wpłaty.',
     'Katalog obejmuje automaty, jackpoty, gry crash, gry stołowe, wideopokera, gry specjalne i JacksPay Originals. Przykładowe automaty to Eclipse of Ra i Mythic Wolf. Po zalogowaniu oddzielne lobby Fresh Deck otwiera się w nowej karcie i oferuje blackjacka, pokera oraz ruletkę na żywo.',
     'Pakiety obejmują 100 USD w żetonach po pierwszych trzech kwalifikujących się wpłatach: 25, 25 i 50 USD. Nie jest to gotówka. Publiczna oferta nie podaje oddzielnych wymogów obrotu ani limitu wypłaty dla żetonów.',
@@ -93,7 +93,7 @@ const rows = {
     'Jaki bonus powitalny oferuje Jacks Pay?|Jak przyznawane są żetony o wartości 100 USD?|Jakie są wymogi obrotu i limity wypłaty?|Jakie gry na żywo oferuje Jacks Pay?|Jakie metody i limity wypłaty podaje Jacks Pay?|Czy Jacks Pay może poprosić o dokument?|Jak działa tygodniowy cashback?|Czy Jacks Pay ma licencję hazardową?',
   ],
   pt: [
-    'Análise de Jacks Pay', 'Análise de Jacks Pay 2026: bónus, jogos e levantamentos', 'em fichas promocionais',
+    'Análise de Jacks Pay', 'Análise de Jacks Pay 2027: bónus, jogos e levantamentos', 'em fichas promocionais',
     'O Jacks Pay tem slots, jackpots, jogos crash, vídeo póquer e uma sala da Fresh Deck com croupiers em direto. Cada pacote de boas-vindas abrange três depósitos. O bónus em criptomoeda é maior, mas exige um volume de apostas superior. Nos dois casos, o limite de levantamento do bónus é dez vezes o valor do depósito.',
     'O catálogo inclui slots, jackpots, jogos crash, jogos de mesa, vídeo póquer, jogos especiais e JacksPay Originals. Eclipse of Ra e Mythic Wolf são dois exemplos de slots. A sala da Fresh Deck abre noutro separador após iniciar sessão e inclui blackjack, póquer e roleta ao vivo.',
     'Os pacotes anunciam 100 USD em fichas promocionais após os primeiros três depósitos elegíveis: 25, 25 e 50 USD. As fichas não são dinheiro. A oferta pública não indica requisitos de aposta ou limites de levantamento separados para as fichas.',
@@ -108,7 +108,7 @@ const rows = {
     'Qual é o bónus de boas-vindas do Jacks Pay?|Como são atribuídos os 100 USD em fichas?|Quais são os requisitos de aposta e os limites de levantamento?|Que jogos ao vivo oferece o Jacks Pay?|Que métodos e limites de levantamento indica o Jacks Pay?|O Jacks Pay pode pedir identificação?|Como funciona o cashback semanal?|O Jacks Pay tem licença de jogo?',
   ],
   fr: [
-    'Avis Jacks Pay', 'Avis Jacks Pay 2026 : bonus, jeux et retraits', 'en jetons promotionnels',
+    'Avis Jacks Pay', 'Avis Jacks Pay 2027 : bonus, jeux et retraits', 'en jetons promotionnels',
     'Jacks Pay propose des machines à sous, des jackpots, des jeux crash, du vidéo poker et une salle de casino en direct Fresh Deck. Chaque offre de bienvenue couvre trois dépôts. Le bonus crypto est plus élevé, mais impose un volume de mises supérieur. Dans les deux cas, le retrait des gains du bonus est plafonné à dix fois le dépôt.',
     'Le catalogue comprend machines à sous, jackpots, jeux crash, jeux de table, vidéo poker, jeux spéciaux et JacksPay Originals. Eclipse of Ra et Mythic Wolf sont deux exemples. Après connexion, Fresh Deck s’ouvre dans un onglet distinct et propose blackjack, poker et roulette en direct.',
     'Les trois premiers dépôts admissibles donnent droit à des jetons de 25, 25 et 50 USD, soit 100 USD en jetons promotionnels, et non en espèces. L’offre publique ne précise ni les conditions de mise ni le plafond de retrait propres à ces jetons.',
@@ -123,7 +123,7 @@ const rows = {
     'Quel est le bonus de bienvenue de Jacks Pay ?|Comment les 100 USD en jetons sont-ils distribués ?|Quelles sont les exigences de mise et les limites de retrait ?|Quels jeux en direct propose Jacks Pay ?|Quels moyens et plafonds de retrait sont indiqués ?|Jacks Pay peut-il demander une pièce d’identité ?|Comment fonctionne le cashback hebdomadaire ?|Jacks Pay possède-t-il une licence de jeu ?',
   ],
   hi: [
-    'Jacks Pay समीक्षा', 'Jacks Pay समीक्षा 2026: बोनस, गेम और निकासी', 'के प्रमोशनल चिप',
+    'Jacks Pay समीक्षा', 'Jacks Pay समीक्षा 2027: बोनस, गेम और निकासी', 'के प्रमोशनल चिप',
     'Jacks Pay में स्लॉट, जैकपॉट, क्रैश गेम, वीडियो पोकर और Fresh Deck की अलग लाइव लॉबी है। दोनों स्वागत ऑफ़र शुरुआती तीन बार पैसे जमा करने पर लागू होते हैं। क्रिप्टो बोनस ज़्यादा है, लेकिन उसे निकालने से पहले ज़्यादा रकम दाँव पर लगानी होती है। दोनों ऑफ़र में बोनस से निकासी जमा राशि के दस गुने तक सीमित है।',
     'कैटलॉग में स्लॉट, जैकपॉट, क्रैश गेम, टेबल गेम, वीडियो पोकर, विशेष गेम और JacksPay Originals की अलग श्रेणियाँ हैं। स्लॉट में Eclipse of Ra और Mythic Wolf शामिल हैं। साइन इन करने के बाद Fresh Deck की लॉबी नई टैब में खुलती है, जहाँ लाइव ब्लैकजैक, पोकर और रूलेट हैं।',
     'शर्तें पूरी करने वाले पहले तीन भुगतानों पर क्रम से 25, 25 और 50 USD के प्रमोशनल चिप मिलते हैं। कुल 100 USD चिप के रूप में मिलते हैं, नकद नहीं। ऑफ़र के सार्वजनिक पेज पर इन चिप की अलग दाँव शर्तें या निकासी सीमा नहीं दी गई है।',
@@ -138,7 +138,7 @@ const rows = {
     'Jacks Pay का स्वागत बोनस क्या है?|100 USD के प्रमोशनल चिप कैसे जुड़ते हैं?|दाँव की शर्तें और निकासी सीमाएँ क्या हैं?|Jacks Pay में कौन-से लाइव डीलर गेम हैं?|Jacks Pay निकासी के कौन-से तरीके और सीमाएँ बताता है?|क्या Jacks Pay पहचान पत्र माँग सकता है?|साप्ताहिक कैशबैक कैसे मिलता है?|क्या Jacks Pay के पास जुआ लाइसेंस है?',
   ],
   fi: [
-    'Jacks Pay -arvostelu', 'Jacks Pay -arvostelu 2026: bonukset, pelit ja kotiutukset', 'pelimerkkeinä',
+    'Jacks Pay -arvostelu', 'Jacks Pay -arvostelu 2027: bonukset, pelit ja kotiutukset', 'pelimerkkeinä',
     'Jacks Pay tarjoaa kolikkopelejä, jättipotteja, crash-pelejä, videopokeria ja erillisen Fresh Deck -livekasinon. Molemmat tervetuliaispaketit kattavat kolme talletusta. Kryptobonus on suurempi, mutta kierrätysvaatimus on korkeampi. Molemmat rajoittavat bonuspelin kotiutuksen 10-kertaiseen talletukseen.',
     'Valikoimassa on kolikkopelejä, jättipotteja, crash- ja pöytäpelejä, videopokeria, erikoispelejä ja JacksPay Originals -pelejä. Eclipse of Ra ja Mythic Wolf ovat esimerkkejä kolikkopeleistä. Fresh Deck avautuu kirjautumisen jälkeen uuteen välilehteen ja tarjoaa liveblackjackia, -pokeria ja -rulettia.',
     'Kolmesta ensimmäisestä ehdot täyttävästä talletuksesta saa 25, 25 ja 50 USD:n arvosta bonuspelimerkkejä. Yhteensä etu on 100 USD pelimerkkeinä, ei käteisenä. Tarjoussivulla ei ilmoiteta pelimerkeille omaa kierrätysvaatimusta tai kotiutusrajaa.',

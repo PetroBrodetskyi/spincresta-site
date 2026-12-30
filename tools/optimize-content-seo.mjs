@@ -6,7 +6,7 @@ import { applySearchPriority } from './apply-search-priorities.mjs';
 import { countryReviewScope } from './country-review-scope.mjs';
 
 const ROOT = process.cwd();
-const YEAR = '2026';
+const YEAR = '2027';
 const EXCLUDED_DIRS = new Set(['.git', '.vercel', 'node_modules', 'tmp']);
 
 const decode = value =>
@@ -380,15 +380,15 @@ const CORE_METADATA = new Map([
   ['privacy-policy/index.html', ['SpinCresta Privacy Policy | Data & Cookie Information', 'Read how SpinCresta handles analytics, cookies, external links, personal data, retention, security, and privacy choices when you use the website.']],
   ['blog/how-to-choose-an-online-casino/index.html', ['How to Choose an Online Casino | Practical Checklist', 'Use this practical casino checklist to compare licences, bonus terms, payments, KYC, withdrawals, game quality, support, and safer-play tools.']],
   ['de/blog/how-to-choose-an-online-casino/index.html', ['Online-Casino auswählen | Praktische Checkliste', 'Prüfen Sie Lizenz, Bonusbedingungen, Zahlungen, KYC, Auszahlungen, Spielangebot, Support und Spielerschutz vor der Registrierung.']],
-  ['index.html', ['Best Online Casinos 2026 | Reviews & Country Guides', 'Compare online casino reviews, bonus terms, payments, withdrawals and country guides. Check current availability and safer-play tools before depositing.']],
-  ['de/index.html', ['Online-Casinos 2026 | Tests, Boni & Länder-Guides', 'Online-Casinos vergleichen: Tests, Bonusbedingungen, Zahlungen, Auszahlungen, Länder-Verfügbarkeit und Spielerschutz für 2026.']],
-  ['top-casinos/index.html', ['Top Online Casinos 2026 | Reviews & Player Checks', 'Compare selected online casinos by licence information, bonus terms, payments, withdrawal rules, regional access, and safer-play controls.']],
-  ['de/top-casinos/index.html', ['Top Online-Casinos 2026 | Tests & Spieler-Checks', 'Vergleichen Sie ausgewählte Online-Casinos nach Lizenzangaben, Bonusregeln, Zahlungen, Auszahlung, Verfügbarkeit und Spielerschutz.']],
+  ['index.html', ['Best Online Casinos 2027 | Reviews & Country Guides', 'Compare online casino reviews, bonus terms, payments, withdrawals and country guides. Check current availability and safer-play tools before depositing.']],
+  ['de/index.html', ['Online-Casinos 2027 | Tests, Boni & Länder-Guides', 'Online-Casinos vergleichen: Tests, Bonusbedingungen, Zahlungen, Auszahlungen, Länder-Verfügbarkeit und Spielerschutz für 2027.']],
+  ['top-casinos/index.html', ['Top Online Casinos 2027 | Reviews & Player Checks', 'Compare selected online casinos by licence information, bonus terms, payments, withdrawal rules, regional access, and safer-play controls.']],
+  ['de/top-casinos/index.html', ['Top Online-Casinos 2027 | Tests & Spieler-Checks', 'Vergleichen Sie ausgewählte Online-Casinos nach Lizenzangaben, Bonusregeln, Zahlungen, Auszahlung, Verfügbarkeit und Spielerschutz.']],
   ['de/payment-methods/index.html', ['Casino-Zahlungsmethoden | Karten, E-Wallets & Krypto', 'Vergleichen Sie Karten, E-Wallets, Banküberweisungen und Krypto für Casino-Einzahlungen und Auszahlungen, inklusive Gebühren, KYC und Limits.']],
   ['de/responsible-gambling/index.html', ['Verantwortungsvolles Spielen | Limits, Hilfe & Selbstsperre', 'Erkennen Sie Glücksspielrisiken, setzen Sie Zeit- und Geldlimits und finden Sie Informationen zu Selbstsperre, Kontrollen und professioneller Hilfe.']],
-  ['de/top-rated/index.html', ['Bestbewertete Online-Casinos 2026 | Vergleich', 'Vergleichen Sie bestbewertete Online-Casinos nach Lizenzangaben, Bonusregeln, Zahlungen, Nutzerfreundlichkeit und Spielerschutz.']],
-  ['online-casinos/index.html', ['Online Casinos by Country 2026 | Local Guides', 'Compare country-specific online casino guides covering local access, payments, currencies, bonus terms, withdrawal checks, and safer-play resources.']],
-  ['de/online-casinos/index.html', ['Online-Casinos nach Land 2026 | Länder-Guides', 'Vergleichen Sie Länder-Guides zu Online-Casinos mit regionaler Verfügbarkeit, Zahlungen, Währungen, Bonusbedingungen, Auszahlungen und Spielerschutz.']],
+  ['de/top-rated/index.html', ['Bestbewertete Online-Casinos 2027 | Vergleich', 'Vergleichen Sie bestbewertete Online-Casinos nach Lizenzangaben, Bonusregeln, Zahlungen, Nutzerfreundlichkeit und Spielerschutz.']],
+  ['online-casinos/index.html', ['Online Casinos by Country 2027 | Local Guides', 'Compare country-specific online casino guides covering local access, payments, currencies, bonus terms, withdrawal checks, and safer-play resources.']],
+  ['de/online-casinos/index.html', ['Online-Casinos nach Land 2027 | Länder-Guides', 'Vergleichen Sie Länder-Guides zu Online-Casinos mit regionaler Verfügbarkeit, Zahlungen, Währungen, Bonusbedingungen, Auszahlungen und Spielerschutz.']],
 ]);
 
 const HUB_CONTENT = new Map([

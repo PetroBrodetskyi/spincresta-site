@@ -19,20 +19,20 @@ const updates = {
     description: 'नीदरलैंड के लिए Fortunica की समीक्षा: बोनस, गेम, भुगतान, निकासी, KYC, मोबाइल अनुभव और उपलब्धता की जानकारी देखें।',
   },
   'hi/brands/ggbet/index.html': {
-    title: 'GG.BET समीक्षा 2026 | कैसीनो, ईस्पोर्ट्स और भुगतान',
+    title: 'GG.BET समीक्षा 2027 | कैसीनो, ईस्पोर्ट्स और भुगतान',
     description: 'GG.BET समीक्षा: कैसीनो, ईस्पोर्ट्स, बोनस, भुगतान, निकासी, KYC, मोबाइल अनुभव और क्षेत्रीय उपलब्धता की जानकारी देखें।',
   },
   'hi/brands/spinboss/index.html': {
-    title: 'SpinBoss समीक्षा 2026 | कैसीनो, बेटिंग और भुगतान',
+    title: 'SpinBoss समीक्षा 2027 | कैसीनो, बेटिंग और भुगतान',
   },
   'hi/brands/wildsino/index.html': {
-    title: 'Wildsino समीक्षा 2026 | कैसीनो, बेटिंग और भुगतान',
+    title: 'Wildsino समीक्षा 2027 | कैसीनो, बेटिंग और भुगतान',
   },
   'hi/online-casinos/south-korea/index.html': {
-    title: 'दक्षिण कोरिया के सर्वश्रेष्ठ ऑनलाइन कैसीनो 2026 | KRW गाइड',
+    title: 'दक्षिण कोरिया के सर्वश्रेष्ठ ऑनलाइन कैसीनो 2027 | KRW गाइड',
   },
   'hi/online-casinos/united-states/index.html': {
-    title: 'अमेरिका के सर्वश्रेष्ठ ऑनलाइन कैसीनो 2026 | USD गाइड',
+    title: 'अमेरिका के सर्वश्रेष्ठ ऑनलाइन कैसीनो 2027 | USD गाइड',
   },
   'hi/responsible-gambling/index.html': {
     title: 'ज़िम्मेदारी से खेलना | SpinCresta सुरक्षा गाइड',

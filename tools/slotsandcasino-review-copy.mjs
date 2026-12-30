@@ -2,7 +2,7 @@
 // Keep the four FAQ questions aligned with [welcome, withdrawals, ID, license].
 export const copy = {
   en: [
-    'Slots and Casino Review 2026: Bonuses, Games & Withdrawals',
+    'Slots and Casino Review 2027: Bonuses, Games & Withdrawals',
     '3 × 300% up to $4,500 + 100 Free Spins',
     'Slots and Casino offers slots, video poker, crash games, and a separate Fresh Deck live lobby. Its standard and crypto welcome packages both cover three deposits, but the crypto deal requires more wagering and limits withdrawals from bonus play.',
     'Editorially reviewed|United States|Standard welcome|Crypto welcome|Deposit range for bonus|Wagering|Withdrawal cap|Daily free spins|Deposit + bonus|Spin winnings|None for the match|Method|Minimum|Published timing|business days|Deposits|Withdrawals|Standard weekly limit|Bank wire|Paper check|Topic|Details|Licensing|Account rules|Inactivity|Support|Pros|Cons|Before signing up|New releases',
@@ -23,7 +23,7 @@ export const copy = {
     '3 × 500% up to $7,500 + 150 free spins',
   ],
   uk: [
-    'Огляд Slots and Casino 2026: бонуси, ігри та виплати',
+    'Огляд Slots and Casino 2027: бонуси, ігри та виплати',
     '3 × 300% до 4 500 $ + 100 фріспінів',
     'У Slots and Casino є слоти, відеопокер, краш-ігри й окреме лобі з дилерами Fresh Deck. Вітальні пакети охоплюють по три депозити, але криптобонус має вищий відіграш і обмежує виплати за бонусною грою.',
     'Редакційна перевірка|Сполучені Штати|Стандартний бонус|Криптобонус|Депозит для бонусу|Відіграш|Ліміт виплати|Фріспіни щодня|Депозит + бонус|Виграші з фріспінів|Для бонусу за депозит немає|Спосіб|Мінімум|Орієнтовний строк|роб. дн.|Депозити|Виплати|Стандартний тижневий ліміт|Банківський переказ|Паперовий чек|Пункт|Деталі|Ліцензія|Правила акаунта|Неактивність|Підтримка|Переваги|Недоліки|Перед реєстрацією|Нові ігри',
@@ -44,7 +44,7 @@ export const copy = {
     '3 × 500% до 7 500 $ + 150 фріспінів',
   ],
   de: [
-    'Slots and Casino im Test 2026: Bonus, Spiele und Auszahlungen',
+    'Slots and Casino im Test 2027: Bonus, Spiele und Auszahlungen',
     '3 × 300 % bis 4.500 USD + 100 Freispiele',
     'Slots and Casino bietet Spielautomaten, Videopoker, Crash-Spiele und eine eigene Live-Lobby von Fresh Deck. Beide Willkommensangebote gelten für drei Einzahlungen. Das Krypto-Angebot hat höhere Umsatzanforderungen und begrenzt Bonusauszahlungen.',
     'Redaktionell geprüft|Vereinigte Staaten|Standardbonus|Kryptobonus|Einzahlung für den Bonus|Umsatzanforderung|Auszahlungslimit|Freispiele pro Tag|Einzahlung + Bonus|Gewinne aus Freispielen|Keins für den Einzahlungsbonus|Methode|Minimum|Angegebene Dauer|Werktage|Einzahlungen|Auszahlungen|Reguläres Wochenlimit|Banküberweisung|Papierscheck|Thema|Details|Lizenz|Kontoregeln|Inaktivität|Kundenservice|Vorteile|Nachteile|Vor der Anmeldung|Neue Spiele',
@@ -65,7 +65,7 @@ export const copy = {
     '3 × 500 % bis 7.500 USD + 150 Freispiele',
   ],
   es: [
-    'Reseña de Slots and Casino 2026: bonos, juegos y retiros',
+    'Reseña de Slots and Casino 2027: bonos, juegos y retiros',
     '3 × 300 % hasta 4.500 USD + 100 giros gratis',
     'Slots and Casino ofrece tragamonedas, video póquer, juegos crash y una sala en vivo de Fresh Deck. Ambos paquetes de bienvenida cubren tres depósitos, pero el de criptomonedas exige apostar más y limita los retiros de las ganancias del bono.',
     'Revisión editorial|Estados Unidos|Bono estándar|Bono con cripto|Depósito para el bono|Requisito de apuesta|Límite de retiro|Giros gratis diarios|Depósito + bono|Ganancias de giros|Sin límite para el bono de depósito|Método|Mínimo|Plazo anunciado|días hábiles|Depósitos|Retiros|Límite semanal estándar|Transferencia bancaria|Cheque en papel|Tema|Detalles|Licencia|Reglas de la cuenta|Inactividad|Atención|Ventajas|Desventajas|Antes de registrarte|Juegos nuevos',
@@ -86,7 +86,7 @@ export const copy = {
     '3 × 500 % hasta 7.500 USD + 150 giros gratis',
   ],
   it: [
-    'Recensione Slots and Casino 2026: bonus, giochi e prelievi',
+    'Recensione Slots and Casino 2027: bonus, giochi e prelievi',
     '3 × 300% fino a 4.500 USD + 100 giri gratis',
     'Slots and Casino offre slot, video poker, giochi crash e una lobby dal vivo separata di Fresh Deck. Entrambi i pacchetti di benvenuto coprono tre depositi, ma quello in criptovalute ha requisiti di puntata più alti e limita i prelievi legati al bonus.',
     'Ultima verifica editoriale|Stati Uniti|Bonus standard|Bonus in criptovalute|Deposito per il bonus|Requisito di puntata|Limite di prelievo|Giri gratis al giorno|Deposito + bonus|Vincite dei giri|Nessuno per il bonus sul deposito|Metodo|Minimo|Tempi indicati|giorni lavorativi|Depositi|Prelievi|Limite settimanale standard|Bonifico bancario|Assegno cartaceo|Voce|Dettagli|Licenza|Regole del conto|Inattività|Assistenza|Pro|Contro|Prima di registrarsi|Nuovi giochi',
@@ -107,7 +107,7 @@ export const copy = {
     '3 × 500% fino a 7.500 USD + 150 giri gratis',
   ],
   pl: [
-    'Recenzja Slots and Casino 2026: bonusy, gry i wypłaty',
+    'Recenzja Slots and Casino 2027: bonusy, gry i wypłaty',
     '3 × 300% do 4 500 USD + 100 darmowych spinów',
     'Slots and Casino oferuje automaty, wideopoker, gry crash i osobne kasyno na żywo Fresh Deck. Oba pakiety powitalne obejmują trzy wpłaty. Pakiet krypto ma wyższy wymagany obrót i limit wypłaty z bonusu.',
     'Sprawdzone przez redakcję|Stany Zjednoczone|Bonus standardowy|Bonus krypto|Wpłata objęta bonusem|Wymagany obrót|Limit wypłaty|Darmowe spiny dziennie|Wpłata + bonus|Wygrane ze spinów|Brak dla bonusu od wpłaty|Metoda|Minimum|Podany termin|dni roboczych|Wpłaty|Wypłaty|Standardowy limit tygodniowy|Przelew bankowy|Czek papierowy|Temat|Szczegóły|Licencja|Zasady konta|Brak aktywności|Obsługa|Zalety|Wady|Przed rejestracją|Nowe gry',
@@ -128,7 +128,7 @@ export const copy = {
     '3 × 500% do 7 500 USD + 150 darmowych spinów',
   ],
   pt: [
-    'Análise de Slots and Casino 2026: bónus, jogos e levantamentos',
+    'Análise de Slots and Casino 2027: bónus, jogos e levantamentos',
     '3 × 300% até 4 500 USD + 100 jogadas grátis',
     'O Slots and Casino oferece slots, vídeo póquer, jogos crash e uma sala ao vivo separada da Fresh Deck. Ambos os pacotes de boas-vindas abrangem três depósitos, mas o de criptomoedas exige mais apostas e limita os levantamentos do bónus.',
     'Revisão editorial|Estados Unidos|Bónus padrão|Bónus em criptomoeda|Depósito para o bónus|Requisito de aposta|Limite de levantamento|Jogadas grátis por dia|Depósito + bónus|Ganhos das jogadas|Sem limite no bónus de depósito|Método|Mínimo|Prazo indicado|dias úteis|Depósitos|Levantamentos|Limite semanal padrão|Transferência bancária|Cheque em papel|Tema|Detalhes|Licença|Regras da conta|Inatividade|Apoio|Prós|Contras|Antes de se registar|Novos jogos',
@@ -149,7 +149,7 @@ export const copy = {
     '3 × 500% até 7 500 USD + 150 jogadas grátis',
   ],
   fr: [
-    'Avis Slots and Casino 2026 : bonus, jeux et retraits',
+    'Avis Slots and Casino 2027 : bonus, jeux et retraits',
     '3 × 300 % jusqu’à 4 500 USD + 100 tours gratuits',
     'Slots and Casino propose des machines à sous, du vidéo poker, des jeux crash et un espace en direct Fresh Deck. Les deux offres de bienvenue couvrent trois dépôts. L’offre crypto exige davantage de mises et plafonne les retraits liés au bonus.',
     'Vérification éditoriale|États-Unis|Bonus standard|Bonus en cryptomonnaie|Dépôt pour le bonus|Exigence de mise|Plafond de retrait|Tours gratuits par jour|Dépôt + bonus|Gains des tours|Sans plafond pour le bonus de dépôt|Moyen|Minimum|Délai annoncé|jours ouvrés|Dépôts|Retraits|Plafond hebdomadaire standard|Virement bancaire|Chèque papier|Sujet|Détails|Licence|Règles du compte|Inactivité|Assistance|Avantages|Inconvénients|Avant de s’inscrire|Nouveaux jeux',
@@ -170,7 +170,7 @@ export const copy = {
     '3 × 500 % jusqu’à 7 500 USD + 150 tours gratuits',
   ],
   hi: [
-    'Slots and Casino समीक्षा 2026: बोनस, गेम और निकासी',
+    'Slots and Casino समीक्षा 2027: बोनस, गेम और निकासी',
     '4,500 USD तक 3 × 300% + 100 मुफ़्त स्पिन',
     'Slots and Casino में स्लॉट, वीडियो पोकर, क्रैश गेम और अलग Fresh Deck लाइव लॉबी हैं। दोनों स्वागत ऑफ़र तीन जमाओं पर लागू होते हैं। क्रिप्टो ऑफ़र में ज़्यादा दाँव लगाना पड़ता है और बोनस से निकासी की सीमा है।',
     'संपादकीय जाँच|संयुक्त राज्य अमेरिका|सामान्य स्वागत बोनस|क्रिप्टो स्वागत बोनस|बोनस के लिए जमा|दाँव की शर्त|निकासी की सीमा|रोज़ मुफ़्त स्पिन|जमा + बोनस|स्पिन की जीत|जमा बोनस पर कोई सीमा नहीं|तरीका|न्यूनतम|बताया गया समय|कार्यदिवस|जमा|निकासी|सामान्य साप्ताहिक सीमा|बैंक ट्रांसफ़र|काग़ज़ी चेक|विषय|विवरण|लाइसेंस|खाते के नियम|निष्क्रियता|सहायता|फ़ायदे|नुकसान|पंजीकरण से पहले|नए गेम',
@@ -191,7 +191,7 @@ export const copy = {
     '7,500 USD तक 3 × 500% + 150 मुफ़्त स्पिन',
   ],
   fi: [
-    'Slots and Casino -arvostelu 2026: bonukset, pelit ja kotiutukset',
+    'Slots and Casino -arvostelu 2027: bonukset, pelit ja kotiutukset',
     '3 × 300 % enintään 4 500 USD + 100 ilmaiskierrosta',
     'Slots and Casino tarjoaa kolikkopelejä, videopokeria, crash-pelejä ja erillisen Fresh Deck -livekasinon. Molemmat tervetuliaistarjoukset kattavat kolme talletusta. Kryptobonuksessa on tiukempi kierrätysvaatimus ja bonuspelin voitoilla kotiutusraja.',
     'Toimitus tarkistanut|Yhdysvallat|Tavallinen tervetuliaisbonus|Kryptobonus|Bonukseen oikeuttava talletus|Kierrätysvaatimus|Kotiutusraja|Ilmaiskierrokset päivässä|Talletus + bonus|Ilmaiskierrosvoitot|Ei rajaa talletusbonukselle|Maksutapa|Vähimmäismäärä|Ilmoitettu aika|arkipäivää|Talletukset|Kotiutukset|Perusjäsenten viikkoraja|Pankkisiirto|Paperishekki|Aihe|Tiedot|Lisenssi|Tilin säännöt|Käyttämätön tili|Asiakastuki|Plussat|Miinukset|Ennen rekisteröitymistä|Uudet pelit',

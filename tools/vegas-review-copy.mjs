@@ -2,7 +2,7 @@
 // fields so visible FAQ answers and structured data use identical wording.
 export const vegasCopy = {
   en: {
-    title: 'Vegas Casino Online Review 2026: Bonus, Banking & Payouts',
+    title: 'Vegas Casino Online Review 2027: Bonus, Banking & Payouts',
     heading: 'Vegas Casino Online Review',
     description: 'Vegas Casino Online review: compare 11 deposit methods from $5, payouts from $100, verification requirements, and the VEGAS20 bonus terms.',
     hero: 'Vegas Casino Online offers SpinLogic Gaming slots and table games. The cashier lists deposits from $5 by Bitcoin Lightning and payouts from $100 by Bitcoin or bank wire.',
@@ -19,7 +19,7 @@ export const vegasCopy = {
     faq: 'What is the minimum deposit at Vegas Casino Online?|Which withdrawal methods does Vegas Casino Online list?|How long does a payout take?|What is required before the first payout?|How does the $20 VEGAS20 bonus work?|How do Comp Points work?|Does Vegas Casino Online have a U.S. state license?',
   },
   de: {
-    title: 'Vegas Casino Online im Test 2026: Bonus und Auszahlungen',
+    title: 'Vegas Casino Online im Test 2027: Bonus und Auszahlungen',
     heading: 'Vegas Casino Online im Test',
     description: 'Vegas Casino Online im Test: 11 Einzahlungswege ab 5 USD, Auszahlungen ab 100 USD, Identitätsprüfung und Bedingungen für VEGAS20.',
     hero: 'Bei Vegas Casino Online gibt es Slots und Tischspiele von SpinLogic Gaming. Einzahlungen per Bitcoin Lightning sind laut Kasse ab 5 USD möglich, Auszahlungen per Bitcoin oder Banküberweisung ab 100 USD.',
@@ -36,7 +36,7 @@ export const vegasCopy = {
     faq: 'Wie hoch ist die Mindesteinzahlung bei Vegas Casino Online?|Welche Auszahlungswege nennt Vegas Casino Online?|Wie lange dauert die Bearbeitung einer Auszahlung?|Welche Nachweise brauche ich vor der ersten Auszahlung?|Wie funktioniert der 20-USD-Bonus VEGAS20?|Wie funktionieren Comp Points?|Hat Vegas Casino Online eine Lizenz eines US-Bundesstaats?',
   },
   es: {
-    title: 'Vegas Casino Online 2026: reseña, bonos y retiros',
+    title: 'Vegas Casino Online 2027: reseña, bonos y retiros',
     heading: 'Reseña de Vegas Casino Online',
     description: 'Reseña de Vegas Casino Online: 11 métodos de depósito desde 5 USD, retiros desde 100 USD, verificación y condiciones de VEGAS20.',
     hero: 'Vegas Casino Online ofrece tragamonedas y juegos de mesa de SpinLogic Gaming. La caja indica depósitos desde 5 USD con Bitcoin Lightning y retiros desde 100 USD con Bitcoin o transferencia bancaria.',
@@ -53,7 +53,7 @@ export const vegasCopy = {
     faq: '¿Cuál es el depósito mínimo de Vegas Casino Online?|¿Qué métodos de retiro indica Vegas Casino Online?|¿Cuánto tarda en tramitarse un retiro?|¿Qué se necesita para el primer retiro?|¿Cómo funciona el bono VEGAS20 de 20 USD?|¿Cómo funcionan los Comp Points?|¿Tiene Vegas Casino Online una licencia estatal de EE. UU.?',
   },
   it: {
-    title: 'Vegas Casino Online 2026: recensione, bonus e prelievi',
+    title: 'Vegas Casino Online 2027: recensione, bonus e prelievi',
     heading: 'Recensione di Vegas Casino Online',
     description: 'Recensione di Vegas Casino Online: 11 metodi di deposito da 5 USD, prelievi da 100 USD, verifica e condizioni di VEGAS20.',
     hero: 'Vegas Casino Online offre slot e giochi da tavolo di SpinLogic Gaming. La cassa indica depositi da 5 USD con Bitcoin Lightning e prelievi da 100 USD con Bitcoin o bonifico bancario.',
@@ -70,7 +70,7 @@ export const vegasCopy = {
     faq: 'Qual è il deposito minimo su Vegas Casino Online?|Quali metodi di prelievo indica Vegas Casino Online?|Quanto tempo richiede l’elaborazione di un prelievo?|Che cosa serve per il primo prelievo?|Come funziona il bonus VEGAS20 da 20 USD?|Come funzionano i Comp Points?|Vegas Casino Online ha una licenza statale negli Stati Uniti?',
   },
   pl: {
-    title: 'Vegas Casino Online 2026: recenzja, bonusy i wypłaty',
+    title: 'Vegas Casino Online 2027: recenzja, bonusy i wypłaty',
     heading: 'Recenzja Vegas Casino Online',
     description: 'Vegas Casino Online: 11 metod wpłaty od 5 USD, wypłaty od 100 USD, weryfikacja konta i warunki bonusu VEGAS20.',
     hero: 'Vegas Casino Online oferuje automaty i gry stołowe SpinLogic Gaming. Kasa podaje wpłaty od 5 USD przez Bitcoin Lightning oraz wypłaty od 100 USD w Bitcoinie lub przelewem bankowym.',
@@ -87,7 +87,7 @@ export const vegasCopy = {
     faq: 'Ile wynosi minimalna wpłata w Vegas Casino Online?|Jakie metody wypłaty podaje Vegas Casino Online?|Ile trwa rozpatrzenie wypłaty?|Co jest potrzebne do pierwszej wypłaty?|Jak działa bonus VEGAS20 o wartości 20 USD?|Jak działają Comp Points?|Czy Vegas Casino Online ma licencję któregoś ze stanów USA?',
   },
   uk: {
-    title: 'Vegas Casino Online 2026: огляд, бонуси й виплати',
+    title: 'Vegas Casino Online 2027: огляд, бонуси й виплати',
     heading: 'Огляд Vegas Casino Online',
     description: 'Огляд Vegas Casino Online: 11 способів поповнення від 5 USD, виплати від 100 USD, перевірка документів і умови VEGAS20.',
     hero: 'Vegas Casino Online пропонує слоти й настільні ігри від SpinLogic Gaming. У касі зазначено поповнення від 5 USD через Bitcoin Lightning, а виплати в Bitcoin або банківським переказом — від 100 USD.',
@@ -104,7 +104,7 @@ export const vegasCopy = {
     faq: 'Який мінімальний депозит у Vegas Casino Online?|Які способи виплати зазначає Vegas Casino Online?|Скільки обробляють заявку на виплату?|Що потрібно для першої виплати?|Як працює бонус VEGAS20 на 20 USD?|Як працює програма Comp Points?|Чи має Vegas Casino Online ліцензію штату США?',
   },
   pt: {
-    title: 'Vegas Casino Online 2026: análise, bónus e levantamentos',
+    title: 'Vegas Casino Online 2027: análise, bónus e levantamentos',
     heading: 'Análise do Vegas Casino Online',
     description: 'Análise do Vegas Casino Online: 11 métodos de depósito a partir de 5 USD, levantamentos a partir de 100 USD, verificação e regras do VEGAS20.',
     hero: 'O Vegas Casino Online tem slots e jogos de mesa da SpinLogic Gaming. A caixa indica depósitos a partir de 5 USD por Bitcoin Lightning e levantamentos a partir de 100 USD por Bitcoin ou transferência bancária.',
@@ -121,7 +121,7 @@ export const vegasCopy = {
     faq: 'Qual é o depósito mínimo no Vegas Casino Online?|Que métodos de levantamento indica o Vegas Casino Online?|Quanto tempo demora a processar um levantamento?|O que é necessário para o primeiro levantamento?|Como funciona o bónus VEGAS20 de 20 USD?|Como funcionam os Comp Points?|O Vegas Casino Online tem licença de algum estado dos EUA?',
   },
   fr: {
-    title: 'Avis Vegas Casino Online 2026 : bonus, jeux et retraits',
+    title: 'Avis Vegas Casino Online 2027 : bonus, jeux et retraits',
     heading: 'Avis sur Vegas Casino Online',
     description: 'Avis sur Vegas Casino Online : 11 moyens de dépôt dès 5 USD, retraits dès 100 USD, vérification et conditions de VEGAS20.',
     hero: 'Vegas Casino Online propose des machines à sous et des jeux de table de SpinLogic Gaming. La caisse indique des dépôts dès 5 USD via Bitcoin Lightning et des retraits dès 100 USD en Bitcoin ou par virement bancaire.',
@@ -138,7 +138,7 @@ export const vegasCopy = {
     faq: 'Quel est le dépôt minimum chez Vegas Casino Online ?|Quels moyens de retrait Vegas Casino Online indique-t-il ?|Quel est le délai de traitement d’un retrait ?|Quels documents faut-il pour le premier retrait ?|Comment fonctionne le bonus VEGAS20 de 20 USD ?|Comment fonctionnent les Comp Points ?|Vegas Casino Online détient-il une licence délivrée par un État américain ?',
   },
   hi: {
-    title: 'Vegas Casino Online की समीक्षा 2026: बोनस, भुगतान और निकासी',
+    title: 'Vegas Casino Online की समीक्षा 2027: बोनस, भुगतान और निकासी',
     heading: 'Vegas Casino Online की समीक्षा',
     description: 'Vegas Casino Online की समीक्षा: 5 USD से शुरू होने वाले 11 जमा विकल्प, 100 USD से निकासी, पहचान की जाँच और VEGAS20 की शर्तें।',
     hero: 'Vegas Casino Online में SpinLogic Gaming के स्लॉट और टेबल गेम हैं। भुगतान अनुभाग में Bitcoin Lightning से 5 USD से जमा और Bitcoin या बैंक ट्रांसफ़र से 100 USD से निकासी का विकल्प दिया गया है।',
@@ -155,7 +155,7 @@ export const vegasCopy = {
     faq: 'Vegas Casino Online में न्यूनतम जमा कितनी है?|Vegas Casino Online निकासी के कौन-से तरीके बताता है?|निकासी अनुरोध पर कार्रवाई में कितना समय लगता है?|पहली निकासी के लिए क्या चाहिए?|20 USD का VEGAS20 बोनस कैसे काम करता है?|Comp Points कैसे काम करते हैं?|क्या Vegas Casino Online के पास किसी अमेरिकी राज्य का लाइसेंस है?',
   },
   fi: {
-    title: 'Vegas Casino Online -arvostelu 2026: bonukset ja kotiutukset',
+    title: 'Vegas Casino Online -arvostelu 2027: bonukset ja kotiutukset',
     heading: 'Vegas Casino Online -arvostelu',
     description: 'Vegas Casino Online -arvostelu: 11 talletustapaa alkaen 5 USD, kotiutukset alkaen 100 USD, tunnistautuminen ja VEGAS20-ehdot.',
     hero: 'Vegas Casino Onlinella on SpinLogic Gamingin kolikkopelejä ja pöytäpelejä. Kassan mukaan Bitcoin Lightning -talletuksen vähimmäissumma on 5 USD ja Bitcoin- tai pankkisiirtokotiutuksen 100 USD.',

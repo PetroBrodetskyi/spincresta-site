@@ -2,7 +2,7 @@
 // All offers below concern the Canadian market, irrespective of the review language.
 export const GRAVIRA_COPY = {
   pl: {
-    title: 'Gravira Casino: recenzja 2026, bonusy i wypłaty w Kanadzie',
+    title: 'Gravira Casino: recenzja 2027, bonusy i wypłaty w Kanadzie',
     description: 'Gravira w Kanadzie: do CA$5 500 + 400 darmowych spinów, warunki obrotu, Interac, kasyno na żywo, limity wypłat i weryfikacja KYC.',
     h1: 'Gravira Casino: bonusy, gry i płatności w Kanadzie',
     intro: 'Gravira działa na rynku kanadyjskim i oferuje automaty, stoły na żywo oraz płatności Interac. Pakiet powitalny obejmuje do CA$5 500 + 400 darmowych spinów na pięć pierwszych wpłat. Sprawdzamy poszczególne etapy, wymagania obrotu i limity wygranych. Polska wersja recenzji nie oznacza, że kasyno przyjmuje graczy z Polski.',
@@ -72,7 +72,7 @@ export const GRAVIRA_COPY = {
     ],
   },
   fi: {
-    title: 'Gravira Casino arvostelu 2026: bonukset ja kotiutukset',
+    title: 'Gravira Casino arvostelu 2027: bonukset ja kotiutukset',
     description: 'Gravira Kanadassa: enintään CA$5 500 + 400 ilmaiskierrosta, kierrätys, Interac, livekasino, kotiutusrajat ja henkilöllisyyden vahvistaminen.',
     h1: 'Gravira Casino: bonukset, pelit ja maksut Kanadassa',
     intro: 'Gravira on Kanadan markkinoille suunnattu kasino, jossa on kolikkopelejä, livepöytiä ja Interac-maksut. Tervetulopakettiin kuuluu enintään CA$5 500 + 400 ilmaiskierrosta viidelle ensimmäiselle talletukselle. Käymme läpi vaiheet, kierrätysehdot ja voittorajat. Suomenkielinen arvostelu ei tarkoita, että kasino hyväksyisi Suomessa asuvia pelaajia.',
@@ -142,7 +142,7 @@ export const GRAVIRA_COPY = {
     ],
   },
   hi: {
-    title: 'Gravira Casino समीक्षा 2026: कनाडा में बोनस और निकासी',
+    title: 'Gravira Casino समीक्षा 2027: कनाडा में बोनस और निकासी',
     description: 'कनाडा में Gravira: CA$5,500 तक + 400 फ्री स्पिन, बोनस की दाँव शर्तें, Interac, लाइव कैसीनो, KYC और निकासी की सीमाएँ जानें।',
     h1: 'Gravira Casino: कनाडा में बोनस, गेम और भुगतान',
     intro: 'Gravira कनाडा के बाज़ार के लिए स्लॉट, लाइव टेबल और Interac भुगतान उपलब्ध कराता है। पहले पाँच डिपॉज़िट का वेलकम पैकेज CA$5,500 तक + 400 फ्री स्पिन देता है। इस समीक्षा में हर चरण, दाँव की शर्तें और जीत की सीमाएँ समझाई गई हैं। हिंदी में समीक्षा होने का मतलब यह नहीं है कि भारत के निवासी यहाँ खेल सकते हैं।',
@@ -212,7 +212,7 @@ export const GRAVIRA_COPY = {
     ],
   },
   fr: {
-    title: 'Gravira Casino : avis 2026, bonus et retraits au Canada',
+    title: 'Gravira Casino : avis 2027, bonus et retraits au Canada',
     description: 'Avis sur Gravira au Canada : jusqu’à 5 500 $ CA + 400 tours gratuits, mises requises, limites Interac, jeux en direct, retraits et vérification KYC.',
     h1: 'Gravira Casino : bonus, jeux et paiements au Canada',
     intro: 'Gravira s’adresse au marché canadien avec des machines à sous, des tables en direct et des paiements Interac. Le forfait de bienvenue offre jusqu’à 5 500 $ CA + 400 tours gratuits sur les cinq premiers dépôts. Nous détaillons chaque étape, les exigences de mise et les plafonds de gains. Cette présentation en français ne signifie pas que le site accepte les résidents de France.',
@@ -282,7 +282,7 @@ export const GRAVIRA_COPY = {
     ],
   },
   pt: {
-    title: 'Gravira Casino: análise 2026, bónus e levantamentos',
+    title: 'Gravira Casino: análise 2027, bónus e levantamentos',
     description: 'Gravira no Canadá: até CA$5 500 + 400 jogadas grátis, requisitos de aposta, Interac, jogos ao vivo, verificação KYC e limites de levantamento.',
     h1: 'Gravira Casino: bónus, jogos e pagamentos no Canadá',
     intro: 'O Gravira destina-se ao mercado canadiano, com slots, mesas ao vivo e pagamentos Interac. O pacote de boas-vindas oferece até CA$5 500 + 400 jogadas grátis nos primeiros cinco depósitos. Analisamos cada etapa, os requisitos de aposta e os limites de ganhos. Esta análise em português não implica acesso a partir de Portugal.',
@@ -352,7 +352,7 @@ export const GRAVIRA_COPY = {
     ],
   },
   de: {
-    title: 'Gravira Casino Test 2026: Kanada-Bonus & Auszahlungen',
+    title: 'Gravira Casino Test 2027: Kanada-Bonus & Auszahlungen',
     description: 'Gravira für Kanada: bis zu CA$5.500 + 400 Freispiele, Umsatzbedingungen, Interac, Live-Spiele, KYC und Auszahlungslimits im Überblick.',
     h1: 'Gravira Casino: Bonus, Spiele und Zahlungen im Test',
     intro: 'Gravira richtet sich an den kanadischen Markt und bietet Slots, Live-Tische und Interac-Zahlungen. Das Willkommenspaket umfasst bis zu CA$5.500 + 400 Freispiele auf die ersten fünf Einzahlungen. Wir erklären die einzelnen Stufen, Umsatzbedingungen und Auszahlungslimits. Dieser deutschsprachige Bericht ist kein Angebot für Deutschland.',
@@ -422,7 +422,7 @@ export const GRAVIRA_COPY = {
     ],
   },
   es: {
-    title: 'Gravira Casino: reseña 2026, bono y retiros en Canadá',
+    title: 'Gravira Casino: reseña 2027, bono y retiros en Canadá',
     description: 'Reseña de Gravira para Canadá: hasta CA$5.500 + 400 giros gratis, requisitos de apuesta, Interac, juegos en vivo, KYC y límites de retiro.',
     h1: 'Gravira Casino: bonos, juegos y métodos de pago',
     intro: 'Gravira está orientado al mercado canadiense, con tragamonedas, mesas en vivo y pagos mediante Interac. Su paquete de bienvenida ofrece hasta CA$5.500 + 400 giros gratis en los primeros cinco depósitos. Revisamos cada etapa, los requisitos de apuesta y los límites de cobro. Esta reseña en español no implica disponibilidad en España.',
@@ -492,7 +492,7 @@ export const GRAVIRA_COPY = {
     ],
   },
   it: {
-    title: 'Gravira Casino: recensione 2026, bonus e prelievi Canada',
+    title: 'Gravira Casino: recensione 2027, bonus e prelievi Canada',
     description: 'Gravira per il Canada: fino a CA$5.500 + 400 giri gratis, requisiti di puntata, Interac, giochi live, KYC e limiti di prelievo.',
     h1: 'Gravira Casino: recensione di bonus, giochi e pagamenti',
     intro: 'Gravira si rivolge al mercato canadese con slot, tavoli live e pagamenti Interac. Il pacchetto di benvenuto offre fino a CA$5.500 + 400 giri gratis sui primi cinque depositi. Esaminiamo ogni fase, i requisiti di puntata e i limiti sulle vincite. La lingua italiana della recensione non implica accesso dall’Italia.',
@@ -562,7 +562,7 @@ export const GRAVIRA_COPY = {
     ],
   },
   en: {
-    title: 'Gravira Casino Review 2026: Canada Bonus & Withdrawals',
+    title: 'Gravira Casino Review 2027: Canada Bonus & Withdrawals',
     description: 'Gravira Casino review for Canada: up to CA$5,500 + 400 free spins, Interac limits, bonus wagering, live games, KYC and withdrawal rules explained.',
     h1: 'Gravira Casino Review: Bonuses, Games & Payments',
     intro: 'Gravira is a Canada-focused casino with slots, live tables and Interac banking. Its welcome package offers up to CA$5,500 + 400 free spins across the first five deposits. We break down each stage, wagering, payout caps and the game selection before you choose an offer.',
@@ -632,7 +632,7 @@ export const GRAVIRA_COPY = {
     ],
   },
   uk: {
-    title: 'Gravira Casino: огляд 2026, бонуси та виплати в Канаді',
+    title: 'Gravira Casino: огляд 2027, бонуси та виплати в Канаді',
     description: 'Огляд Gravira для канадського ринку: до CA$5 500 + 400 фріспінів, умови відіграшу, Interac, live-ігри, ліміти виплат і перевірка KYC.',
     h1: 'Gravira Casino: огляд бонусів, ігор і платежів',
     intro: 'Gravira орієнтується на канадський ринок: пропонує слоти, live-столи та платежі через Interac. Вітальний пакет — до CA$5 500 + 400 фріспінів на перші п’ять депозитів. В огляді розбираємо кожен етап, відіграш, обмеження виплат та вибір ігор.',

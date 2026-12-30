@@ -41,13 +41,13 @@ const serviceTitles = {
   '/it/blog/': 'Guide ai casinò online | Blog SpinCresta',
   '/it/casinos-and-betting/': 'Casinò e siti di scommesse | SpinCresta',
   '/it/exclusive-offers/': 'Offerte esclusive dei casinò | SpinCresta',
-  '/it/new-casinos/': 'Nuovi casinò online 2026 | SpinCresta',
+  '/it/new-casinos/': 'Nuovi casinò online 2027 | SpinCresta',
   '/it/online-casinos/': 'Casinò online per paese | SpinCresta',
-  '/it/payment-methods/': 'Metodi di pagamento dei casinò | Guida 2026',
+  '/it/payment-methods/': 'Metodi di pagamento dei casinò | Guida 2027',
   '/it/privacy-policy/': 'Informativa sulla privacy | SpinCresta',
   '/it/responsible-gambling/': 'Gioco responsabile | Guida SpinCresta',
-  '/it/top-casinos/': 'Migliori casinò online 2026 | SpinCresta',
-  '/it/top-rated/': 'Casinò online più votati 2026 | SpinCresta',
+  '/it/top-casinos/': 'Migliori casinò online 2027 | SpinCresta',
+  '/it/top-rated/': 'Casinò online più votati 2027 | SpinCresta',
 };
 const serviceDescriptions = {
   '/it/': 'Confronta casinò online, bonus, pagamenti, prelievi e guide per paese. Verifica disponibilità e condizioni aggiornate prima di registrarti.',
@@ -92,16 +92,16 @@ for (const file of files) {
     const name = brandNames.get(brandSlug) || plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || brandSlug);
     const casinoName = /\bcasino\b/i.test(name) ? name : `${name} Casino`;
     title = brandRegion
-      ? `${name} ${brandRegion}: recensione 2026`
-      : `${casinoName} 2026 | Bonus, giochi e pagamenti`;
-    if (title.length > 65) title = `${casinoName} 2026 | Bonus e pagamenti`;
-    if (title.length > 65) title = `${name}: recensione casinò 2026`;
+      ? `${name} ${brandRegion}: recensione 2027`
+      : `${casinoName} 2027 | Bonus, giochi e pagamenti`;
+    if (title.length > 65) title = `${casinoName} 2027 | Bonus e pagamenti`;
+    if (title.length > 65) title = `${name}: recensione casinò 2027`;
     if (currentDescription.length > 170) {
       description = `${name}: bonus, giochi, pagamenti, prelievi, verifica KYC, accesso mobile e disponibilità. Controlla le condizioni aggiornate prima di giocare.`;
     }
   } else if (countryCode) {
     const country = regionNames.of(regionCode(countryCode)) || countryCode;
-    title = `${country}: migliori casinò online 2026`;
+    title = `${country}: migliori casinò online 2027`;
     if (currentDescription.length > 170) {
       description = `Confronta i casinò online in ${country}: bonus, pagamenti, prelievi, disponibilità e gioco responsabile. Controlla le condizioni prima di registrarti.`;
     }

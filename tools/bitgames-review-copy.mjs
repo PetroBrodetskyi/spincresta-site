@@ -42,7 +42,7 @@ export const editorial = {
 export const copy = {
   en: [
     'BitGames Casino & Sportsbook Review',
-    'BitGames Review 2026: Casino, Withdrawals & License',
+    'BitGames Review 2027: Casino, Withdrawals & License',
     'BitGames review: slot cashback tiers, live casino, sportsbook rules, withdrawals and identity checks. See what we could verify for South Korea.',
     'BitGames combines slots, live dealer tables, quick games, sports betting, and esports. The public lobby listed 9,868 games, including 522 live casino entries, when we checked it. Catalog counts can change.',
     'This review covers South Korea. That does not establish legal access or local licensing. South Korea’s Criminal Act generally penalizes gambling, with a narrow exception for mere pastime under Article 246. Do not treat a KRW balance or accessible site as permission to gamble.',
@@ -62,7 +62,7 @@ export const copy = {
   ],
   uk: [
     'Огляд казино та ставок BitGames',
-    'Огляд BitGames 2026: казино, виплати й ліцензія',
+    'Огляд BitGames 2027: казино, виплати й ліцензія',
     'Огляд BitGames: рівні кешбеку за слоти, казино наживо, правила ставок, виплати та KYC. Що підтверджено для Південної Кореї.',
     'BitGames об’єднує слоти, столи з дилерами, швидкі ігри, ставки на спорт і кіберспорт. На момент перевірки публічне лобі показувало 9 868 ігор, з них 522 у розділі казино наживо. Кількість може змінюватися.',
     'Огляд охоплює Південну Корею. Це не підтверджує законного доступу чи місцевої ліцензії. Стаття 246 Кримінального кодексу Південної Кореї загалом передбачає покарання за азартні ігри, з вузьким винятком для звичайної розваги. Доступний сайт або баланс у KRW не означає дозволу грати.',
@@ -82,7 +82,7 @@ export const copy = {
   ],
   de: [
     'BitGames Casino und Sportwetten im Test',
-    'BitGames Test 2026: Casino, Auszahlungen und Lizenz',
+    'BitGames Test 2027: Casino, Auszahlungen und Lizenz',
     'BitGames im Überblick: Slots-Cashback, Live-Casino, Sportwetten, Auszahlungen und KYC. Was sich für Südkorea prüfen lässt.',
     'BitGames bietet Slots, Live-Tische, Schnellspiele, Sportwetten und E-Sport. Bei der Prüfung listete die öffentliche Lobby 9.868 Spiele, davon 522 im Live-Casino.',
     'Dieser Überblick behandelt Südkorea und bestätigt keinen legalen Zugang. Artikel 246 des südkoreanischen Strafgesetzbuchs stellt Glücksspiel grundsätzlich unter Strafe, mit einer engen Ausnahme für bloßen Zeitvertreib.',
@@ -102,7 +102,7 @@ export const copy = {
   ],
   es: [
     'Reseña del casino y las apuestas de BitGames',
-    'BitGames 2026: reseña, retiros y licencia',
+    'BitGames 2027: reseña, retiros y licencia',
     'Reseña de BitGames: casino en vivo, reembolso en tragamonedas, apuestas deportivas, retiros y datos comprobados para Corea del Sur.',
     'BitGames reúne tragamonedas, mesas en vivo, juegos rápidos, apuestas deportivas y esports. Al revisar el lobby público, había 9.868 juegos, 522 de ellos en el casino en vivo.',
     'Esta reseña se centra en Corea del Sur y no confirma el acceso legal. El artículo 246 de su Código Penal sanciona el juego de azar, salvo una excepción limitada para el mero pasatiempo.',
@@ -122,7 +122,7 @@ export const copy = {
   ],
   it: [
     'Recensione BitGames: casinò e scommesse sportive',
-    'BitGames 2026: recensione, prelievi e licenza',
+    'BitGames 2027: recensione, prelievi e licenza',
     'Recensione BitGames: cashback sulle slot, casinò dal vivo, scommesse, prelievi e informazioni verificate per la Corea del Sud.',
     'BitGames riunisce slot, tavoli dal vivo, giochi rapidi, scommesse sportive ed esports. Al momento della verifica la lobby pubblica contava 9.868 giochi, di cui 522 nel casinò dal vivo.',
     'Questa recensione riguarda la Corea del Sud e non conferma l’accesso legale. L’articolo 246 del codice penale sudcoreano punisce in generale il gioco d’azzardo, salvo una stretta eccezione per il semplice passatempo.',
@@ -142,7 +142,7 @@ export const copy = {
   ],
   pl: [
     'BitGames: recenzja kasyna i zakładów sportowych',
-    'BitGames 2026: recenzja, wypłaty i licencja',
+    'BitGames 2027: recenzja, wypłaty i licencja',
     'Recenzja BitGames: cashback na automatach, kasyno na żywo, zakłady, wypłaty i informacje sprawdzone dla Korei Południowej.',
     'BitGames łączy automaty, stoły na żywo, szybkie gry, zakłady sportowe i esport. W chwili sprawdzenia publiczne lobby zawierało 9 868 gier, w tym 522 w kasynie na żywo.',
     'Recenzja dotyczy Korei Południowej i nie potwierdza legalnego dostępu. Art. 246 południowokoreańskiego kodeksu karnego co do zasady penalizuje hazard, z wąskim wyjątkiem dla zwykłej rozrywki.',
@@ -162,7 +162,7 @@ export const copy = {
   ],
   pt: [
     'Análise do casino e das apostas BitGames',
-    'BitGames 2026: análise, levantamentos e licença',
+    'BitGames 2027: análise, levantamentos e licença',
     'Análise da BitGames: cashback nas slots, casino ao vivo, apostas, levantamentos e dados confirmados para a Coreia do Sul.',
     'A BitGames reúne slots, mesas ao vivo, jogos rápidos, apostas desportivas e esports. Na data da revisão, o catálogo público incluía 9 868 jogos, dos quais 522 de casino ao vivo.',
     'Esta análise abrange a Coreia do Sul e não confirma o acesso legal. O artigo 246 do Código Penal sul-coreano pune os jogos de azar, com uma exceção limitada para mero passatempo.',
@@ -182,7 +182,7 @@ export const copy = {
   ],
   fr: [
     'Avis BitGames : casino et paris sportifs',
-    'BitGames 2026 : avis, retraits et licence',
+    'BitGames 2027 : avis, retraits et licence',
     'Avis BitGames : cashback sur les machines à sous, casino en direct, paris sportifs, retraits et informations vérifiées pour la Corée du Sud.',
     'BitGames réunit machines à sous, tables en direct, jeux rapides, paris sportifs et esport. Lors de notre vérification, le catalogue public indiquait 9 868 jeux, dont 522 dans le casino en direct.',
     'Cet avis porte sur la Corée du Sud et ne confirme pas l’accès légal. L’article 246 du Code pénal sud-coréen sanctionne les jeux d’argent, sauf exception limitée pour le simple passe-temps.',
@@ -202,7 +202,7 @@ export const copy = {
   ],
   hi: [
     'BitGames कैसीनो और स्पोर्ट्सबुक की समीक्षा',
-    'BitGames समीक्षा 2026: कैसीनो, निकासी और लाइसेंस',
+    'BitGames समीक्षा 2027: कैसीनो, निकासी और लाइसेंस',
     'BitGames का लाइव कैसीनो, स्लॉट कैशबैक, स्पोर्ट्सबुक और निकासी। जानें कि दक्षिण कोरिया के लिए किन बातों की पुष्टि हुई।',
     'BitGames में स्लॉट, लाइव डीलर टेबल, क्विक गेम, स्पोर्ट्स बेटिंग और ईस्पोर्ट्स हैं। जाँच के समय सार्वजनिक लॉबी में 9,868 गेम थे, जिनमें 522 लाइव कैसीनो की सूची में थे।',
     'यह समीक्षा दक्षिण कोरिया के लिए है और वैध पहुँच की पुष्टि नहीं करती। दक्षिण कोरिया की दंड संहिता की धारा 246 आम तौर पर जुए के लिए सज़ा का प्रावधान करती है। केवल साधारण मनोरंजन का सीमित अपवाद है।',
@@ -222,7 +222,7 @@ export const copy = {
   ],
   fi: [
     'BitGames-arvostelu: kasino ja vedonlyönti',
-    'BitGames 2026: arvostelu, kotiutukset ja pelilupa',
+    'BitGames 2027: arvostelu, kotiutukset ja pelilupa',
     'BitGames-arvostelu: kolikkopelien cashback, livekasino, vedonlyönti ja kotiutukset. Katso, mitä Etelä-Korean osalta pystyimme varmistamaan.',
     'BitGamesissa on kolikkopelejä, livepöytiä, pikapelejä, urheiluvedonlyöntiä ja e-urheilua. Tarkistushetkellä julkisessa aulassa oli 9 868 peliä, joista 522 oli livekasinon puolella.',
     'Arvostelu käsittelee Etelä-Koreaa eikä vahvista laillista pääsyä. Etelä-Korean rikoslain 246 §:ssä rahapelaaminen on lähtökohtaisesti rangaistavaa, lukuun ottamatta suppeaa ajanvietepoikkeusta.',

@@ -69,7 +69,7 @@ for (const [i, lang] of locales.entries()) {
   const template = read(`.${directory}brands/mafia/index.html`);
   const codeLocale = { en: 'en-US', pt: 'pt-PT' }[lang] || lang;
   const dateText = new Intl.DateTimeFormat(codeLocale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date));
-  const h1 = c.title.split(' 2026')[0];
+  const h1 = c.title.split(/ 20\d{2}/)[0];
   const currencies = '£/€/$';
   const percentage = new Intl.NumberFormat(codeLocale, { style: 'percent' });
   const number = new Intl.NumberFormat(codeLocale);

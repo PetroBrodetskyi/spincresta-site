@@ -1,15 +1,15 @@
 // SEO title, page heading, screenshot control, and primary CTA.
 export const sunPalaceHeadings = {
-  en: ['Sun Palace Casino Review 2026: Bonuses, Games & Payouts', 'Sun Palace Casino Review', 'Enlarge the Sun Palace screenshot', 'Play Now'],
-  de: ['Sun Palace Casino im Test 2026: Bonus, Spiele und Auszahlungen', 'Sun Palace Casino im Test', 'Screenshot von Sun Palace vergrößern', 'Jetzt spielen'],
-  es: ['Sun Palace Casino 2026: reseña, bonos y retiros', 'Reseña del casino Sun Palace', 'Ampliar la captura de Sun Palace', 'Jugar ahora'],
-  it: ['Sun Palace Casino 2026: recensione, bonus e prelievi', 'Recensione del casinò Sun Palace', 'Ingrandisci la schermata di Sun Palace', 'Gioca ora'],
-  pl: ['Kasyno Sun Palace 2026: recenzja, bonusy i wypłaty', 'Recenzja kasyna Sun Palace', 'Powiększ zrzut ekranu Sun Palace', 'Zagraj teraz'],
-  uk: ['Огляд казино Sun Palace 2026: бонуси, ігри й виплати', 'Огляд казино Sun Palace', 'Збільшити знімок екрана Sun Palace', 'Грати зараз'],
-  pt: ['Sun Palace Casino 2026: análise, bónus e levantamentos', 'Análise do casino Sun Palace', 'Ampliar a captura de ecrã do Sun Palace', 'Jogar agora'],
-  fr: ['Avis sur Sun Palace Casino 2026 : bonus, jeux et retraits', 'Avis sur le casino Sun Palace', 'Agrandir la capture d’écran de Sun Palace', 'Jouer'],
-  hi: ['Sun Palace कैसीनो की समीक्षा 2026: बोनस, गेम और निकासी', 'Sun Palace कैसीनो की समीक्षा', 'Sun Palace का स्क्रीनशॉट बड़ा करें', 'अभी खेलें'],
-  fi: ['Sun Palace -kasinoarvostelu 2026: bonukset, pelit ja kotiutukset', 'Sun Palace -kasinoarvostelu', 'Suurenna Sun Palacen kuvakaappaus', 'Pelaa'],
+  en: ['Sun Palace Casino Review 2027: Bonuses, Games & Payouts', 'Sun Palace Casino Review', 'Enlarge the Sun Palace screenshot', 'Play Now'],
+  de: ['Sun Palace Casino im Test 2027: Bonus, Spiele und Auszahlungen', 'Sun Palace Casino im Test', 'Screenshot von Sun Palace vergrößern', 'Jetzt spielen'],
+  es: ['Sun Palace Casino 2027: reseña, bonos y retiros', 'Reseña del casino Sun Palace', 'Ampliar la captura de Sun Palace', 'Jugar ahora'],
+  it: ['Sun Palace Casino 2027: recensione, bonus e prelievi', 'Recensione del casinò Sun Palace', 'Ingrandisci la schermata di Sun Palace', 'Gioca ora'],
+  pl: ['Kasyno Sun Palace 2027: recenzja, bonusy i wypłaty', 'Recenzja kasyna Sun Palace', 'Powiększ zrzut ekranu Sun Palace', 'Zagraj teraz'],
+  uk: ['Огляд казино Sun Palace 2027: бонуси, ігри й виплати', 'Огляд казино Sun Palace', 'Збільшити знімок екрана Sun Palace', 'Грати зараз'],
+  pt: ['Sun Palace Casino 2027: análise, bónus e levantamentos', 'Análise do casino Sun Palace', 'Ampliar a captura de ecrã do Sun Palace', 'Jogar agora'],
+  fr: ['Avis sur Sun Palace Casino 2027 : bonus, jeux et retraits', 'Avis sur le casino Sun Palace', 'Agrandir la capture d’écran de Sun Palace', 'Jouer'],
+  hi: ['Sun Palace कैसीनो की समीक्षा 2027: बोनस, गेम और निकासी', 'Sun Palace कैसीनो की समीक्षा', 'Sun Palace का स्क्रीनशॉट बड़ा करें', 'अभी खेलें'],
+  fi: ['Sun Palace -kasinoarvostelu 2027: bonukset, pelit ja kotiutukset', 'Sun Palace -kasinoarvostelu', 'Suurenna Sun Palacen kuvakaappaus', 'Pelaa'],
 };
 
 // SEO, overview, promotion rules, deposits, payouts, verification, catalog,

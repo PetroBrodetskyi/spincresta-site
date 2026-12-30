@@ -71,8 +71,8 @@ const sharedGameSections = market => [
 const markets = {
   uk: {
     slug: 'goldenbet-uk',
-    title: 'Goldenbet UK Review 2026 | UKGC Status & Safety',
-    description: 'Goldenbet UK review for 2026: UK access, UKGC licence checks, casino and sportsbook products, bonus rules, payments, withdrawals, KYC and safer alternatives.',
+    title: 'Goldenbet UK Review 2027 | UKGC Status & Safety',
+    description: 'Goldenbet UK review for 2027: UK access, UKGC licence checks, casino and sportsbook products, bonus rules, payments, withdrawals, KYC and safer alternatives.',
     keywords: 'Goldenbet UK review, Goldenbet UKGC licence, is Goldenbet legal in UK, Goldenbet bonus, Goldenbet withdrawal, Goldenbet casino review',
     h1: 'Goldenbet UK Review',
     intro: 'Goldenbet combines casino games, live tables, racing and sports betting in one account. This UK review checks the current product, public bonus rules, payments, withdrawals and KYC, while explaining the licensing and access details every British player should verify before registering.',
@@ -130,8 +130,8 @@ const markets = {
   },
   au: {
     slug: 'goldenbet-au',
-    title: 'Goldenbet Australia Review 2026 | ACMA Status & Safety',
-    description: 'Goldenbet Australia review for 2026: ACMA legality, casino and sportsbook access, AUD bonuses, payment rules, withdrawals, KYC and safer local alternatives.',
+    title: 'Goldenbet Australia Review 2027 | ACMA Status & Safety',
+    description: 'Goldenbet Australia review for 2027: ACMA legality, casino and sportsbook access, AUD bonuses, payment rules, withdrawals, KYC and safer local alternatives.',
     keywords: 'Goldenbet Australia review, Goldenbet AU, is Goldenbet legal in Australia, Goldenbet bonus Australia, Goldenbet withdrawal, Goldenbet casino review',
     h1: 'Goldenbet Australia Review',
     intro: 'Goldenbet publishes AUD promotions and combines casino, racing and sports betting in one account. This Australia review checks the current product, AUD offers, payments, withdrawals and KYC, while clearly explaining the ACMA rules and eligibility checks players should understand first.',

@@ -1,7 +1,7 @@
 // Localized review copy; the builder supplies shared labels, tables and KYC.
 export const cryptoReelsCopy = {
   pl: [
-    'Recenzja kasyna Crypto Reels|Crypto Reels 2026: recenzja, bonus i wypłaty w Bitcoinie|450% do 4 500 USD i żeton 75 USD przy wpłacie kryptowalutą',
+    'Recenzja kasyna Crypto Reels|Crypto Reels 2027: recenzja, bonus i wypłaty w Bitcoinie|450% do 4 500 USD i żeton 75 USD przy wpłacie kryptowalutą',
     'Crypto Reels oferuje automaty Realtime Gaming, gry stołowe, wideopokera i progresywne jackpoty. Bonus 450% jest przeznaczony na automaty, a żeton 75 USD wymaga kwalifikującej się pierwszej wpłaty kryptowalutą.',
     'Bonus na pierwszą wpłatę|Żeton przy wpłacie kryptowalutą|Minimalna wpłata|Maksymalna łączna stawka|Gry objęte ofertą|Tylko automaty bez progresywnych jackpotów sieciowych|Bez odrębnego limitu kuponu|10× wartość żetonu',
     'WELCOMECRYPTO daje 450% do 4 500 USD jednorazowo na pierwszą wpłatę. Minimum dla bonusu to 35 USD. Obrót wynosi 50×, a łączna stawka najwyżej 10 USD. Nadal obowiązuje ogólny limit wypłat. Nie można wypłacić samego bonusu.',
@@ -16,7 +16,7 @@ export const cryptoReelsCopy = {
     'Jaki bonus powitalny oferuje Crypto Reels?|Jak działa żeton 75 USD?|Jakie gry oferuje Crypto Reels?|Jak działają Comp Points?|Jakie są limity i opłaty wypłat Bitcoin?|Czy trzeba potwierdzić tożsamość?|Czy Crypto Reels ma licencję w USA?|Jakie narzędzia odpowiedzialnej gry są dostępne?',
   ],
   pt: [
-    'Análise do Crypto Reels|Crypto Reels 2026: análise, bónus e levantamentos em Bitcoin|450% até 4 500 USD e ficha de 75 USD com depósito em cripto',
+    'Análise do Crypto Reels|Crypto Reels 2027: análise, bónus e levantamentos em Bitcoin|450% até 4 500 USD e ficha de 75 USD com depósito em cripto',
     'O Crypto Reels oferece slots da Realtime Gaming, jogos de mesa, vídeo póquer e jackpots progressivos. O bónus de 450% aplica-se às slots, e a ficha de 75 USD exige um primeiro depósito elegível em cripto.',
     'Bónus do primeiro depósito|Ficha com depósito em cripto|Depósito mínimo|Aposta total máxima|Jogos elegíveis|Apenas slots, sem jackpots progressivos de rede|Sem limite próprio do cupão|10× o valor da ficha',
     'O código WELCOMECRYPTO dá 450% até 4 500 USD, uma vez no primeiro depósito. O mínimo para bónus é 35 USD. O requisito de aposta é 50× e a aposta total máxima é 10 USD. Mantém-se o limite geral de levantamento. Não se pode levantar o próprio bónus.',
@@ -31,7 +31,7 @@ export const cryptoReelsCopy = {
     'Qual é o bónus de boas-vindas do Crypto Reels?|Como funciona a ficha de 75 USD?|Que jogos oferece o Crypto Reels?|Como funcionam os Comp Points?|Quais os limites e comissões dos levantamentos em Bitcoin?|É obrigatório verificar a identidade?|O Crypto Reels tem licença nos EUA?|Que ferramentas de jogo responsável existem?',
   ],
   fr: [
-    'Avis sur Crypto Reels|Crypto Reels 2026 : avis, bonus et retraits en Bitcoin|450 % jusqu’à 4 500 USD et jeton de 75 USD avec un dépôt crypto',
+    'Avis sur Crypto Reels|Crypto Reels 2027 : avis, bonus et retraits en Bitcoin|450 % jusqu’à 4 500 USD et jeton de 75 USD avec un dépôt crypto',
     'Crypto Reels propose des machines à sous Realtime Gaming, des jeux de table, du vidéo poker et des jackpots progressifs. Le bonus de 450 % vaut pour les machines à sous. Le jeton de 75 USD nécessite un premier dépôt en crypto admissible.',
     'Bonus du premier dépôt|Jeton avec dépôt crypto|Dépôt minimum|Mise totale maximale|Jeux admissibles|Machines à sous uniquement, hors progressifs de réseau|Pas de plafond propre au coupon|10× la valeur du jeton',
     'WELCOMECRYPTO donne 450 % jusqu’à 4 500 USD, une fois au premier dépôt. Les bonus exigent 35 USD minimum. Le volume de mises est de 50× et la mise totale maximale de 10 USD. Le plafond général de retrait reste en vigueur. Le bonus lui-même ne peut pas être retiré.',
@@ -46,7 +46,7 @@ export const cryptoReelsCopy = {
     'Quel est le bonus de bienvenue de Crypto Reels ?|Comment fonctionne le jeton de 75 USD ?|Quels jeux propose Crypto Reels ?|Comment fonctionnent les Comp Points ?|Quels sont les plafonds et frais de retrait Bitcoin ?|La vérification d’identité est-elle obligatoire ?|Crypto Reels est-il autorisé aux États-Unis ?|Quels outils de jeu responsable sont proposés ?',
   ],
   hi: [
-    'Crypto Reels कैसीनो की समीक्षा|Crypto Reels 2026: समीक्षा, बोनस और Bitcoin निकासी|4,500 USD तक 450% और क्रिप्टो जमा पर 75 USD की चिप',
+    'Crypto Reels कैसीनो की समीक्षा|Crypto Reels 2027: समीक्षा, बोनस और Bitcoin निकासी|4,500 USD तक 450% और क्रिप्टो जमा पर 75 USD की चिप',
     'Crypto Reels पर Realtime Gaming के स्लॉट, टेबल गेम, वीडियो पोकर और प्रोग्रेसिव जैकपॉट हैं। 450% बोनस सिर्फ़ स्लॉट के लिए है। 75 USD की चिप के लिए शर्तें पूरी करने वाली पहली क्रिप्टो जमा चाहिए।',
     'पहली जमा का बोनस|क्रिप्टो जमा की चिप|न्यूनतम जमा|अधिकतम कुल दाँव|शामिल गेम|केवल स्लॉट, नेटवर्क प्रोग्रेसिव शामिल नहीं|कूपन की अलग सीमा नहीं|चिप के मूल्य का 10 गुना',
     'WELCOMECRYPTO पहली जमा पर एक बार 4,500 USD तक 450% देता है। बोनस के लिए कम से कम 35 USD जमा चाहिए। दाँव की शर्त 50× है और कुल दाँव 10 USD तक हो सकता है। नियमित निकासी सीमा लागू है और बोनस की रकम सीधे नहीं निकाली जा सकती।',
@@ -61,7 +61,7 @@ export const cryptoReelsCopy = {
     'Crypto Reels का स्वागत बोनस क्या है?|75 USD की चिप कैसे मिलती है?|कौन-से गेम उपलब्ध हैं?|Comp Points कैसे काम करते हैं?|Bitcoin निकासी पर क्या सीमाएँ और शुल्क हैं?|क्या पहचान की जाँच ज़रूरी है?|क्या Crypto Reels के पास अमेरिकी लाइसेंस है?|ज़िम्मेदार खेल के लिए क्या सुविधाएँ हैं?',
   ],
   fi: [
-    'Crypto Reels -kasinoarvostelu|Crypto Reels 2026: bonus ja Bitcoin-kotiutukset|450 % jopa 4 500 dollariin ja 75 dollarin pelimerkki kryptotalletuksella',
+    'Crypto Reels -kasinoarvostelu|Crypto Reels 2027: bonus ja Bitcoin-kotiutukset|450 % jopa 4 500 dollariin ja 75 dollarin pelimerkki kryptotalletuksella',
     'Crypto Reels tarjoaa Realtime Gamingin kolikkopelejä, pöytäpelejä, videopokeria ja progressiivisia jättipotteja. 450 %:n bonus koskee kolikkopelejä. 75 dollarin pelimerkki edellyttää ehdot täyttävää ensitalletusta kryptovaluutalla.',
     'Ensitalletusbonus|Pelimerkki kryptotalletuksesta|Vähimmäistalletus|Suurin kokonaispanos|Tarjouksen pelit|Vain kolikkopelit ilman verkon progressiivisia jättipotteja|Ei kuponkikohtaista rajaa|10× pelimerkin arvo',
     'WELCOMECRYPTO antaa ensitalletuksesta kerran 450 % enintään 4 500 dollariin. Talletusbonuksen minimi on 35 dollaria. Kierrätys on 50× ja kokonaispanos enintään 10 dollaria. Yleinen kotiutusraja pysyy voimassa. Bonusrahaa ei voi kotiuttaa sellaisenaan.',
@@ -76,7 +76,7 @@ export const cryptoReelsCopy = {
     'Mikä on Crypto Reelsin tervetulobonus?|Miten 75 dollarin pelimerkki toimii?|Mitä pelejä Crypto Reels tarjoaa?|Miten Comp Points -pisteet toimivat?|Mitkä ovat Bitcoin-kotiutusten rajat ja maksut?|Vaaditaanko henkilöllisyystodistus?|Onko Crypto Reelsillä lupa Yhdysvalloissa?|Mitä vastuullisen pelaamisen työkaluja on?',
   ],
   en: [
-    'Crypto Reels Casino Review|Crypto Reels Review 2026: 450% Bonus & Bitcoin Payouts|450% up to $4,500 + $75 Free Chip with Crypto',
+    'Crypto Reels Casino Review|Crypto Reels Review 2027: 450% Bonus & Bitcoin Payouts|450% up to $4,500 + $75 Free Chip with Crypto',
     'Crypto Reels offers Realtime Gaming slots, table games, video poker and progressive jackpots. The 450% welcome match applies to slots, while the separate $75 chip requires a qualifying first deposit in crypto. The published Bitcoin withdrawal minimum is $50.',
     'First-deposit match|Crypto chip|Minimum deposit|Maximum total bet|Eligible games|Slots only; network progressives excluded|No separate cap for the match|10× the chip',
     'WELCOMECRYPTO credits 450% up to $4,500 once, on the first deposit. Deposit promotions require at least $35. The match has 50× wagering and a $10 total-bet limit. The coupon itself has no separate winnings cap, but the regular withdrawal limit still applies. The bonus credit cannot be withdrawn.',
@@ -91,7 +91,7 @@ export const cryptoReelsCopy = {
     'What is the Crypto Reels welcome bonus?|How does the $75 crypto chip work?|Which games does Crypto Reels offer?|How do Comp Points work at Crypto Reels?|What are the Bitcoin withdrawal limits and fees?|Does Crypto Reels verify your identity?|Does Crypto Reels have a U.S. gambling license?|Which responsible gambling tools does Crypto Reels offer?',
   ],
   uk: [
-    'Огляд казино Crypto Reels|Огляд Crypto Reels 2026: бонус 450% і виплати Bitcoin|450% до 4 500 $ і фішка 75 $ за криптодепозит',
+    'Огляд казино Crypto Reels|Огляд Crypto Reels 2027: бонус 450% і виплати Bitcoin|450% до 4 500 $ і фішка 75 $ за криптодепозит',
     'У Crypto Reels є слоти Realtime Gaming, настільні ігри, відеопокер і прогресивні джекпоти. Бонус 450% діє на слоти, а фішку на 75 $ дають за перший криптодепозит, який відповідає умовам акції. Опублікований мінімум виплати у Bitcoin — 50 $.',
     'Бонус за перший депозит|Фішка за криптодепозит|Мінімальний депозит|Максимальна сумарна ставка|Дозволені ігри|Лише слоти, без мережевих прогресивних джекпотів|Без окремого ліміту за купоном|10× від номіналу фішки',
     'WELCOMECRYPTO дає 450% до 4 500 $ один раз, на перший депозит. Для депозитних бонусів потрібно від 35 $. Відіграш — 50×, максимальна сумарна ставка — 10 $. Купон не має окремого ліміту на виграш, але загальні ліміти виплат діють. Сам бонус вивести не можна.',
@@ -106,7 +106,7 @@ export const cryptoReelsCopy = {
     'Який вітальний бонус у Crypto Reels?|Як отримати фішку на 75 $ за криптодепозит?|Які ігри є в Crypto Reels?|Як працюють бали Comp Points?|Які ліміти й комісії для виплат у Bitcoin?|Чи потрібна перевірка особи?|Чи є в Crypto Reels ліцензія штату США?|Які інструменти відповідальної гри доступні?',
   ],
   de: [
-    'Crypto Reels Casino im Test|Crypto Reels 2026: Bonus und Bitcoin-Auszahlungen|450 % bis 4.500 USD + 75 USD Gratisguthaben bei Krypto-Einzahlung',
+    'Crypto Reels Casino im Test|Crypto Reels 2027: Bonus und Bitcoin-Auszahlungen|450 % bis 4.500 USD + 75 USD Gratisguthaben bei Krypto-Einzahlung',
     'Crypto Reels bietet Slots von Realtime Gaming, Tischspiele, Videopoker und progressive Jackpots. Der Bonus von 450 % auf die erste Einzahlung gilt für Slots. Die zusätzlichen 75 USD setzen eine qualifizierende Krypto-Einzahlung voraus.',
     'Bonus zur ersten Einzahlung|Gratisguthaben bei Krypto-Einzahlung|Mindesteinzahlung|Maximaler Gesamteinsatz|Zugelassene Spiele|Nur Slots, keine vernetzten progressiven Jackpots|Kein separates Auszahlungslimit für den Bonuscode|10× das Gratisguthaben',
     'WELCOMECRYPTO gilt einmalig: 450 % bis 4.500 USD zur ersten Einzahlung. Für Einzahlungsboni sind 35 USD nötig. Es gelten 50-facher Umsatz und 10 USD maximaler Gesamteinsatz. Das Wochenlimit gilt weiterhin, auch wenn der Coupon kein eigenes Auszahlungslimit hat. Bonusguthaben ist nicht direkt auszahlbar.',
@@ -121,7 +121,7 @@ export const cryptoReelsCopy = {
     'Welchen Willkommensbonus bietet Crypto Reels?|Wie erhält man die 75 USD Gratisguthaben?|Welche Spiele bietet Crypto Reels?|Wie funktionieren Comp Points?|Welche Limits und Gebühren gelten für Bitcoin-Auszahlungen?|Ist eine Identitätsprüfung nötig?|Hat Crypto Reels eine Lizenz in den USA?|Welche Spielerschutzfunktionen gibt es?',
   ],
   es: [
-    'Reseña de Crypto Reels|Crypto Reels 2026: reseña, bono y retiros en Bitcoin|450 % hasta 4.500 USD y ficha de 75 USD con cripto',
+    'Reseña de Crypto Reels|Crypto Reels 2027: reseña, bono y retiros en Bitcoin|450 % hasta 4.500 USD y ficha de 75 USD con cripto',
     'Crypto Reels ofrece tragamonedas de Realtime Gaming, juegos de mesa, video póker y premios progresivos. El bono del 450 % solo se usa en tragamonedas, y la ficha de 75 USD requiere un primer depósito en cripto que cumpla las condiciones.',
     'Bono del primer depósito|Ficha con depósito en cripto|Depósito mínimo|Apuesta total máxima|Juegos válidos|Solo tragamonedas, sin progresivos de red|Sin tope propio del cupón|10× el valor de la ficha',
     'WELCOMECRYPTO da un 450 % hasta 4.500 USD una vez, en el primer depósito. El mínimo para bonos es de 35 USD. El requisito de apuesta es 50× y la apuesta total máxima es de 10 USD. Sigue rigiendo el límite general de retiro. El importe del bono no se puede retirar.',
@@ -136,7 +136,7 @@ export const cryptoReelsCopy = {
     '¿Cuál es el bono de bienvenida de Crypto Reels?|¿Cómo funciona la ficha de 75 USD?|¿Qué juegos ofrece Crypto Reels?|¿Cómo funcionan los Comp Points?|¿Qué límites y comisiones tienen los retiros en Bitcoin?|¿Es obligatorio verificar la identidad?|¿Tiene Crypto Reels licencia en Estados Unidos?|¿Qué herramientas de juego responsable ofrece?',
   ],
   it: [
-    'Recensione di Crypto Reels|Crypto Reels 2026: recensione, bonus e prelievi in Bitcoin|450% fino a 4.500 USD e fiche da 75 USD con deposito in criptovaluta',
+    'Recensione di Crypto Reels|Crypto Reels 2027: recensione, bonus e prelievi in Bitcoin|450% fino a 4.500 USD e fiche da 75 USD con deposito in criptovaluta',
     'Crypto Reels offre slot di Realtime Gaming, giochi da tavolo, video poker e jackpot progressivi. Il bonus del 450% vale per le slot. La fiche da 75 USD richiede un primo deposito idoneo in criptovaluta.',
     'Bonus sul primo deposito|Fiche con deposito in criptovaluta|Deposito minimo|Puntata totale massima|Giochi ammessi|Solo slot, senza jackpot progressivi di rete|Nessun tetto proprio del coupon|10× il valore della fiche',
     'WELCOMECRYPTO offre il 450% fino a 4.500 USD una volta sul primo deposito. Per i bonus servono almeno 35 USD. Il requisito di puntata è di 50× e la puntata totale massima di 10 USD. Il limite generale dei prelievi resta valido. L’importo del bonus non è prelevabile.',

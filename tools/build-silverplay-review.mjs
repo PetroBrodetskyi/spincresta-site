@@ -4,7 +4,7 @@ import fs from 'node:fs';
 // Country availability is maintained in scripts/brands.js from the supplied geo sheet.
 const file = 'brands/silverplay/index.html';
 const old = fs.readFileSync(file, 'utf8');
-const title = 'SilverPlay Review 2026: Bonus Codes, KYC & Withdrawals';
+const title = 'SilverPlay Review 2027: Bonus Codes, KYC & Withdrawals';
 const description = 'SilverPlay review: 300% up to €2,500 + 250 spins, exact bonus codes, 35x wagering, KYC, withdrawals and payment methods including Visa, Skrill and Neteller.';
 const url = 'https://spincresta.com/brands/silverplay/';
 const capture = 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto,w_1600/v1788687510/spincresta/brands/silverplay/main-page/silverplay-page_nglrsy';

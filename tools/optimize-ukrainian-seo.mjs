@@ -36,18 +36,18 @@ const replaceMeta = (html, selector, value) => html.replace(
 );
 
 const serviceTitles = {
-  '/uk/': 'Онлайн-казино й огляди 2026 | SpinCresta',
+  '/uk/': 'Онлайн-казино й огляди 2027 | SpinCresta',
   '/uk/about/': 'Про SpinCresta | Редакційна методологія',
   '/uk/blog/': 'Гіди онлайн-казино | Блог SpinCresta',
   '/uk/casinos-and-betting/': 'Казино та букмекерські сайти | SpinCresta',
   '/uk/exclusive-offers/': 'Ексклюзивні пропозиції казино | SpinCresta',
-  '/uk/new-casinos/': 'Нові онлайн-казино 2026 | SpinCresta',
+  '/uk/new-casinos/': 'Нові онлайн-казино 2027 | SpinCresta',
   '/uk/online-casinos/': 'Онлайн-казино за країнами | SpinCresta',
-  '/uk/payment-methods/': 'Способи оплати в казино | Гід 2026',
+  '/uk/payment-methods/': 'Способи оплати в казино | Гід 2027',
   '/uk/privacy-policy/': 'Політика конфіденційності | SpinCresta',
   '/uk/responsible-gambling/': 'Відповідальна гра | Гід SpinCresta',
-  '/uk/top-casinos/': 'Найкращі онлайн-казино 2026 | SpinCresta',
-  '/uk/top-rated/': 'Найвище оцінені казино 2026 | SpinCresta',
+  '/uk/top-casinos/': 'Найкращі онлайн-казино 2027 | SpinCresta',
+  '/uk/top-rated/': 'Найвище оцінені казино 2027 | SpinCresta',
 };
 const serviceDescriptions = {
   '/uk/': 'Порівнюйте онлайн-казино, бонуси, способи оплати, виплати та гіди за країнами. Перед реєстрацією перевіряйте доступність і актуальні умови.',
@@ -74,13 +74,13 @@ for (const file of files) {
   if (brandMatch) {
     const name = brandNames.get(brandMatch[1]) || plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || brandMatch[1]);
     const casinoName = /\bcasino\b/i.test(name) ? name : `${name} Casino`;
-    title = `${casinoName}: огляд 2026 | Бонуси та виплати`;
-    if (title.length > 65) title = `${casinoName}: огляд і бонуси 2026`;
-    if (title.length > 65) title = `${name}: огляд казино 2026`;
+    title = `${casinoName}: огляд 2027 | Бонуси та виплати`;
+    if (title.length > 65) title = `${casinoName}: огляд і бонуси 2027`;
+    if (title.length > 65) title = `${name}: огляд казино 2027`;
     description = `${name}: бонуси, ігри, способи оплати, виплати, KYC, мобільна версія та доступність. Перед грою перевірте актуальні умови.`;
   } else if (countryCode) {
     const country = regionNames.of(regionCode(countryCode)) || countryCode;
-    title = `${country}: найкращі онлайн-казино 2026`;
+    title = `${country}: найкращі онлайн-казино 2027`;
     if (currentDescription.length > 170) {
       description = `Порівняйте онлайн-казино для гравців з країни ${country}: бонуси, способи оплати, виплати, доступність і відповідальну гру.`;
     }

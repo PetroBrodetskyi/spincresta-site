@@ -2,7 +2,7 @@
 const fields = ['title', 'overview', 'standard', 'crypto', 'spins', 'terms', 'games', 'rewards', 'payments', 'identity', 'trust', 'support', 'inactivity', 'labels', 'questions'];
 const rows = {
   en: [
-    'Ducky Luck Review 2026: Bonuses, Games & Withdrawals',
+    'Ducky Luck Review 2027: Bonuses, Games & Withdrawals',
     'Ducky Luck is a casino with slots, video poker, crash games, and a separate Fresh Deck live lobby. The two welcome packages cover three qualifying deposits, but use different wagering multipliers. The published payout methods and limits depend on the account and location.',
     '500% on each of the first three qualifying deposits: up to $2,500 per deposit and $7,500 in total. Wager the deposit and bonus together 30×.',
     '600% on each of the first three qualifying crypto deposits: up to $3,000 per deposit and $9,000 in total. Wager the deposit and bonus together 40×.',
@@ -19,7 +19,7 @@ const rows = {
     'What are the Ducky Luck welcome packages?|How long do Ducky Luck withdrawals take?|Does Ducky Luck require identity verification?|Is Ducky Luck licensed in the United States?'
   ],
   uk: [
-    'Огляд Ducky Luck 2026: бонуси, ігри та виплати',
+    'Огляд Ducky Luck 2027: бонуси, ігри та виплати',
     'Ducky Luck — казино зі слотами, відеопокером, краш-іграми й окремим лобі Fresh Deck. Обидва вітальні пакети охоплюють три депозити, але мають різні вимоги до відіграшу. Способи й ліміти виплат залежать від акаунта та місця перебування.',
     '500% на кожен із перших трьох депозитів, що відповідають умовам: до 2 500 $ за депозит і до 7 500 $ загалом. Депозит і бонус разом потрібно відіграти 30×.',
     '600% на кожен із перших трьох криптодепозитів, що відповідають умовам: до 3 000 $ за депозит і до 9 000 $ загалом. Депозит і бонус разом потрібно відіграти 40×.',
@@ -36,7 +36,7 @@ const rows = {
     'Які вітальні бонуси має Ducky Luck?|Скільки триває виплата в Ducky Luck?|Чи потрібна перевірка особи в Ducky Luck?|Чи має Ducky Luck ліцензію у США?'
   ],
   de: [
-    'Ducky Luck Test 2026: Boni, Spiele und Auszahlungen',
+    'Ducky Luck Test 2027: Boni, Spiele und Auszahlungen',
     'Ducky Luck bietet Slots, Videopoker, Crash-Spiele und eine separate Fresh-Deck-Lobby. Beide Willkommenspakete gelten für drei qualifizierte Einzahlungen, aber mit unterschiedlichen Umsatzanforderungen. Auszahlungsmethoden und Limits hängen vom Konto und Wohnort ab.',
     '500 % auf jede der ersten drei qualifizierten Einzahlungen, bis zu 2.500 USD pro Einzahlung und insgesamt 7.500 USD. Einzahlung und Bonus sind zusammen 30-fach umzusetzen.',
     '600 % auf jede der ersten drei qualifizierten Krypto-Einzahlungen, bis zu 3.000 USD pro Einzahlung und insgesamt 9.000 USD. Einzahlung und Bonus sind zusammen 40-fach umzusetzen.',
@@ -53,7 +53,7 @@ const rows = {
     'Welche Willkommensboni gibt es bei Ducky Luck?|Wie lange dauern Auszahlungen bei Ducky Luck?|Verlangt Ducky Luck eine Identitätsprüfung?|Hat Ducky Luck eine US-Lizenz?'
   ],
   es: [
-    'Reseña de Ducky Luck 2026: bonos, juegos y retiros',
+    'Reseña de Ducky Luck 2027: bonos, juegos y retiros',
     'Ducky Luck ofrece tragamonedas, video póquer, juegos crash y una sala en vivo de Fresh Deck. Los dos paquetes de bienvenida cubren tres depósitos válidos con distintos requisitos de apuesta. Los métodos y límites de retiro dependen de la cuenta y la ubicación.',
     '500 % en cada uno de los tres primeros depósitos válidos: hasta 2.500 USD por depósito y 7.500 USD en total. Hay que apostar 30 veces el depósito más el bono.',
     '600 % en cada uno de los tres primeros depósitos válidos en criptomonedas: hasta 3.000 USD por depósito y 9.000 USD en total. Hay que apostar 40 veces el depósito más el bono.',
@@ -70,7 +70,7 @@ const rows = {
     '¿Qué bonos de bienvenida ofrece Ducky Luck?|¿Cuánto tardan los retiros de Ducky Luck?|¿Ducky Luck exige verificar la identidad?|¿Tiene Ducky Luck licencia en Estados Unidos?'
   ],
   it: [
-    'Recensione Ducky Luck 2026: bonus, giochi e prelievi',
+    'Recensione Ducky Luck 2027: bonus, giochi e prelievi',
     'Ducky Luck offre slot, video poker, giochi crash e una lobby dal vivo di Fresh Deck. Entrambi i pacchetti di benvenuto coprono tre depositi idonei, con requisiti di puntata diversi. Metodi e limiti di prelievo dipendono dal conto e dal luogo.',
     '500% su ciascuno dei primi tre depositi idonei, fino a 2.500 USD per deposito e 7.500 USD in totale. Occorre puntare 30 volte la somma di deposito e bonus.',
     '600% su ciascuno dei primi tre depositi idonei in criptovaluta, fino a 3.000 USD per deposito e 9.000 USD in totale. Occorre puntare 40 volte la somma di deposito e bonus.',
@@ -87,7 +87,7 @@ const rows = {
     'Quali sono i bonus di benvenuto di Ducky Luck?|Quanto richiedono i prelievi di Ducky Luck?|Ducky Luck richiede la verifica dell’identità?|Ducky Luck ha una licenza negli Stati Uniti?'
   ],
   pl: [
-    'Recenzja Ducky Luck 2026: bonusy, gry i wypłaty',
+    'Recenzja Ducky Luck 2027: bonusy, gry i wypłaty',
     'Ducky Luck oferuje automaty, wideopokera, gry crash i osobne kasyno na żywo Fresh Deck. Oba pakiety powitalne obejmują trzy kwalifikujące się wpłaty, lecz mają różne wymagania obrotu. Metody i limity wypłat zależą od konta i lokalizacji.',
     '500% od każdej z pierwszych trzech kwalifikujących się wpłat: do 2 500 USD na wpłatę i 7 500 USD łącznie. Sumę wpłaty i bonusu trzeba obrócić 30 razy.',
     '600% od każdej z pierwszych trzech kwalifikujących się wpłat w kryptowalucie: do 3 000 USD na wpłatę i 9 000 USD łącznie. Sumę wpłaty i bonusu trzeba obrócić 40 razy.',
@@ -104,7 +104,7 @@ const rows = {
     'Jakie bonusy powitalne ma Ducky Luck?|Ile trwają wypłaty z Ducky Luck?|Czy Ducky Luck wymaga weryfikacji tożsamości?|Czy Ducky Luck ma licencję w Stanach Zjednoczonych?'
   ],
   pt: [
-    'Análise da Ducky Luck 2026: bónus, jogos e levantamentos',
+    'Análise da Ducky Luck 2027: bónus, jogos e levantamentos',
     'A Ducky Luck tem slots, vídeo póquer, jogos crash e uma sala ao vivo da Fresh Deck. Os dois pacotes de boas-vindas abrangem três depósitos elegíveis, mas têm requisitos de aposta diferentes. Os métodos e limites de levantamento variam por conta e localização.',
     '500% em cada um dos primeiros três depósitos elegíveis, até 2 500 USD por depósito e 7 500 USD no total. É preciso apostar 30 vezes a soma do depósito e do bónus.',
     '600% em cada um dos primeiros três depósitos elegíveis em criptomoeda, até 3 000 USD por depósito e 9 000 USD no total. É preciso apostar 40 vezes a soma do depósito e do bónus.',
@@ -121,7 +121,7 @@ const rows = {
     'Que bónus de boas-vindas oferece a Ducky Luck?|Quanto demoram os levantamentos na Ducky Luck?|A Ducky Luck exige verificação de identidade?|A Ducky Luck tem licença nos Estados Unidos?'
   ],
   fr: [
-    'Avis Ducky Luck 2026 : bonus, jeux et retraits',
+    'Avis Ducky Luck 2027 : bonus, jeux et retraits',
     'Ducky Luck propose des machines à sous, du vidéo poker, des jeux crash et un espace en direct Fresh Deck. Les deux offres de bienvenue couvrent trois dépôts éligibles, avec des exigences de mise différentes. Les moyens et plafonds de retrait varient selon le compte et le lieu de résidence.',
     '500 % sur chacun des trois premiers dépôts éligibles, jusqu’à 2 500 USD par dépôt et 7 500 USD au total. Il faut miser 30 fois le montant cumulé du dépôt et du bonus.',
     '600 % sur chacun des trois premiers dépôts éligibles en cryptomonnaie, jusqu’à 3 000 USD par dépôt et 9 000 USD au total. Il faut miser 40 fois le montant cumulé du dépôt et du bonus.',
@@ -138,7 +138,7 @@ const rows = {
     'Quels bonus de bienvenue propose Ducky Luck ?|Quels sont les délais de retrait chez Ducky Luck ?|Ducky Luck vérifie-t-il l’identité ?|Ducky Luck possède-t-il une licence aux États-Unis ?'
   ],
   hi: [
-    'Ducky Luck समीक्षा 2026: बोनस, गेम और निकासी',
+    'Ducky Luck समीक्षा 2027: बोनस, गेम और निकासी',
     'Ducky Luck में स्लॉट, वीडियो पोकर, क्रैश गेम और अलग Fresh Deck लाइव लॉबी है। दोनों वेलकम पैकेज तीन योग्य जमाओं पर मिलते हैं, लेकिन दाँव की शर्तें अलग हैं। निकासी के तरीके और सीमाएँ खाते और स्थान पर निर्भर हैं।',
     'पहले तीन योग्य जमाओं में से हर एक पर 500%: प्रति जमा 2,500 USD और कुल 7,500 USD तक। जमा और बोनस की कुल राशि 30 बार दाँव पर लगानी होती है।',
     'पहले तीन योग्य क्रिप्टो जमाओं में से हर एक पर 600%: प्रति जमा 3,000 USD और कुल 9,000 USD तक। जमा और बोनस की कुल राशि 40 बार दाँव पर लगानी होती है।',
@@ -155,7 +155,7 @@ const rows = {
     'Ducky Luck के वेलकम बोनस क्या हैं?|Ducky Luck में निकासी में कितना समय लगता है?|क्या Ducky Luck में पहचान की जाँच होती है?|क्या Ducky Luck को अमेरिका में लाइसेंस मिला है?'
   ],
   fi: [
-    'Ducky Luck -arvostelu 2026: bonukset, pelit ja kotiutukset',
+    'Ducky Luck -arvostelu 2027: bonukset, pelit ja kotiutukset',
     'Ducky Luck tarjoaa kolikkopelejä, videopokeria, crash-pelejä ja erillisen Fresh Deck -livekasinon. Molemmat tervetuliaistarjoukset koskevat kolmea ehdot täyttävää talletusta, mutta kierrätysvaatimukset eroavat toisistaan. Kotiutustavat ja rajat riippuvat tilistä ja sijainnista.',
     '500 % kolmesta ensimmäisestä ehdot täyttävästä talletuksesta, enintään 2 500 USD talletusta kohden ja 7 500 USD yhteensä. Talletus ja bonus kierrätetään yhdessä 30 kertaa.',
     '600 % kolmesta ensimmäisestä ehdot täyttävästä kryptotalletuksesta, enintään 3 000 USD talletusta kohden ja 9 000 USD yhteensä. Talletus ja bonus kierrätetään yhdessä 40 kertaa.',

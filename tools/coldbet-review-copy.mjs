@@ -40,7 +40,7 @@ export const comparison = {
 
 const text = {
   en: [
-    'ColdBet Casino & Sportsbook Review 2026',
+    'ColdBet Casino & Sportsbook Review 2027',
     'ColdBet review: four casino deposit bonuses, 150 free spins, a separate sports offer, 3× deposit wagering for withdrawals, and Curaçao licensing.',
     headlines.en,
     'ColdBet combines a sportsbook, esports, slots, and live dealer games. The casino package covers four qualifying deposits, while the sportsbook has a separate first-deposit offer. ColdBet also applies a deposit wagering rule to withdrawals without a bonus.',
@@ -64,7 +64,7 @@ const text = {
     'The casino offer has a 35× bonus requirement, and the cashier rules require 3× deposit wagering. Do not treat a Curaçao certificate or a country listing as a local license.',
   ],
   de: [
-    'ColdBet Casino und Sportwetten im Test 2026',
+    'ColdBet Casino und Sportwetten im Test 2027',
     'ColdBet im Überblick: vier Casinoboni, 150 Freispiele, ein eigener Sportbonus, dreifacher Einzahlungsumsatz bei Auszahlungen und die Curaçao-Lizenz.',
     headlines.de,
     'ColdBet bietet Sportwetten, E-Sport, Slots und Spiele mit Live-Dealern. Das Casinopaket gilt für vier qualifizierende Einzahlungen. Für Sportwetten gibt es einen eigenen Ersteinzahlungsbonus. Auch Auszahlungen ohne Bonus unterliegen einer Umsatzbedingung.',
@@ -88,7 +88,7 @@ const text = {
     'Der Casinobonus muss 35-mal, eingezahltes Geld vor einer Auszahlung dreimal umgesetzt werden. Ein Curaçao-Zertifikat oder ein Ländereintrag ist keine lokale Zulassung.',
   ],
   es: [
-    'ColdBet: reseña del casino y las apuestas 2026',
+    'ColdBet: reseña del casino y las apuestas 2027',
     'Reseña de ColdBet: cuatro bonos de casino, 150 tiradas gratis, oferta deportiva separada, requisitos de retiro y licencia de Curazao.',
     headlines.es,
     'ColdBet reúne apuestas deportivas, esports, tragaperras y casino en vivo. El paquete del casino cubre cuatro depósitos elegibles; las apuestas tienen su propia oferta de primer depósito. Los retiros sin bono también están sujetos a un requisito de apuesta.',
@@ -112,7 +112,7 @@ const text = {
     'El bono de casino exige apostar 35 veces y el retiro puede exigir apostar tres veces el depósito. El certificado de Curazao o un país en el catálogo no equivalen a una licencia local.',
   ],
   it: [
-    'ColdBet: recensione di casinò e scommesse 2026',
+    'ColdBet: recensione di casinò e scommesse 2027',
     'Recensione ColdBet: quattro bonus casinò, 150 giri gratis, offerta sport separata, requisiti per i prelievi e licenza di Curaçao.',
     headlines.it,
     'ColdBet offre scommesse sportive, esport, slot e tavoli con croupier dal vivo. Il pacchetto casinò copre quattro depositi idonei, con un’offerta separata per il primo deposito sport. Anche senza bonus, i prelievi sono soggetti a un requisito di puntata.',
@@ -136,7 +136,7 @@ const text = {
     'Il bonus casinò va puntato 35 volte e il prelievo può richiedere tre volte il deposito. Il certificato di Curaçao e l’elenco dei mercati non costituiscono una licenza locale.',
   ],
   pl: [
-    'ColdBet: recenzja kasyna i zakładów sportowych 2026',
+    'ColdBet: recenzja kasyna i zakładów sportowych 2027',
     'Recenzja ColdBet: bonusy za cztery wpłaty, 150 darmowych spinów, osobna oferta sportowa, zasady wypłat i licencja Curaçao.',
     headlines.pl,
     'ColdBet oferuje zakłady sportowe, esport, automaty i stoły z krupierem na żywo. Pakiet kasynowy dotyczy czterech kwalifikujących się wpłat, a zakłady mają osobną ofertę na pierwszą wpłatę. Warunek obrotu dotyczy też wypłat bez bonusu.',
@@ -160,7 +160,7 @@ const text = {
     'Bonus kasyna wymaga 35-krotnego obrotu, a wypłata może wymagać trzykrotnego obrotu wpłatą. Certyfikat Curaçao ani obecność kraju w katalogu nie oznaczają lokalnego zezwolenia.',
   ],
   uk: [
-    'ColdBet: огляд казино та ставок на спорт 2026',
+    'ColdBet: огляд казино та ставок на спорт 2027',
     'Огляд ColdBet: бонуси за чотири депозити, 150 фріспінів, окрема пропозиція на спорт, правила виплат і ліцензія Кюрасао.',
     headlines.uk,
     'ColdBet пропонує ставки на спорт і кіберспорт, слоти та ігри з живими дилерами. Вітальний пакет казино охоплює чотири депозити, а спорт має окремий бонус за перше поповнення. Вимога до відіграшу депозиту діє і для виплат без бонусу.',
@@ -184,7 +184,7 @@ const text = {
     'Бонус казино має 35-кратний відіграш, а виплата може вимагати трикратного відіграшу депозиту. Сертифікат Кюрасао чи наявність країни в каталозі не означають місцевої ліцензії.',
   ],
   pt: [
-    'ColdBet: análise do casino e das apostas 2026',
+    'ColdBet: análise do casino e das apostas 2027',
     'Análise da ColdBet: quatro bónus de depósito, 150 jogadas grátis, oferta desportiva, regras de levantamento e licença de Curaçau.',
     headlines.pt,
     'A ColdBet reúne apostas desportivas, esports, slots e jogos com crupiê ao vivo. O pacote do casino abrange quatro depósitos elegíveis e as apostas têm uma oferta de primeiro depósito separada. Os levantamentos sem bónus também têm um requisito de aposta.',
@@ -208,7 +208,7 @@ const text = {
     'O bónus do casino exige 35 vezes o valor do bónus em apostas e o levantamento pode exigir três vezes o depósito. O certificado de Curaçau ou um país no catálogo não provam licença local.',
   ],
   fr: [
-    'ColdBet : avis sur le casino et les paris sportifs 2026',
+    'ColdBet : avis sur le casino et les paris sportifs 2027',
     'Notre avis ColdBet détaille les quatre bonus de dépôt, les 150 tours gratuits, l’offre sportive distincte, les retraits et la licence de Curaçao.',
     headlines.fr,
     'ColdBet propose des paris sportifs, de l’esport, des machines à sous et des jeux avec croupier en direct. L’offre casino couvre quatre dépôts admissibles. Les paris ont leur propre bonus de premier dépôt. Un retrait sans bonus reste soumis à une condition de mise.',
@@ -232,7 +232,7 @@ const text = {
     'Le casino impose 35 fois le bonus en mises et un retrait peut exiger trois fois le dépôt. Le certificat de Curaçao ou un pays dans le catalogue ne prouvent pas une licence locale.',
   ],
   hi: [
-    'ColdBet कैसीनो और खेल सट्टेबाज़ी की समीक्षा 2026',
+    'ColdBet कैसीनो और खेल सट्टेबाज़ी की समीक्षा 2027',
     'ColdBet की समीक्षा: चार जमा बोनस, 150 फ़्री स्पिन, अलग खेल ऑफ़र, निकासी के नियम और कुरासाओ लाइसेंस।',
     headlines.hi,
     'ColdBet पर खेल सट्टेबाज़ी, ईस्पोर्ट्स, स्लॉट और लाइव डीलर गेम हैं। कैसीनो का स्वागत पैकेज चार पात्र जमाओं पर है। स्पोर्ट्सबुक की पहली जमा का ऑफ़र अलग है। बिना बोनस की निकासी पर भी जमा की वेजरिंग शर्त है।',
@@ -256,7 +256,7 @@ const text = {
     'कैसीनो बोनस पर 35 गुना और निकासी के लिए जमा पर तीन गुना वेजर लग सकता है। कुरासाओ का प्रमाणपत्र या कैटलॉग में देश का नाम स्थानीय अनुमति नहीं है।',
   ],
   fi: [
-    'ColdBet-arvostelu: kasino ja vedonlyönti 2026',
+    'ColdBet-arvostelu: kasino ja vedonlyönti 2027',
     'ColdBet-arvostelu: neljä talletusbonusta, 150 ilmaiskierrosta, oma vedonlyöntitarjous, kotiutusehdot ja Curaçaon lisenssi.',
     headlines.fi,
     'ColdBet tarjoaa urheiluvedonlyöntiä, e-urheilua, kolikkopelejä ja livekasinopelejä. Kasinopaketti kattaa neljä ehdot täyttävää talletusta, ja vedonlyönnissä on oma ensitalletustarjous. Talletuksen kierrätysehto koskee myös kotiutuksia ilman bonusta.',

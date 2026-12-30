@@ -41,13 +41,13 @@ const serviceTitles = {
   '/pl/blog/': 'Przewodniki po kasynach online | Blog SpinCresta',
   '/pl/casinos-and-betting/': 'Kasyna i strony bukmacherskie | SpinCresta',
   '/pl/exclusive-offers/': 'Ekskluzywne oferty kasyn | SpinCresta',
-  '/pl/new-casinos/': 'Nowe kasyna online 2026 | SpinCresta',
+  '/pl/new-casinos/': 'Nowe kasyna online 2027 | SpinCresta',
   '/pl/online-casinos/': 'Kasyna online według kraju | SpinCresta',
-  '/pl/payment-methods/': 'Metody płatności w kasynach | Poradnik 2026',
+  '/pl/payment-methods/': 'Metody płatności w kasynach | Poradnik 2027',
   '/pl/privacy-policy/': 'Polityka prywatności | SpinCresta',
   '/pl/responsible-gambling/': 'Odpowiedzialna gra | Poradnik SpinCresta',
-  '/pl/top-casinos/': 'Najlepsze kasyna online 2026 | SpinCresta',
-  '/pl/top-rated/': 'Najwyżej oceniane kasyna 2026 | SpinCresta',
+  '/pl/top-casinos/': 'Najlepsze kasyna online 2027 | SpinCresta',
+  '/pl/top-rated/': 'Najwyżej oceniane kasyna 2027 | SpinCresta',
 };
 const serviceDescriptions = {
   '/pl/': 'Porównaj kasyna online, bonusy, płatności, wypłaty i przewodniki po krajach. Przed rejestracją sprawdź dostępność i aktualne warunki.',
@@ -74,13 +74,13 @@ for (const file of files) {
   if (brandMatch) {
     const name = brandNames.get(brandMatch[1]) || plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || brandMatch[1]);
     const casinoName = /\bcasino\b/i.test(name) ? name : `${name} Casino`;
-    title = `${casinoName} 2026 | Bonusy, gry i płatności`;
-    if (title.length > 65) title = `${casinoName} 2026 | Bonusy i płatności`;
-    if (title.length > 65) title = `${name}: recenzja kasyna 2026`;
+    title = `${casinoName} 2027 | Bonusy, gry i płatności`;
+    if (title.length > 65) title = `${casinoName} 2027 | Bonusy i płatności`;
+    if (title.length > 65) title = `${name}: recenzja kasyna 2027`;
     description = `${name}: bonusy, gry, płatności, wypłaty, weryfikacja KYC, wersja mobilna i dostępność. Przed grą sprawdź aktualne warunki.`;
   } else if (countryCode) {
     const country = regionNames.of(regionCode(countryCode)) || countryCode;
-    title = `${country}: najlepsze kasyna online 2026`;
+    title = `${country}: najlepsze kasyna online 2027`;
     if (currentDescription.length > 170) {
       description = `Porównaj kasyna online w kraju ${country}: bonusy, płatności, wypłaty, dostępność i odpowiedzialną grę. Sprawdź warunki przed rejestracją.`;
     }

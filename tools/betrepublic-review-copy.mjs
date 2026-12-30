@@ -21,7 +21,7 @@ export const extraTerms = {
 
 const text = {
   en: [
-    'BetRepublic Casino & Sportsbook Review 2026',
+    'BetRepublic Casino & Sportsbook Review 2027',
     'BetRepublic review: four casino deposit bonuses, a separate sportsbook offer, wagering rules, withdrawal limits, and what the site discloses about licensing.',
     'Up to €2,000 + 200 Free Spins',
     'BetRepublic offers slots, live dealer games, and pregame and live sports betting. The casino welcome package covers four qualifying deposits; the sportsbook has a separate first-deposit offer.',
@@ -43,7 +43,7 @@ const text = {
     'The casino package has deposit-plus-bonus wagering and release caps. Compare alternatives if you need a verifiable local license or a fixed payment timeline.',
   ],
   de: [
-    'BetRepublic Casino und Sportwetten im Test 2026',
+    'BetRepublic Casino und Sportwetten im Test 2027',
     'BetRepublic im Überblick: vier Casinoboni, ein separates Sportwetten-Angebot, Umsatzbedingungen, Auszahlungslimits und Angaben zur Lizenz.',
     'Bis zu 2.000 € + 200 Freispiele',
     'BetRepublic bietet Slots, Live-Dealer-Spiele sowie Sportwetten vor Spielbeginn und live an. Das Willkommenspaket im Casino gilt für vier qualifizierende Einzahlungen. Für Sportwetten gibt es einen eigenen Ersteinzahlungsbonus.',
@@ -65,7 +65,7 @@ const text = {
     'Das Casinopaket verlangt Umsatz auf Einzahlung und Bonus und begrenzt den auszahlbaren Bonusbetrag. Wer eine nachprüfbare lokale Lizenz oder eine feste Auszahlungsfrist braucht, sollte Alternativen vergleichen.',
   ],
   es: [
-    'BetRepublic: reseña del casino y las apuestas 2026',
+    'BetRepublic: reseña del casino y las apuestas 2027',
     'Analizamos BetRepublic: cuatro bonos de depósito en el casino, oferta de apuestas, requisitos de apuesta, límites de retiro y datos sobre la licencia.',
     'Hasta 2.000 € + 200 tiradas gratis',
     'BetRepublic ofrece tragaperras, mesas en vivo y apuestas deportivas antes del partido y en directo. La bienvenida del casino abarca cuatro depósitos válidos; la de apuestas se aplica al primer depósito.',
@@ -87,7 +87,7 @@ const text = {
     'El paquete de casino exige apostar el depósito y el bono y limita el importe que se puede liberar. Compara alternativas si necesitas una licencia local verificable o un plazo de pago fijo.',
   ],
   it: [
-    'BetRepublic: recensione di casinò e scommesse 2026',
+    'BetRepublic: recensione di casinò e scommesse 2027',
     'Recensione BetRepublic: quattro bonus sui depositi al casinò, un’offerta sport, requisiti di puntata, limiti di prelievo e informazioni sulla licenza.',
     'Fino a 2.000 € + 200 giri gratis',
     'BetRepublic offre slot, casinò dal vivo e scommesse sportive pre-partita e live. Il pacchetto del casinò copre quattro depositi idonei, mentre le scommesse hanno un bonus separato sul primo deposito.',
@@ -109,7 +109,7 @@ const text = {
     'Il bonus casinò richiede di giocare deposito e bonus e limita la somma sbloccabile. Confronta altri operatori se ti serve una licenza locale verificabile o una scadenza di pagamento certa.',
   ],
   pl: [
-    'BetRepublic: recenzja kasyna i zakładów 2026',
+    'BetRepublic: recenzja kasyna i zakładów 2027',
     'Recenzja BetRepublic: cztery premie kasynowe, osobna oferta sportowa, wymagania obrotu, limity wypłat i informacje o licencji.',
     'Do 2000 € i 200 darmowych spinów',
     'BetRepublic oferuje automaty, kasyno na żywo oraz zakłady przedmeczowe i na żywo. Pakiet kasynowy obejmuje cztery kwalifikujące się wpłaty. Zakłady mają osobną ofertę na pierwszą wpłatę.',
@@ -131,7 +131,7 @@ const text = {
     'Pakiet kasynowy wymaga obrotu wpłatą i bonusem oraz ogranicza kwotę do uwolnienia. Jeśli potrzebujesz sprawdzalnej lokalnej licencji lub stałego terminu wypłaty, porównaj inne serwisy.',
   ],
   uk: [
-    'BetRepublic: огляд казино та ставок на спорт 2026',
+    'BetRepublic: огляд казино та ставок на спорт 2027',
     'Огляд BetRepublic: бонуси на чотири депозити, окрема спортивна пропозиція, умови відіграшу, ліміти виплат і дані про ліцензію.',
     'До 2 000 € + 200 фріспінів',
     'BetRepublic пропонує слоти, ігри з живими дилерами та ставки на спорт до матчу й наживо. Вітальний пакет казино діє на чотири депозити, а на спорт є окремий бонус за перше поповнення.',
@@ -153,7 +153,7 @@ const text = {
     'У пакеті казино потрібно відіграти депозит і бонус, а сума до зарахування обмежена. Якщо важлива підтверджена місцева ліцензія або фіксований строк виплати, порівняйте інші майданчики.',
   ],
   pt: [
-    'BetRepublic: análise do casino e das apostas 2026',
+    'BetRepublic: análise do casino e das apostas 2027',
     'Análise da BetRepublic: quatro bónus de depósito, uma oferta desportiva, requisitos de aposta, limites de levantamento e informação sobre a licença.',
     'Até 2 000 € + 200 jogadas grátis',
     'A BetRepublic oferece slots, jogos com crupiê ao vivo e apostas desportivas pré-jogo e em direto. O pacote do casino abrange quatro depósitos elegíveis. As apostas têm um bónus de primeiro depósito separado.',
@@ -175,7 +175,7 @@ const text = {
     'O pacote de casino exige apostar o depósito e o bónus e limita o montante libertado. Compare alternativas se precisar de licença local verificável ou de um prazo fixo de pagamento.',
   ],
   fr: [
-    'BetRepublic : avis sur le casino et les paris 2026',
+    'BetRepublic : avis sur le casino et les paris 2027',
     'Avis BetRepublic : quatre bonus de dépôt, une offre de paris sportifs, les conditions de mise, les limites de retrait et les informations sur la licence.',
     'Jusqu’à 2 000 € + 200 tours gratuits',
     'BetRepublic propose des machines à sous, des tables avec croupier en direct et des paris sportifs avant match et en direct. L’offre du casino couvre quatre dépôts admissibles. Les paris ont leur propre offre de premier dépôt.',
@@ -197,7 +197,7 @@ const text = {
     'Le bonus du casino exige de miser le dépôt et le bonus, avec un plafond sur le montant débloqué. Comparez d’autres sites si vous avez besoin d’une licence locale vérifiable ou d’un délai de paiement fixe.',
   ],
   hi: [
-    'BetRepublic कैसीनो और खेल सट्टेबाज़ी की समीक्षा 2026',
+    'BetRepublic कैसीनो और खेल सट्टेबाज़ी की समीक्षा 2027',
     'BetRepublic की समीक्षा: चार कैसीनो जमा बोनस, अलग खेल ऑफ़र, वेजरिंग नियम, निकासी सीमाएँ और लाइसेंस की जानकारी।',
     '€2,000 तक और 200 फ़्री स्पिन',
     'BetRepublic पर स्लॉट, लाइव डीलर गेम और मैच से पहले व लाइव खेल सट्टेबाज़ी मिलती है। कैसीनो पैकेज चार पात्र जमाओं पर है। स्पोर्ट्सबुक में पहली जमा का अलग ऑफ़र है।',
@@ -219,7 +219,7 @@ const text = {
     'कैसीनो पैकेज में जमा और बोनस पर दाँव की शर्त तथा जारी होने वाली रकम की सीमा दोनों हैं। स्थानीय लाइसेंस की पुष्टि या निकासी की तय समय-सीमा ज़रूरी हो, तो दूसरे विकल्पों से तुलना करें।',
   ],
   fi: [
-    'BetRepublic-arvostelu: kasino ja vedonlyönti 2026',
+    'BetRepublic-arvostelu: kasino ja vedonlyönti 2027',
     'BetRepublic-arvostelu: neljä kasinobonusta, erillinen vedonlyöntitarjous, kierrätysehdot, kotiutusrajat ja lisenssitiedot.',
     'Jopa 2 000 € + 200 ilmaiskierrosta',
     'BetRepublic tarjoaa kolikkopelejä, livekasinopelejä sekä ennakko- ja livevedonlyöntiä. Kasinon tervetulopaketti kattaa neljä ehdot täyttävää talletusta. Vedonlyönnissä on oma ensitalletustarjous.',

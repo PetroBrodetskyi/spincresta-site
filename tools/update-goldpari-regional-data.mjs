@@ -31,7 +31,7 @@ const markets = [
 const configs = {
   en: {
     intl: 'en',
-    title: 'GoldPari Review 2026: Bonuses & Payments by Country',
+    title: 'GoldPari Review 2027: Bonuses & Payments by Country',
     description: 'Independent GoldPari review of country-specific bonuses, minimum deposits and local payment methods across 22 markets, plus games, withdrawals and KYC.',
     hero: 'GoldPari combines sports betting, live betting, esports, slots, live casino, GoldGames and Bingo. Bonus values, minimum deposits and cashier methods are configured by country and local currency, so the live offer should be checked for the player’s market.',
     feature2Title: 'Bonuses by Market',
@@ -52,7 +52,7 @@ const configs = {
   },
   de: {
     intl: 'de',
-    title: 'GoldPari Test 2026: Boni & Zahlungen nach Land',
+    title: 'GoldPari Test 2027: Boni & Zahlungen nach Land',
     description: 'Unabhängiger GoldPari-Test mit länderspezifischen Boni, Mindesteinzahlungen und lokalen Zahlungsmethoden in 22 Märkten sowie Spielen, Auszahlungen und KYC.',
     hero: 'GoldPari verbindet Sportwetten, Live-Wetten, E-Sport, Slots, Live-Casino, GoldGames und Bingo. Bonushöhen, Mindesteinzahlungen und Kassenmethoden richten sich nach Land und lokaler Währung. Maßgeblich ist daher immer das Live-Angebot für den jeweiligen Markt.',
     feature2Title: 'Boni nach Markt', feature2Body: 'Höchstbetrag und Mindesteinzahlung des ersten Bonus unterscheiden sich je nach Land und Währung. In vielen aufgeführten Märkten sind 30 Freispiele für Reliquary of Ra enthalten.',
@@ -66,7 +66,7 @@ const configs = {
     faqCasino: 'Welches Casino-Paket wurde für Nigeria angezeigt?', faqSports: 'Welcher Sport-Willkommensbonus wurde für Nigeria angezeigt?',
   },
   es: {
-    intl: 'es', title: 'Reseña de GoldPari 2026: bonos y pagos por país',
+    intl: 'es', title: 'Reseña de GoldPari 2027: bonos y pagos por país',
     description: 'Reseña independiente de GoldPari con bonos, depósitos mínimos y métodos de pago locales para 22 mercados, además de juegos, retiros y verificación KYC.',
     hero: 'GoldPari reúne apuestas deportivas y en vivo, esports, tragamonedas, casino en vivo, GoldGames y Bingo. Los importes de los bonos, los depósitos mínimos y los métodos de caja cambian según el país y la moneda local, por lo que conviene comprobar la oferta activa para cada mercado.',
     feature2Title: 'Bonos según el mercado', feature2Body: 'El máximo y el depósito mínimo del bono inicial varían según el país y la moneda. Muchos de los mercados indicados incluyen 30 giros gratis en Reliquary of Ra.',
@@ -76,7 +76,7 @@ const configs = {
     nigeriaCasino: 'Nigeria: paquete de casino de cuatro depósitos y condiciones', nigeriaSports: 'Nigeria: bono de bienvenida de deportes', faqQuestion: '¿GoldPari ofrece el mismo bono de bienvenida en todos los países?', faqAnswer: 'No. En agosto de 2026 encontramos importes de primer depósito y métodos de caja locales distintos en 22 configuraciones regionales. Muchos mercados ofrecían un 100 % más 30 giros gratis, pero el máximo y el depósito mínimo variaban según la moneda local. Nigeria también mostraba un paquete separado para cuatro depósitos.', faqCasino: '¿Qué paquete de casino se mostraba para Nigeria?', faqSports: '¿Qué bono deportivo de bienvenida se mostraba para Nigeria?',
   },
   fi: {
-    intl: 'fi', title: 'GoldPari-arvostelu 2026: bonukset ja maksut maittain',
+    intl: 'fi', title: 'GoldPari-arvostelu 2027: bonukset ja maksut maittain',
     description: 'Riippumaton GoldPari-arvostelu: maakohtaiset bonukset, minimitalletukset ja paikalliset maksutavat 22 markkinalla sekä pelit, kotiutukset ja KYC.',
     hero: 'GoldPari yhdistää urheilu- ja live-vedonlyönnin, e-urheilun, kolikkopelit, livekasinon, GoldGames-pelit ja Bingon. Bonussummat, minimitalletukset ja kassavaihtoehdot määräytyvät maan ja paikallisen valuutan mukaan, joten pelaajan kannattaa tarkistaa oman markkinansa voimassa oleva tarjous.',
     feature2Title: 'Bonukset markkinoittain', feature2Body: 'Ensitalletusbonuksen enimmäismäärä ja minimitalletus vaihtelevat maan ja valuutan mukaan. Monilla listatuilla markkinoilla tarjoukseen kuuluu 30 ilmaiskierrosta Reliquary of Ra -peliin.',
@@ -86,7 +86,7 @@ const configs = {
     nigeriaCasino: 'Nigeria: neljän talletuksen kasinopaketti ja ehdot', nigeriaSports: 'Nigeria: vedonlyönnin tervetuliaisbonus', faqQuestion: 'Onko GoldParin tervetuliaisbonus sama kaikissa maissa?', faqAnswer: 'Ei. Elokuun 2026 tarkistuksessa 22 aluekohtaisessa asetuksessa oli erilaisia ensitalletussummia ja paikallisia kassavaihtoehtoja. Monilla markkinoilla tarjous oli 100 % ja 30 ilmaiskierrosta, mutta enimmäismäärä ja minimitalletus vaihtelivat paikallisen valuutan mukaan. Nigeriassa näytettiin lisäksi erillinen neljän talletuksen paketti.', faqCasino: 'Mikä kasinopaketti näytettiin Nigeriassa?', faqSports: 'Mikä vedonlyönnin tervetuliaisbonus näytettiin Nigeriassa?',
   },
   fr: {
-    intl: 'fr', title: 'Avis GoldPari 2026 : bonus et paiements par pays',
+    intl: 'fr', title: 'Avis GoldPari 2027 : bonus et paiements par pays',
     description: 'Avis indépendant sur GoldPari : bonus, dépôts minimums et paiements locaux dans 22 marchés, ainsi que jeux, retraits et vérification KYC.',
     hero: 'GoldPari réunit paris sportifs et en direct, esports, machines à sous, casino en direct, GoldGames et Bingo. Les montants des bonus, les dépôts minimums et les moyens de paiement dépendent du pays et de la devise locale : il faut donc vérifier l’offre affichée pour son marché.',
     feature2Title: 'Bonus selon le marché', feature2Body: 'Le plafond et le dépôt minimum du bonus initial varient selon le pays et la devise. De nombreux marchés listés incluent 30 tours gratuits sur Reliquary of Ra.',
@@ -96,7 +96,7 @@ const configs = {
     nigeriaCasino: 'Nigeria : forfait casino sur quatre dépôts et conditions', nigeriaSports: 'Nigeria : bonus de bienvenue sportif', faqQuestion: 'GoldPari propose-t-il le même bonus de bienvenue dans tous les pays ?', faqAnswer: 'Non. En août 2026, nous avons relevé des montants de premier dépôt et des moyens de paiement locaux différents dans 22 configurations régionales. De nombreux marchés proposaient 100 % plus 30 tours gratuits, mais le plafond et le dépôt minimum variaient selon la devise. Le Nigeria affichait aussi un forfait distinct sur quatre dépôts.', faqCasino: 'Quel forfait casino était affiché pour le Nigeria ?', faqSports: 'Quel bonus de bienvenue sportif était affiché pour le Nigeria ?',
   },
   hi: {
-    intl: 'hi', title: 'GoldPari समीक्षा 2026: देशवार बोनस और भुगतान',
+    intl: 'hi', title: 'GoldPari समीक्षा 2027: देशवार बोनस और भुगतान',
     description: 'GoldPari की स्वतंत्र समीक्षा: 22 बाज़ारों के देश-विशिष्ट बोनस, न्यूनतम जमा और स्थानीय भुगतान विधियाँ, साथ ही गेम, निकासी और KYC।',
     hero: 'GoldPari में स्पोर्ट्स और लाइव बेटिंग, ईस्पोर्ट्स, स्लॉट, लाइव कैसीनो, GoldGames और Bingo उपलब्ध हैं। बोनस राशि, न्यूनतम जमा और भुगतान विकल्प देश तथा स्थानीय मुद्रा के अनुसार बदलते हैं, इसलिए खिलाड़ी को अपने बाज़ार में दिख रही मौजूदा पेशकश अवश्य जाँचनी चाहिए।',
     feature2Title: 'हर बाज़ार के लिए अलग बोनस', feature2Body: 'पहले जमा बोनस की अधिकतम राशि और न्यूनतम जमा देश तथा मुद्रा के अनुसार अलग हैं। सूचीबद्ध कई बाज़ारों में Reliquary of Ra पर 30 फ्री स्पिन शामिल हैं।',
@@ -106,7 +106,7 @@ const configs = {
     nigeriaCasino: 'नाइजीरिया: चार जमा वाला कैसीनो पैकेज और मुख्य शर्तें', nigeriaSports: 'नाइजीरिया: स्पोर्ट्स स्वागत बोनस', faqQuestion: 'क्या GoldPari हर देश में एक ही स्वागत बोनस देता है?', faqAnswer: 'नहीं। अगस्त 2026 की समीक्षा में 22 क्षेत्रीय सेटिंग में पहले जमा की अलग-अलग राशि और स्थानीय भुगतान विधियाँ मिलीं। कई बाज़ारों में 100% के साथ 30 फ्री स्पिन थे, लेकिन अधिकतम राशि और न्यूनतम जमा स्थानीय मुद्रा के अनुसार अलग थे। नाइजीरिया में चार जमा वाला एक अलग पैकेज भी दिखा।', faqCasino: 'नाइजीरिया में कौन-सा कैसीनो पैकेज दिखाया गया था?', faqSports: 'नाइजीरिया में कौन-सा स्पोर्ट्स स्वागत बोनस दिखाया गया था?',
   },
   it: {
-    intl: 'it', title: 'Recensione GoldPari 2026: bonus e pagamenti per Paese',
+    intl: 'it', title: 'Recensione GoldPari 2027: bonus e pagamenti per Paese',
     description: 'Recensione indipendente di GoldPari con bonus, depositi minimi e pagamenti locali in 22 mercati, oltre a giochi, prelievi e verifica KYC.',
     hero: 'GoldPari riunisce scommesse sportive e live, eSport, slot, casinò dal vivo, GoldGames e Bingo. Importi dei bonus, depositi minimi e metodi di cassa dipendono dal Paese e dalla valuta locale: è quindi necessario verificare l’offerta attiva per il proprio mercato.',
     feature2Title: 'Bonus per mercato', feature2Body: 'Il massimale e il deposito minimo del bonus iniziale cambiano in base al Paese e alla valuta. Molti mercati elencati includono 30 giri gratis su Reliquary of Ra.',
@@ -116,7 +116,7 @@ const configs = {
     nigeriaCasino: 'Nigeria: pacchetto casinò su quattro depositi e condizioni', nigeriaSports: 'Nigeria: bonus di benvenuto sportivo', faqQuestion: 'GoldPari offre lo stesso bonus di benvenuto in ogni Paese?', faqAnswer: 'No. Ad agosto 2026 abbiamo trovato importi sul primo deposito e metodi di cassa locali diversi in 22 configurazioni regionali. Molti mercati offrivano il 100% più 30 giri gratis, ma massimale e deposito minimo variavano in base alla valuta locale. In Nigeria era mostrato anche un pacchetto separato su quattro depositi.', faqCasino: 'Quale pacchetto casinò era mostrato per la Nigeria?', faqSports: 'Quale bonus sportivo di benvenuto era mostrato per la Nigeria?',
   },
   pl: {
-    intl: 'pl', title: 'Recenzja GoldPari 2026: bonusy i płatności według kraju',
+    intl: 'pl', title: 'Recenzja GoldPari 2027: bonusy i płatności według kraju',
     description: 'Niezależna recenzja GoldPari: bonusy, minimalne wpłaty i lokalne płatności na 22 rynkach oraz gry, wypłaty i weryfikacja KYC.',
     hero: 'GoldPari łączy zakłady sportowe i na żywo, e-sport, automaty, kasyno na żywo, GoldGames i Bingo. Kwoty bonusów, minimalne wpłaty i metody płatności zależą od kraju i lokalnej waluty, dlatego należy sprawdzić aktualną ofertę dla swojego rynku.',
     feature2Title: 'Bonusy według rynku', feature2Body: 'Maksymalna kwota i minimalna wpłata dla pierwszego bonusu różnią się w zależności od kraju i waluty. Na wielu wymienionych rynkach dostępnych jest 30 darmowych spinów w Reliquary of Ra.',
@@ -126,7 +126,7 @@ const configs = {
     nigeriaCasino: 'Nigeria: pakiet kasynowy na cztery wpłaty i warunki', nigeriaSports: 'Nigeria: sportowy bonus powitalny', faqQuestion: 'Czy GoldPari oferuje taki sam bonus powitalny w każdym kraju?', faqAnswer: 'Nie. W sierpniu 2026 r. w 22 konfiguracjach regionalnych znaleźliśmy różne kwoty pierwszej wpłaty i lokalne metody płatności. Na wielu rynkach oferta wynosiła 100% plus 30 darmowych spinów, ale maksymalna kwota i minimalna wpłata zależały od lokalnej waluty. W Nigerii wyświetlano także osobny pakiet na cztery wpłaty.', faqCasino: 'Jaki pakiet kasynowy był wyświetlany dla Nigerii?', faqSports: 'Jaki sportowy bonus powitalny był wyświetlany dla Nigerii?',
   },
   pt: {
-    intl: 'pt-PT', title: 'Análise GoldPari 2026: bónus e pagamentos por país',
+    intl: 'pt-PT', title: 'Análise GoldPari 2027: bónus e pagamentos por país',
     description: 'Análise independente da GoldPari com bónus, depósitos mínimos e pagamentos locais em 22 mercados, além de jogos, levantamentos e verificação KYC.',
     hero: 'A GoldPari reúne apostas desportivas e ao vivo, eSports, slots, casino ao vivo, GoldGames e Bingo. Os valores dos bónus, depósitos mínimos e métodos de caixa dependem do país e da moeda local, pelo que deve confirmar a oferta ativa para o seu mercado.',
     feature2Title: 'Bónus por mercado', feature2Body: 'O limite e o depósito mínimo do bónus inicial variam consoante o país e a moeda. Muitos dos mercados indicados incluem 30 jogadas grátis no Reliquary of Ra.',
@@ -136,7 +136,7 @@ const configs = {
     nigeriaCasino: 'Nigéria: pacote de casino em quatro depósitos e condições', nigeriaSports: 'Nigéria: bónus de boas-vindas desportivo', faqQuestion: 'A GoldPari oferece o mesmo bónus de boas-vindas em todos os países?', faqAnswer: 'Não. Em agosto de 2026 encontrámos valores de primeiro depósito e métodos de caixa locais diferentes em 22 configurações regionais. Muitos mercados ofereciam 100% mais 30 jogadas grátis, mas o limite e o depósito mínimo variavam com a moeda local. A Nigéria também apresentava um pacote separado em quatro depósitos.', faqCasino: 'Que pacote de casino era apresentado para a Nigéria?', faqSports: 'Que bónus de boas-vindas desportivo era apresentado para a Nigéria?',
   },
   uk: {
-    intl: 'uk', title: 'Огляд GoldPari 2026: бонуси й платежі за країнами',
+    intl: 'uk', title: 'Огляд GoldPari 2027: бонуси й платежі за країнами',
     description: 'Незалежний огляд GoldPari: бонуси, мінімальні депозити та локальні платежі для 22 ринків, а також ігри, виведення коштів і KYC.',
     hero: 'GoldPari поєднує ставки на спорт і live-події, кіберспорт, слоти, live-казино, GoldGames та Bingo. Розмір бонусу, мінімальний депозит і способи оплати залежать від країни та місцевої валюти, тому гравцеві слід перевіряти актуальну пропозицію для свого ринку.',
     feature2Title: 'Бонуси для різних ринків', feature2Body: 'Максимальна сума та мінімальний депозит для першого бонусу відрізняються залежно від країни й валюти. На багатьох зазначених ринках доступні 30 фріспінів у Reliquary of Ra.',

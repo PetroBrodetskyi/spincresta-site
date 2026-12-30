@@ -12,7 +12,7 @@ const screenshot = 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_a
 const newGames = 'Rainbow Mantis Masters, Outlaw Rooster, Lightning Diamond Double Strike VIP (3x3), Hamsterdam, Coink Bank 777, Beez Turn Wild';
 const copy = {
   en: {
-    title: 'VikingLuck Review 2026: €500 Bonus, Free Spins & Withdrawals',
+    title: 'VikingLuck Review 2027: €500 Bonus, Free Spins & Withdrawals',
     description: 'VikingLuck casino review: 100% up to €500 + 200 free spins, 35x wagering, sports bonus, games, Interac, five VIP withdrawal tiers and KYC rules.',
     intro: 'VikingLuck offers slots, live casino, jackpots and sports betting alongside a Shop and five VIP levels. We examine its 100% casino welcome bonus up to €500 with 200 free spins, the separate sports offer, game selection, payment options and withdrawal conditions, including the requirements that matter before you deposit.',
     verdict: 'VikingLuck’s strengths are its extensive game catalogue and the option to use casino games and sports betting through one account. The welcome spins are spread over ten days, while the bonus requires 35x wagering on both the deposit and bonus. Withdrawal limits depend on the VIP level. The public pages we reviewed did not provide enough information to independently verify the operator and licence.',
@@ -37,7 +37,7 @@ const copy = {
     faqExclusion: 'Contact support@vikingluck.com and request a break or self-exclusion. The responsible-gaming page says closure will occur as soon as practicable, without a fixed deadline. Do not open another account to get around the exclusion.',
   },
   de: {
-    title: 'VikingLuck Test 2026: 500 € Bonus, Freispiele und Auszahlung',
+    title: 'VikingLuck Test 2027: 500 € Bonus, Freispiele und Auszahlung',
     description: 'VikingLuck im Überblick: 100 % bis 500 € + 200 Freispiele, 35x Umsatz, Sportbonus, Spiele, Interac, fünf VIP-Auszahlungsstufen und KYC.',
     intro: 'VikingLuck bietet Slots, Live-Casino, Jackpots und Sportwetten sowie einen Shop und fünf VIP-Stufen. Wir erklären den Casinobonus von 100 % bis 500 € mit 200 Freispielen, das separate Sportangebot, die Spielauswahl und die Zahlungs- und Auszahlungsbedingungen. Dabei stehen die Regeln im Mittelpunkt, die Sie vor einer Einzahlung kennen sollten.',
     verdict: 'VikingLuck verbindet eine große Spielauswahl mit Sportwetten auf demselben Konto. Die Willkommensfreispiele werden über zehn Tage verteilt; Einzahlung und Bonus müssen zusammen 35-mal umgesetzt werden. Die Auszahlungsgrenzen hängen von der VIP-Stufe ab. Die geprüften öffentlichen Seiten lieferten nicht genügend Angaben, um Betreiber und Lizenz unabhängig zu bestätigen.',
@@ -62,7 +62,7 @@ const copy = {
     faqExclusion: 'Bitten Sie support@vikingluck.com um eine Spielpause oder einen Selbstausschluss. Die Seite zum Spielerschutz nennt eine Schließung so bald wie möglich, aber keine feste Frist. Eröffnen Sie kein weiteres Konto, um den Ausschluss zu umgehen.',
   },
   es: {
-    title: 'VikingLuck: reseña 2026, bono de 500 €, giros y retiros',
+    title: 'VikingLuck: reseña 2027, bono de 500 €, giros y retiros',
     description: 'Reseña de VikingLuck: 100 % hasta 500 € + 200 giros gratis, requisito 35x, bono deportivo, juegos, Interac, cinco niveles de retiro VIP y KYC.',
     intro: 'VikingLuck reúne tragamonedas, casino en vivo, jackpots y apuestas deportivas, con una tienda y cinco niveles VIP. Analizamos el bono de casino del 100 % hasta 500 € con 200 giros gratis, la oferta deportiva por separado, los juegos, los pagos y las condiciones de retiro que conviene conocer antes de depositar.',
     verdict: 'VikingLuck destaca por su catálogo amplio y por permitir jugar al casino y apostar en deportes desde una misma cuenta. Los giros de bienvenida se reparten durante diez días, y el requisito de apuesta de 35x se aplica al depósito más el bono. Los límites de retiro dependen del nivel VIP. Las páginas públicas revisadas no permitieron confirmar de forma independiente el operador y la licencia.',
@@ -87,7 +87,7 @@ const copy = {
     faqExclusion: 'Solicita una pausa o autoexclusión a support@vikingluck.com. La página de juego responsable indica que la cuenta se cerrará lo antes posible, sin fijar un plazo. No abras otra cuenta para eludir la exclusión.',
   },
   it: {
-    title: 'VikingLuck recensione 2026: bonus 500 €, giri e prelievi',
+    title: 'VikingLuck recensione 2027: bonus 500 €, giri e prelievi',
     description: 'Recensione VikingLuck: 100% fino a 500 € + 200 giri gratis, rigioco 35x, bonus sport, giochi, Interac, cinque livelli di prelievo VIP e KYC.',
     intro: 'VikingLuck propone slot, casinò live, jackpot e scommesse sportive, con uno Shop e cinque livelli VIP. Esaminiamo il bonus casinò del 100% fino a 500 € con 200 giri gratis, l’offerta sportiva separata, i giochi, i pagamenti e le condizioni di prelievo da conoscere prima di depositare.',
     verdict: 'Il catalogo ampio e l’accesso a casinò e scommesse dallo stesso conto sono i principali punti di interesse di VikingLuck. I giri di benvenuto arrivano nell’arco di dieci giorni; deposito e bonus richiedono un rigioco complessivo di 35x. I limiti di prelievo dipendono dal livello VIP. Le pagine pubbliche consultate non hanno consentito di confermare in modo indipendente operatore e licenza.',
@@ -112,7 +112,7 @@ const copy = {
     faqExclusion: 'Scrivi a support@vikingluck.com per chiedere una pausa o l’autoesclusione. La pagina sul gioco responsabile indica una chiusura appena possibile, senza una scadenza precisa. Non aprire un altro conto per aggirare l’esclusione.',
   },
   pl: {
-    title: 'VikingLuck opinia 2026: bonus 500 €, spiny i wypłaty',
+    title: 'VikingLuck opinia 2027: bonus 500 €, spiny i wypłaty',
     description: 'Recenzja VikingLuck: 100% do 500 € + 200 darmowych spinów, obrót 35x, bonus sportowy, gry, Interac, pięć poziomów wypłat VIP i KYC.',
     intro: 'VikingLuck oferuje automaty, kasyno live, jackpoty i zakłady sportowe, a także sklep i pięć poziomów VIP. Omawiamy bonus kasynowy 100% do 500 € z 200 darmowymi spinami, osobną ofertę sportową, gry, płatności i warunki wypłat, które warto poznać przed wpłatą.',
     verdict: 'VikingLuck wyróżnia się dużym katalogiem gier oraz możliwością korzystania z kasyna i zakładów sportowych na jednym koncie. Spiny powitalne są przyznawane przez dziesięć dni, a obrót 35x dotyczy łącznie wpłaty i bonusu. Limity wypłat zależą od poziomu VIP. Sprawdzone strony publiczne nie pozwoliły niezależnie potwierdzić operatora i licencji.',
@@ -137,7 +137,7 @@ const copy = {
     faqExclusion: 'Napisz do support@vikingluck.com z prośbą o przerwę lub samowykluczenie. Strona o odpowiedzialnej grze mówi o zamknięciu konta tak szybko, jak to możliwe, bez stałego terminu. Nie otwieraj kolejnego konta, aby obejść wykluczenie.',
   },
   uk: {
-    title: 'VikingLuck: огляд 2026, бонус 500 €, фріспіни та виплати',
+    title: 'VikingLuck: огляд 2027, бонус 500 €, фріспіни та виплати',
     description: 'Огляд VikingLuck: 100% до 500 € + 200 фріспінів, відіграш 35×, спортивний бонус, ігри, Interac, п’ять рівнів лімітів виплат VIP і KYC.',
     intro: 'VikingLuck пропонує слоти, live-казино, джекпоти та спортивні ставки, а також магазин винагород і п’ять VIP-рівнів. Розбираємо вітальний бонус казино 100% до 500 € з 200 фріспінами, окрему спортивну пропозицію, вибір ігор, платежі та умови виплат, які варто знати перед депозитом.',
     verdict: 'Сильні сторони VikingLuck — великий каталог ігор і можливість користуватися казино та спортивними ставками з одного акаунта. Вітальні фріспіни нараховують протягом десяти днів, а відіграш 35× стосується суми депозиту й бонусу. Ліміти виплат залежать від VIP-рівня. Перевірених публічних сторінок було недостатньо, щоб незалежно підтвердити оператора та ліцензію.',
@@ -162,7 +162,7 @@ const copy = {
     faqExclusion: 'Зверніться до support@vikingluck.com із проханням про перерву або самовиключення. Сторінка відповідальної гри обіцяє закриття за першої можливості, без чіткого строку. Не створюйте інший акаунт, щоб обійти обмеження.',
   },
   pt: {
-    title: 'VikingLuck: análise 2026, bónus de 500 €, jogos e levantamentos',
+    title: 'VikingLuck: análise 2027, bónus de 500 €, jogos e levantamentos',
     description: 'Análise VikingLuck: 100% até 500 € + 200 jogadas grátis, requisito 35x, bónus desportivo, jogos, Interac, cinco níveis de levantamento VIP e KYC.',
     intro: 'A VikingLuck reúne slots, casino ao vivo, jackpots e apostas desportivas, além de uma loja e cinco níveis VIP. Analisamos o bónus de casino de 100% até 500 € com 200 jogadas grátis, a oferta desportiva separada, os jogos, os pagamentos e as condições de levantamento a conhecer antes de depositar.',
     verdict: 'A VikingLuck destaca-se pelo catálogo extenso e pela possibilidade de usar casino e apostas desportivas na mesma conta. As jogadas de boas-vindas são distribuídas ao longo de dez dias, e o requisito de 35x incide sobre depósito mais bónus. Os limites de levantamento dependem do nível VIP. As páginas públicas consultadas não permitiram confirmar de forma independente o operador e a licença.',
@@ -187,7 +187,7 @@ const copy = {
     faqExclusion: 'Peça uma pausa ou autoexclusão a support@vikingluck.com. A página de jogo responsável indica que a conta será encerrada assim que possível, sem um prazo fixo. Não abra outra conta para contornar a exclusão.',
   },
   fr: {
-    title: 'VikingLuck avis 2026 : bonus 500 €, tours gratuits et retraits',
+    title: 'VikingLuck avis 2027 : bonus 500 €, tours gratuits et retraits',
     description: 'Avis VikingLuck : 100 % jusqu’à 500 € + 200 tours gratuits, mises 35x, bonus sportif, jeux, Interac, cinq niveaux de retrait VIP et KYC.',
     intro: 'VikingLuck propose des machines à sous, un casino en direct, des jackpots et des paris sportifs, ainsi qu’une boutique et cinq niveaux VIP. Nous examinons le bonus casino de 100 % jusqu’à 500 € avec 200 tours gratuits, l’offre sportive distincte, les jeux, les paiements et les conditions de retrait à connaître avant de déposer.',
     verdict: 'VikingLuck se distingue par son catalogue étendu et l’accès au casino comme aux paris depuis un même compte. Les tours de bienvenue sont répartis sur dix jours ; les mises requises de 35x portent sur le dépôt et le bonus réunis. Les plafonds de retrait dépendent du niveau VIP. Les pages publiques consultées n’ont pas permis de confirmer indépendamment l’opérateur et la licence.',
@@ -212,7 +212,7 @@ const copy = {
     faqExclusion: 'Demandez une pause ou une auto-exclusion à support@vikingluck.com. La page de jeu responsable prévoit la fermeture dès que possible, sans délai fixe. N’ouvrez pas un autre compte pour contourner l’exclusion.',
   },
   hi: {
-    title: 'VikingLuck समीक्षा 2026: €500 बोनस, स्पिन और निकासी',
+    title: 'VikingLuck समीक्षा 2027: €500 बोनस, स्पिन और निकासी',
     description: 'VikingLuck समीक्षा: €500 तक 100% + 200 मुफ़्त स्पिन, 35x दाँव की शर्त, स्पोर्ट्स बोनस, गेम, Interac, पाँच VIP निकासी स्तर और KYC नियम।',
     intro: 'VikingLuck पर स्लॉट, लाइव कैसीनो, जैकपॉट और स्पोर्ट्स बेटिंग के साथ एक शॉप और पाँच VIP स्तर हैं। इस समीक्षा में हम €500 तक 100% कैसीनो बोनस और 200 मुफ़्त स्पिन, अलग स्पोर्ट्स ऑफर, गेम, भुगतान और निकासी की उन शर्तों को समझाते हैं जिन्हें जमा करने से पहले जानना चाहिए।',
     verdict: 'VikingLuck का बड़ा गेम कैटलॉग और एक ही खाते से कैसीनो व स्पोर्ट्स बेटिंग इस्तेमाल करना इसकी मुख्य विशेषताएँ हैं। वेलकम स्पिन दस दिनों में मिलते हैं, जबकि जमा और बोनस की कुल राशि पर 35x दाँव की शर्त है। निकासी सीमा VIP स्तर के अनुसार बदलती है। देखे गए सार्वजनिक पन्नों से संचालक और लाइसेंस की स्वतंत्र पुष्टि के लिए पर्याप्त जानकारी नहीं मिली।',
@@ -237,7 +237,7 @@ const copy = {
     faqExclusion: 'support@vikingluck.com पर विराम या सेल्फ-एक्सक्लूज़न माँगें। जिम्मेदार गेमिंग पन्ना खाता जल्द से जल्द बंद करने की बात कहता है, लेकिन तय समय नहीं देता। रोक से बचने के लिए दूसरा खाता न खोलें।',
   },
   fi: {
-    title: 'VikingLuck-arvostelu 2026: 500 € bonus, kierrokset ja nostot',
+    title: 'VikingLuck-arvostelu 2027: 500 € bonus, kierrokset ja nostot',
     description: 'VikingLuck-arvostelu: 100 % enintään 500 € + 200 ilmaiskierrosta, 35x kierrätys, vedonlyöntibonus, pelit, Interac, viisi VIP-nostotasoa ja KYC.',
     intro: 'VikingLuck tarjoaa kolikkopelejä, live-kasinon, jackpotteja ja vedonlyöntiä sekä palkintokaupan ja viisi VIP-tasoa. Käymme läpi 100 prosentin kasinobonuksen enintään 500 euroon ja 200 ilmaiskierrosta, erillisen vedonlyöntitarjouksen, pelit, maksut ja nostoehdot, jotka on hyvä tuntea ennen talletusta.',
     verdict: 'VikingLuckin vahvuuksia ovat laaja pelivalikoima sekä kasino ja vedonlyönti samalla tilillä. Tervetulokierrokset jaetaan kymmenen päivän aikana, ja 35x kierrätys koskee talletuksen ja bonuksen yhteissummaa. Nostorajat riippuvat VIP-tasosta. Tarkistetut julkiset sivut eivät antaneet riittävästi tietoa operaattorin ja lisenssin riippumattomaan vahvistamiseen.',

@@ -93,7 +93,7 @@ const replacements = [
   [/\bcriptografia\b/gi, 'criptomoedas'],
   [/\bPolítica de privacidade\b/g, 'Política de Privacidade'],
   [/\bpolítica de Privacidade\b/g, 'Política de Privacidade'],
-  [/\bDireitos autorais 2026 SpinCresta\.com\. Todos os direitos reservados\./g, '© 2026 SpinCresta.com. Todos os direitos reservados.'],
+  [/\bDireitos autorais 2026–2027 SpinCresta\.com\. Todos os direitos reservados\./g, '© 2026–2027 SpinCresta.com. Todos os direitos reservados.'],
   [/\bPor favor, jogue com responsabilidade\./g, 'Jogue de forma responsável.'],
   [/\bAvaliações de casinos\b/g, 'Análises de casinos'],
   [/\bavaliações de casinos\b/g, 'análises de casinos'],

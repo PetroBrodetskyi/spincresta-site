@@ -2,7 +2,7 @@
 // rewards, deposits, withdrawals, KYC, license, safer play, pros/cons, fit, FAQ.
 export const allStarCopy = {
   pl: [
-    'Recenzja kasyna All Star Slots|All Star Slots 2026: recenzja, bonus i wypłaty|Do 500% przy wpłacie kryptowalutą, maksymalnie 4 500 USD',
+    'Recenzja kasyna All Star Slots|All Star Slots 2027: recenzja, bonus i wypłaty|Do 500% przy wpłacie kryptowalutą, maksymalnie 4 500 USD',
     'All Star Slots łączy automaty Realtime Gaming, progresywne jackpoty i wideopokera z ruletką, blackjackiem i bakaratem na żywo. Bonus na pierwszą wpłatę zależy od kwoty i metody wpłaty. Obowiązuje tylko w automatach.',
     'Kwota pierwszej wpłaty|Wpłata bez kryptowalut|Wpłata kryptowalutą|Maksymalny bonus|Maksymalna łączna stawka|Limit wypłaty z kuponu|Bez odrębnego limitu kuponu|Opłata kasyna|Tylko automaty',
     'Ofertę można wykorzystać raz, przy pierwszej wpłacie. Kryptowaluty podnoszą stawkę o 50 punktów procentowych na każdym progu. Bonus 500% zaczyna się od 250 USD w kryptowalucie i wynosi maksymalnie 4 500 USD. Obrót to 50×, a łączna stawka maksymalnie 10 USD. Nie można wypłacić samego bonusu. Tygodniowy limit wypłat nadal obowiązuje.',
@@ -18,7 +18,7 @@ export const allStarCopy = {
     'Jaki bonus powitalny oferuje All Star Slots?|Jakie wymogi obrotu obowiązują?|Jakie gry oferuje All Star Slots?|Jak działa All Star Rewards?|Jakie są metody i opłaty za wypłaty?|Czy wymagana jest weryfikacja tożsamości?|Czy All Star Slots ma licencję w USA?|Jakie narzędzia odpowiedzialnej gry są dostępne?',
   ],
   pt: [
-    'Análise do All Star Slots|All Star Slots 2026: análise, bónus e levantamentos|Até 500% em depósitos cripto, com limite de 4 500 USD',
+    'Análise do All Star Slots|All Star Slots 2027: análise, bónus e levantamentos|Até 500% em depósitos cripto, com limite de 4 500 USD',
     'O All Star Slots reúne slots da Realtime Gaming, jackpots progressivos, vídeo póquer e mesas ao vivo de blackjack, roleta e bacará. O bónus de primeiro depósito depende do valor e do meio de pagamento e só pode ser usado em slots.',
     'Valor do primeiro depósito|Depósito sem criptomoeda|Depósito em criptomoeda|Bónus máximo|Aposta total máxima|Limite de levantamento do cupão|Sem limite próprio do cupão|Comissão do casino|Apenas slots',
     'A oferta usa-se uma vez, no primeiro depósito. As criptomoedas acrescentam 50 pontos percentuais em cada escalão. O escalão de 500% começa nos 250 USD em cripto. O bónus não ultrapassa 4 500 USD. O requisito é de 50× e a aposta total máxima é de 10 USD. Não se pode levantar o próprio bónus e mantém-se o limite semanal.',
@@ -34,7 +34,7 @@ export const allStarCopy = {
     'Qual é o bónus de boas-vindas do All Star Slots?|Quais os requisitos de aposta?|Que jogos oferece o All Star Slots?|Como funciona o All Star Rewards?|Quais os métodos e comissões de levantamento?|É obrigatório verificar a identidade?|O All Star Slots tem licença nos EUA?|Que ferramentas de jogo responsável existem?',
   ],
   fr: [
-    'Avis sur All Star Slots|All Star Slots 2026 : avis, bonus et retraits|Jusqu’à 500 % en crypto, avec un plafond de 4 500 USD',
+    'Avis sur All Star Slots|All Star Slots 2027 : avis, bonus et retraits|Jusqu’à 500 % en crypto, avec un plafond de 4 500 USD',
     'All Star Slots réunit des machines à sous Realtime Gaming, des jackpots progressifs, du vidéo poker et des tables de blackjack, roulette et baccarat en direct. Le bonus du premier dépôt dépend du montant et du moyen de paiement. Il ne vaut que pour les machines à sous.',
     'Premier dépôt|Dépôt sans crypto|Dépôt en crypto|Bonus maximal|Mise totale maximale|Plafond de retrait du coupon|Pas de plafond propre au coupon|Frais du casino|Machines à sous uniquement',
     'L’offre est valable une fois, au premier dépôt. La crypto ajoute 50 points de pourcentage à chaque palier. Le taux de 500 % s’applique à partir d’un dépôt de 250 USD en crypto, avec un bonus plafonné à 4 500 USD. Volume de mises : 50×, mise totale maximale : 10 USD. Le bonus lui-même ne peut pas être retiré. Le plafond de retrait hebdomadaire reste applicable.',
@@ -50,7 +50,7 @@ export const allStarCopy = {
     'Quel est le bonus de bienvenue d’All Star Slots ?|Quelles conditions de mise s’appliquent ?|Quels jeux propose All Star Slots ?|Comment fonctionne All Star Rewards ?|Quels sont les moyens et frais de retrait ?|La vérification d’identité est-elle obligatoire ?|All Star Slots est-il autorisé aux États-Unis ?|Quels outils de jeu responsable sont proposés ?',
   ],
   hi: [
-    'All Star Slots कैसीनो की समीक्षा|All Star Slots 2026: समीक्षा, बोनस और निकासी|क्रिप्टो जमा पर 500% तक, अधिकतम 4,500 USD',
+    'All Star Slots कैसीनो की समीक्षा|All Star Slots 2027: समीक्षा, बोनस और निकासी|क्रिप्टो जमा पर 500% तक, अधिकतम 4,500 USD',
     'All Star Slots पर Realtime Gaming के स्लॉट, प्रोग्रेसिव जैकपॉट, वीडियो पोकर और लाइव ब्लैकजैक, रूलेट व बैकारा हैं। पहली जमा पर मिलने वाला बोनस रकम और भुगतान के तरीके पर निर्भर करता है। यह सिर्फ़ स्लॉट पर लागू है।',
     'पहली जमा की रकम|बिना क्रिप्टो वाली जमा|क्रिप्टो जमा|अधिकतम बोनस|अधिकतम कुल दाँव|कूपन की निकासी सीमा|कूपन की अलग सीमा नहीं|कैसीनो का शुल्क|केवल स्लॉट',
     'ऑफ़र पहली जमा पर एक बार मिलता है। क्रिप्टो से हर स्तर पर 50 प्रतिशत अंक जुड़ते हैं। 500% के लिए कम से कम 250 USD की क्रिप्टो जमा चाहिए और बोनस 4,500 USD तक है। दाँव की शर्त 50× है और कुल दाँव 10 USD तक हो सकता है। बोनस की रकम सीधे नहीं निकाली जा सकती। साप्ताहिक निकासी सीमा बनी रहती है।',
@@ -60,13 +60,13 @@ export const allStarCopy = {
     'Bitcoin, Litecoin और Interac पर कैसीनो शुल्क सूची में शून्य है। वायर ट्रांसफ़र और कूरियर चेक पर 25 USD प्रति निकासी है। सार्वजनिक सूची में न्यूनतम निकासी और गारंटी वाला समय नहीं है। साप्ताहिक सीमा 5,001 USD है; नेटवर्क प्रोग्रेसिव जीत पर लागू नहीं। अपने खाते के उपलब्ध तरीके देखें।',
     'हर निकासी के लिए पहचान जाँची जाती है। फ़ोटो पहचान पत्र, पते का हाल का प्रमाण, इस्तेमाल किए गए कार्ड की तस्वीरें और लाइव सेल्फ़ी माँगी जा सकती हैं। दो से तीन कार्यदिवस दस्तावेज़ों की जाँच का लक्ष्य है, भुगतान का नहीं।',
     'Anjouan के रजिस्टर में All Star Slots को Apex Dynamics Ltd. के B2C लाइसेंस ALSI-202409030-FI2 में सूचीबद्ध किया गया है। जाँच के समय इसकी मान्य अवधि 15 सितंबर 2027 तक थी। यह किसी अमेरिकी राज्य का लाइसेंस नहीं है।',
-    'कैसीनो दैनिक, साप्ताहिक और मासिक जमा सीमाएँ, विराम और खुद को रोकने का विकल्प बताता है। नीति में 21 साल या स्थानीय कानूनी उम्र है। साइट के अनुसार सहायता चौबीसों घंटे उपलब्ध है।',
+    'कैसीनो दैनिक, साप्ताहिक और मासिक जमा सीमाएँ, विराम और खुद को रोकने का विकल्प बताता है। नीति में 21 साल या स्थानीय कानूनी उम्र है। स���इट के अनुसार सहायता चौबीसों घंटे उपलब्ध है।',
     'भुगतान के हिसाब से कई बोनस स्तर|RTG स्लॉट और प्रोग्रेसिव जैकपॉट|लाइव ब्लैकजैक, रूलेट और बैकारा|निकासी शुल्क प्रकाशित|50× की शर्त, केवल स्लॉट|500% के लिए 250 USD की क्रिप्टो जमा|वायर और चेक पर 25 USD शुल्क|अमेरिकी राज्य के लाइसेंस की पुष्टि नहीं',
     'RTG स्लॉट, प्रोग्रेसिव जैकपॉट और लाइव टेबल की तुलना के लिए। कैटलॉग में खेल सट्टेबाज़ी नहीं है।|अपने राज्य में उपलब्धता, खाते की निकासी विधियाँ और बोनस की शर्तें जाँचें।',
     'All Star Slots का स्वागत बोनस क्या है?|दाँव की कौन-सी शर्तें हैं?|कौन-से गेम मिलते हैं?|All Star Rewards कैसे काम करता है?|निकासी के तरीके और शुल्क क्या हैं?|क्या पहचान की जाँच ज़रूरी है?|क्या All Star Slots के पास अमेरिकी लाइसेंस है?|ज़िम्मेदार खेल की क्या सुविधाएँ हैं?',
   ],
   fi: [
-    'All Star Slots -kasinoarvostelu|All Star Slots 2026: arvostelu, bonus ja kotiutukset|Kryptotalletuksella jopa 500 %, enintään 4 500 dollaria',
+    'All Star Slots -kasinoarvostelu|All Star Slots 2027: arvostelu, bonus ja kotiutukset|Kryptotalletuksella jopa 500 %, enintään 4 500 dollaria',
     'All Star Slots tarjoaa Realtime Gamingin kolikkopelejä, progressiivisia jättipotteja, videopokeria sekä blackjack-, ruletti- ja baccarat-pöytiä livejakajilla. Ensitalletusbonus riippuu maksutavasta ja summasta. Se koskee vain kolikkopelejä.',
     'Ensitalletuksen summa|Talletus ilman kryptovaluuttaa|Kryptotalletus|Enimmäisbonus|Suurin kokonaispanos|Kupongin kotiutusraja|Ei erillistä kuponkirajaa|Kasinon maksu|Vain kolikkopelit',
     'Tarjous koskee yhtä ensitalletusta. Kryptovaluutta lisää 50 prosenttiyksikköä jokaisella portaalla. 500 % edellyttää vähintään 250 dollarin kryptotalletusta, ja bonusta voi saada enintään 4 500 dollaria. Kierrätysvaatimus on 50× ja kokonaispanos enintään 10 dollaria. Bonusrahaa ei voi kotiuttaa sellaisenaan. Yleinen viikkoraja pysyy voimassa.',
@@ -82,7 +82,7 @@ export const allStarCopy = {
     'Mikä on All Star Slotsin tervetulobonus?|Mitkä ovat kierrätysvaatimukset?|Mitä pelejä All Star Slots tarjoaa?|Miten All Star Rewards toimii?|Mitkä ovat kotiutustavat ja maksut?|Vaaditaanko henkilöllisyyden tarkistus?|Onko All Star Slotsilla lupa Yhdysvalloissa?|Mitä vastuullisen pelaamisen työkaluja on?',
   ],
   en: [
-    'All Star Slots Casino Review|All Star Slots Review 2026: Bonus, Live Casino & Payouts|Up to 500% with Crypto, capped at $4,500',
+    'All Star Slots Casino Review|All Star Slots Review 2027: Bonus, Live Casino & Payouts|Up to 500% with Crypto, capped at $4,500',
     'All Star Slots combines Realtime Gaming slots, progressive jackpots and video poker with a live casino that lists blackjack, roulette and baccarat. The first-deposit bonus depends on the amount and payment method. It applies to slots only.',
     'First deposit amount|Non-crypto deposit|Crypto deposit|Bonus cap|Maximum total bet|Winnings cap for this coupon|No coupon-specific cap|Operator fee|Slots only',
     'The offer is valid once, on the first deposit. Crypto adds 50 percentage points at each tier. The 500% tier starts at $250 in crypto, and the bonus credit caps at $4,500. Playthrough is 50×, with a $10 maximum total bet. The bonus credit itself cannot be withdrawn. The coupon has no separate cash-out cap. The regular weekly withdrawal limit still applies.',
@@ -98,7 +98,7 @@ export const allStarCopy = {
     'What is the All Star Slots welcome bonus?|What wagering rules apply to the bonus?|What games does All Star Slots offer?|How does All Star Rewards work?|Which withdrawal methods and fees does All Star Slots list?|Does All Star Slots require identity verification?|Is All Star Slots licensed in the United States?|Which responsible gambling tools does All Star Slots offer?',
   ],
   uk: [
-    'Огляд казино All Star Slots|Огляд All Star Slots 2026: бонус, ігри та виплати|До 500% за криптодепозит, максимум 4 500 $',
+    'Огляд казино All Star Slots|Огляд All Star Slots 2027: бонус, ігри та виплати|До 500% за криптодепозит, максимум 4 500 $',
     'У All Star Slots є слоти Realtime Gaming, прогресивні джекпоти, відеопокер і розділ із дилерами: блекджек, рулетка та бакара. Бонус за перший депозит залежить від суми й способу оплати та діє лише на слоти.',
     'Сума першого депозиту|Депозит без криптовалюти|Криптодепозит|Максимальна сума бонусу|Максимальна сумарна ставка|Ліміт виплати за купоном|Без окремого ліміту за купоном|Комісія казино|Лише слоти',
     'Пропозиція діє один раз, на перший депозит. Криптовалюта додає 50 відсоткових пунктів на кожному рівні. Для 500% потрібен криптодепозит від 250 $, максимальний бонус — 4 500 $. Відіграш — 50×, максимальна сумарна ставка — 10 $. Сам бонус вивести не можна. Відсутність ліміту за купоном не скасовує тижневого ліміту виплат.',
@@ -114,7 +114,7 @@ export const allStarCopy = {
     'Який вітальний бонус у All Star Slots?|Які правила відіграшу в All Star Slots?|Які ігри є в All Star Slots?|Як працює All Star Rewards?|Які є способи виплат і які комісії за них діють?|Чи потрібні документи для виплати?|Чи є в All Star Slots ліцензія в США?|Які інструменти відповідальної гри доступні?',
   ],
   de: [
-    'All Star Slots Casino im Test|All Star Slots 2026: Bonus, Live-Casino & Auszahlungen|Bis zu 500 % bei Krypto-Einzahlung, maximal 4.500 USD',
+    'All Star Slots Casino im Test|All Star Slots 2027: Bonus, Live-Casino & Auszahlungen|Bis zu 500 % bei Krypto-Einzahlung, maximal 4.500 USD',
     'All Star Slots bietet Slots von Realtime Gaming, progressive Jackpots, Videopoker und Live-Tische für Blackjack, Roulette und Baccarat. Der Erstbonus hängt von Betrag und Zahlungsart ab und gilt nur für Slots.',
     'Erste Einzahlung|Einzahlung ohne Krypto|Krypto-Einzahlung|Maximaler Bonus|Maximaler Gesamteinsatz|Auszahlungslimit des Coupons|Kein eigenes Couponlimit|Gebühr des Casinos|Nur Slots',
     'Der Bonus gilt einmalig zur ersten Einzahlung. Krypto bringt auf jeder Stufe 50 Prozentpunkte mehr. Für 500 % sind mindestens 250 USD in Krypto nötig. Der Bonus ist auf 4.500 USD begrenzt. Es gelten 50-facher Umsatz und höchstens 10 USD Gesamteinsatz. Das Bonusguthaben selbst ist nicht auszahlbar. Das allgemeine Wochenlimit bleibt bestehen.',
@@ -130,7 +130,7 @@ export const allStarCopy = {
     'Welchen Willkommensbonus bietet All Star Slots?|Welche Umsatzbedingungen gelten?|Welche Spiele bietet All Star Slots?|Wie funktioniert All Star Rewards?|Welche Auszahlungsmethoden und Gebühren gibt es?|Ist eine Identitätsprüfung nötig?|Hat All Star Slots eine Lizenz in den USA?|Welche Spielerschutzfunktionen gibt es?',
   ],
   es: [
-    'Reseña de All Star Slots|All Star Slots 2026: reseña, bono y retiros|Hasta 500 % con criptomonedas, con un tope de 4.500 USD',
+    'Reseña de All Star Slots|All Star Slots 2027: reseña, bono y retiros|Hasta 500 % con criptomonedas, con un tope de 4.500 USD',
     'All Star Slots reúne tragamonedas de Realtime Gaming, jackpots progresivos, video póker y mesas con crupier de blackjack, ruleta y bacará. El bono del primer depósito depende del importe y el medio de pago. Solo se puede usar en tragamonedas.',
     'Primer depósito|Depósito sin criptomonedas|Depósito en criptomonedas|Bono máximo|Apuesta total máxima|Tope de retiro del cupón|Sin tope propio del cupón|Comisión del casino|Solo tragamonedas',
     'La oferta se puede usar una sola vez, con el primer depósito. Las criptomonedas suman 50 puntos porcentuales por tramo. El 500 % requiere un depósito de al menos 250 USD en cripto y el saldo de bono tiene un tope de 4.500 USD. El requisito de apuesta es 50× y la apuesta total máxima es de 10 USD. El bono no se puede retirar directamente. Sigue rigiendo el límite semanal.',
@@ -146,7 +146,7 @@ export const allStarCopy = {
     '¿Cuál es el bono de bienvenida de All Star Slots?|¿Qué requisitos de apuesta se aplican?|¿Qué juegos ofrece All Star Slots?|¿Cómo funciona All Star Rewards?|¿Qué métodos y comisiones de retiro se publican?|¿Hay que verificar la identidad?|¿All Star Slots tiene licencia en Estados Unidos?|¿Qué herramientas de juego responsable ofrece?',
   ],
   it: [
-    'Recensione di All Star Slots|All Star Slots 2026: recensione, bonus e prelievi|Fino al 500% con deposito in criptovaluta, massimo 4.500 USD',
+    'Recensione di All Star Slots|All Star Slots 2027: recensione, bonus e prelievi|Fino al 500% con deposito in criptovaluta, massimo 4.500 USD',
     'All Star Slots propone slot di Realtime Gaming, jackpot progressivi, video poker e tavoli live di blackjack, roulette e baccarat. Il bonus sul primo deposito varia in base all’importo e al metodo di pagamento ed è valido solo sulle slot.',
     'Primo deposito|Deposito senza criptovaluta|Deposito in criptovaluta|Bonus massimo|Puntata totale massima|Tetto di prelievo del coupon|Nessun tetto specifico del coupon|Commissione del casinò|Solo slot',
     'Il bonus è disponibile una sola volta sul primo deposito. Le criptovalute aggiungono 50 punti percentuali per fascia. Per il 500% servono almeno 250 USD in criptovaluta e il bonus massimo è di 4.500 USD. Il requisito di puntata è di 50×, con puntata totale fino a 10 USD. Il credito bonus non è prelevabile e il limite settimanale resta in vigore.',

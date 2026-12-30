@@ -13,16 +13,16 @@ export const magneticHeadlines = {
 };
 
 export const magneticTitles = {
-  en: 'Magnetic Slots Review 2026 | Casino, Betting & Payouts',
-  de: 'Magnetic Slots im Überblick 2026 | Casino, Sportwetten und Auszahlungen',
-  es: 'Reseña de Magnetic Slots 2026 | Casino, apuestas y retiros',
-  it: 'Recensione di Magnetic Slots 2026 | Casinò, scommesse e prelievi',
-  pl: 'Recenzja Magnetic Slots 2026 | Kasyno, zakłady i wypłaty',
-  uk: 'Огляд Magnetic Slots 2026 | Казино, ставки та виплати',
-  pt: 'Análise da Magnetic Slots 2026 | Casino, apostas e levantamentos',
-  fr: 'Avis sur Magnetic Slots en 2026 | Casino, paris et retraits',
-  hi: 'Magnetic Slots की समीक्षा 2026 | कैसीनो, स्पोर्ट्स बेटिंग और निकासी',
-  fi: 'Magnetic Slotsin arvostelu 2026 | Kasino, vedonlyönti ja kotiutukset',
+  en: 'Magnetic Slots Review 2027 | Casino, Betting & Payouts',
+  de: 'Magnetic Slots im Überblick 2027 | Casino, Sportwetten und Auszahlungen',
+  es: 'Reseña de Magnetic Slots 2027 | Casino, apuestas y retiros',
+  it: 'Recensione di Magnetic Slots 2027 | Casinò, scommesse e prelievi',
+  pl: 'Recenzja Magnetic Slots 2027 | Kasyno, zakłady i wypłaty',
+  uk: 'Огляд Magnetic Slots 2027 | Казино, ставки та виплати',
+  pt: 'Análise da Magnetic Slots 2027 | Casino, apostas e levantamentos',
+  fr: 'Avis sur Magnetic Slots en 2027 | Casino, paris et retraits',
+  hi: 'Magnetic Slots की समीक्षा 2027 | कैसीनो, स्पोर्ट्स बेटिंग और निकासी',
+  fi: 'Magnetic Slotsin arvostelu 2027 | Kasino, vedonlyönti ja kotiutukset',
 };
 
 const fields = [

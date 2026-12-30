@@ -138,7 +138,7 @@ const replacements = [
   [/Visitez le casino/g, 'Jouer'],
   [/Visiter le casino/g, 'Jouer'],
   [/politique de confidentialité/g, 'Politique de confidentialité'],
-  [/Copyright 2026 SpinCresta\.com\. Tous droits réservés\./g, '© 2026 SpinCresta.com. Tous droits réservés.'],
+  [/Copyright 2026–2027 SpinCresta\.com\. Tous droits réservés\./g, '© 2026–2027 SpinCresta.com. Tous droits réservés.'],
   [/De brefs documents décrivent 174 tables de croupiers en direct, des tables en langue maternelle et des itinéraires VIP en direct, ce qui aide les joueurs qui ne souhaitent pas un compte uniquement à rouleaux\./g,
     'Le catalogue comprend 174 tables avec croupiers en direct, des tables dans plusieurs langues et des espaces VIP, ce qui convient aux joueurs qui recherchent davantage que des machines à sous.'],
   [/De brefs documents soulignent également Bitcoin, Ethereum, Litecoin, Tether, TRON et d’autres options de cryptomonnaies, ce qui correspond au positionnement international plus large de iWild\./g,

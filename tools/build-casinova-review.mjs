@@ -6,7 +6,7 @@ const file = 'brands/casinova/index.html';
 const base = fs.readFileSync('brands/silverplay/index.html', 'utf8')
   .replaceAll('SilverPlay', 'Casinova')
   .replaceAll('silverplay', 'casinova');
-const title = 'Casinova Review 2026: €2,000 Bonus, KYC & Payouts';
+const title = 'Casinova Review 2027: €2,000 Bonus, KYC & Payouts';
 const description = 'Casinova review: €2,000 + 350 free spins, 40x deposit-plus-bonus wagering, sports bonus, payments, KYC, VIP withdrawal limits and player safety.';
 const url = 'https://spincresta.com/brands/casinova/';
 const capture = 'https://res.cloudinary.com/drj61gmd2/image/upload/f_auto,q_auto,w_1600/v1789301229/spincresta/brands/casinova/main-page/casinova-page_yp7nkk';

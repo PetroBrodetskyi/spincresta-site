@@ -17,7 +17,7 @@ export const ripperHeadline = {
 // licensing, pros/cons, suitability, and FAQ questions.
 export const ripperCopy = {
   en: {
-    seo: ['Ripper Casino Review 2026: Bonuses, Games & Payouts', 'Ripper Casino Review', 'Ripper Casino review: compare the four welcome bonuses, TOOEASY free spins, new games, and withdrawal limits, fees, and delivery times.'],
+    seo: ['Ripper Casino Review 2027: Bonuses, Games & Payouts', 'Ripper Casino Review', 'Ripper Casino review: compare the four welcome bonuses, TOOEASY free spins, new games, and withdrawal limits, fees, and delivery times.'],
     body: [
       'Ripper Casino offers slots, table games, crash games, and scratch cards. The welcome offers include 20 free spins without a deposit and up to $7,500 across four qualifying deposits.',
       'The four deposit bonuses must be played in order. Each expires after 72 hours and caps cash-out at 20× the credited bonus. The default wagering base for deposit offers is deposit plus bonus unless stated otherwise. TOOEASY gives 20 spins on Rival’s Wrath of Medusa. Under the general rules, free-spin winnings have 60× wagering and a cap of 5× the initial spin value; free bonuses usually expire after 48 hours. Bonus bets are capped at $5 per round ($10 for VIPs), including feature buys. Only eligible games count toward wagering.',
@@ -34,7 +34,7 @@ export const ripperCopy = {
     ],
   },
   de: {
-    seo: ['Ripper Casino im Test 2026: Bonus und Auszahlungen', 'Ripper Casino im Test', 'Ripper Casino im Test: vier Einzahlungsboni, TOOEASY-Freispiele, neue Spiele sowie Limits, Gebühren und Laufzeiten für Auszahlungen.'],
+    seo: ['Ripper Casino im Test 2027: Bonus und Auszahlungen', 'Ripper Casino im Test', 'Ripper Casino im Test: vier Einzahlungsboni, TOOEASY-Freispiele, neue Spiele sowie Limits, Gebühren und Laufzeiten für Auszahlungen.'],
     body: [
       'Ripper Casino bietet Slots, Tischspiele, Crash-Spiele und Rubbellose. Zur Begrüßung gibt es 20 Freispiele ohne Einzahlung sowie bis zu $7.500 für vier qualifizierende Einzahlungen.',
       'Die vier Einzahlungsboni sind nacheinander zu spielen. Jeder verfällt nach 72 Stunden; die Auszahlung ist auf das 20-Fache des gutgeschriebenen Bonus begrenzt. Sofern nichts anderes angegeben ist, wird der Umsatz auf Einzahlung plus Bonus berechnet. TOOEASY gibt 20 Freispiele für Wrath of Medusa von Rival. Laut allgemeinen Regeln sind Freispielgewinne 60-fach umzusetzen; auszahlbar ist höchstens das 5-Fache des ursprünglichen Freispielwerts. Gratisboni verfallen üblicherweise nach 48 Stunden. Pro Bonusrunde sind höchstens $5 Einsatz erlaubt ($10 für VIPs), auch beim Kauf einer Bonusfunktion. Nur berechtigte Spiele zählen zum Umsatz.',
@@ -51,7 +51,7 @@ export const ripperCopy = {
     ],
   },
   es: {
-    seo: ['Ripper Casino 2026: reseña, bonos y retiros', 'Reseña de Ripper Casino', 'Reseña de Ripper Casino: cuatro bonos de bienvenida, giros TOOEASY, juegos nuevos, límites de retiro, comisiones y plazos.'],
+    seo: ['Ripper Casino 2027: reseña, bonos y retiros', 'Reseña de Ripper Casino', 'Reseña de Ripper Casino: cuatro bonos de bienvenida, giros TOOEASY, juegos nuevos, límites de retiro, comisiones y plazos.'],
     body: [
       'Ripper Casino ofrece tragamonedas, juegos de mesa, juegos crash y tarjetas raspables. La bienvenida incluye 20 giros gratis sin depósito y hasta $7.500 repartidos entre cuatro depósitos válidos.',
       'Los cuatro bonos de depósito deben jugarse en orden. Cada uno vence a las 72 horas y limita el retiro a 20 veces el bono acreditado. Salvo que se indique lo contrario, el requisito se calcula sobre el depósito más el bono. TOOEASY da 20 giros en Wrath of Medusa, de Rival. Las reglas generales exigen apostar 60 veces los premios de los giros y limitan el retiro a 5 veces el valor inicial de los giros; los bonos gratis suelen vencer a las 48 horas. La apuesta por ronda con bono no puede superar $5 ($10 para VIP), incluida la compra de funciones. Solo cuentan los juegos admitidos.',
@@ -68,7 +68,7 @@ export const ripperCopy = {
     ],
   },
   it: {
-    seo: ['Ripper Casino 2026: recensione, bonus e prelievi', 'Recensione di Ripper Casino', 'Ripper Casino: quattro bonus di benvenuto, giri TOOEASY, nuovi giochi, limiti di prelievo, commissioni e tempi di accredito.'],
+    seo: ['Ripper Casino 2027: recensione, bonus e prelievi', 'Recensione di Ripper Casino', 'Ripper Casino: quattro bonus di benvenuto, giri TOOEASY, nuovi giochi, limiti di prelievo, commissioni e tempi di accredito.'],
     body: [
       'Ripper Casino propone slot, giochi da tavolo, giochi crash e gratta e vinci. Il benvenuto comprende 20 giri gratis senza deposito e fino a $7.500 sui primi quattro depositi idonei.',
       'I quattro bonus sul deposito vanno giocati in ordine. Ognuno scade dopo 72 ore e limita il prelievo a 20 volte il bonus accreditato. Salvo diversa indicazione, il requisito si calcola su deposito più bonus. TOOEASY dà 20 giri su Wrath of Medusa di Rival. Secondo le regole generali, le vincite dei giri vanno puntate 60 volte e il prelievo è limitato a 5 volte il valore iniziale dei giri. I bonus gratuiti scadono di norma dopo 48 ore. Il limite per turno è $5 ($10 per i VIP), anche quando si acquista una funzione. Contano solo i giochi ammessi.',
@@ -85,7 +85,7 @@ export const ripperCopy = {
     ],
   },
   pl: {
-    seo: ['Ripper Casino 2026: recenzja, bonusy i wypłaty', 'Recenzja Ripper Casino', 'Ripper Casino: cztery bonusy powitalne, spiny TOOEASY, nowe gry oraz limity, opłaty i terminy wypłat.'],
+    seo: ['Ripper Casino 2027: recenzja, bonusy i wypłaty', 'Recenzja Ripper Casino', 'Ripper Casino: cztery bonusy powitalne, spiny TOOEASY, nowe gry oraz limity, opłaty i terminy wypłat.'],
     body: [
       'Ripper Casino oferuje automaty, gry stołowe, gry crash i zdrapki. Oferta powitalna obejmuje 20 darmowych spinów bez wpłaty oraz do $7 500 za cztery wpłaty spełniające warunki.',
       'Z czterech bonusów za wpłatę trzeba korzystać po kolei. Każdy wygasa po 72 godzinach, a limit wypłaty wynosi 20-krotność przyznanego bonusu. Standardowo podstawą obrotu jest suma wpłaty i bonusu, chyba że oferta stanowi inaczej. TOOEASY to 20 spinów w grze Wrath of Medusa od Rival. Ogólne zasady wymagają 60-krotnego obrotu wygraną z darmowych spinów i ograniczają wypłatę do 5-krotności ich początkowej wartości. Darmowe bonusy zwykle wygasają po 48 godzinach. Limit na rundę z bonusem to $5 ($10 dla VIP), również przy zakupie funkcji. Do obrotu liczą się tylko wybrane gry.',
@@ -102,7 +102,7 @@ export const ripperCopy = {
     ],
   },
   uk: {
-    seo: ['Ripper Casino 2026: огляд, бонуси й виплати', 'Огляд Ripper Casino', 'Огляд Ripper Casino: чотири вітальні бонуси, фріспіни TOOEASY, нові ігри, ліміти, комісії та строки виплат.'],
+    seo: ['Ripper Casino 2027: огляд, бонуси й виплати', 'Огляд Ripper Casino', 'Огляд Ripper Casino: чотири вітальні бонуси, фріспіни TOOEASY, нові ігри, ліміти, комісії та строки виплат.'],
     body: [
       'Ripper Casino пропонує слоти, настільні ігри, краш-ігри й скретч-картки. Вітальні пропозиції — це 20 фріспінів без депозиту та до $7 500 за чотири поповнення, що відповідають умовам.',
       'Чотири депозитні бонуси треба відігравати по черзі. Кожен діє 72 години, а максимальна виплата — 20-кратна сума нарахованого бонусу. За загальним правилом, відіграш розраховують від суми депозиту й бонусу разом, якщо акція не передбачає іншого. TOOEASY дає 20 фріспінів у Wrath of Medusa від Rival. За загальними правилами виграш із фріспінів має відіграш 60×, а виплату обмежено п’ятикратною початковою вартістю фріспінів. Безплатні бонуси зазвичай діють 48 годин. Максимальна ставка за раунд із бонусом — $5 ($10 для VIP), зокрема при купівлі бонусної функції. До відіграшу зараховують лише визначені ігри.',
@@ -119,7 +119,7 @@ export const ripperCopy = {
     ],
   },
   pt: {
-    seo: ['Ripper Casino 2026: análise, bónus e levantamentos', 'Análise do Ripper Casino', 'Ripper Casino: quatro bónus de boas-vindas, jogadas TOOEASY, novos jogos, limites, comissões e prazos de levantamento.'],
+    seo: ['Ripper Casino 2027: análise, bónus e levantamentos', 'Análise do Ripper Casino', 'Ripper Casino: quatro bónus de boas-vindas, jogadas TOOEASY, novos jogos, limites, comissões e prazos de levantamento.'],
     body: [
       'O Ripper Casino tem slots, jogos de mesa, jogos crash e raspadinhas. As ofertas de boas-vindas incluem 20 jogadas grátis sem depósito e até $7 500 em quatro depósitos elegíveis.',
       'Os quatro bónus de depósito têm de ser jogados pela ordem indicada. Cada um expira após 72 horas e limita o levantamento a 20 vezes o bónus creditado. Salvo indicação em contrário, o requisito de aposta incide sobre o depósito mais o bónus. TOOEASY dá 20 jogadas em Wrath of Medusa, da Rival. Pelas regras gerais, os ganhos das jogadas têm de ser apostados 60 vezes e o levantamento está limitado a 5 vezes o valor inicial das jogadas. Os bónus gratuitos expiram normalmente após 48 horas. Com bónus ativo, o limite por ronda é $5 ($10 para VIP), incluindo a compra de funcionalidades. Só contam os jogos abrangidos pela oferta.',
@@ -136,7 +136,7 @@ export const ripperCopy = {
     ],
   },
   fr: {
-    seo: ['Avis Ripper Casino 2026 : bonus, jeux et retraits', 'Avis sur Ripper Casino', 'Avis sur Ripper Casino : quatre bonus de bienvenue, tours TOOEASY, nouveaux jeux, plafonds, frais et délais de retrait.'],
+    seo: ['Avis Ripper Casino 2027 : bonus, jeux et retraits', 'Avis sur Ripper Casino', 'Avis sur Ripper Casino : quatre bonus de bienvenue, tours TOOEASY, nouveaux jeux, plafonds, frais et délais de retrait.'],
     body: [
       'Ripper Casino propose des machines à sous, des jeux de table, des jeux crash et des cartes à gratter. Les offres de bienvenue comprennent 20 tours gratuits sans dépôt et jusqu’à 7 500 $ sur quatre dépôts admissibles.',
       'Les quatre bonus sur dépôt se jouent dans l’ordre. Chacun expire après 72 heures et limite le retrait à 20 fois le bonus crédité. Sauf indication contraire, le dépôt et le bonus servent de base au calcul des mises. TOOEASY donne 20 tours sur Wrath of Medusa de Rival. Selon les règles générales, les gains de ces tours sont à miser 60 fois, avec un retrait plafonné à 5 fois la valeur initiale des tours. Les bonus gratuits expirent généralement après 48 heures. Avec un bonus actif, la mise maximale par tour est de 5 $ (10 $ pour les VIP), achat de fonctionnalité compris. Seuls les jeux admissibles comptent.',
@@ -153,7 +153,7 @@ export const ripperCopy = {
     ],
   },
   hi: {
-    seo: ['Ripper Casino की समीक्षा 2026: बोनस, गेम और निकासी', 'Ripper Casino की समीक्षा', 'Ripper Casino की समीक्षा: चार स्वागत बोनस, TOOEASY फ़्री स्पिन, नए गेम और निकासी की सीमा, फ़ीस व समय।'],
+    seo: ['Ripper Casino की समीक्षा 2027: बोनस, गेम और निकासी', 'Ripper Casino की समीक्षा', 'Ripper Casino की समीक्षा: चार स्वागत बोनस, TOOEASY फ़्री स्पिन, नए गेम और निकासी की सीमा, फ़ीस व समय।'],
     body: [
       'Ripper Casino में स्लॉट, टेबल गेम, क्रैश गेम और स्क्रैच कार्ड हैं। स्वागत ऑफ़र में बिना जमा किए 20 फ़्री स्पिन और शर्तें पूरी करने वाली चार जमा राशियों पर कुल $7,500 तक का बोनस शामिल है।',
       'चारों जमा बोनस तय क्रम में खेलने हैं। हर बोनस 72 घंटे में खत्म होता है और निकासी की सीमा मिले बोनस की 20 गुना राशि है। जब तक ऑफ़र में अलग से न लिखा हो, दाँव की शर्त जमा और बोनस की कुल रकम पर लागू होती है। TOOEASY से Rival के Wrath of Medusa पर 20 स्पिन मिलते हैं। सामान्य नियमों के अनुसार स्पिन की जीत पर 60 गुना दाँव लगाना होता है और स्पिन के शुरुआती मूल्य का अधिकतम 5 गुना निकाल सकते हैं। मुफ़्त बोनस आम तौर पर 48 घंटे में खत्म होते हैं। बोनस के दौरान हर राउंड की सीमा $5 है (VIP के लिए $10), जिसमें बोनस फ़ीचर की खरीद भी शामिल है। सिर्फ़ योग्य गेम के दाँव गिने जाते हैं।',
@@ -170,7 +170,7 @@ export const ripperCopy = {
     ],
   },
   fi: {
-    seo: ['Ripper Casino -arvostelu 2026: bonukset ja kotiutukset', 'Ripper Casino -arvostelu', 'Ripper Casino: neljä tervetulobonusta, TOOEASY-ilmaiskierrokset, uudet pelit sekä kotiutusten rajat, kulut ja toimitusajat.'],
+    seo: ['Ripper Casino -arvostelu 2027: bonukset ja kotiutukset', 'Ripper Casino -arvostelu', 'Ripper Casino: neljä tervetulobonusta, TOOEASY-ilmaiskierrokset, uudet pelit sekä kotiutusten rajat, kulut ja toimitusajat.'],
     body: [
       'Ripper Casinolla on kolikkopelejä, pöytäpelejä, crash-pelejä ja raaputusarpoja. Tervetulotarjouksiin kuuluu 20 ilmaiskierrosta ilman talletusta ja enintään 7 500 $ neljälle ehdot täyttävälle talletukselle.',
       'Neljä talletusbonusta on pelattava järjestyksessä. Kukin vanhenee 72 tunnissa, ja kotiutuskatto on 20 kertaa hyvitetyn bonuksen arvo. Kierrätys lasketaan talletuksen ja bonuksen summasta, ellei toisin mainita. TOOEASY antaa 20 kierrosta Rivalin Wrath of Medusaan. Yleisten sääntöjen mukaan ilmaiskierrosten voitot kierrätetään 60 kertaa, ja kotiuttaa voi enintään 5 kertaa kierrosten alkuperäisen arvon. Ilmaisbonukset vanhenevat yleensä 48 tunnissa. Kierroskohtainen bonuspanos on enintään 5 $ (VIP-pelaajilla 10 $), myös ominaisuusostoissa. Vain hyväksytyt pelit kerryttävät kierrätystä.',

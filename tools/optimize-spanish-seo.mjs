@@ -35,7 +35,7 @@ const replaceMeta = (html, selector, value) => html.replace(
 );
 const serviceTitles = {
   '/es/about/': 'Sobre SpinCresta | Método editorial',
-  '/es/payment-methods/': 'Métodos de pago para casinos online | Guía 2026',
+  '/es/payment-methods/': 'Métodos de pago para casinos online | Guía 2027',
   '/es/privacy-policy/': 'Política de privacidad de SpinCresta',
   '/es/responsible-gambling/': 'Juego responsable | Guía de SpinCresta',
 };
@@ -83,12 +83,12 @@ for (const file of files) {
   if (currentTitle.length > 65) {
     if (brandMatch) {
       const name = brandNames.get(brandMatch[1]) || plain(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || brandMatch[1]);
-      title = `${name} Casino 2026 | Bonos, juegos y pagos`;
-      if (title.length > 65) title = `${name} Casino 2026 | Bonos y pagos`;
-      if (title.length > 65) title = `${name}: reseña de casino 2026`;
+      title = `${name} Casino 2027 | Bonos, juegos y pagos`;
+      if (title.length > 65) title = `${name} Casino 2027 | Bonos y pagos`;
+      if (title.length > 65) title = `${name}: reseña de casino 2027`;
     } else if (countryCode) {
       const country = regionNames.of(regionCode(countryCode)) || countryCode;
-      title = `${country}: mejores casinos online 2026`;
+      title = `${country}: mejores casinos online 2027`;
     } else {
       title = serviceTitles[route] || currentTitle.replaceAll('Bonificaciones', 'Bonos').replaceAll('billeteras electrónicas', 'e-wallets');
     }
@@ -111,8 +111,8 @@ for (const file of files) {
 
   if (brandMatch && brandRegion) {
     const name = brandNames.get(brandSlug) || brandSlug;
-    title = `${name} ${brandRegion} Casino 2026 | Bonos y pagos`;
-    if (title.length > 65) title = `${name} ${brandRegion}: reseña 2026`;
+    title = `${name} ${brandRegion} Casino 2027 | Bonos y pagos`;
+    if (title.length > 65) title = `${name} ${brandRegion}: reseña 2027`;
     description = `${name} en ${brandRegion}: bonos, juegos, pagos, retiros, KYC y disponibilidad. Consulta las condiciones actuales antes de jugar.`;
   }
 

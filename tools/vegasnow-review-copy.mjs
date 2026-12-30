@@ -2,7 +2,7 @@
 // tools/research/vegasnow-2026-10-06.md. No account, deposit or payout test.
 export const VEGASNOW_COPY = {
   fi: {
-    title: 'Vegas Now Casino arvostelu 2026: bonusehdot ja kotiutukset',
+    title: 'Vegas Now Casino arvostelu 2027: bonusehdot ja kotiutukset',
     description: 'Vegas Now: enintään €/$8 000 + 500 kierrosta neljälle talletukselle, kierrätys 40x, Interac, pelit, kotiutusrajat ja lisenssitiedot.',
     h1: 'Vegas Now Casino arvostelu',
     intro: 'Vegas Now yhdistää Las Vegasin retrotyylin kolikkopeleihin, livepöytiin ja vedonlyöntiin. Kasinon tervetulopaketti tarjoaa enintään €/$8 000 + 500 kierrosta neljälle ensimmäiselle talletukselle. Käymme läpi jokaisen vaiheen, kierrätyksen ja voittorajat sekä maksujen ja tilin ehdot.',
@@ -62,7 +62,7 @@ export const VEGASNOW_COPY = {
     faqQuestions: ['Miten tervetulopaketti toimii?','Mitkä bonuskoodit tarvitaan?','Mitkä kierrätys- ja panosrajat ovat voimassa?','Onko bonusvoitoilla yläraja?','Voiko Interacilla tallettaa?','Mitkä ovat kotiutusrajat?','Kuka ylläpitää Vegas Now’ta?','Voinko asettaa rajoja tai sulkea itseni peleistä?'],
   },
   hi: {
-    title: 'Vegas Now कैसीनो समीक्षा 2026: बोनस और निकासी की शर्तें',
+    title: 'Vegas Now कैसीनो समीक्षा 2027: बोनस और निकासी की शर्तें',
     description: 'Vegas Now: चार जमा पर €/$8,000 तक + 500 फ़्री स्पिन, 40x दाँव, Interac, गेम, निकासी की सीमाएँ और लाइसेंस की जानकारी।',
     h1: 'Vegas Now कैसीनो की समीक्षा',
     intro: 'Vegas Now में रेट्रो Las Vegas थीम के साथ स्लॉट, लाइव टेबल और स्पोर्ट्स बेटिंग हैं। कैसीनो का वेलकम पैकेज पहले चार जमा पर कुल €/$8,000 तक + 500 फ़्री स्पिन देता है। हम हर चरण, दाँव की शर्तें, जीत की सीमाएँ और भुगतान के नियम समझाते हैं। हिंदी में समीक्षा होने का मतलब भारत में अनुमति या उपलब्धता की पुष्टि नहीं है।',
@@ -122,7 +122,7 @@ export const VEGASNOW_COPY = {
     faqQuestions: ['वेलकम पैकेज कैसे काम करता है?','कौन से बोनस कोड चाहिए?','दाँव और अधिकतम बेट के क्या नियम हैं?','क्या बोनस की जीत सीमित है?','क्या Interac से जमा कर सकते हैं?','निकासी की सीमाएँ क्या हैं?','Vegas Now कौन चलाता है?','क्या सीमा या स्व-बहिष्करण सक्रिय कर सकते हैं?'],
   },
   fr: {
-    title: 'Vegas Now Casino : avis 2026, bonus et retraits',
+    title: 'Vegas Now Casino : avis 2027, bonus et retraits',
     description: 'Vegas Now : jusqu’à €/$8 000 + 500 tours sur quatre dépôts, mise 40x, Interac, jeux, plafonds de retrait et informations de licence.',
     h1: 'Avis sur Vegas Now Casino',
     intro: 'Vegas Now associe le style rétro de Las Vegas aux machines à sous, tables en direct et paris sportifs. Le pack casino atteint €/$8 000 + 500 tours sur les quatre premiers dépôts. Nous expliquons chaque étape et ses limites. Une version française de cet avis ne signifie pas que les résidents de France sont admis.',
@@ -182,7 +182,7 @@ export const VEGASNOW_COPY = {
     faqQuestions: ['Comment fonctionne le pack de bienvenue ?','Quels codes bonus faut-il utiliser ?','Quelles conditions de mise s’appliquent ?','Les gains du bonus sont-ils plafonnés ?','Peut-on déposer avec Interac ?','Quels sont les plafonds de retrait ?','Qui exploite Vegas Now ?','Puis-je activer des limites ou l’auto-exclusion ?'],
   },
   pt: {
-    title: 'Vegas Now Casino: análise 2026, bónus e levantamentos',
+    title: 'Vegas Now Casino: análise 2027, bónus e levantamentos',
     description: 'Vegas Now: até €/$8 000 + 500 jogadas grátis em quatro depósitos, aposta 40x, Interac, jogos, limites de levantamento e dados da licença.',
     h1: 'Análise do Vegas Now Casino',
     intro: 'Vegas Now combina o estilo retro de Las Vegas com slots, mesas ao vivo e apostas desportivas. O pacote do casino soma até €/$8 000 + 500 jogadas grátis nos primeiros quatro depósitos. Explicamos cada etapa e os seus limites. A versão portuguesa desta análise não significa que o casino aceite residentes em Portugal.',
@@ -242,7 +242,7 @@ export const VEGASNOW_COPY = {
     faqQuestions: ['Como funciona o pacote de boas-vindas?','Que códigos de bónus são necessários?','Que requisitos e limites de aposta se aplicam?','Os ganhos de bónus têm limite?','Existem depósitos Interac?','Quais são os limites de levantamento?','Quem opera o Vegas Now?','Posso ativar limites ou autoexclusão?'],
   },
   de: {
-    title: 'Vegas Now Casino Test 2026: Bonusbedingungen & Auszahlungen',
+    title: 'Vegas Now Casino Test 2027: Bonusbedingungen & Auszahlungen',
     description: 'Vegas Now im Überblick: bis zu €/$8.000 + 500 Freispiele auf vier Einzahlungen, 40x Umsatz, Interac, Spiele, Auszahlungslimits und Lizenzangaben.',
     h1: 'Vegas Now Casino im Test',
     intro: 'Vegas Now verbindet den Retro-Stil von Las Vegas mit Slots, Live-Tischen und Sportwetten. Das Casino-Willkommenspaket umfasst bis zu €/$8.000 + 500 Freispiele auf vier Einzahlungen. Wir erläutern die einzelnen Stufen, Umsatzbedingungen und Gewinnlimits. Die deutsche Sprache dieser Bewertung bedeutet nicht, dass Spieler aus Deutschland zugelassen sind.',
@@ -302,7 +302,7 @@ export const VEGASNOW_COPY = {
     faqQuestions: ['Wie funktioniert das Willkommenspaket?','Welche Bonuscodes brauche ich?','Welche Umsatz- und Einsatzregeln gelten?','Sind Bonusgewinne begrenzt?','Gibt es Interac-Einzahlungen?','Welche Auszahlungslimits gelten?','Wer betreibt Vegas Now?','Kann ich Limits oder Selbstausschluss einrichten?'],
   },
   es: {
-    title: 'Vegas Now Casino: reseña 2026, bonos y retiros',
+    title: 'Vegas Now Casino: reseña 2027, bonos y retiros',
     description: 'Vegas Now: hasta €/$8.000 + 500 giros en cuatro depósitos, apuesta 40x, Interac, juegos, límites de retiro y datos de licencia.',
     h1: 'Reseña de Vegas Now Casino',
     intro: 'Vegas Now combina la estética retro de Las Vegas con tragamonedas, mesas en vivo y apuestas deportivas. El paquete del casino suma hasta €/$8.000 + 500 giros en los cuatro primeros depósitos. Revisamos cada etapa y sus límites. Esta reseña en español no significa que el casino admita residentes de España.',
@@ -362,7 +362,7 @@ export const VEGASNOW_COPY = {
     faqQuestions: ['¿Cómo funciona el paquete de bienvenida?','¿Qué códigos de bono necesito?','¿Qué requisitos de apuesta y límites se aplican?','¿Se limitan las ganancias del bono?','¿Hay depósitos Interac?','¿Cuáles son los límites de retiro?','¿Quién opera Vegas Now?','¿Puedo activar límites o autoexclusión?'],
   },
   it: {
-    title: 'Vegas Now Casino: recensione 2026, bonus e prelievi',
+    title: 'Vegas Now Casino: recensione 2027, bonus e prelievi',
     description: 'Vegas Now: fino a €/$8.000 + 500 giri su quattro depositi, requisito 40x, Interac, giochi, limiti di prelievo e informazioni sulla licenza.',
     h1: 'Recensione di Vegas Now Casino',
     intro: 'Vegas Now unisce lo stile rétro di Las Vegas a slot, tavoli live e scommesse sportive. Il pacchetto del casinò arriva a €/$8.000 + 500 giri sui primi quattro depositi. Esaminiamo ogni fase, i requisiti di puntata e i limiti. La lingua italiana della recensione non implica che siano ammessi residenti in Italia.',
@@ -422,7 +422,7 @@ export const VEGASNOW_COPY = {
     faqQuestions: ['Come funziona il pacchetto di benvenuto?','Quali codici bonus servono?','Quali requisiti e limiti di puntata valgono?','Le vincite del bonus hanno un tetto?','Sono disponibili depositi Interac?','Quali sono i limiti di prelievo?','Chi gestisce Vegas Now?','Posso attivare limiti o autoesclusione?'],
   },
   pl: {
-    title: 'Vegas Now Casino: recenzja 2026, bonusy i wypłaty',
+    title: 'Vegas Now Casino: recenzja 2027, bonusy i wypłaty',
     description: 'Vegas Now: do €/$8 000 + 500 spinów na cztery wpłaty, obrót 40x, Interac, gry, limity wypłat i informacje o licencji.',
     h1: 'Recenzja Vegas Now Casino',
     intro: 'Vegas Now łączy styl retro Las Vegas z automatami, stołami na żywo i zakładami sportowymi. Pakiet kasyna obejmuje do €/$8 000 + 500 spinów na pierwsze cztery wpłaty. Omawiamy etapy, obrót i limity wygranych. Polska wersja recenzji nie oznacza, że kasyno przyjmuje mieszkańców Polski.',
@@ -482,7 +482,7 @@ export const VEGASNOW_COPY = {
     faqQuestions: ['Jak działa pakiet powitalny?','Jakie kody bonusowe są potrzebne?','Jakie obowiązują wymagania obrotu i stawki?','Czy wygrane z bonusu są ograniczone?','Czy są wpłaty Interac?','Jakie są limity wypłat?','Kto prowadzi Vegas Now?','Czy mogę ustawić limity lub się samowykluczyć?'],
   },
   en: {
-    title: 'Vegas Now Casino Review 2026: Bonus Terms & Withdrawals',
+    title: 'Vegas Now Casino Review 2027: Bonus Terms & Withdrawals',
     description: 'Vegas Now review: €/$8,000 + 500 free spins across four deposits, 40x wagering, Interac, casino games, withdrawal limits and license details.',
     h1: 'Vegas Now Casino Review',
     intro: 'Vegas Now combines a retro Las Vegas theme with slots, live tables and a sportsbook. Its casino welcome package totals up to €/$8,000 + 500 free spins across four deposits. We explain the individual offers, wagering and payout caps, alongside banking and account rules.',
@@ -551,7 +551,7 @@ export const VEGASNOW_COPY = {
     ],
   },
   uk: {
-    title: 'Vegas Now: огляд казино 2026, бонуси та виведення коштів',
+    title: 'Vegas Now: огляд казино 2027, бонуси та виведення коштів',
     description: 'Огляд Vegas Now: до €/$8 000 + 500 фриспінів на чотири депозити, відіграш 40×, Interac, ігри, ліміти виплат і дані про ліцензію.',
     h1: 'Огляд казино Vegas Now',
     intro: 'Vegas Now поєднує ретростиль Лас-Вегаса зі слотами, живими столами та ставками на спорт. Вітальний пакет казино охоплює до €/$8 000 + 500 фриспінів на перші чотири депозити. Розбираємо кожен етап, відіграш, обмеження виграшів і правила виплат.',
