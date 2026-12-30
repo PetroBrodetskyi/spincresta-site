@@ -31,7 +31,7 @@ const australiaArticles = ['australian-pokies', 'online-blackjack-australia'].ma
 }));
 
 export function australiaPage(html, lang) {
-  const {title,description,guide,faq} = australiaGuide(lang);
+  const {title,description,guide,payments,faq,faqMarkup} = australiaGuide(lang);
   for (const [i, {slug, translations}] of australiaArticles.entries()) {
     guide[i][1] += ' <a href="' + prefix(lang) + 'articles/' + slug + '/">' + escape(translations[lang].title) + '</a>';
   }
@@ -42,13 +42,13 @@ export function australiaPage(html, lang) {
     .replace(/((?:name|property)="((?:og:|twitter:)?description|(?:og:|twitter:)title)"\s+content=")[^"]*(")/g,
       (_,open,key,close)=>open+attr(key.endsWith('title')?title:description)+close);
   const render = (items,cls) => items.map(([name,body])=>`<div${cls}><h3>${name}</h3><p>${body}</p></div>`).join('\n');
-  for (const [container,items,cls] of [['timeline country-guide-carousel',guide,''],['faq-grid',faq,' class="faq-card"']]) {
+  for (const [container,items,cls] of [['timeline country-guide-carousel',guide,''],['faq-grid',faqMarkup,' class="faq-card"']]) {
     const pattern = new RegExp('(<div class="'+container+'"[^>]*>)([\\s\\S]*?)(</div>\\s*</div>\\s*</section>)');
     if (!pattern.test(html)) throw Error('Missing '+container+' on '+url);
     html = html.replace(pattern, (_,open,old,close) => {
       // Retain the original localized safer-play card, including its resource link.
       const support = !cls && old.match(/<div>\s*<h3>[^<]+<\/h3>\s*<p>(?:(?!<\/p>)[\s\S])*?href="[^"]*responsible-gambling\/"[\s\S]*?<\/p>\s*<\/div>/)?.[0];
-      return open+'\n'+render(items,cls)+(support?'\n'+support:'')+'\n'+close;
+      return open+'\n'+render(items,cls)+(support?'\n'+support:'')+(!cls?'\n'+render([payments],cls):'')+'\n'+close;
     });
   }
   return html.replace(/(<script[^>]+type="application\/ld\+json"[^>]*>)([\s\S]*?)(<\/script>)/g, (_,a,data,b)=>{

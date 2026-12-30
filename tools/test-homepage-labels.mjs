@@ -72,6 +72,25 @@ test('all homepage methodology cards use the same four decorative icons after re
   }
 });
 
+test('homepage method resources are contextually linked inside the four cards without a header paragraph', () => {
+  for (const locale of Object.keys(HOME_LABELS)) {
+    const prefix = locale === 'en' ? '/' : `/${locale}/`;
+    const html = fs.readFileSync(new URL(`.${prefix}index.html`, root), 'utf8');
+    const section = html.match(/<section class="home-showcase-section home-editorial-method"[^>]*>[\s\S]*?<\/section>/)[0];
+    const heading = section.split('<div class="home-method-grid">')[0];
+    assert.doesNotMatch(heading, /<p>|<a\b/, locale);
+    const cards = [...section.matchAll(/<article>([\s\S]*?)<\/article>/g)].map(match => match[1]);
+    assert.equal(cards.length, 4);
+    assert.ok(cards[0].includes(`href="${prefix}online-casinos/"`), locale);
+    assert.ok(cards[1].includes(`href="${prefix}blog/how-to-choose-an-online-casino/"`), locale);
+    assert.ok(cards.every(card => card.includes('<p>') && card.match(/<p>([\s\S]*?)<\/p>/)[1].length > 115), locale);
+    assert.ok(fs.existsSync(new URL(`.${prefix}online-casinos/index.html`, root)));
+    assert.ok(fs.existsSync(new URL(`.${prefix}blog/how-to-choose-an-online-casino/index.html`, root)));
+    const legacy = section.replace('</h2></div>', '</h2></div><p>Old generic resource introduction.</p>');
+    assert.equal(polishHomepageLabels(html.replace(section, legacy), locale), html, locale);
+  }
+});
+
 test('homepage copy pass removes the old stats block after regeneration', () => {
   const html = fs.readFileSync(new URL('index.html', root), 'utf8');
   const fixture = html.replace('      <div class="content-area container">\n',

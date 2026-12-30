@@ -536,12 +536,6 @@ html:root body :is(.home-new-games, .home-editorial-method, .editorial-card-band
   color: var(--editorial-contrast-ink);
 }
 
-html:root body .home-editorial-method .home-showcase-heading > p a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-}
-
 html:root body :is(.home-new-games, .home-editorial-method, .editorial-card-band) .home-showcase-heading > p {
   color: var(--editorial-contrast-muted);
 }
@@ -558,11 +552,11 @@ html:root body :is(.home-new-games, .home-editorial-method, .editorial-card-band
   margin-bottom: clamp(20px, 3vw, 38px);
 }
 
-.editorial-card-band .home-showcase-heading > :only-child {
+:is(.home-editorial-method, .editorial-card-band) .home-showcase-heading > :only-child {
   grid-column: 1 / -1;
 }
 
-html:root body .editorial-card-band .home-showcase-heading h2 {
+html:root body :is(.home-editorial-method, .editorial-card-band) .home-showcase-heading h2 {
   max-width: none;
   margin: 0;
   font-size: var(--type-title);
@@ -604,7 +598,7 @@ html:root body :is(.home-editorial-method, .editorial-card-band) .home-method-gr
   color: var(--text-main);
 }
 
-.editorial-card-band .home-method-grid a {
+:is(.home-editorial-method, .editorial-card-band) .home-method-grid a {
   color: var(--editorial-blue);
   text-decoration: underline;
   text-underline-offset: .14em;
