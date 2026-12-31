@@ -3962,7 +3962,7 @@ export const BRANDS = [
     urlDetail: 'brands/redstag.html',
     reviewUpdatedAt: '2026-12-31',
     urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=121282',
-    image: 'images/redstag.png',
+    image: 'images/redstag.webp',
     bgColor: '#B43331',
     countries: ['US'],
     payments: ['visa', 'mastercard', 'applepay', 'googlepay', 'cashapp', 'bitcoin', 'bitcoinlightning', 'bitcoincash', 'litecoin', 'neosurf', 'banktransfer', 'couriercheck'],

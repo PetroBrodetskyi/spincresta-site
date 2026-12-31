@@ -16,6 +16,7 @@ test('Red Stag has the approved US registry, new capture, six game assets and tw
   assert.deepEqual(brand.countries,['US']);
   assert.deepEqual(brand.payments,['visa','mastercard','applepay','googlepay','cashapp','bitcoin','bitcoinlightning','bitcoincash','litecoin','neosurf','banktransfer','couriercheck']);
   assert.ok(brand.hasDetailPage && existsSync(brand.image));
+  assert.equal(brand.image,'images/redstag.webp');
   assert.equal(brand.bonus,redStagCopy.en[0][3]);
   assert.equal(games.length,6);
   assert.ok(games.every(g=>Object.keys(g).join()==='name,image' && g.image.includes('/redstag/new-games/')));
@@ -30,6 +31,7 @@ for(const [lang,copy] of Object.entries(redStagCopy)) test(`${lang}: Red Stag st
   assert.ok(html.includes(`<h1>${esc(h1)}</h1>`) && html.includes(`<title>${esc(title)}</title>`));
   assert.ok(html.includes(`name="brand-snapshot-intro" content="${esc(intro)}"`));
   assert.ok(html.includes(`src="${image}"`));
+  assert.ok(html.includes(`src="/${brand.image}"`));
   assert.ok(html.includes('href="'+prefix+'online-casinos/united-states/"'));
   assert.doesNotMatch(html,/ripper|href="https?:\/\/[^"/]*redstagcasino\.eu/i);
   assert.ok([...html.matchAll(/href="([^"]*armadaapp\.media-412\.com[^"]*)"/g)].length>=7);
@@ -50,6 +52,7 @@ for(const [lang,copy] of Object.entries(redStagCopy)) test(`${lang}: Red Stag st
   const directory=readFileSync('.'+prefix+'casinos-and-betting/index.html','utf8');
   const row=[...directory.matchAll(/<article class="casino-list-row"[^>]*>[\s\S]*?<\/article>/g)].find(r=>r[0].includes(`href="${route}"`))[0];
   assert.ok(row.includes(esc(bonus)));
+  assert.ok(row.includes(`src="/${brand.image}"`));
   assert.ok(readFileSync('.'+prefix+'game-providers/index.html','utf8').includes(`href="${route}"`));
   if(lang!=='en') assert.equal((await import(`../scripts/brand-bonus-translations/${lang}.js`)).default[brand.bonus],bonus);
 });

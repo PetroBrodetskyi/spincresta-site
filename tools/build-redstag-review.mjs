@@ -95,7 +95,7 @@ for (const [i,lang] of locales.entries()) {
   const hero = oldHero.replace(/<h1[^>]*>[\s\S]*?<\/h1>/,()=>`<h1>${esc(h1)}</h1>`)
     .replace(/<p class="hero-subtitle">[\s\S]*?<\/p>/,()=>`<p class="hero-subtitle">${esc(intro)}</p>`)
     .replace(/<p class="hero-subtitle editorial-meta">[\s\S]*?<\/p>/,()=>`<p class="hero-subtitle editorial-meta">${esc(reviewed)}: <time datetime="${date}">${esc(stamp)}</time></p>`)
-    .replace(/<img class="brand-logo"[^>]*>/,()=>`<img class="brand-logo" src="/${esc(brand.image)}" alt="${esc(brand.name)}" width="360" height="155" loading="eager" decoding="async" />`)
+    .replace(/<img class="brand-logo"[^>]*>/,()=>`<img class="brand-logo" src="/${esc(brand.image)}" alt="${esc(brand.name)}" width="324" height="159" loading="eager" decoding="async" />`)
     .replaceAll(template.bgColor,brand.bgColor);
   const features = `<section class="container features-section glass-section brand-highlights--compact" id="brand-why-section"><div class="brand-why-heading"><h2 class="title">${esc(label('highlights'))}</h2><button class="brand-why-media" type="button" aria-expanded="false" aria-controls="brand-why-section" aria-label="${esc(openImage)}"><img src="${esc(capture)}" alt="" width="1512" height="741" loading="eager" fetchpriority="high" decoding="async" /></button></div><div class="features-grid premium-grid">`+
     facts.map(([key,value],n)=>`<div class="feature-card glass-card">${siteIconMarkup(['bonus','bonus','wallet','shield'][n],'site-icon brand-highlight-icon',18)}<strong>${esc(key)}</strong><span>${esc(value)}</span></div>`).join('')+'</div></section>';
@@ -116,7 +116,8 @@ for (const [i,lang] of locales.entries()) {
   const current=[...dir.matchAll(/<article class="casino-list-row"[^>]*>[\s\S]*?<\/article>/g)].map(m=>m[0]).find(row=>row.includes(`href="${route(lang)}"`));
   if(!current) throw Error(`Missing existing Red Stag directory row: ${lang}`);
   let ordinal=0;
-  const updated=current.replace(/(<p class="casino-bonus">\s*<strong>[^<]+<\/strong>\s*)[\s\S]*?(\s*<\/p>)/g,(line,a,b)=>++ordinal===2?a+esc(bonusHeadline)+b:line);
+  const updated=current.replace(/(<img src=")\/images\/[^"\n]+(")/,(_,a,b)=>a+'/'+esc(brand.image)+b)
+    .replace(/(<p class="casino-bonus">\s*<strong>[^<]+<\/strong>\s*)[\s\S]*?(\s*<\/p>)/g,(line,a,b)=>++ordinal===2?a+esc(bonusHeadline)+b:line);
   if(ordinal!==3) throw Error(`Incomplete Red Stag row: ${lang}`);
   save(dirPath,dir.replace(current,()=>updated));
   if(lang!=='en') {
