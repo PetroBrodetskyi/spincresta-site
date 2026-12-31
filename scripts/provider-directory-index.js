@@ -245,6 +245,7 @@ export const providerDirectoryIndex = Object.freeze({
   "voltent": "voltent",
   "vortex": "vortex",
   "wazdan": "wazdan",
+  "wgs": "wgs",
   "whoahlabs": "whoahlabs",
   "wickedgames": "wickedgames",
   "wildsheep": "wildsheep",

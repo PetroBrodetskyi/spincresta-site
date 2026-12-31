@@ -116,7 +116,7 @@ export default {
   "Casino Bonus 100% up to €500 + 200 FS + 1 Bonus Crab": "Kasinobonus 100 % 500 € asti + 200 FS + 1 bonusrapu",
   "Live Casino Welcome Package €300": "Live Casinon tervetulopaketti 300 €",
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "200 % tervetuliaiskasinobonus jopa 100 000 INR ensimmäiselle talletuksellesi!",
-  "$2,500 Bonus + 500 Free Spins": "2500 dollarin bonus + 500 ilmaiskierrosta",
+  "$2,500 Bonus + 500 Free Spins": "2 500 USD:n bonus + 500 ilmaiskierrosta",
   "Welcome Package up to 15,000 EUR/USD + 500 Free Spins": "Tervetuliaispaketti jopa 15 000 EUR/USD + 500 ilmaiskierrosta",
   "Sports welcome bonus: 150% up to £/€/$1,500 plus a free bet worth up to £/€/$200": "Vedonlyönnin tervetuliaisbonus: 150 % enintään 1 500 £/€/$ ja enintään 200 £/€/$ arvoinen ilmaisveto",
   "Welcome package 100% up to €4000 + 1200 Free spins": "Tervetuliaispaketti 100 % aina 4000 € asti + 1200 ilmaiskierrosta",

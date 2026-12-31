@@ -154,6 +154,7 @@ export const providerLogoPath = id => Object.hasOwn(providerNames, id)
   : '';
 
 const textOnlyProviderNames = Object.freeze({
+  wgs: 'WGS',
   'kitsune': 'Kitsune', 'wild-sheep': 'Wild Sheep', 'naga-games': 'Naga Games', 'woohoo-games': 'Woohoo Games',
   'fantasma': 'Fantasma', 'mobilots': 'Mobilots', 'dragoon-soft': 'Dragoon Soft', 'fair-game-studio': 'Fair Game Studio',
   'xstudios': 'XStudios', 'apparat-gaming': 'Apparat Gaming', 'live-vegas': 'Live Vegas', 'sentient': 'Sentient',

@@ -154,7 +154,7 @@ export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
   "punt": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785076535/spincresta/brands/punt/main-page/punt-page_ierysv.webp",
   "qbet": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785076657/spincresta/brands/qbet/main-page/qbet-page_w4kswe.webp",
   "rajabets": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785081891/spincresta/brands/rajabets/main-page/rajabets-page_ptnhiu.webp",
-  "redstag": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785082331/spincresta/brands/redstag/main-page/redstag-page_aj7awz.webp",
+  "redstag": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1798732874/spincresta/brands/redstag/main-page/redstag-page_aj7awz.webp",
   "retrobet": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785082491/spincresta/brands/retrobet/main-page/retrobet-page_rqf617.webp",
   "manhattanslots": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1795946445/spincresta/brands/manhattanslots/main-page/manhattanslots-page_ojy8id.webp",
   "ripper": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1795881133/spincresta/brands/ripper/main-page/ripper-page_fno4dj.webp",

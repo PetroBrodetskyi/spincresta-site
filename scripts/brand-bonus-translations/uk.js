@@ -116,7 +116,7 @@ export default {
   "Casino Bonus 100% up to €500 + 200 FS + 1 Bonus Crab": "Бонус казино 100% до €500 + 200 FS + 1 бонус Краб",
   "Live Casino Welcome Package €300": "Вітальний пакет Live Casino €300",
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "200% вітальний бонус казино до 100 000 INR за ваш перший депозит!",
-  "$2,500 Bonus + 500 Free Spins": "Бонус $2500 + 500 безкоштовних обертань",
+  "$2,500 Bonus + 500 Free Spins": "Бонус 2500 USD + 500 фріспінів",
   "Welcome Package up to 15,000 EUR/USD + 500 Free Spins": "Вітальний пакет до 15 000 EUR/USD + 500 безкоштовних обертань",
   "Sports welcome bonus: 150% up to £/€/$1,500 plus a free bet worth up to £/€/$200": "Вітальний бонус на спорт: 150% до 1 500 £/€/$ і фрібет номіналом до 200 £/€/$",
   "Welcome package 100% up to €4000 + 1200 Free spins": "Вітальний пакет 100% до €4000 + 1200 безкоштовних обертань",

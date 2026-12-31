@@ -116,7 +116,7 @@ export default {
   "Casino Bonus 100% up to €500 + 200 FS + 1 Bonus Crab": "कैसीनो बोनस 100% €500 तक + 200 एफएस + 1 बोनस क्रैब",
   "Live Casino Welcome Package €300": "लाइव कैसीनो स्वागत पैकेज €300",
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "आपकी पहली जमा राशि पर 100,000 रुपये तक 200% वेलकम कैसीनो बोनस!",
-  "$2,500 Bonus + 500 Free Spins": "$2,500 बोनस + 500 निःशुल्क स्पिन",
+  "$2,500 Bonus + 500 Free Spins": "2,500 USD बोनस + 500 फ्री स्पिन",
   "Welcome Package up to 15,000 EUR/USD + 500 Free Spins": "15,000 EUR/USD + 500 निःशुल्क स्पिन तक का स्वागत पैकेज",
   "Sports welcome bonus: 150% up to £/€/$1,500 plus a free bet worth up to £/€/$200": "खेल सट्टेबाज़ी का स्वागत बोनस: 150% (1,500 £/€/$ तक) और 200 £/€/$ तक का एक मुफ़्त दाँव",
   "Welcome package 100% up to €4000 + 1200 Free spins": "स्वागत पैकेज 100% €4000 तक + 1200 निःशुल्क स्पिन",

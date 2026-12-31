@@ -858,6 +858,16 @@ export const BRAND_SNAPSHOT_CONFIGS = {
       createCategoryTab('Live games', LIVE_GAME_CATEGORIES, []),
     ],
   },
+  redstag: {
+    gamesOnly: true,
+    showTabNotes: false,
+    labels: casinoSnapshotLabels,
+    tabs: [
+      createCategoryTab('Games', GAME_CATEGORIES,
+        ['Slots', 'Roulette', 'Blackjack', 'Video poker', 'Jackpot games', 'Poker', 'Keno', 'Scratch cards']),
+      createCategoryTab('Live games', LIVE_GAME_CATEGORIES, []),
+    ],
+  },
   sapphirebet: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Bingo', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Keno', 'Crash games', 'Bonus buy'],

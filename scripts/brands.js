@@ -3960,10 +3960,12 @@ export const BRANDS = [
     bonus: '$2,500 Bonus + 500 Free Spins',
     cta: 'Play Now',
     urlDetail: 'brands/redstag.html',
+    reviewUpdatedAt: '2026-12-31',
     urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=121282',
     image: 'images/redstag.png',
     bgColor: '#B43331',
     countries: ['US'],
+    payments: ['visa', 'mastercard', 'applepay', 'googlepay', 'cashapp', 'bitcoin', 'bitcoinlightning', 'bitcoincash', 'litecoin', 'neosurf', 'banktransfer', 'couriercheck'],
     hasDetailPage: true,
   },
   {

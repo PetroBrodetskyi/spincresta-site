@@ -116,7 +116,7 @@ export default {
   "Casino Bonus 100% up to €500 + 200 FS + 1 Bonus Crab": "Bono de Casino 100% hasta 500€ + 200 FS + 1 Bono Cangrejo",
   "Live Casino Welcome Package €300": "Paquete de bienvenida de casino en vivo 300 €",
   "200% Welcome Casino Bonus up to 100,000 INR for your First Deposit!": "¡Bono de casino de bienvenida del 200 % hasta 100 000 INR por su primer depósito!",
-  "$2,500 Bonus + 500 Free Spins": "Bono de $2,500 + 500 giros gratis",
+  "$2,500 Bonus + 500 Free Spins": "Bono de 2500 USD + 500 giros gratis",
   "Welcome Package up to 15,000 EUR/USD + 500 Free Spins": "Paquete de bienvenida hasta 15.000 EUR/USD + 500 giros gratis",
   "Sports welcome bonus: 150% up to £/€/$1,500 plus a free bet worth up to £/€/$200": "Bono deportivo: 150 % hasta 1.500 £/€/$ más una apuesta gratis de hasta 200 £/€/$",
   "Welcome package 100% up to €4000 + 1200 Free spins": "Paquete de bienvenida 100% hasta 4000€ + 1200 giros gratis",
