@@ -110,7 +110,6 @@ export default {
   "375% up to €3,000 + 500 Free Spins": "375 % 3 000 € asti + 500 ilmaiskierrosta",
   "Welcome Package 4000 EUR + 200 FS": "Tervetuliaispaketti 4000 EUR + 200 FS",
   "Grab Your 20 Free Spins + $7,500 Welcome Bonus": "Nappaa 20 ilmaispyöräytystäsi + 7 500 dollarin tervetuliaisbonus",
-  "First Deposit Bonus - 100% Up to R3 000": "Ensitalletusbonus - 100 % aina R3 000 asti",
   "Welcome package: 455% + 270 free spins across the first 5 deposits": "Tervetuliaispaketti: 455 % + 270 ilmaiskierrosta viidelle ensimmäiselle talletukselle",
   "Casino up to 120% + 250 Free Spins; Sports up to 200% + Free Bet; Poker 100%": "Kasino: enintään 120 % + 250 ilmaiskierrosta; urheilu: enintään 200 % + ilmaisveto; pokeri: 100 %",
   "Casino 120% + 250 FS; Sports up to 125% + 100% Free Bet; country limits apply": "Kasino: 120 % + 250 ilmaiskierrosta; urheilu: enintään 125 % + 100 %:n ilmaisveto; maakohtaiset rajat",
@@ -184,5 +183,6 @@ export default {
   "300% up to $6,000 + 55 free spins": "300 % enintään 6 000 USD + 55 ilmaiskierrosta",
   "Advertised: CAD 5,000 + 300 free spins": "Mainostettu: 5 000 CAD + 300 ilmaiskierrosta",
   "300% up to $3,000 + 30 free spins": "300 % enintään 3 000 USD + 30 ilmaiskierrosta",
-  "Up to €1,500 + 150 Free Spins": "Jopa 1 500 € + 150 ilmaiskierrosta"
+  "Up to €1,500 + 150 Free Spins": "Jopa 1 500 € + 150 ilmaiskierrosta",
+  "Up to R15,000 + 450 spins": "Jopa R15 000 + 450 ilmaiskierrosta"
 };

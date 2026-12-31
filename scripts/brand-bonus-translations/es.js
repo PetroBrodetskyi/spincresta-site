@@ -110,7 +110,6 @@ export default {
   "375% up to €3,000 + 500 Free Spins": "375% hasta 3.000€ + 500 giros gratis",
   "Welcome Package 4000 EUR + 200 FS": "Paquete de bienvenida 4000 EUR + 200 FS",
   "Grab Your 20 Free Spins + $7,500 Welcome Bonus": "Obtenga sus 20 giros gratis + bono de bienvenida de $ 7,500",
-  "First Deposit Bonus - 100% Up to R3 000": "Bono por primer depósito: 100% hasta R3 000",
   "Welcome package: 455% + 270 free spins across the first 5 deposits": "Paquete de bienvenida: 455% + 270 giros gratis en los primeros 5 depósitos",
   "Casino up to 120% + 250 Free Spins; Sports up to 200% + Free Bet; Poker 100%": "Casino: hasta 120% + 250 giros gratis; deportes: hasta 200% + apuesta gratis; póquer: 100%",
   "Casino 120% + 250 FS; Sports up to 125% + 100% Free Bet; country limits apply": "Casino: 120% + 250 giros gratis; deportes: hasta 125% + apuesta gratis del 100%; límites según el país",
@@ -184,5 +183,6 @@ export default {
   "300% up to $6,000 + 55 free spins": "300% hasta 6.000 USD + 55 giros gratis",
   "Advertised: CAD 5,000 + 300 free spins": "Anunciados: 5.000 CAD + 300 tiradas gratis",
   "300% up to $3,000 + 30 free spins": "300% hasta 3.000 USD + 30 tiradas gratis",
-  "Up to €1,500 + 150 Free Spins": "Hasta 1.500 € + 150 giros gratis"
+  "Up to €1,500 + 150 Free Spins": "Hasta 1.500 € + 150 giros gratis",
+  "Up to R15,000 + 450 spins": "Hasta R15.000 + 450 giros"
 };

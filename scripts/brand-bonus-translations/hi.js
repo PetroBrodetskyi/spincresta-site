@@ -110,7 +110,6 @@ export default {
   "375% up to €3,000 + 500 Free Spins": "375% €3,000 तक + 500 निःशुल्क स्पिन",
   "Welcome Package 4000 EUR + 200 FS": "स्वागत पैकेज 4000 यूरो + 200 एफएस",
   "Grab Your 20 Free Spins + $7,500 Welcome Bonus": "अपने 20 निःशुल्क स्पिन + $7,500 स्वागत बोनस प्राप्त करें",
-  "First Deposit Bonus - 100% Up to R3 000": "पहला जमा बोनस - 100% R3,000 तक",
   "Welcome package: 455% + 270 free spins across the first 5 deposits": "वेलकम पैकेज: पहले 5 डिपॉज़िट पर 455% + 270 मुफ़्त स्पिन",
   "Casino up to 120% + 250 Free Spins; Sports up to 200% + Free Bet; Poker 100%": "कैसीनो: 120% तक + 250 मुफ़्त स्पिन; स्पोर्ट्स: 200% तक + फ्रीबेट; पोकर: 100%",
   "Casino 120% + 250 FS; Sports up to 125% + 100% Free Bet; country limits apply": "कैसीनो: 120% + 250 मुफ़्त स्पिन; स्पोर्ट्स: 125% तक + 100% फ्री बेट; देश के अनुसार सीमाएँ लागू",
@@ -184,5 +183,6 @@ export default {
   "300% up to $6,000 + 55 free spins": "300%, अधिकतम 6,000 USD + 55 फ़्री स्पिन",
   "Advertised: CAD 5,000 + 300 free spins": "विज्ञापित ऑफ़र: 5,000 CAD + 300 फ़्री स्पिन",
   "300% up to $3,000 + 30 free spins": "300% अधिकतम 3,000 USD + 30 फ़्री स्पिन",
-  "Up to €1,500 + 150 Free Spins": "€1,500 तक + 150 फ्री स्पिन्स"
+  "Up to €1,500 + 150 Free Spins": "€1,500 तक + 150 फ्री स्पिन्स",
+  "Up to R15,000 + 450 spins": "R15,000 + 450 स्पिन तक"
 };

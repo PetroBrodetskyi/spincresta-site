@@ -2726,14 +2726,15 @@ export const BRANDS = [
   },
   {
     name: 'Pantherbet',
-    bonus: 'First Deposit Bonus - 100% Up to R3 000',
+    bonus: 'Up to R15,000 + 450 spins',
     cta: 'Play Now',
     urlDetail: 'brands/pantherbet.html',
+    reviewUpdatedAt: '2026-12-31',
     urlCasino: 'https://armadaapp.media-412.com/click?pid=3862&offer_id=121161',
     image: 'images/pantherbet.webp',
     bgColor: '#161617',
     countries: ['ZA'],
-    payments: ['visa', 'mastercard', 'applepay'],
+    payments: ['visa', 'mastercard', 'applepay', 'banktransfer'],
     hasDetailPage: true,
   },
   {

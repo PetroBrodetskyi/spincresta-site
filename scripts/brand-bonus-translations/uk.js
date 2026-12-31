@@ -110,7 +110,6 @@ export default {
   "375% up to €3,000 + 500 Free Spins": "375% до €3000 + 500 безкоштовних обертань",
   "Welcome Package 4000 EUR + 200 FS": "Вітальний пакет 4000 євро + 200 FS",
   "Grab Your 20 Free Spins + $7,500 Welcome Bonus": "Візьміть 20 безкоштовних обертань + вітальний бонус у розмірі $7500",
-  "First Deposit Bonus - 100% Up to R3 000": "Бонус на перший депозит - 100% до 3 000 рупій",
   "Welcome package: 455% + 270 free spins across the first 5 deposits": "Вітальний пакет: 455% + 270 фриспінів на перші 5 депозитів",
   "Casino up to 120% + 250 Free Spins; Sports up to 200% + Free Bet; Poker 100%": "Казино: до 120% + 250 фріспінів; спорт: до 200% + фрібет; покер: 100%",
   "Casino 120% + 250 FS; Sports up to 125% + 100% Free Bet; country limits apply": "Казино: 120% + 250 фриспінів; спорт: до 125% + фрибет 100%; ліміти залежать від країни",
@@ -184,5 +183,6 @@ export default {
   "300% up to $6,000 + 55 free spins": "300% до 6 000 USD + 55 фріспінів",
   "Advertised: CAD 5,000 + 300 free spins": "Заявлена пропозиція: 5 000 CAD + 300 фріспінів",
   "300% up to $3,000 + 30 free spins": "300% до 3 000 USD + 30 фріспінів",
-  "Up to €1,500 + 150 Free Spins": "До 1 500 € + 150 фріспінів"
+  "Up to €1,500 + 150 Free Spins": "До 1 500 € + 150 фріспінів",
+  "Up to R15,000 + 450 spins": "До 15 000 рандів + 450 фріспінів"
 };

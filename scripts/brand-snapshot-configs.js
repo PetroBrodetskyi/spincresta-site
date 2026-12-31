@@ -868,6 +868,16 @@ export const BRAND_SNAPSHOT_CONFIGS = {
     labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] }])),
     showTabNotes: false,
   },
+  pantherbet: {
+    ...createGamesLiveBettingConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Keno', 'Crash games', 'Bonus buy'],
+      ['Live shows', 'Live baccarat', 'Live blackjack', 'Other live games', 'Live roulette'],
+      ['Football', 'Basketball', 'Tennis', 'Table tennis', 'Volleyball', 'Ice hockey', 'Cricket', 'Baseball', 'Handball', 'American football', 'eSports', 'Combat sports', 'Boxing', 'Martial arts', 'Motorsport', 'Darts', 'Snooker'],
+      { games: [...GAME_CATEGORIES, 'Bonus buy'], betting: [...BETTING_CATEGORIES, 'Darts', 'Futsal', 'Snooker', 'Horse racing', 'Greyhound racing'] },
+    ),
+    labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] }])),
+    showTabNotes: false,
+  },
   wildwinz: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Craps and dice', 'Crash games', 'Bonus buy'],

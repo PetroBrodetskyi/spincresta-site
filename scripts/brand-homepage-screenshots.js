@@ -147,7 +147,7 @@ export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
   "oshi-casino": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785075181/spincresta/brands/oshi-casino/main-page/oshi-casino-page_tfk6uu.webp",
   "ozwin": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785075283/spincresta/brands/ozwin/main-page/ozwin-page_ns1dzq.webp",
   "pampas": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785075793/spincresta/brands/pampas/main-page/pampas-page_qftcb3.webp",
-  "pantherbet": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785075950/spincresta/brands/pantherbet/main-page/pantherbet-page_i4uili.webp",
+  "pantherbet": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1798731338/spincresta/brands/pantherbet/main-page/pantherbet-page_i4uili.webp",
   "pin-up": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785076060/spincresta/brands/pin-up/main-page/pin-up-page_zfmp97.webp",
   "pinco": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785076267/spincresta/brands/pinco/main-page/pinco-page_vdgrnp.webp",
   "posido": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1785076402/spincresta/brands/posido/main-page/posido-page_tnetl9.webp",
