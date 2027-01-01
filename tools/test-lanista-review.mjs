@@ -36,6 +36,10 @@ test('Lanista uses supplied 26 markets, approved tracking link, real payment ico
   assert.deepEqual(tabs.map(t=>t.label),['Games','Live games','Betting']);
   assert.ok(tabs[0].available.includes('Live games')&&tabs[1].available.includes('Live roulette'));
   assert.ok(tabs.every(t=>t.unavailable.length>0&&t.unavailable.every(item=>!t.available.includes(item))));
+  for (const lang of locales.filter(lang=>lang!=='en')) {
+    assert.ok(BRAND_SNAPSHOT_CONFIGS.lanista.labels[lang]['Bonus buy']);
+    assert.notEqual(BRAND_SNAPSHOT_CONFIGS.lanista.labels[lang]['Bonus buy'],'Bonus buy');
+  }
   for(const c of COUNTRIES) assert.equal(getCountryCardBrands(BRANDS,c.code).includes(brand),markets.includes(c.code.toUpperCase()),c.code);
 });
 

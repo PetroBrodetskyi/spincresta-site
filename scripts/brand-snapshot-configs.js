@@ -875,7 +875,7 @@ export const BRAND_SNAPSHOT_CONFIGS = {
       ['Football', 'Basketball', 'Tennis', 'Table tennis', 'Ice hockey', 'Baseball', 'American football', 'eSports', 'Virtual sports'],
       { games: [...GAME_CATEGORIES, 'Bonus buy'] },
     ),
-    labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] }])),
+    labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [lang, { ...labels, ...BETONWIN_GAME_LABELS[lang], ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] }])),
     showTabNotes: false,
   },
   sapphirebet: {
