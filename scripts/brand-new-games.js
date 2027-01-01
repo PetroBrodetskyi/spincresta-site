@@ -9,6 +9,16 @@ const tigerwin8Games = [
     name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/tigerwin8/new-games/tigerwin8-new-game-${id}.webp`,
   }));
 export const BRAND_NEW_GAMES = {
+  lanista: [
+    ['3 Gold Parrots Hold & Win', 1798814662, '3-gold-parrots-hold-win_s9r301'],
+    ['3 Zeus Pots', 1798814662, '3-zeus-pots_tnnua7'],
+    ['Hot Chili Heat: Chili Inferno', 1798814663, 'hot-chili-heat-chili-inferno_kgj1ae'],
+    ['Coffee Dealer', 1798814662, 'coffee-dealer_uzolfs'],
+    ['Gold Mine Express 2', 1798814662, 'gold-mine-express-2_srfive'],
+    ['Prosperity Frog', 1798814663, 'prosperity-frog_fdrl7z'],
+  ].map(([name, version, id]) => ({
+    name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/lanista/new-games/lanista-new-game-${id}.webp`,
+  })),
   redstag: [
     ["Golden Tiger's 7s", 1797159364, 'golden-tigers-7s'],
     ['Grand Heist Quest', 1797159365, 'grand-heist-quest'],

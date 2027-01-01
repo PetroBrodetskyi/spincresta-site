@@ -184,5 +184,6 @@ export default {
   "Advertised: CAD 5,000 + 300 free spins": "Anunciados: 5.000 CAD + 300 tiradas gratis",
   "300% up to $3,000 + 30 free spins": "300% hasta 3.000 USD + 30 tiradas gratis",
   "Up to €1,500 + 150 Free Spins": "Hasta 1.500 € + 150 giros gratis",
-  "Up to R15,000 + 450 spins": "Hasta R15.000 + 450 giros"
+  "Up to R15,000 + 450 spins": "Hasta R15.000 + 450 giros",
+  "Casino welcome bonus: 125% up to €777 + 250 Free Spins": "Bono de bienvenida: 125 % hasta 777 € + 250 giros gratis"
 };

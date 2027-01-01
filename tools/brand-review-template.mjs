@@ -6,9 +6,15 @@ export const escapeReview = value => String(value).replaceAll('&','&amp;').repla
 // The country block also uses it when no verified payment methods are available.
 export const reviewCountries = ({ heading, countries, payments }) => {
   if (!countries.length) return '';
-  const links = countries.map(({ name, href, flag, label = name }) =>
-    `<a class="flag-container" href="${escapeReview(href)}" aria-label="${escapeReview(label)}"><img class="hero-flag" src="${escapeReview(flag)}" alt="" loading="lazy" decoding="async" /><span>${escapeReview(name)}</span></a>`,
-  ).join('');
+  const links = countries.map(({ name, href, flag, flagEmoji, label = name }) => {
+    const image = flagEmoji
+      ? `<span class="hero-flag brand-country-emoji" aria-hidden="true">${escapeReview(flagEmoji)}</span>`
+      : `<img class="hero-flag" src="${escapeReview(flag)}" alt="" loading="lazy" decoding="async" />`;
+    const contents = image + `<span>${escapeReview(name)}</span>`;
+    return href
+      ? `<a class="flag-container" href="${escapeReview(href)}" aria-label="${escapeReview(label)}">${contents}</a>`
+      : `<span class="flag-container brand-country-market" aria-label="${escapeReview(label)}">${contents}</span>`;
+  }).join('');
   const icons = (payments?.methods || []).filter(Boolean).map(method => {
     const name = escapeReview(payments.locale ? paymentMethodLabel(method, payments.locale) || method : method);
     const title = payments.locale ? ` title="${name}"` : '';

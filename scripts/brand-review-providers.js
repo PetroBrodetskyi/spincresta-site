@@ -13,6 +13,7 @@ const peachesProviders = [
 ].join(' ');
 const tigerwin8Providers = 'hacksaw-gaming pragmatic-play nolimit-city 100hp-gaming barbara-bang inout galaxsys onlyplay habanero booming-games endorphina fugaso ka-gaming onetouch bgaming jili fazi 3-oaks evolution winfinity elcasino pragmatic-live imagine-live sa-gaming live-vegas ezugi';
 const byReview = Object.freeze({
+  lanista: 'pragmatic-play ela-games penguin-king novomatic backseat seven-rings hacksaw-gaming playson playtech amusnet pragmatic-live bgaming 3-oaks tada-gaming betsoft-gaming amigo voltent spinomenal yggdrasil booming-games thunderkick quickspin amatic swintt inout popiplay egt-digital ct-interactive bf-games evoplay red-rake apollo-games onetouch tom-horn platipus gameart pascal-gaming popok iconic21 avatarux barbara-bang ruby-play mancala gamzix winfinity imagine-live sa-gaming creedroomz live-vegas luckystreak slotmill mascot',
   redstag: 'wgs',
   pantherbet: 'pragmatic-play evolution spribe habanero red-tiger netent endorphina nolimit-city betgames ezugi big-time-gaming pragmatic-live',
   sapphirebet: 'pragmatic-play evolution netent nolimit-city big-time-gaming red-tiger endorphina spinomenal inout ka-gaming barbara-bang aviatrix winfinity red-carat mancala winspinity amigo spinfury voltent golden-race netgame',

@@ -184,5 +184,6 @@ export default {
   "Advertised: CAD 5,000 + 300 free spins": "Mainostettu: 5 000 CAD + 300 ilmaiskierrosta",
   "300% up to $3,000 + 30 free spins": "300 % enintään 3 000 USD + 30 ilmaiskierrosta",
   "Up to €1,500 + 150 Free Spins": "Jopa 1 500 € + 150 ilmaiskierrosta",
-  "Up to R15,000 + 450 spins": "Jopa R15 000 + 450 ilmaiskierrosta"
+  "Up to R15,000 + 450 spins": "Jopa R15 000 + 450 ilmaiskierrosta",
+  "Casino welcome bonus: 125% up to €777 + 250 Free Spins": "Kasinon tervetuliaisbonus: 125 % enintään 777 € + 250 ilmaiskierrosta"
 };

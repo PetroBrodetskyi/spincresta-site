@@ -868,6 +868,16 @@ export const BRAND_SNAPSHOT_CONFIGS = {
       createCategoryTab('Live games', LIVE_GAME_CATEGORIES, []),
     ],
   },
+  lanista: {
+    ...createGamesLiveBettingConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Craps and dice', 'Crash games', 'Bonus buy'],
+      ['Live shows', 'Live baccarat', 'Live blackjack', 'Live dice games', 'Other live games', 'Live poker', 'Live roulette'],
+      ['Football', 'Basketball', 'Tennis', 'Table tennis', 'Ice hockey', 'Baseball', 'American football', 'eSports', 'Virtual sports'],
+      { games: [...GAME_CATEGORIES, 'Bonus buy'] },
+    ),
+    labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [lang, { ...labels, ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] }])),
+    showTabNotes: false,
+  },
   sapphirebet: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Bingo', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Keno', 'Crash games', 'Bonus buy'],
