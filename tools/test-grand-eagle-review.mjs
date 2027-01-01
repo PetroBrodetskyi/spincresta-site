@@ -71,6 +71,8 @@ for (const lang of locales) test(`${lang}: Grand Eagle review, financial terms, 
   assert.match(terms, /<td>40×<\/td>/);
   assert.ok(terms.includes(money(lang, 1000)));
   assert.match(html, /GRAND200/);
+  assert.match(html, /550\s?%/);
+  assert.match(html, /Red White &amp; Win/);
   assert.match(html, /MYEAGLE200/);
   assert.match(html, /Last Pharoah/);
   assert.match(cashier, /2[ ,.]*500/);
