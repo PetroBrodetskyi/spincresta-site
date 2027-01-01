@@ -1,4 +1,5 @@
 import { emitEngagementEvent, isProductionAnalyticsHost } from './engagement-tracking.js?v=20261231-engagement';
+import { getHomeCountryState } from './home-country-session.js?v=20270101-country-reset';
 
 export function suggestedCountrySlug(countries, code) {
   const normalize = value => String(value || '').trim().toUpperCase().replace(/^UK$/, 'GB');
@@ -37,6 +38,7 @@ export function bindHomeCountrySuggestion(directory, { COUNTRIES, localeText, SI
   if (!links.length) return;
   directory.dataset.countrySelectionTracking = 'true';
   let interacted = false, firstScroll = false, scrollMethod = '', scrollStart = 0, suggestedLink = null;
+  let originalLabel = null, originalTitle = null;
   const emit = (name, params) => emitEngagementEvent(name, params, SITE_LOCALE, win);
   const suggestedLabel = localeText('Suggested country', 'Vorgeschlagenes Land', 'País sugerido', 'Paese suggerito', 'Sugerowany kraj', 'Ймовірна країна', 'País sugerido', 'Pays suggéré', 'सुझाया गया देश', 'Ehdotettu maa');
   const armScroll = method => {
@@ -57,12 +59,14 @@ export function bindHomeCountrySuggestion(directory, { COUNTRIES, localeText, SI
     emit('country_scroll', { scroll_method: scrollMethod, click_placement: 'home_country_directory' });
   }, { passive: true });
 
-  fetchSuggestedCountry(COUNTRIES, { win, fetchImpl }).then(slug => {
+  if (getHomeCountryState(win) === null) fetchSuggestedCountry(COUNTRIES, { win, fetchImpl }).then(slug => {
     // A late response cannot interrupt a visitor who already interacted.
-    if (!slug || interacted) return;
+    if (!slug || interacted || getHomeCountryState(win) !== null) return;
     const match = links.find(link => new URL(link.href).pathname.split('/').filter(Boolean).at(-1) === slug);
     if (!match) return;
     suggestedLink = match;
+    originalLabel = match.getAttribute('aria-label');
+    originalTitle = match.getAttribute('title');
     match.dataset.suggestedCountry = 'true';
     match.setAttribute('aria-label', `${match.textContent.trim()} — ${suggestedLabel}`);
     match.title = suggestedLabel;
@@ -70,20 +74,26 @@ export function bindHomeCountrySuggestion(directory, { COUNTRIES, localeText, SI
     revealCountryButton(cloud, match);
   });
 
+  const clearSuggestion = () => {
+    interacted = true;
+    if (suggestedLink) {
+      delete suggestedLink.dataset.suggestedCountry;
+      for (const [attribute, original] of [['aria-label', originalLabel], ['title', originalTitle]]) {
+        if (original === null) suggestedLink.removeAttribute(attribute);
+        else suggestedLink.setAttribute(attribute, original);
+      }
+    }
+    suggestedLink = null;
+  };
   return {
+    clear: clearSuggestion,
     select(link, slug) {
-      interacted = true;
       emit('country_select', {
         country_slug: slug,
         selection_source: link === suggestedLink ? 'suggested' : 'manual',
         click_placement: 'home_country_directory',
       });
-      if (suggestedLink) {
-        delete suggestedLink.dataset.suggestedCountry;
-        suggestedLink.removeAttribute('aria-label');
-        suggestedLink.removeAttribute('title');
-      }
-      suggestedLink = null;
+      clearSuggestion();
     },
   };
 }

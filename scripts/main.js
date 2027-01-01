@@ -17,6 +17,7 @@ import { initSectionNavigation } from './section-navigation.js?v=20261119-light-
 import { bindImagePreview } from './image-preview.js?v=20261119-preview-loader';
 import { labelStaticPaymentIcons, paymentMethodLabel } from './payment-method-labels.js?v=20261215-betflare';
 import { initEngagementTracking, isProductionAnalyticsHost } from './engagement-tracking.js?v=20261231-engagement';
+import { bindCountryResetNavigation, keepEnglishHomeReturn } from './home-country-session.js?v=20270101-country-reset';
 
 // One New Year only, in the visitor's local time. No JS leaves the original logo.
 function syncNewYearPin() {
@@ -68,7 +69,7 @@ const loadPageModules = async () => {
   if (isHomePage || isCountryPage) {
     const [gamesModule, homeModule, mediaModule] = await Promise.all([
       import('./brand-new-games.js?v=20261217-getx'),
-      import('./pages/home.js?v=20270101-country-selection'),
+      import('./pages/home.js?v=20270101-country-reset'),
       isCountryPage ? import('./pages/country-media.js?v=20261122-compact-reviews') : null,
     ]);
     BRAND_NEW_GAMES = gamesModule.BRAND_NEW_GAMES || {};
@@ -417,8 +418,10 @@ const persistLanguage = locale => {
   }
 };
 const restoreLanguageOnEntry = () => {
+  const keepEnglish = keepEnglishHomeReturn(SITE_LOCALE);
   const entryPath = window.location.pathname.replace(/\/index\.html$/, '/');
   if (entryPath !== '/' || SITE_LOCALE !== 'en') return;
+  if (keepEnglish) return;
 
   const browserLanguages = window.navigator.languages?.length
     ? window.navigator.languages
@@ -3520,6 +3523,7 @@ export const initCasinoPage = async () => {
   const pageCountry = document.body.dataset.country?.toUpperCase();
   const isBrandPage = Boolean(document.body.dataset.brand);
   if (pageType !== 'moderator' && pageType !== 'account') initEngagementTracking({ locale: SITE_LOCALE });
+  bindCountryResetNavigation({ locale: SITE_LOCALE });
   if (pageType !== 'moderator') initFooterNewsletter(SITE_LOCALE);
   ensureFooterEditorialLinks();
   layoutFooter(SITE_LOCALE);

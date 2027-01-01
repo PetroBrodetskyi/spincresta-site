@@ -5,7 +5,8 @@ import { getBrandDetailSlug, getDefaultHomeRecommendations, prioritizeHomeRecomm
 import { bindMovingCardStrip } from '../scrolling-card-strip.js?v=20261122-compact-reviews';
 import { createReviewCard } from '../review-card.js?v=20261212-home-first-paint';
 import { bindMobileEditorialCards } from '../editorial-accordion.js?v=20261125-country-guides';
-import { bindHomeCountrySuggestion } from '../home-country-suggestion.js?v=20270101-country-selection';
+import { bindHomeCountrySuggestion, revealCountryButton } from '../home-country-suggestion.js?v=20270101-country-reset';
+import { ALL_COUNTRIES, COUNTRY_RESET_EVENT, getHomeCountryState, setHomeCountryState, resetHomeCountry } from '../home-country-session.js?v=20270101-country-reset';
 export { advanceHomeGames } from '../scrolling-card-strip.js?v=20261122-compact-reviews';
 
 export const HOME_GEO_BY_LOCALE = Object.freeze({
@@ -407,6 +408,10 @@ export const initHomePage = context => {
     const catalogFooter = section.querySelector('.home-market-catalog-footer');
     const bottomCatalogLink = catalogFooter?.querySelector('a');
     if (!title || !topCatalogLink || !bottomCatalogLink) return;
+    const defaultTitle = title.textContent;
+    const defaultCatalog = [topCatalogLink, bottomCatalogLink].map(link => ({
+      href: link.href, text: link.textContent, hidden: link.hidden,
+    }));
     const controls = document.createElement('div');
     controls.className = 'home-brand-carousel-controls';
     controls.hidden = true;
@@ -427,7 +432,24 @@ export const initHomePage = context => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const transition = createMarketTransition([section, document.querySelector('.home-new-reviews-grid')].filter(Boolean), reducedMotion);
     const jump = createMarketJump(grid, title, reducedMotion, localeText);
+    const renderDefaultMarket = () => {
+      delete section.dataset.selectedCountry;
+      title.textContent = defaultTitle;
+      [topCatalogLink, bottomCatalogLink].forEach((link, index) => {
+        const original = defaultCatalog[index];
+        link.href = original.href;
+        link.textContent = original.text;
+        link.hidden = original.hidden;
+      });
+      topCatalogLink.classList.remove('home-market-catalog-link');
+      catalogFooter.classList.add('home-market-catalog-footer--mobile-default');
+      catalogFooter.hidden = false;
+      renderHomeRecommendationCards(getHomeRecommendationBrands(''));
+      renderHomeNewReviews('');
+    };
     const renderMarket = (link, slug, code, showJump) => {
+      // A pending fade must never overwrite a later reset or country selection.
+      if (selectedLink !== link) return;
       section.dataset.selectedCountry = slug;
       const countryName = document.createElement('span');
       countryName.textContent = link.textContent.trim();
@@ -459,9 +481,9 @@ export const initHomePage = context => {
       const code = countries.get(slug);
       if (!code) return;
       if (link === selectedLink) {
-        if (!automatic && section.dataset.selectedCountry === slug) {
-          if (link.dataset.suggestedCountry) countrySuggestion?.select(link, slug);
-          jump.show();
+        if (!automatic) {
+          resetHomeCountry({ source: 'active_country', locale: SITE_LOCALE, country: slug });
+          clearMarket();
         }
         return;
       }
@@ -469,6 +491,7 @@ export const initHomePage = context => {
       jump.dismiss();
       selectedLink = link;
       selectedLink.setAttribute('aria-current', 'true');
+      setHomeCountryState(slug);
       if (automatic) {
         renderMarket(link, slug, code, false);
       } else {
@@ -481,6 +504,32 @@ export const initHomePage = context => {
       COUNTRIES, localeText, SITE_LOCALE,
       onSuggestion: (link, slug) => selectMarket(link, slug, true),
     });
+
+    const clearMarket = () => {
+      countrySuggestion?.clear();
+      jump.dismiss();
+      selectedLink?.removeAttribute('aria-current');
+      selectedLink = null;
+      renderDefaultMarket();
+    };
+    const restoreMarket = () => {
+      const state = getHomeCountryState();
+      const cloud = directory.querySelector('.countries-cloud');
+      const match = countries.has(state) && [...cloud.querySelectorAll('a.country-link')]
+        .find(link => link.pathname.split('/').filter(Boolean).at(-1) === state);
+      if (match) {
+        if (selectedLink && selectedLink !== match) countrySuggestion?.clear();
+        selectMarket(match, state, true);
+        revealCountryButton(cloud, match);
+      } else {
+        // A stored reset must restore the global catalog, not the locale's former market.
+        if (state === ALL_COUNTRIES || selectedLink) clearMarket();
+        else renderDefaultMarket();
+      }
+    };
+    window.addEventListener(COUNTRY_RESET_EVENT, clearMarket);
+    window.addEventListener('pageshow', event => { if (event.persisted) restoreMarket(); });
+    restoreMarket();
 
     directory.addEventListener('click', event => {
       const link = event.target.closest('.countries-cloud a.country-link');
@@ -606,8 +655,6 @@ export const initHomePage = context => {
     return;
   }
   initHomeMarketFilter();
-  renderHomeRecommendationCards();
-  renderHomeNewReviews();
   renderLocalizedHomeGames();
   initHomeGamesMotion(localeText);
   initMobileEditorialMethod();

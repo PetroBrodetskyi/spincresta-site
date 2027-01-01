@@ -74,7 +74,7 @@ test('runtime enhances the existing menu without duplicating it or losing langua
   assert.equal(closeCount, 2);
 });
 
-function enterPage({ pathname = '/', locale = 'en', stored = null, languages, language, blockedStorage = false, search = '', hash = '' } = {}) {
+function enterPage({ pathname = '/', locale = 'en', stored = null, languages, language, blockedStorage = false, search = '', hash = '', englishReturn = false } = {}) {
   const source = fs.readFileSync('scripts/main.js', 'utf8');
   const constants = source.slice(source.indexOf('const LANGUAGE_STORAGE_KEY ='), source.indexOf('const BLOCKED_BRAND_ICON ='));
   const entry = source.slice(source.indexOf('const getStoredLanguage ='), source.indexOf('const GERMAN_COUNTRY_SLUGS ='));
@@ -82,6 +82,7 @@ function enterPage({ pathname = '/', locale = 'en', stored = null, languages, la
   const writes = [];
   vm.runInNewContext(`${constants}\n${entry}`, {
     SITE_LOCALE: locale,
+    keepEnglishHomeReturn: () => englishReturn,
     window: {
       location: { pathname, search, hash, replace: target => redirects.push(target) },
       navigator: { languages, language },
@@ -102,6 +103,10 @@ function enterPage({ pathname = '/', locale = 'en', stored = null, languages, la
 test('homepage respects the stored language, including explicit English', () => {
   assert.deepEqual(enterPage({ stored: 'uk', languages: ['de-DE'] }), ['/uk/']);
   assert.deepEqual(enterPage({ stored: 'en', languages: ['de-DE'] }), []);
+});
+
+test('deliberately returning from an English page keeps English irrespective of browser language', () => {
+  assert.deepEqual(enterPage({stored:'uk', languages:['de-DE'], englishReturn:true}), []);
 });
 
 test('homepage chooses the first supported browser language and preserves URL state', () => {

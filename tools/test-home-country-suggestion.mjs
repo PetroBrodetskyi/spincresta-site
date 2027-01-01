@@ -5,6 +5,7 @@ import vm from 'node:vm';
 import { COUNTRIES } from '../scripts/countries.js';
 import { GET } from '../api/geo-country.mjs';
 import { bindHomeCountrySuggestion, fetchSuggestedCountry, revealCountryButton, suggestedCountrySlug } from '../scripts/home-country-suggestion.js';
+import { ALL_COUNTRIES, COUNTRY_RESET_EVENT, getHomeCountryState, setHomeCountryState, resetHomeCountry } from '../scripts/home-country-session.js?v=20270101-country-reset';
 
 test('geolocation endpoint returns only the country and prevents shared caching', async () => {
   const response = GET(new Request('https://spincresta.com/api/geo-country', {
@@ -55,7 +56,7 @@ test('an off-screen button is revealed within the existing cloud without reorder
 function fixture(fetchImpl, onSuggestion = () => {}) {
   const links = COUNTRIES.map(c=>({
     href:'https://spincresta.com/online-casinos/'+c.slug+'/',textContent:c.name,dataset:{},attrs:{},
-    setAttribute(k,v){this.attrs[k]=v;},removeAttribute(k){delete this.attrs[k];},
+    setAttribute(k,v){this.attrs[k]=v;},getAttribute(k){return this.attrs[k] ?? null;},removeAttribute(k){delete this.attrs[k];},
     getBoundingClientRect:()=>({left:650,right:750,width:100}),
   }));
   const cloud={scrollLeft:0,scrollWidth:1600,clientWidth:400,events:{},
@@ -65,7 +66,7 @@ function fixture(fetchImpl, onSuggestion = () => {}) {
   const directory={dataset:{},querySelector:()=>cloud,hasAttribute(k){return k==='data-country-selection-tracking' && !!this.dataset.countrySelectionTracking;}};
   const emitted=[],win={location:new URL('https://spincresta.com/'),gtag:(...args)=>emitted.push(args)};
   const picker=bindHomeCountrySuggestion(directory,{COUNTRIES,localeText:en=>en,SITE_LOCALE:'en',win,fetchImpl,onSuggestion});
-  return {cloud,links,emitted,picker};
+  return {cloud,links,emitted,picker,win};
 }
 
 test('a geo suggestion is highlighted in place; automatic revealing never counts as country_scroll or country_select', async () => {
@@ -101,12 +102,27 @@ test('late geolocation never changes a country already selected by the visitor',
   assert.equal(f.emitted[0][2].selection_source,'manual');
 });
 
+test('a session reset suppresses both a pending geo response and future requests', async () => {
+  let resolveGeo;
+  const f = fixture(() => new Promise(resolve => { resolveGeo = resolve; }), () => assert.fail('reset must prevent a suggestion'));
+  setHomeCountryState(ALL_COUNTRIES, f.win);
+  resolveGeo({ok:true,json:async()=>({country:'DE'})});
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(f.links.some(l => l.dataset.suggestedCountry), false);
+  assert.deepEqual(f.emitted, []);
+  // Reloading the directory in this session must not even request IP detection.
+  const directory = {dataset:{}, querySelector:()=>f.cloud, hasAttribute:()=>false};
+  bindHomeCountrySuggestion(directory, { COUNTRIES, localeText:en=>en, SITE_LOCALE:'en', win:f.win,
+    fetchImpl:()=>assert.fail('explicit reset must survive reload'), onSuggestion:()=>assert.fail('no suggestion') });
+});
+
 test('IP-selected Germany renders the matching cards, reviews and catalog links on the Ukrainian homepage', async () => {
   const source = fs.readFileSync('scripts/pages/home.js', 'utf8');
   const init = source.slice(source.indexOf('const initHomeMarketFilter ='), source.indexOf('const initCountryCatalogReviews ='));
   const element = () => ({
     dataset: {}, attrs: {}, children: [], classList: { add() {}, remove() {} },
     setAttribute(key, value) { this.attrs[key] = value; },
+    getAttribute(key) { return this.attrs[key] ?? null; },
     removeAttribute(key) { delete this.attrs[key]; },
     append(...children) { this.children.push(...children); },
     prepend(child) { this.children.unshift(child); },
@@ -129,7 +145,9 @@ test('IP-selected Germany renders the matching cards, reviews and catalog links 
     dataset: {}, querySelector: () => cloud, hasAttribute: () => false,
     addEventListener(name, handler) { handlers[name] = handler; },
   };
-  const title = element(), grid = { id: 'grid' }, top = element(), bottom = element();
+  const title = {...element(), textContent:'Рекомендовані казино'}, grid = { id: 'grid' },
+    top = {...element(), href:'/uk/top-casinos/', textContent:'Показати топ казино'},
+    bottom = {...element(), href:'/uk/top-casinos/', textContent:'Показати топ казино'};
   const toolbar = { ...element(), querySelector: () => top };
   const footer = { ...element(), querySelector: () => bottom };
   const section = {
@@ -146,9 +164,13 @@ test('IP-selected Germany renders the matching cards, reviews and catalog links 
   };
   const emitted = [], rendered = [], reviews = [];
   let jumps = 0, transitions = 0;
-  const win = { location: new URL('https://spincresta.com/uk/'), gtag: (...args) => emitted.push(args) };
+  const win = { location: new URL('https://spincresta.com/uk/'), gtag: (...args) => emitted.push(args),
+    matchMedia: () => ({ matches: false }), addEventListener: (name, handler) => { handlers[name] = handler; } };
   vm.runInNewContext(`${init}\ninitHomeMarketFilter();`, {
-    document: doc, window: { matchMedia: () => ({ matches: false }) },
+    document: doc, window: win,
+    ALL_COUNTRIES, COUNTRY_RESET_EVENT, revealCountryButton,
+    getHomeCountryState: () => getHomeCountryState(win), setHomeCountryState: slug => setHomeCountryState(slug,win),
+    resetHomeCountry: options => resetHomeCountry({...options,win}),
     COUNTRIES, localeText: (...texts) => texts[5], SITE_LOCALE: 'uk',
     syncHomeBrandTrack: null, bindHomeBrandTrack: () => () => {},
     createMarketTransition: () => update => { transitions++; update(); },
@@ -167,8 +189,8 @@ test('IP-selected Germany renders the matching cards, reviews and catalog links 
   assert.equal(title.children.at(-1).textContent, 'Німеччина');
   assert.equal(top.href, germany.href);
   assert.equal(bottom.href, germany.href);
-  assert.deepEqual(rendered, ['DE']);
-  assert.deepEqual(reviews, ['DE']);
+  assert.deepEqual(rendered, ['', 'DE']);
+  assert.deepEqual(reviews, ['', 'DE']);
   assert.equal(cloud.scrollLeft, 490);
   assert.equal(jumps, 0);
   assert.equal(transitions, 0);
@@ -176,15 +198,32 @@ test('IP-selected Germany renders the matching cards, reviews and catalog links 
 
   const click = link => handlers.click({ target: { closest: () => link }, button: 0, preventDefault() {} });
   click(germany);
-  assert.equal(jumps, 1);
-  assert.deepEqual(rendered, ['DE']);
-  assert.equal(emitted[0][2].selection_source, 'suggested');
+  assert.equal(jumps, 0);
+  assert.equal(getHomeCountryState(win), ALL_COUNTRIES);
+  assert.equal(germany.attrs['aria-current'], undefined);
+  assert.equal(germany.dataset.suggestedCountry, undefined);
+  assert.equal(section.dataset.selectedCountry, undefined);
+  assert.equal(title.textContent, 'Рекомендовані казино');
+  assert.equal(top.href, '/uk/top-casinos/');
+  assert.deepEqual(rendered, ['', 'DE', '']);
+  assert.equal(emitted[0][1], 'country_reset');
+  assert.equal(emitted[0][2].reset_source, 'active_country');
   click(austria);
   assert.equal(germany.attrs['aria-current'], undefined);
   assert.equal(austria.attrs['aria-current'], 'true');
   assert.equal(section.dataset.selectedCountry, 'austria');
-  assert.deepEqual(rendered, ['DE', 'AT']);
-  assert.deepEqual(reviews, ['DE', 'AT']);
+  assert.deepEqual(rendered, ['', 'DE', '', 'AT']);
+  assert.deepEqual(reviews, ['', 'DE', '', 'AT']);
   assert.equal(top.href, austria.href);
   assert.equal(emitted[1][2].selection_source, 'manual');
+  resetHomeCountry({ source:'logo', locale:'uk', win });
+  handlers[COUNTRY_RESET_EVENT]();
+  assert.equal(section.dataset.selectedCountry, undefined);
+  assert.equal(austria.attrs['aria-current'], undefined);
+  assert.equal(reviews.at(-1), '');
+  assert.equal(emitted.at(-1)[2].reset_source, 'logo');
+  // Browser history can restore a cached homepage; the session reset still wins.
+  handlers.pageshow({persisted:true});
+  assert.equal(section.dataset.selectedCountry, undefined);
+  assert.equal(emitted.length, 3);
 });
