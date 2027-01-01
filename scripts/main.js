@@ -16,6 +16,7 @@ import { bindEditorialContents } from './editorial-contents.js?v=20261222-mobile
 import { initSectionNavigation } from './section-navigation.js?v=20261119-light-editorial';
 import { bindImagePreview } from './image-preview.js?v=20261119-preview-loader';
 import { labelStaticPaymentIcons, paymentMethodLabel } from './payment-method-labels.js?v=20261215-betflare';
+import { initEngagementTracking, isProductionAnalyticsHost } from './engagement-tracking.js?v=20261231-engagement';
 
 // One New Year only, in the visitor's local time. No JS leaves the original logo.
 function syncNewYearPin() {
@@ -67,7 +68,7 @@ const loadPageModules = async () => {
   if (isHomePage || isCountryPage) {
     const [gamesModule, homeModule, mediaModule] = await Promise.all([
       import('./brand-new-games.js?v=20261217-getx'),
-      import('./pages/home.js?v=20261213-static-toolbar'),
+      import('./pages/home.js?v=20270101-country-suggestion'),
       isCountryPage ? import('./pages/country-media.js?v=20261122-compact-reviews') : null,
     ]);
     BRAND_NEW_GAMES = gamesModule.BRAND_NEW_GAMES || {};
@@ -91,7 +92,7 @@ const loadPageModules = async () => {
   }
 
   if (isTopCasinosPage) {
-    const pageModule = await import('./pages/top-casinos.js?v=20261212-shared-country-cloud');
+    const pageModule = await import('./pages/top-casinos.js?v=20261231-mobile-carousel');
     initTopCasinosPageModule = pageModule.initTopCasinosPage;
   }
 
@@ -417,14 +418,20 @@ const persistLanguage = locale => {
 };
 const restoreLanguageOnEntry = () => {
   const entryPath = window.location.pathname.replace(/\/index\.html$/, '/');
-  const storedLanguage = getStoredLanguage();
+  if (entryPath !== '/' || SITE_LOCALE !== 'en') return;
 
-  if (entryPath === '/' && SITE_LOCALE === 'en' && storedLanguage && storedLanguage !== 'en') {
-    window.location.replace(`/${storedLanguage}/${window.location.search}${window.location.hash}`);
-    return;
+  const browserLanguages = window.navigator.languages?.length
+    ? window.navigator.languages
+    : [window.navigator.language];
+  const browserLanguage = Array.from(browserLanguages)
+    .map(language => String(language || '').toLowerCase().split('-')[0])
+    .find(locale => LANGUAGE_OPTIONS.includes(locale));
+  const preferredLanguage = getStoredLanguage() || browserLanguage || 'en';
+
+  // Only an explicit language-switcher selection changes the stored preference.
+  if (preferredLanguage !== 'en') {
+    window.location.replace(`/${preferredLanguage}/${window.location.search}${window.location.hash}`);
   }
-
-  persistLanguage(SITE_LOCALE);
 };
 
 restoreLanguageOnEntry();
@@ -3403,6 +3410,7 @@ const applyBrandLogoBackgrounds = () => {
 };
 
 const initAffiliateClickTracking = () => {
+  if (!isProductionAnalyticsHost(window.location.hostname)) return;
   if (document.documentElement.dataset.affiliateTrackingBound === 'true') return;
 
   document.documentElement.dataset.affiliateTrackingBound = 'true';
@@ -3511,6 +3519,7 @@ export const initCasinoPage = async () => {
   const pageType = document.body.dataset.page;
   const pageCountry = document.body.dataset.country?.toUpperCase();
   const isBrandPage = Boolean(document.body.dataset.brand);
+  if (pageType !== 'moderator' && pageType !== 'account') initEngagementTracking({ locale: SITE_LOCALE });
   if (pageType !== 'moderator') initFooterNewsletter(SITE_LOCALE);
   ensureFooterEditorialLinks();
   layoutFooter(SITE_LOCALE);
@@ -3549,6 +3558,15 @@ export const initCasinoPage = async () => {
   const articleContents = document.querySelector('[data-editorial-contents]');
   bindEditorialContents(articleContents);
   initAffiliateClickTracking();
+  if (pageType === 'top-casinos') {
+    bindMobileEditorialCards(document.querySelectorAll('.top-casinos-method .home-method-grid > article'), {
+      idPrefix: 'top-casinos-method',
+      labels: {
+        collapsed: localeText('Show details', 'Details anzeigen', 'Mostrar detalles', 'Mostra dettagli', 'Pokaż szczegóły', 'Показати деталі', 'Mostrar detalhes', 'Afficher les détails', 'विवरण दिखाएँ', 'Näytä tiedot'),
+        expanded: localeText('Hide details', 'Details ausblenden', 'Ocultar detalles', 'Nascondi dettagli', 'Ukryj szczegóły', 'Сховати деталі', 'Ocultar detalhes', 'Masquer les détails', 'विवरण छिपाएँ', 'Piilota tiedot'),
+      },
+    });
+  }
   window.addEventListener('resize', requestPaymentIconSync, { passive: true });
   document.fonts?.ready.then(requestPaymentIconSync);
 

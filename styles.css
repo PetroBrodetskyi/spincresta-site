@@ -1,9 +1,9 @@
 ﻿@import url('/fonts/inter-tight/index.css');
 @import url('/fonts/inter-tight/wght-italic.css');
 @import url('/styles/core.css?v=20261213-static-toolbar');
-@import url('/styles/pages.css?v=20261222-mobile-ratings');
+@import url('/styles/pages.css?v=20270101-country-suggestion');
 @import url('/styles/brand-review.css?v=20261218-country-lines');
-@import url('/styles/section-contrast-preview.css?v=20261223-review-layout');
+@import url('/styles/section-contrast-preview.css?v=20261231-compact-games');
 @import url('/styles/account.css?v=20261122-select-controls');
 @import url('/styles/editorial-directories.css?v=20261218-country-background');
 @import url('/styles/newsletter-crown.css?v=20261212-newsletter-art');
@@ -221,7 +221,8 @@ html:root body :is(
   .brand-feedback-submit, .brand-feedback-reply-form button, .brand-promo-teaser,
   .moderation-action-approve, .filter-btn:is(.active, .is-active),
   :is([role='tab'], .availability-tab)[aria-selected='true']:not(:where(.account-menu > button)),
-  .countries-cloud .country-link[aria-current='true'], .brand-feedback-vote.is-active,
+  .countries-cloud .country-link[aria-current='true'],
+  .home-country-directory .countries-cloud .country-link[data-suggested-country], .brand-feedback-vote.is-active,
   .brand-feedback-rating-options :is(input:checked + label, label:has(~ input:checked))
 ) {
   --button-bg: var(--control-primary-bg);

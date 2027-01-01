@@ -1,0 +1,99 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { COUNTRIES } from '../scripts/countries.js';
+import { GET } from '../api/geo-country.mjs';
+import { bindHomeCountrySuggestion, fetchSuggestedCountry, revealCountryButton, suggestedCountrySlug } from '../scripts/home-country-suggestion.js';
+
+test('geolocation endpoint returns only the country and prevents shared caching', async () => {
+  const response = GET(new Request('https://spincresta.com/api/geo-country', {
+    headers: {'x-vercel-ip-country':'IT','x-real-ip':'192.0.2.1','x-vercel-ip-city':'Rome'},
+  }));
+  assert.deepEqual(await response.json(), {country:'IT'});
+  assert.match(response.headers.get('Cache-Control'), /no-store/);
+  assert.equal((await GET(new Request('https://spincresta.com/api/geo-country')).json()).country, null);
+  assert.equal((await GET(new Request('https://spincresta.com/api/geo-country',{headers:{'x-vercel-ip-country':'XX'}})).json()).country, null);
+});
+
+test('known countries are matched without sending IP or making geo requests in local previews', async () => {
+  assert.equal(suggestedCountrySlug(COUNTRIES,'IT'), 'italy');
+  assert.equal(suggestedCountrySlug(COUNTRIES,'GB'), 'united-kingdom');
+  assert.equal(suggestedCountrySlug(COUNTRIES,'ZZ'), '');
+  const win = {location:new URL('https://spincresta.com/uk/')};
+  assert.equal(await fetchSuggestedCountry(COUNTRIES,{win,fetchImpl:async(url, options)=>{
+    assert.equal(url,'/api/geo-country');
+    assert.equal(options.credentials,'omit');
+    assert.equal(options.cache,'no-store');
+    return {ok:true,json:async()=>({country:'IT'})};
+  }}),'italy');
+  assert.equal(await fetchSuggestedCountry(COUNTRIES,{win:{location:new URL('http://127.0.0.1:5506/')},fetchImpl:()=>assert.fail('local preview must not call geo')}),'');
+  assert.equal(await fetchSuggestedCountry(COUNTRIES,{win,fetchImpl:async()=>{throw Error('offline')}}),'');
+});
+
+test('suggested and selected country buttons use the same shared primary palette', () => {
+  const css = fs.readFileSync('styles.css', 'utf8');
+  const primary = css.slice(css.indexOf('/* Primary actions and selected controls'), css.indexOf('@media (hover: hover)', css.indexOf('/* Primary actions and selected controls')));
+  assert.match(primary, /\.countries-cloud \.country-link\[aria-current='true'\]/);
+  assert.match(primary, /\.home-country-directory \.countries-cloud \.country-link\[data-suggested-country\]/);
+  assert.match(primary, /--button-bg: var\(--control-primary-bg\)/);
+  assert.match(primary, /--button-ink: var\(--control-primary-ink\)/);
+  assert.doesNotMatch(fs.readFileSync('styles/pages.css', 'utf8'), /data-suggested-country/);
+});
+
+test('an off-screen button is revealed within the existing cloud without reordering or navigation', () => {
+  const cloud={scrollLeft:0,scrollWidth:1600,clientWidth:400,getBoundingClientRect:()=>({left:10,right:410})};
+  revealCountryButton(cloud,{getBoundingClientRect:()=>({left:650,right:750,width:100})});
+  assert.equal(cloud.scrollLeft,490);
+  revealCountryButton(cloud,{getBoundingClientRect:()=>({left:160,right:260,width:100})});
+  assert.equal(cloud.scrollLeft,490);
+  const desktop={...cloud,scrollWidth:400,scrollLeft:0};
+  revealCountryButton(desktop,{getBoundingClientRect:()=>({left:310,right:410,width:100})});
+  assert.equal(desktop.scrollLeft,0);
+});
+
+function fixture(fetchImpl) {
+  const links = COUNTRIES.map(c=>({
+    href:'https://spincresta.com/online-casinos/'+c.slug+'/',textContent:c.name,dataset:{},attrs:{},
+    setAttribute(k,v){this.attrs[k]=v;},removeAttribute(k){delete this.attrs[k];},
+    getBoundingClientRect:()=>({left:650,right:750,width:100}),
+  }));
+  const cloud={scrollLeft:0,scrollWidth:1600,clientWidth:400,events:{},
+    getBoundingClientRect:()=>({left:10,right:410}),
+    querySelectorAll:()=>links,addEventListener(k,v){this.events[k]=v;},
+  };
+  const directory={dataset:{},querySelector:()=>cloud,hasAttribute(k){return k==='data-country-selection-tracking' && !!this.dataset.countrySelectionTracking;}};
+  const emitted=[],win={location:new URL('https://spincresta.com/'),gtag:(...args)=>emitted.push(args)};
+  const picker=bindHomeCountrySuggestion(directory,{COUNTRIES,localeText:en=>en,SITE_LOCALE:'en',win,fetchImpl});
+  return {cloud,links,emitted,picker};
+}
+
+test('a geo suggestion is highlighted in place; automatic revealing never counts as country_scroll or country_select', async () => {
+  const f=fixture(async()=>({ok:true,json:async()=>({country:'IT'})}));
+  const original=f.links.map(l=>l.href);
+  await new Promise(resolve=>setImmediate(resolve));
+  const italy=f.links.find(l=>l.href.endsWith('/italy/'));
+  assert.deepEqual(f.links.map(l=>l.href),original);
+  assert.equal(italy.dataset.suggestedCountry,'true');
+  assert.equal(f.cloud.scrollLeft,490);
+  f.cloud.events.scroll();
+  assert.equal(f.emitted.length,0);
+  f.cloud.events.pointerdown();f.cloud.scrollLeft+=50;f.cloud.events.scroll();f.cloud.scrollLeft+=100;f.cloud.events.scroll();
+  f.picker.select(italy,'italy');
+  assert.equal(italy.dataset.suggestedCountry,undefined);
+  f.picker.select(f.links[0],'argentina');
+  assert.deepEqual(f.emitted.map(e=>[e[1],e[2].selection_source]),[
+    ['country_scroll',undefined],['country_select','suggested'],['country_select','manual'],
+  ]);
+});
+
+test('late geolocation never changes a country already selected by the visitor', async () => {
+  let resolveGeo;
+  const f=fixture(()=>new Promise(resolve=>{resolveGeo=resolve;}));
+  f.cloud.events.pointerdown();
+  f.picker.select(f.links[0],'argentina');
+  resolveGeo({ok:true,json:async()=>({country:'IT'})});
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(f.cloud.scrollLeft,0);
+  assert.equal(f.links.some(l=>l.dataset.suggestedCountry),false);
+  assert.equal(f.emitted[0][2].selection_source,'manual');
+});

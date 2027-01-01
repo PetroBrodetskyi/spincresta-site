@@ -79,6 +79,7 @@ export const initTopCasinosPage = ({
     if (currentLink !== link) {
       currentLink?.removeAttribute('aria-current');
       currentLink = link;
+      results.dataset.rankingView = link ? 'country' : 'all';
       if (link) {
         link.setAttribute('aria-current', 'true');
       }

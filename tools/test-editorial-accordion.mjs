@@ -61,3 +61,10 @@ test('country guides only hide text after enhancement and only on narrow screens
   assert.match(read('styles/pages.css'), /\.content-article \.country-guide-carousel\s*\{[^}]*display: flex;[^}]*overflow-x: auto;/);
   assert.match(read('scripts/main.js'), /bindMobileEditorialCards\(cards,\s*\{\s*idPrefix: [^\n]+,\s*labels:/);
 });
+
+test('Top Casinos reuses the shared mobile accordion and leaves unenhanced and desktop copy visible', () => {
+  const css = read('styles/section-contrast-preview.css');
+  const mobile = css.slice(css.indexOf('@media (max-width: 560px)'), css.indexOf('/* FAQ:'));
+  assert.match(mobile, /\.top-casinos-method .home-method-grid > article\[data-mobile-accordion-ready\]:not\(\.is-mobile-expanded\) > \[data-editorial-copy\]\s*\{\s*display: none;/);
+  assert.match(read('scripts/main.js'), /bindMobileEditorialCards\(document.querySelectorAll\('\.top-casinos-method \.home-method-grid > article'\)/);
+});

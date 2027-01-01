@@ -34,6 +34,7 @@ html:root body[data-country] :is(.country-catalog-reviews, .country-new-games) {
 
 html:root body[data-country] .country-new-games {
   --country-band: var(--editorial-contrast);
+  padding-block: clamp(18px, 2.2vw, 32px);
 }
 
 html:root body[data-country] .country-new-games h2 {
@@ -42,7 +43,7 @@ html:root body[data-country] .country-new-games h2 {
 }
 
 html:root body[data-country] .country-new-games-head {
-  margin-block-end: 16px;
+  margin-block-end: clamp(12px, 1.2vw, 18px);
 }
 
 html:root body[data-country] .country-new-games .home-game-card small {
@@ -518,6 +519,7 @@ html:root :is(body.home-page :is(.home-new-reviews, .home-new-games), .home-show
 
 html:root body.home-page .home-new-games {
   --home-band-color: var(--editorial-contrast);
+  padding-block: clamp(18px, 2.2vw, 32px);
 }
 
 /* Shared editorial bands: only the blue paint crosses the normal content gutter. */
@@ -733,6 +735,27 @@ html:root body :is(.home-editorial-method, .editorial-card-band) .home-method-gr
   .editorial-card-band .home-method-grid > article > p {
     grid-column: 1 / -1;
     margin-top: 10px;
+  }
+
+  html:root body .top-casinos-method .home-method-grid {
+    gap: 8px;
+  }
+
+  html:root body .top-casinos-method .home-method-grid > article[data-mobile-accordion-ready] {
+    position: relative;
+    grid-template-columns: 38px minmax(0, 1fr) 34px;
+    gap: 10px;
+    min-height: 64px;
+  }
+
+  html:root body .top-casinos-method .home-method-toggle {
+    position: static;
+    grid-row: 1;
+    grid-column: 3;
+  }
+
+  html:root body .top-casinos-method .home-method-grid > article[data-mobile-accordion-ready]:not(.is-mobile-expanded) > [data-editorial-copy] {
+    display: none;
   }
 }
 

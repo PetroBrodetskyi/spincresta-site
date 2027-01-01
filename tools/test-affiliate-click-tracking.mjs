@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import { isProductionAnalyticsHost } from '../scripts/engagement-tracking.js';
 
 const source = fs.readFileSync(new URL('../scripts/main.js', import.meta.url), 'utf8');
 const handlerCode = source.slice(
@@ -40,10 +41,10 @@ function setup(brand = '') {
     addEventListener: (name, callback, options) => listeners.push({ name, callback, options }),
   };
   vm.runInNewContext(handlerCode + 'initAffiliateClickTracking(); initAffiliateClickTracking();', {
-    document, Element, URL, SITE_LOCALE: 'it',
+    document, Element, URL, SITE_LOCALE: 'it', isProductionAnalyticsHost,
     normalizeText: value => String(value || ''),
     window: {
-      location: new URL('https://spincresta.example/it/'),
+      location: new URL('https://spincresta.com/it/'),
       gtag: (...args) => calls.push(args),
     },
   });

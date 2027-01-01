@@ -114,3 +114,12 @@ test('the enhanced strip keeps its original internal links and supports motion p
     assert.equal([...games.matchAll(/class="home-game-card" href="\/(?:[a-z]{2}\/)?brands\//g)].length, 18, prefix || 'en');
   }
 });
+
+test('new games use a compact shared carousel without resizing brand-review cards', () => {
+  const css = readFileSync(new URL('../styles/pages.css', import.meta.url), 'utf8');
+  const bands = readFileSync(new URL('../styles/section-contrast-preview.css', import.meta.url), 'utf8');
+  assert.match(css, /\.home-new-games \.home-games-grid > \.home-game-card\s*\{\s*flex-basis: clamp\(128px, 11vw, 168px\)/);
+  assert.match(css, /\.home-new-games \.home-game-card > span:not\(\.home-game-art\)\s*\{\s*gap: 2px;\s*padding:/);
+  assert.match(bands, /body\.home-page \.home-new-games\s*\{[^}]*--home-band-color: var\(--editorial-contrast\);[^}]*padding-block: clamp\(18px, 2\.2vw, 32px\)/);
+  assert.match(bands, /body\[data-country\] \.country-new-games\s*\{[^}]*--country-band: var\(--editorial-contrast\);[^}]*padding-block: clamp\(18px, 2\.2vw, 32px\)/);
+});

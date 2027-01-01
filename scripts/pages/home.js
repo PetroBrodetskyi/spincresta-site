@@ -5,6 +5,7 @@ import { getBrandDetailSlug, getDefaultHomeRecommendations, prioritizeHomeRecomm
 import { bindMovingCardStrip } from '../scrolling-card-strip.js?v=20261122-compact-reviews';
 import { createReviewCard } from '../review-card.js?v=20261212-home-first-paint';
 import { bindMobileEditorialCards } from '../editorial-accordion.js?v=20261125-country-guides';
+import { bindHomeCountrySuggestion } from '../home-country-suggestion.js?v=20270101-country-suggestion';
 export { advanceHomeGames } from '../scrolling-card-strip.js?v=20261122-compact-reviews';
 
 export const HOME_GEO_BY_LOCALE = Object.freeze({
@@ -406,6 +407,7 @@ export const initHomePage = context => {
     const catalogFooter = section.querySelector('.home-market-catalog-footer');
     const bottomCatalogLink = catalogFooter?.querySelector('a');
     if (!title || !topCatalogLink || !bottomCatalogLink) return;
+    const countrySuggestion = bindHomeCountrySuggestion(directory, { COUNTRIES, localeText, SITE_LOCALE });
     const controls = document.createElement('div');
     controls.className = 'home-brand-carousel-controls';
     controls.hidden = true;
@@ -470,6 +472,7 @@ export const initHomePage = context => {
       jump.dismiss();
       selectedLink = link;
       selectedLink.setAttribute('aria-current', 'true');
+      countrySuggestion?.select(link, slug);
       transition(() => renderMarket(link, slug, code));
     });
   };

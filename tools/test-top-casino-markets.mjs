@@ -57,6 +57,20 @@ test('the sixth mobile card follows the desktop ranking and stays within the sam
   assert.deepEqual(topCasinosForCountry(brands, 'XX', 6), []);
 });
 
+test('only the all-rankings mobile view uses a horizontal single-row card strip', () => {
+  const js = fs.readFileSync(new URL('../scripts/pages/top-casinos.js', import.meta.url), 'utf8');
+  const css = fs.readFileSync(new URL('../styles/pages.css', import.meta.url), 'utf8');
+  assert.match(js, /results\.dataset\.rankingView = link \? 'country' : 'all'/);
+  const strip = css.match(/@media \(max-width: 767px\)\s*\{\s*html:root body\[data-page='top-casinos'\] \[data-ranking-view='all'\] \.top-casino-ranking \.casino-catalog-grid\s*\{([^}]+)\}/)?.[1];
+  assert.ok(strip);
+  assert.match(strip, /grid-template-rows: auto/);
+  assert.match(strip, /grid-auto-flow: column/);
+  assert.match(strip, /grid-auto-columns: min\(76%,/);
+  assert.match(strip, /overflow-x: auto/);
+  assert.match(strip, /scroll-snap-type: inline mandatory/);
+  assert.match(css, /@media \(min-width: 768px\)[\s\S]*?\.top-casino-mobile-extra\s*\{\s*display: none;/);
+});
+
 test('paused brands keep their review pages but rank below active casinos', () => {
   const ranking = topCasinosForCountry(BRANDS, 'CA', BRANDS.length);
   const lastActive = ranking.findLastIndex(brand => !brand.notRecommended && !brand.temporarilyUnavailable);

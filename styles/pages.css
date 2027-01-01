@@ -9130,6 +9130,11 @@ body.home-page .home-recommendations[data-selected-country] + .home-new-reviews:
   margin-block-start: calc(clamp(24px, 2vw, 32px) - var(--home-section-gap));
 }
 
+/* The compact games strip needs less space than the full editorial sections. */
+body.home-page .content-area > .home-new-games {
+  margin-block: calc(clamp(24px, 3vw, 44px) - var(--home-section-gap));
+}
+
 :is(body.home-page, .article-latest-reviews) .home-showcase-section {
   min-width: 0;
   scroll-margin-top: 104px;
@@ -9269,6 +9274,14 @@ html:root :is(body:is(.home-page, [data-country], .casinos-page), .brand-related
   flex: 0 0 clamp(150px, 17vw, 220px);
 }
 
+body .home-new-games .home-games-grid > .home-game-card {
+  flex-basis: clamp(128px, 11vw, 168px);
+}
+
+body .home-new-games .home-games-grid {
+  gap: clamp(8px, 1vw, 12px);
+}
+
 .home-games-grid.home-new-reviews-grid {
   gap: var(--review-card-compact-gap);
 }
@@ -9289,6 +9302,7 @@ html:root :is(body:is(.home-page, [data-country], .casinos-page), .brand-related
 
 body.home-page .home-new-games .home-showcase-heading {
   grid-template-columns: minmax(0, 1fr);
+  margin-block-end: clamp(12px, 1.2vw, 18px);
 }
 
 :is(body.home-page, .country-new-games, .brand-related-reviews) .home-games-toolbar {
@@ -9391,6 +9405,15 @@ body.home-page .home-game-card > img {
   gap: 4px;
   min-width: 0;
   padding: 14px;
+}
+
+body .home-new-games .home-game-card > span:not(.home-game-art) {
+  gap: 2px;
+  padding: clamp(8px, .7vw, 10px);
+}
+
+.home-new-games .home-game-card > .home-game-art {
+  padding: 0;
 }
 
 :is(body.home-page, .country-new-games, .brand-related-reviews) .home-game-card strong {
@@ -10004,6 +10027,7 @@ body[data-country] .country-new-games {
 body[data-country] .country-new-games > .container {
   width: 100%;
   min-width: 0;
+  padding-block: 0;
 }
 
 body[data-country] .country-new-games-head {
@@ -11462,7 +11486,7 @@ body[data-brand] .brand-table-toggle[aria-expanded='true'] i {
 }
 
 /* Compact mobile accordion for the editorial method on every localized home. */
-:is(.home-editorial-method, .country-guide-carousel) .home-method-toggle {
+:is(.home-editorial-method, .country-guide-carousel, .top-casinos-method) .home-method-toggle {
   display: none;
 }
 
@@ -11497,7 +11521,7 @@ body[data-brand] .brand-table-toggle[aria-expanded='true'] i {
     display: block;
   }
 
-  :is(.home-editorial-method, .country-guide-carousel) .home-method-toggle {
+  :is(.home-editorial-method, .country-guide-carousel, .top-casinos-method) .home-method-toggle {
     position: absolute;
     top: 20px;
     right: 14px;
@@ -11514,7 +11538,7 @@ body[data-brand] .brand-table-toggle[aria-expanded='true'] i {
     cursor: pointer;
   }
 
-  :is(.home-editorial-method, .country-guide-carousel) .home-method-toggle > span {
+  :is(.home-editorial-method, .country-guide-carousel, .top-casinos-method) .home-method-toggle > span {
     width: 8px;
     height: 8px;
     border-right: 2px solid currentColor;
@@ -11523,7 +11547,7 @@ body[data-brand] .brand-table-toggle[aria-expanded='true'] i {
     transition: transform 180ms ease;
   }
 
-  :is(.home-editorial-method, .country-guide-carousel) .home-method-toggle[aria-expanded='true'] > span {
+  :is(.home-editorial-method, .country-guide-carousel, .top-casinos-method) .home-method-toggle[aria-expanded='true'] > span {
     transform: translateY(2px) rotate(225deg);
   }
 
@@ -15124,10 +15148,35 @@ html body :is(.home-country-directory, .market-country-picker) .countries-cloud 
 
 .top-casino-ranking .top-casino-empty { grid-column: 1 / -1; }
 
-/* Only the two-column layout needs a sixth card to complete the row. */
+/* Keep the sixth card on phones, including the selected-country grid. */
 @media (min-width: 768px) {
   html:root body .top-casino-ranking .casino-catalog-grid > .top-casino-mobile-extra {
     display: none;
+  }
+}
+
+/* Browse all rankings in one swipeable row per country on phones.
+   The selected country keeps the usual two-column, six-card grid. */
+@media (max-width: 767px) {
+  html:root body[data-page='top-casinos'] [data-ranking-view='all'] .top-casino-ranking .casino-catalog-grid {
+    grid-template-columns: none;
+    grid-template-rows: auto;
+    grid-auto-flow: column;
+    grid-auto-columns: min(76%, clamp(205px, 18.5%, 298px));
+    align-items: stretch;
+    gap: clamp(12px, 1.5vw, 20px);
+    min-width: 0;
+    padding: 3px;
+    overflow-anchor: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-inline: contain;
+    scroll-snap-type: inline mandatory;
+    scroll-padding-inline: 3px;
+  }
+
+  [data-ranking-view='all'] .top-casino-ranking .casino-catalog-grid > .casino-catalog-card {
+    scroll-snap-align: start;
   }
 }
 

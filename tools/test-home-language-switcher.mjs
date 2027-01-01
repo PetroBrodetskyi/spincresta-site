@@ -73,3 +73,64 @@ test('runtime enhances the existing menu without duplicating it or losing langua
   assert.deepEqual(persisted, ['en']);
   assert.equal(closeCount, 2);
 });
+
+function enterPage({ pathname = '/', locale = 'en', stored = null, languages, language, blockedStorage = false, search = '', hash = '' } = {}) {
+  const source = fs.readFileSync('scripts/main.js', 'utf8');
+  const constants = source.slice(source.indexOf('const LANGUAGE_STORAGE_KEY ='), source.indexOf('const BLOCKED_BRAND_ICON ='));
+  const entry = source.slice(source.indexOf('const getStoredLanguage ='), source.indexOf('const GERMAN_COUNTRY_SLUGS ='));
+  const redirects = [];
+  const writes = [];
+  vm.runInNewContext(`${constants}\n${entry}`, {
+    SITE_LOCALE: locale,
+    window: {
+      location: { pathname, search, hash, replace: target => redirects.push(target) },
+      navigator: { languages, language },
+      localStorage: {
+        getItem: key => {
+          assert.equal(key, 'spincresta-language');
+          if (blockedStorage) throw new Error('Storage unavailable');
+          return stored;
+        },
+        setItem: (key, value) => writes.push([key, value]),
+      },
+    },
+  });
+  assert.deepEqual(writes, [], 'visiting a page must not change the stored preference');
+  return redirects;
+}
+
+test('homepage respects the stored language, including explicit English', () => {
+  assert.deepEqual(enterPage({ stored: 'uk', languages: ['de-DE'] }), ['/uk/']);
+  assert.deepEqual(enterPage({ stored: 'en', languages: ['de-DE'] }), []);
+});
+
+test('homepage chooses the first supported browser language and preserves URL state', () => {
+  for (const [locale, route] of homeLanguagePaths) {
+    assert.deepEqual(
+      enterPage({ languages: [`${locale}-XX`], search: '?utm_source=test', hash: '#section' }),
+      locale === 'en' ? [] : [`${route}?utm_source=test#section`],
+    );
+  }
+  assert.deepEqual(enterPage({ languages: ['ja-JP', 'pt-BR', 'en-US'] }), ['/pt/']);
+  assert.deepEqual(enterPage({ languages: ['en-US', 'de-DE'] }), []);
+  assert.deepEqual(enterPage({ pathname: '/index.html', language: 'FR-ca' }), ['/fr/']);
+  assert.deepEqual(enterPage({ languages: [], language: 'pl-PL' }), ['/pl/']);
+});
+
+test('unsupported languages fall back to English; inaccessible storage does not prevent detection', () => {
+  assert.deepEqual(enterPage({ languages: ['ja-JP', 'zh-CN'] }), []);
+  assert.deepEqual(enterPage(), []);
+  assert.deepEqual(enterPage({ stored: 'invalid', language: 'fi-FI' }), ['/fi/']);
+  assert.deepEqual(enterPage({ blockedStorage: true, languages: ['hi-IN'] }), ['/hi/']);
+});
+
+test('direct links keep their original language regardless of preference', () => {
+  for (const [locale, route] of homeLanguagePaths) {
+    if (locale !== 'en') {
+      assert.deepEqual(enterPage({ pathname: route, locale, stored: 'en', languages: ['de-DE'] }), []);
+    }
+    for (const page of ['brands/redstag/', 'online-casinos/australia/', 'top-casinos/', 'blog/example/']) {
+      assert.deepEqual(enterPage({ pathname: `${route}${page}`, locale, stored: 'fi', languages: ['uk-UA'] }), []);
+    }
+  }
+});
