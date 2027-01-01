@@ -2,6 +2,7 @@
 // Keys match the review slug used by BRANDS.urlDetail.
 export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
 {
+  "grand-eagle": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1797540343/spincresta/brands/grand-eagle/main-page/grand-eagle-page_iavpfq.webp",
   "lanista": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1798814690/spincresta/brands/lanista/main-page/lanista-page_sjctih.webp",
   "sapphirebet": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1798555468/spincresta/brands/sapphirebet/main-page/sapphirebet-page.webp",
   "bella-vegas": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1797540315/spincresta/brands/bella-vegas/main-page/bella-vegas-page_tpcwuh.webp",

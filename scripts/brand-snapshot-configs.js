@@ -848,6 +848,16 @@ export const BRAND_SNAPSHOT_CONFIGS = {
         ['Live baccarat', 'Live blackjack', 'Live poker', 'Live roulette']),
     ],
   },
+  'grand-eagle': {
+    gamesOnly: true,
+    showTabNotes: false,
+    labels: casinoSnapshotLabels,
+    tabs: [
+      createCategoryTab('Games', GAME_CATEGORIES,
+        ['Slots', 'Blackjack', 'Video poker', 'Jackpot games', 'Keno']),
+      createCategoryTab('Live games', LIVE_GAME_CATEGORIES, []),
+    ],
+  },
   'bella-vegas': {
     gamesOnly: true,
     showTabNotes: false,
