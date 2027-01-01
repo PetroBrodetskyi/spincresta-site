@@ -186,5 +186,6 @@ export default {
   "Up to €1,500 + 150 Free Spins": "Hasta 1.500 € + 150 giros gratis",
   "Up to R15,000 + 450 spins": "Hasta R15.000 + 450 giros",
   "Casino welcome bonus: 125% up to €777 + 250 Free Spins": "Bono de bienvenida: 125 % hasta 777 € + 250 giros gratis",
-  "200% up to $5,500 + 30 free spins": "200 % hasta 5.500 USD + 30 tiradas gratis"
+  "200% up to $5,500 + 30 free spins": "200 % hasta 5.500 USD + 30 tiradas gratis",
+  "Casino welcome bonus: 225% up to €3,000 + 250 Free Spins": "Bono de bienvenida de casino: 225 % hasta 3.000 € + 250 tiradas gratis"
 };
