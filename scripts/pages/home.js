@@ -5,7 +5,7 @@ import { getBrandDetailSlug, getDefaultHomeRecommendations, prioritizeHomeRecomm
 import { bindMovingCardStrip } from '../scrolling-card-strip.js?v=20261122-compact-reviews';
 import { createReviewCard } from '../review-card.js?v=20261212-home-first-paint';
 import { bindMobileEditorialCards } from '../editorial-accordion.js?v=20261125-country-guides';
-import { bindHomeCountrySuggestion } from '../home-country-suggestion.js?v=20270101-country-suggestion';
+import { bindHomeCountrySuggestion } from '../home-country-suggestion.js?v=20270101-country-selection';
 export { advanceHomeGames } from '../scrolling-card-strip.js?v=20261122-compact-reviews';
 
 export const HOME_GEO_BY_LOCALE = Object.freeze({
@@ -407,7 +407,6 @@ export const initHomePage = context => {
     const catalogFooter = section.querySelector('.home-market-catalog-footer');
     const bottomCatalogLink = catalogFooter?.querySelector('a');
     if (!title || !topCatalogLink || !bottomCatalogLink) return;
-    const countrySuggestion = bindHomeCountrySuggestion(directory, { COUNTRIES, localeText, SITE_LOCALE });
     const controls = document.createElement('div');
     controls.className = 'home-brand-carousel-controls';
     controls.hidden = true;
@@ -428,7 +427,7 @@ export const initHomePage = context => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const transition = createMarketTransition([section, document.querySelector('.home-new-reviews-grid')].filter(Boolean), reducedMotion);
     const jump = createMarketJump(grid, title, reducedMotion, localeText);
-    const renderMarket = (link, slug, code) => {
+    const renderMarket = (link, slug, code, showJump) => {
       section.dataset.selectedCountry = slug;
       const countryName = document.createElement('span');
       countryName.textContent = link.textContent.trim();
@@ -453,27 +452,43 @@ export const initHomePage = context => {
       topCatalogLink.classList.add('home-market-catalog-link');
       renderHomeRecommendationCards(brands);
       renderHomeNewReviews(code);
-      jump.show();
+      if (showJump) jump.show();
     };
 
-    directory.addEventListener('click', event => {
-      const link = event.target.closest('.countries-cloud a.country-link');
-      if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      const slug = link.pathname.split('/').filter(Boolean).at(-1);
+    const selectMarket = (link, slug, automatic = false) => {
       const code = countries.get(slug);
       if (!code) return;
-
-      event.preventDefault();
       if (link === selectedLink) {
-        if (section.dataset.selectedCountry === slug) jump.show();
+        if (!automatic && section.dataset.selectedCountry === slug) {
+          if (link.dataset.suggestedCountry) countrySuggestion?.select(link, slug);
+          jump.show();
+        }
         return;
       }
       selectedLink?.removeAttribute('aria-current');
       jump.dismiss();
       selectedLink = link;
       selectedLink.setAttribute('aria-current', 'true');
-      countrySuggestion?.select(link, slug);
-      transition(() => renderMarket(link, slug, code));
+      if (automatic) {
+        renderMarket(link, slug, code, false);
+      } else {
+        countrySuggestion?.select(link, slug);
+        transition(() => renderMarket(link, slug, code, true));
+      }
+    };
+
+    const countrySuggestion = bindHomeCountrySuggestion(directory, {
+      COUNTRIES, localeText, SITE_LOCALE,
+      onSuggestion: (link, slug) => selectMarket(link, slug, true),
+    });
+
+    directory.addEventListener('click', event => {
+      const link = event.target.closest('.countries-cloud a.country-link');
+      if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const slug = link.pathname.split('/').filter(Boolean).at(-1);
+      if (!countries.has(slug)) return;
+      event.preventDefault();
+      selectMarket(link, slug);
     });
   };
 

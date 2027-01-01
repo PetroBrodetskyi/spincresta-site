@@ -20,7 +20,7 @@ export async function fetchSuggestedCountry(countries, { win = window, fetchImpl
 }
 
 // Reveal the existing country button by scrolling the cloud horizontally.
-// Do not move links, change the page's vertical scroll, or select a market.
+// Do not move links or change the page's vertical scroll.
 export function revealCountryButton(cloud, link) {
   const max = Math.max(0, cloud.scrollWidth - cloud.clientWidth);
   if (max <= 2) return;
@@ -30,7 +30,7 @@ export function revealCountryButton(cloud, link) {
   cloud.scrollLeft = Math.max(0, Math.min(max, cloud.scrollLeft + delta));
 }
 
-export function bindHomeCountrySuggestion(directory, { COUNTRIES, localeText, SITE_LOCALE, win = window, fetchImpl = fetch }) {
+export function bindHomeCountrySuggestion(directory, { COUNTRIES, localeText, SITE_LOCALE, onSuggestion, win = window, fetchImpl = fetch }) {
   const cloud = directory.querySelector('.countries-cloud');
   if (!cloud || directory.hasAttribute('data-country-selection-tracking')) return;
   const links = [...cloud.querySelectorAll('a.country-link')];
@@ -66,6 +66,7 @@ export function bindHomeCountrySuggestion(directory, { COUNTRIES, localeText, SI
     match.dataset.suggestedCountry = 'true';
     match.setAttribute('aria-label', `${match.textContent.trim()} — ${suggestedLabel}`);
     match.title = suggestedLabel;
+    onSuggestion(match, slug);
     revealCountryButton(cloud, match);
   });
 

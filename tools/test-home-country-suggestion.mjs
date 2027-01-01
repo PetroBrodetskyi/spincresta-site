@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import vm from 'node:vm';
 import { COUNTRIES } from '../scripts/countries.js';
 import { GET } from '../api/geo-country.mjs';
 import { bindHomeCountrySuggestion, fetchSuggestedCountry, revealCountryButton, suggestedCountrySlug } from '../scripts/home-country-suggestion.js';
@@ -51,7 +52,7 @@ test('an off-screen button is revealed within the existing cloud without reorder
   assert.equal(desktop.scrollLeft,0);
 });
 
-function fixture(fetchImpl) {
+function fixture(fetchImpl, onSuggestion = () => {}) {
   const links = COUNTRIES.map(c=>({
     href:'https://spincresta.com/online-casinos/'+c.slug+'/',textContent:c.name,dataset:{},attrs:{},
     setAttribute(k,v){this.attrs[k]=v;},removeAttribute(k){delete this.attrs[k];},
@@ -63,17 +64,19 @@ function fixture(fetchImpl) {
   };
   const directory={dataset:{},querySelector:()=>cloud,hasAttribute(k){return k==='data-country-selection-tracking' && !!this.dataset.countrySelectionTracking;}};
   const emitted=[],win={location:new URL('https://spincresta.com/'),gtag:(...args)=>emitted.push(args)};
-  const picker=bindHomeCountrySuggestion(directory,{COUNTRIES,localeText:en=>en,SITE_LOCALE:'en',win,fetchImpl});
+  const picker=bindHomeCountrySuggestion(directory,{COUNTRIES,localeText:en=>en,SITE_LOCALE:'en',win,fetchImpl,onSuggestion});
   return {cloud,links,emitted,picker};
 }
 
 test('a geo suggestion is highlighted in place; automatic revealing never counts as country_scroll or country_select', async () => {
-  const f=fixture(async()=>({ok:true,json:async()=>({country:'IT'})}));
+  const suggested = [];
+  const f=fixture(async()=>({ok:true,json:async()=>({country:'IT'})}), (link, slug) => suggested.push([link, slug]));
   const original=f.links.map(l=>l.href);
   await new Promise(resolve=>setImmediate(resolve));
   const italy=f.links.find(l=>l.href.endsWith('/italy/'));
   assert.deepEqual(f.links.map(l=>l.href),original);
   assert.equal(italy.dataset.suggestedCountry,'true');
+  assert.deepEqual(suggested, [[italy, 'italy']]);
   assert.equal(f.cloud.scrollLeft,490);
   f.cloud.events.scroll();
   assert.equal(f.emitted.length,0);
@@ -88,7 +91,7 @@ test('a geo suggestion is highlighted in place; automatic revealing never counts
 
 test('late geolocation never changes a country already selected by the visitor', async () => {
   let resolveGeo;
-  const f=fixture(()=>new Promise(resolve=>{resolveGeo=resolve;}));
+  const f=fixture(()=>new Promise(resolve=>{resolveGeo=resolve;}), () => assert.fail('must not change the manual market'));
   f.cloud.events.pointerdown();
   f.picker.select(f.links[0],'argentina');
   resolveGeo({ok:true,json:async()=>({country:'IT'})});
@@ -96,4 +99,92 @@ test('late geolocation never changes a country already selected by the visitor',
   assert.equal(f.cloud.scrollLeft,0);
   assert.equal(f.links.some(l=>l.dataset.suggestedCountry),false);
   assert.equal(f.emitted[0][2].selection_source,'manual');
+});
+
+test('IP-selected Germany renders the matching cards, reviews and catalog links on the Ukrainian homepage', async () => {
+  const source = fs.readFileSync('scripts/pages/home.js', 'utf8');
+  const init = source.slice(source.indexOf('const initHomeMarketFilter ='), source.indexOf('const initCountryCatalogReviews ='));
+  const element = () => ({
+    dataset: {}, attrs: {}, children: [], classList: { add() {}, remove() {} },
+    setAttribute(key, value) { this.attrs[key] = value; },
+    removeAttribute(key) { delete this.attrs[key]; },
+    append(...children) { this.children.push(...children); },
+    prepend(child) { this.children.unshift(child); },
+    replaceChildren(...children) { this.children = children; },
+  });
+  const countryLink = (slug, name) => ({
+    ...element(), href: `https://spincresta.com/uk/online-casinos/${slug}/`,
+    pathname: `/uk/online-casinos/${slug}/`, textContent: name,
+    querySelector: () => ({ getAttribute: () => '/icons/flag.svg' }),
+    getBoundingClientRect: () => ({ left: 650, right: 750, width: 100 }),
+  });
+  const germany = countryLink('germany', 'Німеччина'), austria = countryLink('austria', 'Австрія');
+  const cloud = {
+    scrollLeft: 0, scrollWidth: 1600, clientWidth: 400,
+    getBoundingClientRect: () => ({ left: 10, right: 410 }),
+    querySelectorAll: () => [germany, austria], addEventListener() {},
+  };
+  const handlers = {};
+  const directory = {
+    dataset: {}, querySelector: () => cloud, hasAttribute: () => false,
+    addEventListener(name, handler) { handlers[name] = handler; },
+  };
+  const title = element(), grid = { id: 'grid' }, top = element(), bottom = element();
+  const toolbar = { ...element(), querySelector: () => top };
+  const footer = { ...element(), querySelector: () => bottom };
+  const section = {
+    ...element(), querySelector(selector) {
+      return {
+        '.home-recommendation-grid': grid, '#home-brand-carousel-title': title,
+        '.home-brand-toolbar-actions': toolbar, '.home-market-catalog-footer': footer,
+      }[selector];
+    },
+  };
+  const doc = {
+    querySelector: selector => selector === '.home-country-directory' ? directory : null,
+    getElementById: () => section, createElement: element,
+  };
+  const emitted = [], rendered = [], reviews = [];
+  let jumps = 0, transitions = 0;
+  const win = { location: new URL('https://spincresta.com/uk/'), gtag: (...args) => emitted.push(args) };
+  vm.runInNewContext(`${init}\ninitHomeMarketFilter();`, {
+    document: doc, window: { matchMedia: () => ({ matches: false }) },
+    COUNTRIES, localeText: (...texts) => texts[5], SITE_LOCALE: 'uk',
+    syncHomeBrandTrack: null, bindHomeBrandTrack: () => () => {},
+    createMarketTransition: () => update => { transitions++; update(); },
+    createMarketJump: () => ({ show: () => jumps++, dismiss: () => {} }),
+    homeCountryCatalogLabel: name => `${name} – усі казино`,
+    getHomeRecommendationBrands: code => [code],
+    renderHomeRecommendationCards: brands => rendered.push(...brands),
+    renderHomeNewReviews: code => reviews.push(code),
+    bindHomeCountrySuggestion: (directory, options) => bindHomeCountrySuggestion(directory, {
+      ...options, win, fetchImpl: async () => ({ ok: true, json: async () => ({ country: 'DE' }) }),
+    }),
+  });
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(germany.attrs['aria-current'], 'true');
+  assert.equal(section.dataset.selectedCountry, 'germany');
+  assert.equal(title.children.at(-1).textContent, 'Німеччина');
+  assert.equal(top.href, germany.href);
+  assert.equal(bottom.href, germany.href);
+  assert.deepEqual(rendered, ['DE']);
+  assert.deepEqual(reviews, ['DE']);
+  assert.equal(cloud.scrollLeft, 490);
+  assert.equal(jumps, 0);
+  assert.equal(transitions, 0);
+  assert.equal(emitted.length, 0);
+
+  const click = link => handlers.click({ target: { closest: () => link }, button: 0, preventDefault() {} });
+  click(germany);
+  assert.equal(jumps, 1);
+  assert.deepEqual(rendered, ['DE']);
+  assert.equal(emitted[0][2].selection_source, 'suggested');
+  click(austria);
+  assert.equal(germany.attrs['aria-current'], undefined);
+  assert.equal(austria.attrs['aria-current'], 'true');
+  assert.equal(section.dataset.selectedCountry, 'austria');
+  assert.deepEqual(rendered, ['DE', 'AT']);
+  assert.deepEqual(reviews, ['DE', 'AT']);
+  assert.equal(top.href, austria.href);
+  assert.equal(emitted[1][2].selection_source, 'manual');
 });
