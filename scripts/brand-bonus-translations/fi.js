@@ -187,5 +187,6 @@ export default {
   "Up to R15,000 + 450 spins": "Jopa R15 000 + 450 ilmaiskierrosta",
   "Casino welcome bonus: 125% up to €777 + 250 Free Spins": "Kasinon tervetuliaisbonus: 125 % enintään 777 € + 250 ilmaiskierrosta",
   "200% up to $5,500 + 30 free spins": "200 % jopa 5 500 USD + 30 ilmaiskierrosta",
-  "Casino welcome bonus: 225% up to €3,000 + 250 Free Spins": "Kasinon tervetuliaisbonus: 225 % jopa 3 000 € + 250 ilmaiskierrosta"
+  "Casino welcome bonus: 225% up to €3,000 + 250 Free Spins": "Kasinon tervetuliaisbonus: 225 % jopa 3 000 € + 250 ilmaiskierrosta",
+  "120% up to $200 on the first deposit": "120 % jopa 200 USD ensimmäiselle talletukselle"
 };

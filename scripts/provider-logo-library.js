@@ -192,6 +192,8 @@ const textOnlyProviderNames = Object.freeze({
   'kendoo': 'Kendoo', 'liberty-spins': 'Liberty Spins', 'm2play': 'M2Play', 'n2': 'N2',
   'penguin-king': 'Penguin King', 'peter-and-sons': 'Peter & Sons', 'print-studios': 'Print Studios',
   'redwood': 'Redwood', 'reel-riot': 'Reel Riot', 'rogue': 'Rogue', 'toucan-royale': 'Toucan Royale',
+  'zeus-play': 'Zeus Play', 'triple-profits-games': 'Triple Profits Games', 'lotto-instant-win': 'Lotto Instant Win',
+  'smartbet': 'SmartBet', 'rich88': 'Rich88', 'retrogaming': 'RetroGaming',
 });
 
 export const resolveReviewProviders = ids => {

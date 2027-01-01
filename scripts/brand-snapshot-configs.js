@@ -878,6 +878,17 @@ export const BRAND_SNAPSHOT_CONFIGS = {
       createCategoryTab('Live games', LIVE_GAME_CATEGORIES, []),
     ],
   },
+  slotbunny: {
+    gamesOnly: true,
+    labels: casinoSnapshotLabels,
+    showTabNotes: false,
+    tabs: [
+      createCategoryTab('Games', [...GAME_CATEGORIES, 'Plinko'],
+        ['Slots', 'Roulette', 'Blackjack', 'Video poker', 'Baccarat', 'Live games', 'Poker', 'Craps and dice', 'Keno', 'Crash games', 'Plinko']),
+      createCategoryTab('Live games', LIVE_GAME_CATEGORIES,
+        ['Live shows', 'Live baccarat', 'Live blackjack', 'Live dice games', 'Other live games', 'Live poker', 'Live roulette']),
+    ],
+  },
   sportuna: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Craps and dice', 'Crash games', 'Bonus buy'],
