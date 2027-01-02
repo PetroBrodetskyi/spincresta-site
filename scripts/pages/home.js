@@ -73,6 +73,13 @@ export const HOME_NEW_REVIEW_SLUGS = [
   'viperwin',
 ];
 
+// These older reviews are waiting for a full editorial update. The normal
+// timestamp ranking takes over as soon as a full review records its date.
+const DEFERRED_UNDATED_REVIEWS = new Set([
+  'crownslots', 'loki', 'onluck', 'evospin', 'neospin', 'gunsbet', '1red', 'spinch', 'casinoinfinity', 'vicibet',
+  '30bet', '55bet', 'gqbet', 'manga', 'qbet', 'vavada',
+]);
+
 // Editorial dates are explicit: unrelated markup or registry edits don't bump a review.
 export function selectLatestReviewBrands(brands, { market = '', fallbackSlugs = [], limit = 24 } = {}) {
   const fallback = new Map(fallbackSlugs.map((slug, rank) => [slug, rank]));
@@ -85,7 +92,9 @@ export function selectLatestReviewBrands(brands, { market = '', fallbackSlugs = 
     return [{ brand, slug, index, date: Number.isFinite(date) ? date : -Infinity }];
   });
   const rank = candidate => fallback.get(candidate.slug) ?? Infinity;
-  candidates.sort((a, b) => (b.date - a.date) || (rank(a) - rank(b)) || (b.index - a.index));
+  const deferred = candidate => Number(candidate.date === -Infinity && DEFERRED_UNDATED_REVIEWS.has(candidate.slug));
+  candidates.sort((a, b) => (b.date - a.date) || (deferred(a) - deferred(b)) ||
+    (deferred(a) ? a.index - b.index : (rank(a) - rank(b)) || (b.index - a.index)));
   const seen = new Set();
   return candidates.filter(({ slug }) => {
     if (seen.has(slug)) return false;
@@ -262,12 +271,10 @@ export const initHomePage = context => {
   // Follow the existing market priority for localized results and their games.
   const HOME_MARKET_PRIORITY_SLUGS = [
     'fraga-tr',
-    '55bet',
     'zarbet',
     'lizaro',
     'spinboss',
     'dragonia',
-    'onluck',
     'yepcasino',
     'sunpalace',
     'leon-casino',

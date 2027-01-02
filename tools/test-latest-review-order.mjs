@@ -25,3 +25,10 @@ test('latest reviews honor market, publication and availability, and do not dupl
     ['valid', 'priority', 'legacy']);
   assert.deepEqual(names(selectLatestReviewBrands(branches, { market: 'DE' })), ['de-only']);
 });
+
+test('deferred undated reviews stay behind other reviews until their editorial update', () => {
+  const first = brand('first'), deferred = brand('onluck');
+  const options = { fallbackSlugs: ['onluck'] };
+  assert.deepEqual(names(selectLatestReviewBrands([first, deferred], options)), ['first', 'onluck']);
+  assert.deepEqual(names(selectLatestReviewBrands([first, { ...deferred, reviewUpdatedAt: '2027-01-01' }], options)), ['onluck', 'first']);
+});
