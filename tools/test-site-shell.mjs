@@ -94,6 +94,12 @@ test('the white vector wordmark has a footer-black ribbon with angular side notc
   }
 });
 
+test('the standard header wordmark is displayed without seasonal decorations', () => {
+  for (const file of ['scripts/main.js', 'styles/core.css']) {
+    assert.doesNotMatch(read(file), /has-new-year-pin|spincresta-santa-cap|spincresta-snowman-reels/);
+  }
+});
+
 test('review rails start alongside the masthead without stretching its row', () => {
   const css = read('styles/pages.css');
   assert.match(css, /"toc masthead context"\s*"toc article context";\s*grid-template-rows:\s*max-content minmax\(0, 1fr\)/);
