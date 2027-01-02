@@ -889,6 +889,16 @@ export const BRAND_SNAPSHOT_CONFIGS = {
         ['Live shows', 'Live baccarat', 'Live blackjack', 'Live dice games', 'Other live games', 'Live poker', 'Live roulette']),
     ],
   },
+  vipluck: {
+    ...createGamesLiveBettingConfig(
+      ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Craps and dice', 'Bonus buy'],
+      ['Live shows', 'Live baccarat', 'Live blackjack', 'Live dice games', 'Live poker', 'Live roulette'],
+      ['Football', 'Basketball', 'Tennis', 'Table tennis', 'Volleyball', 'Ice hockey', 'Cricket', 'Baseball', 'American football', 'eSports', 'Virtual sports', 'Motorsport', 'Horse racing'],
+      { games: [...GAME_CATEGORIES, 'Bonus buy'], betting: [...BETTING_CATEGORIES, 'Horse racing'] },
+    ),
+    labels: Object.fromEntries(Object.entries(BETONWIN_SPORT_LABELS).map(([lang, labels]) => [lang, { ...labels, ...BETONWIN_GAME_LABELS[lang], ...extendedSportsLabels[lang], ...casinoSnapshotLabels[lang] }])),
+    showTabNotes: false,
+  },
   sportuna: {
     ...createGamesLiveBettingConfig(
       ['Slots', 'Roulette', 'Blackjack', 'Baccarat', 'Jackpot games', 'Live games', 'Poker', 'Craps and dice', 'Crash games', 'Bonus buy'],

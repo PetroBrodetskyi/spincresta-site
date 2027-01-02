@@ -2,6 +2,7 @@
 // Keys match the review slug used by BRANDS.urlDetail.
 export const BRAND_HOMEPAGE_SCREENSHOTS = Object.freeze(
 {
+  "vipluck": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1798883045/spincresta/brands/vipluck/main-page/vipluck-page_wjs6le.webp",
   "slotbunny": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1798800826/spincresta/brands/slotbunny/main-page/slotbunny-page.webp",
   "sportuna": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1798814571/spincresta/brands/sportuna/main-page/sportuna-page_ej7mbc.webp",
   "grand-eagle": "https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto,w_1600/v1797540343/spincresta/brands/grand-eagle/main-page/grand-eagle-page_iavpfq.webp",

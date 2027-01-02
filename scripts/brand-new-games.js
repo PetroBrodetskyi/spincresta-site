@@ -9,6 +9,16 @@ const tigerwin8Games = [
     name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/tigerwin8/new-games/tigerwin8-new-game-${id}.webp`,
   }));
 export const BRAND_NEW_GAMES = {
+  vipluck: [
+    ['Sweet Bonanza Xmas 2500', 1798883025, 'sweet-bonanza-xmas-2500_nxfnpx'],
+    ['Xmas Guardians Megaways', 1798883025, 'xmas-guardians-megaways_vmtkrn'],
+    ['Prestige Crown', 1798883025, 'prestige-crown_bdqgtm'],
+    ['Sticky Lips', 1798883026, 'sticky-lips_axllvy'],
+    ['Thunder Crown', 1798883027, 'thunder-crown_a4dnev'],
+    ['Mr Bells 40', 1798883028, 'mr-bells-40_yqrkx2'],
+  ].map(([name, version, id]) => ({
+    name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/vipluck/new-games/vipluck-new-game-${id}.webp`,
+  })),
   slotbunny: [
     ['Rooster Run Snowy Adventure', 1798800844, 'rooster-run-snowy-adventure'],
     ["Joker's Streak x25", 1798800851, 'jokers-streak-x25'],
