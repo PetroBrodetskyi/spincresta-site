@@ -189,5 +189,6 @@ export default {
   "200% up to $5,500 + 30 free spins": "200% до 5 500 $ + 30 фріспінів",
   "Casino welcome bonus: 225% up to €3,000 + 250 Free Spins": "Вітальний бонус казино: 225% до 3 000 € + 250 фріспінів",
   "120% up to $200 on the first deposit": "120% до 200 $ на перший депозит",
-  "Casino welcome package: 100% up to €2,000 + 300 Free Spins": "Вітальний пакет казино: 100% до 2 000 € + 300 фріспінів"
+  "Casino welcome package: 100% up to €2,000 + 300 Free Spins": "Вітальний пакет казино: 100% до 2 000 € + 300 фріспінів",
+  "300% up to $7,000": "300% до 7 000 $"
 };

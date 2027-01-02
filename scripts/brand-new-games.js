@@ -9,6 +9,16 @@ const tigerwin8Games = [
     name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v${version}/spincresta/brands/tigerwin8/new-games/tigerwin8-new-game-${id}.webp`,
   }));
 export const BRAND_NEW_GAMES = {
+  'jackpot-wheel': [
+    ['Big Game', 'big-game_dtas6n'],
+    ['Duck Season', 'duck-season_xrocga'],
+    ['Big Game Christmas', 'big-game-christmas_xhzazu'],
+    ['Rudolph Rush', 'rudolph-rush_h5hu1a'],
+    ["It's a Pug's Life", 'its-a-pugs-life_q05asc'],
+    ["Santa's Surprise", 'santas-surprise_jiyszq'],
+  ].map(([name, id]) => ({
+    name, image: `https://res.cloudinary.com/drj61gmd2/image/upload/f_webp,q_auto/v1797540542/spincresta/brands/jackpot-wheel/new-games/jackpot-wheel-new-game-${id}.webp`,
+  })),
   vipluck: [
     ['Sweet Bonanza Xmas 2500', 1798883025, 'sweet-bonanza-xmas-2500_nxfnpx'],
     ['Xmas Guardians Megaways', 1798883025, 'xmas-guardians-megaways_vmtkrn'],

@@ -189,5 +189,6 @@ export default {
   "200% up to $5,500 + 30 free spins": "200 % jusqu’à 5 500 USD + 30 tours gratuits",
   "Casino welcome bonus: 225% up to €3,000 + 250 Free Spins": "Bonus de bienvenue casino : 225 % jusqu’à 3 000 € + 250 tours gratuits",
   "120% up to $200 on the first deposit": "120 % jusqu’à 200 USD au premier dépôt",
-  "Casino welcome package: 100% up to €2,000 + 300 Free Spins": "Offre de bienvenue casino : 100 % jusqu’à 2 000 € + 300 tours gratuits"
+  "Casino welcome package: 100% up to €2,000 + 300 Free Spins": "Offre de bienvenue casino : 100 % jusqu’à 2 000 € + 300 tours gratuits",
+  "300% up to $7,000": "300 % jusqu’à 7 000 $"
 };
